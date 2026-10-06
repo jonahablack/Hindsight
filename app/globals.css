@@ -35,10 +35,16 @@
   --color-warn-soft: var(--color-warn-soft);
   --font-serif: var(--font-garamond);
   --font-sans: var(--font-inter);
+  --font-mono: var(--font-plex-mono);
 }
 
-* {
-  border-color: var(--color-border);
+/* Must live in the base layer: unlayered rules outrank Tailwind's layered
+   utilities, which would make `border-transparent` and friends silently
+   fail everywhere. */
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
 }
 
 html {
@@ -69,14 +75,90 @@ body {
   font-family: var(--font-serif), Georgia, "Times New Roman", serif;
 }
 
+/* --- Catalogue typography -------------------------------------------------
+   The archive is meant to read like a printed reference work: small-caps
+   labels, mono figures for dates and shelf numbers, hairline rules instead
+   of boxes. These are the three primitives that do most of that work. */
+
+.label-caps {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.6875rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  line-height: 1.4;
+}
+
+.num {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+/* Drop cap for the opening line of a case narrative. */
+.drop-cap::first-letter {
+  float: left;
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: 3.1em;
+  line-height: 0.82;
+  padding-right: 0.08em;
+  padding-top: 0.06em;
+  color: var(--color-accent);
+}
+
+/* Native selects look like raw browser chrome against this palette, which
+   is the fastest way to make a considered page look unfinished. */
+.select-field {
+  appearance: none;
+  background-image: linear-gradient(
+      45deg,
+      transparent 50%,
+      var(--color-ink-faint) 50%
+    ),
+    linear-gradient(135deg, var(--color-ink-faint) 50%, transparent 50%);
+  background-position:
+    calc(100% - 15px) calc(50% + 1px),
+    calc(100% - 10px) calc(50% + 1px);
+  background-size:
+    5px 5px,
+    5px 5px;
+  background-repeat: no-repeat;
+}
+
+.select-field:hover {
+  background-image: linear-gradient(
+      45deg,
+      transparent 50%,
+      var(--color-accent) 50%
+    ),
+    linear-gradient(135deg, var(--color-accent) 50%, transparent 50%);
+}
+
+.select-field option {
+  background: var(--color-paper-raised);
+  color: var(--color-ink);
+}
+
+/* Index rows reveal a gold rule on hover rather than lifting like a card. */
+.index-row {
+  box-shadow: inset 0 0 0 0 var(--color-accent);
+  transition:
+    background-color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+.index-row:hover {
+  background-color: color-mix(in srgb, var(--color-accent-soft) 55%, transparent);
+  box-shadow: inset 2px 0 0 0 var(--color-accent);
+}
+
 /* Subtle paper texture, purely decorative, no motion. */
 .paper-texture {
   background-image: radial-gradient(
       circle at 1px 1px,
-      rgba(236, 227, 208, 0.045) 1px,
+      rgba(236, 227, 208, 0.028) 1px,
       transparent 0
     );
-  background-size: 22px 22px;
+  background-size: 26px 26px;
 }
 
 .focus-ring:focus-visible {

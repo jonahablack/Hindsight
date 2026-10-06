@@ -8,14 +8,15 @@ export const metadata: Metadata = {
 export default function MethodologyPage() {
   return (
     <div className="mx-auto max-w-3xl px-5 py-10 sm:px-8 sm:py-14">
-      <h1 className="font-serif-display text-3xl font-semibold text-ink sm:text-4xl">
+      <p className="label-caps text-accent">How this works</p>
+      <h1 className="mt-3 font-serif-display text-4xl font-semibold leading-tight text-ink sm:text-5xl">
         Methodology
       </h1>
-      <p className="mt-4 text-lg leading-relaxed text-ink-muted">
+      <p className="mt-4 border-b border-border-strong pb-8 text-xl leading-relaxed text-ink-muted">
         This project traces the recurring patterns in how new technologies unsettle existing norms.
       </p>
 
-      <div className="mt-10 flex flex-col gap-8">
+      <div className="mt-10 flex flex-col gap-9">
         <section>
           <h2 className="font-serif-display text-lg font-semibold text-ink">
             The question

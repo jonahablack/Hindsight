@@ -34,7 +34,7 @@ export const categoryGuidingQuestion: Record<CaseCategory, string> = {
   "ways-of-seeing": "What changed when people could see something that had been hidden before?",
   "ways-of-measuring": "What became governable once it could be counted, compared, or standardized?",
   "ways-of-communicating": "What happened when ideas moved faster, reached new publics, or slipped past older gatekeepers?",
-  "ways-of-healing": "How did a new medical practice change trust, authority, risk, and the experience of the body?",
+  "ways-of-healing": "How did a new treatment change trust, authority, risk, and the experience of the body?",
   "ways-of-making-and-moving": "How did new infrastructure reorganize time, work, distance, and daily life?",
   "ways-of-knowing": "What happened when a theory changed how people understood nature, themselves, or their place in the world?",
   "ways-of-organizing-society": "How did a technical system redistribute authority, responsibility, and visibility?",
@@ -115,7 +115,7 @@ export const adjustmentStageOrder: AdjustmentStage[] = [
 ];
 
 export const adjustmentStageHelp: Record<AdjustmentStage, string> = {
-  "new-thing": "The science, technology, medical practice, or system of knowledge that arrived.",
+  "new-thing": "The science, technology, or system of knowledge that arrived.",
   "existing-habits": "The habits, institutions, beliefs, and forms of authority already in place when it arrived.",
   "early-adopters": "Who took it up first, and why.",
   "opposition-or-hesitation": "Who hesitated or resisted, and on what grounds.",

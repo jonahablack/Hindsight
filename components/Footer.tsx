@@ -1,27 +1,54 @@
 import Link from "next/link";
 
+const navLinks = [
+  { href: "/", label: "Home" },
+  { href: "/explore", label: "Explore" },
+  { href: "/map", label: "Routes" },
+  { href: "/methodology", label: "Methodology" },
+  { href: "/about", label: "About" },
+];
+
 export default function Footer() {
   return (
-    <footer className="mt-16 border-t border-border bg-paper-raised">
-      <div className="mx-auto max-w-6xl px-5 py-10 sm:px-8">
-        <p className="max-w-2xl text-sm leading-relaxed text-ink-muted">
-          Each case shows its own research status and sources. See the{" "}
-          <Link href="/methodology" className="focus-ring rounded-sm underline decoration-border-strong underline-offset-4 hover:text-accent hover:decoration-accent">
-            methodology
-          </Link>{" "}
-          to learn how cases are built, and{" "}
-          <Link href="/methodology#contribute" className="focus-ring rounded-sm underline decoration-border-strong underline-offset-4 hover:text-accent hover:decoration-accent">
-            how to suggest a correction or a source
-          </Link>
-          .
-        </p>
-        <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm text-ink-faint">
-          <Link href="/" className="focus-ring rounded-sm hover:text-accent">Home</Link>
-          <Link href="/explore" className="focus-ring rounded-sm hover:text-accent">Explore</Link>
-          <Link href="/map" className="focus-ring rounded-sm hover:text-accent">Routes</Link>
-          <Link href="/methodology" className="focus-ring rounded-sm hover:text-accent">Methodology</Link>
-          <Link href="/about" className="focus-ring rounded-sm hover:text-accent">About</Link>
+    <footer className="mt-20 border-t border-border-strong">
+      <div className="mx-auto flex max-w-6xl flex-col gap-8 px-5 py-10 sm:flex-row sm:items-start sm:justify-between sm:px-8">
+        <div className="max-w-md">
+          <p className="font-serif-display text-lg font-semibold text-ink">
+            hindsight
+          </p>
+          <p className="mt-2 text-sm leading-relaxed text-ink-faint">
+            Each case shows its own research status and sources. See the{" "}
+            <Link
+              href="/methodology"
+              className="focus-ring rounded-sm text-ink-muted underline decoration-border-strong underline-offset-4 transition-colors hover:text-accent hover:decoration-accent"
+            >
+              methodology
+            </Link>{" "}
+            to learn how cases are built, and{" "}
+            <Link
+              href="/methodology#contribute"
+              className="focus-ring rounded-sm text-ink-muted underline decoration-border-strong underline-offset-4 transition-colors hover:text-accent hover:decoration-accent"
+            >
+              how to suggest a correction or a source
+            </Link>
+            .
+          </p>
         </div>
+
+        <nav
+          aria-label="Footer"
+          className="label-caps flex flex-wrap gap-x-6 gap-y-2 text-ink-faint sm:flex-col sm:gap-y-2.5 sm:text-right"
+        >
+          {navLinks.map((link) => (
+            <Link
+              key={link.href}
+              href={link.href}
+              className="focus-ring rounded-sm transition-colors hover:text-accent"
+            >
+              {link.label}
+            </Link>
+          ))}
+        </nav>
       </div>
     </footer>
   );

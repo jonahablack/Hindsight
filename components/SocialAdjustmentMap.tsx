@@ -3,30 +3,28 @@ import { adjustmentStageLabels } from "@/data/taxonomy";
 
 export default function SocialAdjustmentMap({ steps }: { steps: AdjustmentStep[] }) {
   return (
-    <ol className="flex flex-col gap-0">
+    <ol className="relative flex flex-col">
+      {/* The spine the stages hang from. */}
+      <span
+        aria-hidden
+        className="absolute bottom-3 left-[3px] top-3 w-px bg-gradient-to-b from-accent/50 via-border-strong to-border-strong"
+      />
       {steps.map((step, index) => (
-        <li key={step.stage} className="relative flex gap-4 pb-8 last:pb-0">
-          <div className="flex flex-col items-center">
-            <span
-              aria-hidden
-              className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-accent/40 bg-accent-soft text-xs font-semibold text-accent-strong"
-            >
-              {index + 1}
-            </span>
-            {index < steps.length - 1 && (
-              <span aria-hidden className="mt-1 flex flex-1 flex-col items-center">
-                <span className="w-px flex-1 bg-border-strong" />
-                <span className="text-xs leading-none text-border-strong" aria-hidden>
-                  ↓
-                </span>
+        <li key={step.stage} className="relative flex gap-4 pb-7 last:pb-0">
+          <span
+            aria-hidden
+            className="relative z-10 mt-[7px] h-[7px] w-[7px] shrink-0 rounded-full bg-paper ring-1 ring-accent/60"
+          />
+          <div className="min-w-0 flex-1">
+            <div className="flex items-baseline gap-2.5">
+              <span aria-hidden className="num text-[11px] text-accent/50">
+                {index + 1}
               </span>
-            )}
-          </div>
-          <div className="pt-0.5">
-            <h3 className="font-serif-display text-base font-semibold text-ink">
-              {adjustmentStageLabels[step.stage]}
-            </h3>
-            <p className="mt-1 max-w-xl text-sm leading-relaxed text-ink-muted">
+              <h3 className="label-caps text-ink">
+                {adjustmentStageLabels[step.stage]}
+              </h3>
+            </div>
+            <p className="mt-1.5 max-w-2xl text-sm leading-relaxed text-ink-muted">
               {step.summary}
             </p>
           </div>

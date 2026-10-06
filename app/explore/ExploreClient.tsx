@@ -5,7 +5,7 @@ import type { Case } from "@/types/case";
 import { categoryLabels, categoryOrder } from "@/data/taxonomy";
 import { defaultFilters, filterCases, type CaseFilters } from "@/lib/filters";
 import FilterBar from "@/components/FilterBar";
-import ExploreCaseCard from "@/components/ExploreCaseCard";
+import CaseIndexRow from "@/components/CaseIndexRow";
 import CompareView from "@/components/CompareView";
 
 const MAX_COMPARE = 3;
@@ -52,61 +52,65 @@ export default function ExploreClient({
   }
 
   return (
-    <div className="flex flex-col gap-8">
+    <div className="flex flex-col gap-10">
       <FilterBar filters={filters} onChange={setFilters} resultCount={filtered.length} />
 
-      <div className="flex flex-wrap items-center justify-between gap-3 rounded-sm border border-border bg-paper-raised px-5 py-4">
-        <div>
-          <p className="text-sm font-medium text-ink">Compare cases</p>
-          <p className="text-sm text-ink-muted">
-            Select 2–3 cases to view them side by side.
-            {compareMode && selectedIds.length > 0 && (
-              <span> {selectedIds.length} of {MAX_COMPARE} selected.</span>
-            )}
-          </p>
-        </div>
+      <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
+        <p className="text-sm text-ink-muted">
+          Select two or three cases to read them side by side.
+          {compareMode && selectedIds.length > 0 && (
+            <span className="num ml-1 text-ink-faint">
+              {selectedIds.length}/{MAX_COMPARE} selected
+            </span>
+          )}
+        </p>
         <button
           type="button"
           onClick={() => setCompareMode((v) => !v)}
-          className="focus-ring rounded-sm border border-accent px-4 py-2 text-sm font-medium text-accent-strong transition-colors hover:bg-accent-soft"
+          className="focus-ring label-caps rounded-sm border-b border-dotted border-accent/50 text-accent transition-colors hover:border-accent hover:text-accent-strong"
           aria-pressed={compareMode}
         >
           {compareMode ? "Exit compare mode" : "Start comparing"}
         </button>
       </div>
 
-      {compareMode && (
+      {compareMode && selectedCases.length > 0 && (
         <section aria-label="Case comparison">
           <CompareView cases={selectedCases} />
         </section>
       )}
 
       {filtered.length === 0 ? (
-        <p className="rounded-sm border border-border bg-paper-raised p-8 text-center text-sm text-ink-muted">
+        <p className="border-y border-border py-16 text-center text-sm text-ink-muted">
           No cases match these filters yet. Try clearing one or two.
         </p>
       ) : (
-        <div className="flex flex-col gap-10">
+        <div className="flex flex-col gap-12">
           {grouped.map((group) => {
             const visible = visibleCounts[group.type] ?? PAGE_SIZE;
             const shown = group.cases.slice(0, visible);
             const remaining = group.cases.length - shown.length;
             return (
               <section key={group.type} aria-labelledby={`group-${group.type}`}>
-                <h2
-                  id={`group-${group.type}`}
-                  className="font-serif-display text-xl font-semibold text-ink"
-                >
-                  {group.label}{" "}
-                  <span className="text-base font-normal text-ink-faint">
-                    ({group.cases.length})
+                <div className="flex items-baseline justify-between gap-4 border-b-2 border-border-strong pb-2">
+                  <h2
+                    id={`group-${group.type}`}
+                    className="font-serif-display text-xl font-semibold text-ink"
+                  >
+                    {group.label}
+                  </h2>
+                  <span className="num text-xs text-ink-faint">
+                    {group.cases.length}
                   </span>
-                </h2>
-                <div className="mt-4 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-                  {shown.map((c) => (
-                    <ExploreCaseCard
+                </div>
+
+                <div>
+                  {shown.map((c, i) => (
+                    <CaseIndexRow
                       key={c.id}
                       caseItem={c}
+                      index={i + 1}
+                      showCategory={false}
                       compareMode={compareMode}
                       selected={selectedIds.includes(c.id)}
                       selectionDisabled={selectedIds.length >= MAX_COMPARE}
@@ -114,6 +118,7 @@ export default function ExploreClient({
                     />
                   ))}
                 </div>
+
                 {remaining > 0 && (
                   <button
                     type="button"
@@ -123,9 +128,10 @@ export default function ExploreClient({
                         [group.type]: visible + PAGE_SIZE * 3,
                       }))
                     }
-                    className="focus-ring mt-4 rounded-sm border border-border-strong px-4 py-2 text-sm text-ink-muted transition-colors hover:border-accent hover:text-accent-strong"
+                    className="focus-ring label-caps mt-4 rounded-sm border-b border-dotted border-border-strong text-ink-muted transition-colors hover:border-accent hover:text-accent"
                   >
-                    Show {Math.min(remaining, PAGE_SIZE * 3)} more ({remaining} left)
+                    Show {Math.min(remaining, PAGE_SIZE * 3)} more
+                    <span className="num ml-1.5 text-ink-faint">({remaining})</span>
                   </button>
                 )}
               </section>

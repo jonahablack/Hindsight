@@ -12,11 +12,12 @@ export default function MapPage() {
 
   return (
     <div className="mx-auto max-w-6xl px-5 py-10 sm:px-8 sm:py-14">
-      <header className="max-w-2xl">
-        <h1 className="font-serif-display text-3xl font-semibold text-ink sm:text-4xl">
+      <header>
+        <p className="label-caps text-accent">Geography</p>
+        <h1 className="mt-3 font-serif-display text-4xl font-semibold leading-tight text-ink sm:text-5xl">
           Routes and Networks
         </h1>
-        <p className="mt-3 leading-relaxed text-ink-muted">
+        <p className="mt-4 max-w-2xl leading-relaxed text-ink-muted">
           This map shows, in a rough way, where each case originated, where
           it traveled, and which places played a part in its adoption or
           its resistance. Geography is a secondary lens here. It does not

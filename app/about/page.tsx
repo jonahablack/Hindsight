@@ -8,10 +8,11 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <div className="mx-auto max-w-2xl px-5 py-10 sm:px-8 sm:py-14">
-      <h1 className="font-serif-display text-3xl font-semibold text-ink sm:text-4xl">
+      <p className="label-caps text-accent">The project</p>
+      <h1 className="mt-3 font-serif-display text-4xl font-semibold leading-tight text-ink sm:text-5xl">
         About
       </h1>
-      <div className="mt-6 flex flex-col gap-5 leading-relaxed text-ink-muted">
+      <div className="mt-7 flex flex-col gap-5 text-lg leading-relaxed text-ink-muted">
         <p>
           Hindsight is a historical project about the technologies, scientific practices, and medical advances that changed how people lived.
           It traces the impact of new inventions, innovations, and ideas as they begin to permeate civilization.

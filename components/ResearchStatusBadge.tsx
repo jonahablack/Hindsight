@@ -1,15 +1,17 @@
 import { researchStatusLabels } from "@/data/taxonomy";
 import type { ResearchStatus } from "@/types/case";
 
-const styles: Record<ResearchStatus, string> = {
-  "prototype-verification-in-progress":
-    "bg-warn-soft text-warn border-warn/30",
-  "research-backed-sources-linked":
-    "bg-accent-soft text-accent-strong border-accent/30",
-  "interpretive-framing-under-development":
-    "bg-paper-raised text-ink-muted border-border-strong",
+const dotColor: Record<ResearchStatus, string> = {
+  "prototype-verification-in-progress": "bg-warn",
+  "research-backed-sources-linked": "bg-accent",
+  "interpretive-framing-under-development": "bg-ink-faint",
 };
 
+/**
+ * Research status is metadata, not a headline. It reads as a quiet marker
+ * next to the text it qualifies rather than a filled badge competing with
+ * the case title.
+ */
 export default function ResearchStatusBadge({
   status,
   className = "",
@@ -19,9 +21,9 @@ export default function ResearchStatusBadge({
 }) {
   return (
     <span
-      className={`inline-flex items-center gap-1.5 rounded-sm border px-2 py-1 text-xs font-medium ${styles[status]} ${className}`}
+      className={`label-caps inline-flex items-center gap-2 text-ink-faint ${className}`}
     >
-      <span aria-hidden className="h-1.5 w-1.5 rounded-full bg-current" />
+      <span aria-hidden className={`h-1.5 w-1.5 rounded-full ${dotColor[status]}`} />
       {researchStatusLabels[status]}
     </span>
   );

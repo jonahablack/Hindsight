@@ -38,7 +38,7 @@ const rows: CompareRow[] = [
 export default function CompareView({ cases }: { cases: Case[] }) {
   if (cases.length < 2) {
     return (
-      <p className="rounded-sm border border-border bg-paper-raised p-6 text-sm text-ink-muted">
+      <p className="border-y border-border py-10 text-center text-sm text-ink-muted">
         Select at least two cases to compare them side by side.
       </p>
     );
@@ -47,28 +47,31 @@ export default function CompareView({ cases }: { cases: Case[] }) {
   return (
     <div className="overflow-x-auto">
       <table className="w-full min-w-[640px] table-fixed border-collapse text-sm">
-        <caption className="mb-4 text-left text-xs text-ink-faint">
-          This table sets cases side by side. It does not give them a score
-          or a rank.
+        <caption className="label-caps mb-5 text-left text-ink-faint">
+          Set side by side. No score, no rank.
         </caption>
         <thead>
           <tr>
-            <th scope="col" className="w-40 border-b border-border-strong pb-3 text-left align-bottom text-xs font-medium uppercase tracking-wide text-ink-faint">
+            <th
+              scope="col"
+              className="label-caps w-36 border-b-2 border-border-strong pb-3 text-left align-bottom text-ink-faint"
+            >
               Dimension
             </th>
             {cases.map((c) => (
               <th
                 key={c.id}
                 scope="col"
-                className="border-b border-border-strong px-4 pb-3 text-left align-bottom"
+                className="border-b-2 border-border-strong px-4 pb-3 text-left align-bottom"
               >
+                <p className="num mb-1 text-xs text-ink-faint">{c.period}</p>
                 <Link
                   href={`/case/${c.id}`}
-                  className="focus-ring rounded-sm font-serif-display text-base font-semibold text-ink hover:text-accent-strong"
+                  className="focus-ring rounded-sm font-serif-display text-base font-semibold text-ink transition-colors hover:text-accent-strong"
                 >
                   {c.title}
                 </Link>
-                <div className="mt-2 flex flex-wrap gap-1.5">
+                <div className="mt-2">
                   <ResearchStatusBadge status={c.researchStatus} />
                 </div>
               </th>
@@ -76,16 +79,19 @@ export default function CompareView({ cases }: { cases: Case[] }) {
           </tr>
         </thead>
         <tbody>
-          {rows.map((row, i) => (
-            <tr key={row.label} className={i % 2 === 0 ? "bg-paper-raised" : ""}>
+          {rows.map((row) => (
+            <tr key={row.label}>
               <th
                 scope="row"
-                className="border-b border-border px-0 py-4 pr-4 text-left align-top text-xs font-medium text-ink-muted"
+                className="label-caps border-b border-border py-4 pr-4 text-left align-top text-ink-faint"
               >
                 {row.label}
               </th>
               {cases.map((c) => (
-                <td key={c.id} className="border-b border-border px-4 py-4 align-top leading-relaxed text-ink">
+                <td
+                  key={c.id}
+                  className="border-b border-border px-4 py-4 align-top leading-relaxed text-ink-muted"
+                >
                   {row.render(c)}
                 </td>
               ))}

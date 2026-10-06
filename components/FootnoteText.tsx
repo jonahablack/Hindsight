@@ -15,13 +15,13 @@ export default function FootnoteText({ text }: { text: string }) {
         if (!match) return <Fragment key={i}>{part}</Fragment>;
         const n = match[1];
         return (
-          <sup key={i} className="ml-0.5">
+          <sup key={i} className="num text-[0.62em] leading-none">
             <a
               href={`#source-${n}`}
-              className="focus-ring rounded-sm text-accent no-underline hover:underline"
+              className="focus-ring rounded-sm px-[0.1em] text-accent/80 no-underline transition-colors hover:text-accent-strong"
               aria-label={`Footnote ${n}`}
             >
-              [{n}]
+              {n}
             </a>
           </sup>
         );

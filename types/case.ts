@@ -5,7 +5,7 @@
 // The project's question: what happens after a society acquires a new way
 // of seeing, healing, communicating, measuring, making, or organizing
 // life, before it has learned how to live with it? Each case follows one
-// science, technology, medical practice, or system of knowledge from its
+// science, technology, or system of knowledge from its
 // arrival in an existing social world through what had to change around
 // it.
 
