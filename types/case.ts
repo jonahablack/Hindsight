@@ -118,3 +118,55 @@ export interface Case {
   // 9. Sources and research status.
   sources: CaseSource[];
 }
+
+/* --- Projections -----------------------------------------------------------
+   A full Case is large, and the whole set is ~1.7MB. Client components get
+   only the fields they actually render, so browsing the index or the globe
+   does not ship every narrative section of all 257 cases. */
+
+/** What the explore index row and the filter logic read. */
+export type CaseSummary = Pick<
+  Case,
+  | "id"
+  | "title"
+  | "subtitle"
+  | "period"
+  | "periodStartYear"
+  | "geography"
+  | "category"
+  | "scale"
+  | "reversibility"
+  | "researchStatus"
+>;
+
+/** What the globe and its sidebar read. */
+export type CaseMapPoint = Pick<
+  Case,
+  | "id"
+  | "title"
+  | "period"
+  | "geography"
+  | "category"
+  | "researchStatus"
+  | "primaryLocation"
+  | "relatedLocations"
+>;
+
+/** What the side-by-side comparison table reads, fetched on demand. */
+export type CaseComparison = Pick<
+  Case,
+  | "id"
+  | "title"
+  | "period"
+  | "category"
+  | "scale"
+  | "reversibility"
+  | "researchStatus"
+  | "whatArrived"
+  | "whatItEntered"
+  | "firstPromise"
+  | "firstResistance"
+  | "whatHadToChange"
+  | "turningPoint"
+  | "questionsForPresent"
+>;

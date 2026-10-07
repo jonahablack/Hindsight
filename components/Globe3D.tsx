@@ -6,7 +6,7 @@ import * as THREE from "three";
 import { feature } from "topojson-client";
 import type { Topology, GeometryCollection } from "topojson-specification";
 import type { Feature, Geometry } from "geojson";
-import type { Case } from "@/types/case";
+import type { CaseMapPoint } from "@/types/case";
 
 const GEO_URL = "/data/land-110m.json";
 const DEFAULT_ALTITUDE = 2.4;
@@ -54,7 +54,7 @@ export default function Globe3D({
   onSelect,
   flyToNonce,
 }: {
-  cases: Case[];
+  cases: CaseMapPoint[];
   selectedId: string | null;
   onSelect: (id: string | null) => void;
   flyToNonce: number;

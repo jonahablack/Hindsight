@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { Case } from "@/types/case";
+import type { CaseSummary } from "@/types/case";
 import { categoryLabels, reversibilityLabels, scaleLabels } from "@/data/taxonomy";
 
 /**
@@ -15,7 +15,7 @@ export default function CaseIndexRow({
   selectionDisabled = false,
   onToggleSelect,
 }: {
-  caseItem: Case;
+  caseItem: CaseSummary;
   index: number;
   /** Off inside a category-grouped list, where the heading already says it. */
   showCategory?: boolean;

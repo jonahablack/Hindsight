@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { getAllCases } from "@/data/cases";
-import type { CaseFilters } from "@/lib/filters";
+import { Suspense } from "react";
+import { getCaseSummaries } from "@/data/cases";
 import ExploreClient from "./ExploreClient";
 
 export const metadata: Metadata = {
@@ -8,27 +8,7 @@ export const metadata: Metadata = {
   description: "Browse and compare cases, grouped by category.",
 };
 
-const paramToFilterKey: Record<string, keyof CaseFilters> = {
-  category: "category",
-  scale: "scale",
-  reversibility: "reversibility",
-  researchStatus: "researchStatus",
-};
-
-export default async function ExplorePage({
-  searchParams,
-}: {
-  searchParams: Promise<Record<string, string | string[] | undefined>>;
-}) {
-  const params = await searchParams;
-  const initialFilters: Partial<CaseFilters> = {};
-  for (const [param, key] of Object.entries(paramToFilterKey)) {
-    const value = params[param];
-    if (typeof value === "string" && value.length > 0) {
-      (initialFilters as Record<string, string>)[key] = value;
-    }
-  }
-
+export default function ExplorePage() {
   return (
     <div className="mx-auto max-w-6xl px-5 py-10 sm:px-8 sm:py-14">
       <header>
@@ -43,7 +23,16 @@ export default async function ExplorePage({
         </p>
       </header>
       <div className="mt-10">
-        <ExploreClient cases={getAllCases()} initialFilters={initialFilters} />
+        {/* The client reads ?category= itself, which keeps this page static. */}
+        <Suspense
+          fallback={
+            <p className="label-caps border-y border-border py-16 text-center text-ink-faint">
+              Loading the index…
+            </p>
+          }
+        >
+          <ExploreClient cases={getCaseSummaries()} />
+        </Suspense>
       </div>
     </div>
   );

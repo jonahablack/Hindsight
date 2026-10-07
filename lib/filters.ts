@@ -1,4 +1,14 @@
-import type { Case, CaseCategory, ResearchStatus, Reversibility, Scale } from "@/types/case";
+import type { CaseCategory, ResearchStatus, Reversibility, Scale } from "@/types/case";
+
+/** The only fields filtering reads, so this works on a full Case or a summary. */
+export interface FilterableCase {
+  category: CaseCategory;
+  scale: Scale;
+  reversibility: Reversibility;
+  researchStatus: ResearchStatus;
+  period: string;
+  geography: string;
+}
 
 export interface CaseFilters {
   category: CaseCategory | "all";
@@ -17,7 +27,10 @@ export const defaultFilters: CaseFilters = {
   periodQuery: "",
 };
 
-export function filterCases(cases: Case[], filters: Partial<CaseFilters>): Case[] {
+export function filterCases<T extends FilterableCase>(
+  cases: T[],
+  filters: Partial<CaseFilters>
+): T[] {
   return cases.filter((c) => {
     if (filters.category && filters.category !== "all" && c.category !== filters.category) {
       return false;

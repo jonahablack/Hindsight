@@ -1,4 +1,9 @@
-import type { Case } from "@/types/case";
+import type {
+  Case,
+  CaseComparison,
+  CaseMapPoint,
+  CaseSummary,
+} from "@/types/case";
 
 // PROTOTYPE DATA. Every case below is checked against the real,
 // secondary sources listed in its `sources` array, but none has been
@@ -22182,4 +22187,56 @@ export function getAllCases(): Case[] {
 
 export function getCaseById(id: string): Case | undefined {
   return cases.find((c) => c.id === id);
+}
+
+/* Projections. Keep these in sync with the Pick<> types in types/case.ts:
+   anything added there has to be copied here, or it arrives undefined. */
+
+export function getCaseSummaries(): CaseSummary[] {
+  return cases.map((c) => ({
+    id: c.id,
+    title: c.title,
+    subtitle: c.subtitle,
+    period: c.period,
+    periodStartYear: c.periodStartYear,
+    geography: c.geography,
+    category: c.category,
+    scale: c.scale,
+    reversibility: c.reversibility,
+    researchStatus: c.researchStatus,
+  }));
+}
+
+export function getCaseMapPoints(): CaseMapPoint[] {
+  return cases.map((c) => ({
+    id: c.id,
+    title: c.title,
+    period: c.period,
+    geography: c.geography,
+    category: c.category,
+    researchStatus: c.researchStatus,
+    primaryLocation: c.primaryLocation,
+    relatedLocations: c.relatedLocations,
+  }));
+}
+
+export function getCaseComparison(id: string): CaseComparison | undefined {
+  const c = getCaseById(id);
+  if (!c) return undefined;
+  return {
+    id: c.id,
+    title: c.title,
+    period: c.period,
+    category: c.category,
+    scale: c.scale,
+    reversibility: c.reversibility,
+    researchStatus: c.researchStatus,
+    whatArrived: c.whatArrived,
+    whatItEntered: c.whatItEntered,
+    firstPromise: c.firstPromise,
+    firstResistance: c.firstResistance,
+    whatHadToChange: c.whatHadToChange,
+    turningPoint: c.turningPoint,
+    questionsForPresent: c.questionsForPresent,
+  };
 }

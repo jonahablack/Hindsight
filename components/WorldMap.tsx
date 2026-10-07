@@ -3,7 +3,7 @@
 import { useState } from "react";
 import dynamic from "next/dynamic";
 import Link from "next/link";
-import type { Case } from "@/types/case";
+import type { CaseMapPoint } from "@/types/case";
 import { categoryLabels } from "@/data/taxonomy";
 import ResearchStatusBadge from "./ResearchStatusBadge";
 
@@ -16,13 +16,13 @@ const Globe3D = dynamic(() => import("./Globe3D"), {
   ),
 });
 
-export default function WorldMap({ cases }: { cases: Case[] }) {
+export default function WorldMap({ cases }: { cases: CaseMapPoint[] }) {
   const [selectedId, setSelectedId] = useState<string | null>(cases[0]?.id ?? null);
   const [flyToNonce, setFlyToNonce] = useState(0);
 
   const selected = cases.find((c) => c.id === selectedId) ?? null;
 
-  function focusCase(c: Case) {
+  function focusCase(c: CaseMapPoint) {
     setSelectedId(c.id);
     setFlyToNonce((n) => n + 1);
   }

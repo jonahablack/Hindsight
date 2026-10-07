@@ -1,7 +1,8 @@
 "use client";
 
-import { useMemo, useState } from "react";
-import type { Case } from "@/types/case";
+import { useEffect, useMemo, useState } from "react";
+import { useSearchParams } from "next/navigation";
+import type { CaseComparison, CaseSummary } from "@/types/case";
 import { categoryLabels, categoryOrder } from "@/data/taxonomy";
 import { defaultFilters, filterCases, type CaseFilters } from "@/lib/filters";
 import FilterBar from "@/components/FilterBar";
@@ -11,19 +12,35 @@ import CompareView from "@/components/CompareView";
 const MAX_COMPARE = 3;
 const PAGE_SIZE = 12;
 
-export default function ExploreClient({
-  cases,
-  initialFilters,
-}: {
-  cases: Case[];
-  initialFilters?: Partial<CaseFilters>;
-}) {
+/** Query params the home page's category cards and other deep links use. */
+const FILTER_PARAMS = [
+  "category",
+  "scale",
+  "reversibility",
+  "researchStatus",
+] as const;
+
+export default function ExploreClient({ cases }: { cases: CaseSummary[] }) {
+  // Read deep-link params on the client so this page can stay static.
+  const searchParams = useSearchParams();
+  const initialFilters = useMemo(() => {
+    const next: Partial<CaseFilters> = {};
+    for (const key of FILTER_PARAMS) {
+      const value = searchParams.get(key);
+      if (value) (next as Record<string, string>)[key] = value;
+    }
+    return next;
+    // Only the first read seeds state; later edits are driven by the UI.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   const [filters, setFilters] = useState<CaseFilters>({
     ...defaultFilters,
     ...initialFilters,
   });
   const [compareMode, setCompareMode] = useState(false);
   const [selectedIds, setSelectedIds] = useState<string[]>([]);
+  const [comparisons, setComparisons] = useState<Record<string, CaseComparison>>({});
   const [visibleCounts, setVisibleCounts] = useState<Record<string, number>>({});
 
   const filtered = useMemo(() => filterCases(cases, filters), [cases, filters]);
@@ -38,10 +55,36 @@ export default function ExploreClient({
       .filter((group) => group.cases.length > 0);
   }, [filtered]);
 
-  const selectedCases = useMemo(
-    () => cases.filter((c) => selectedIds.includes(c.id)),
-    [cases, selectedIds]
-  );
+  // Narrative sections are not in the index payload, so pull them for the
+  // handful of cases actually selected.
+  useEffect(() => {
+    const missing = selectedIds.filter((id) => !comparisons[id]);
+    if (missing.length === 0) return;
+    let cancelled = false;
+    Promise.all(
+      missing.map((id) =>
+        fetch(`/case-data/${id}`)
+          .then((r) => (r.ok ? r.json() : null))
+          .catch(() => null)
+      )
+    ).then((results) => {
+      if (cancelled) return;
+      const next: Record<string, CaseComparison> = {};
+      for (const result of results) {
+        if (result?.id) next[result.id] = result;
+      }
+      if (Object.keys(next).length > 0) {
+        setComparisons((prev) => ({ ...prev, ...next }));
+      }
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [selectedIds, comparisons]);
+
+  const selectedComparisons = selectedIds
+    .map((id) => comparisons[id])
+    .filter((c): c is CaseComparison => Boolean(c));
 
   function toggleSelect(id: string) {
     setSelectedIds((prev) => {
@@ -74,9 +117,15 @@ export default function ExploreClient({
         </button>
       </div>
 
-      {compareMode && selectedCases.length > 0 && (
+      {compareMode && selectedIds.length > 0 && (
         <section aria-label="Case comparison">
-          <CompareView cases={selectedCases} />
+          {selectedComparisons.length < selectedIds.length ? (
+            <p className="label-caps border-y border-border py-10 text-center text-ink-faint">
+              Loading comparison…
+            </p>
+          ) : (
+            <CompareView cases={selectedComparisons} />
+          )}
         </section>
       )}
 

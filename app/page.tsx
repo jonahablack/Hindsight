@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { getAllCases } from "@/data/cases";
+import { getAllCases, getCaseSummaries } from "@/data/cases";
 import { categoryExamples, categoryGuidingQuestion, categoryLabels, categoryOrder } from "@/data/taxonomy";
 import CaseIndexRow from "@/components/CaseIndexRow";
 import SocialAdjustmentMap from "@/components/SocialAdjustmentMap";
@@ -12,8 +12,9 @@ function formatYear(year: number) {
 }
 
 export default function HomePage() {
-  const cases = getAllCases();
-  const featured = cases.find((c) => c.id === featuredCaseId) ?? cases[0];
+  // Only the featured case needs full narrative; the rest is index data.
+  const featured = getAllCases().find((c) => c.id === featuredCaseId)!;
+  const cases = getCaseSummaries();
 
   const years = cases.map((c) => c.periodStartYear);
   const earliest = Math.min(...years);

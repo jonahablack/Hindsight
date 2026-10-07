@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import type { Case } from "@/types/case";
+import type { CaseComparison } from "@/types/case";
 import {
   categoryLabels,
   reversibilityLabels,
@@ -15,7 +15,7 @@ function stripFootnotes(text: string) {
 
 interface CompareRow {
   label: string;
-  render: (c: Case) => ReactNode;
+  render: (c: CaseComparison) => ReactNode;
 }
 
 const rows: CompareRow[] = [
@@ -35,7 +35,7 @@ const rows: CompareRow[] = [
     ) },
 ];
 
-export default function CompareView({ cases }: { cases: Case[] }) {
+export default function CompareView({ cases }: { cases: CaseComparison[] }) {
   if (cases.length < 2) {
     return (
       <p className="border-y border-border py-10 text-center text-sm text-ink-muted">

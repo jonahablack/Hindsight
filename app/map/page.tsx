@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getAllCases } from "@/data/cases";
+import { getCaseMapPoints } from "@/data/cases";
 import WorldMap from "@/components/WorldMap";
 
 export const metadata: Metadata = {
@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 };
 
 export default function MapPage() {
-  const cases = getAllCases();
+  const cases = getCaseMapPoints();
 
   return (
     <div className="mx-auto max-w-6xl px-5 py-10 sm:px-8 sm:py-14">
