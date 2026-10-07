@@ -145,6 +145,7 @@ export type CaseMapPoint = Pick<
   | "id"
   | "title"
   | "period"
+  | "periodStartYear"
   | "geography"
   | "category"
   | "researchStatus"

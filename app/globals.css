@@ -180,3 +180,77 @@ body {
 .fade-in {
   animation: gentle-fade-in 0.4s ease-out both;
 }
+
+/* Screen-sized globe markers avoid depth fighting and offer a generous hit area. */
+.globe-marker {
+  position: absolute;
+  pointer-events: auto;
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+  border-radius: 50%;
+  background: transparent;
+  color: #ece3d0;
+  outline-offset: 2px;
+}
+.globe-marker-dot {
+  width: 12px;
+  height: 12px;
+  max-width: calc(100% - 4px);
+  max-height: calc(100% - 4px);
+  display: grid;
+  place-items: center;
+  border: 2px solid #c0d5c4;
+  border-radius: 50%;
+  background: #4d6e58;
+  box-shadow: 0 1px 5px #0009;
+  transition: transform 140ms ease, box-shadow 140ms ease, background 140ms ease;
+  font: 600 11px var(--font-inter), sans-serif;
+}
+.globe-marker.is-related .globe-marker-dot { background: #211d16; border-color: #b7a988; }
+.globe-marker.is-cluster .globe-marker-dot { width: 22px; height: 22px; border-width: 1.5px; }
+.globe-marker.is-selected .globe-marker-dot { background: #c9a24c; border-color: #f2d68b; color: #211d16; box-shadow: 0 0 0 3px #c9a24c30, 0 1px 5px #0009; }
+.globe-marker:hover, .globe-marker:focus-visible { z-index: 2; }
+.globe-marker:hover .globe-marker-dot, .globe-marker:focus-visible .globe-marker-dot {
+  transform: scale(1.18);
+  box-shadow: 0 0 0 5px #ece3d030, 0 2px 8px #000a;
+}
+.globe-marker:focus-visible { outline: 2px solid #e0b95c; }
+.globe-marker-preview {
+  position: absolute;
+  z-index: 3;
+  width: 240px;
+  padding: 10px 12px;
+  color: var(--color-ink);
+  background: #1f1a13f5;
+  border: 1px solid var(--color-border-strong);
+  border-radius: 3px;
+  box-shadow: 0 6px 22px #0008;
+}
+
+.globe-marker[hidden] { display: none; }
+
+.globe-marker.is-open { z-index: 4; }
+.globe-marker.is-open .globe-marker-dot {
+  border-color: #f2d68b;
+  box-shadow: 0 0 0 4px #c9a24c50, 0 0 0 7px #c9a24c18, 0 2px 8px #000a;
+  transform: scale(1.12);
+}
+.globe-cluster-chooser[hidden] { display: none; }
+
+.globe-country-label {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  max-width: 152px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #e0d3b6;
+  font: 500 11px var(--font-inter), sans-serif;
+  letter-spacing: 0.02em;
+  text-shadow: 0 1px 3px #211d16, 0 0 5px #211d16;
+}
+.globe-country-label[hidden] { display: none; }

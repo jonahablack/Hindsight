@@ -22212,6 +22212,7 @@ export function getCaseMapPoints(): CaseMapPoint[] {
     id: c.id,
     title: c.title,
     period: c.period,
+    periodStartYear: c.periodStartYear,
     geography: c.geography,
     category: c.category,
     researchStatus: c.researchStatus,

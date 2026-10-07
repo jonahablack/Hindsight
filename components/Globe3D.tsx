@@ -1,114 +1,139 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
-import GlobeGL, { type GlobeMethods } from "react-globe.gl";
-import * as THREE from "three";
-import { feature } from "topojson-client";
-import type { Topology, GeometryCollection } from "topojson-specification";
-import type { Feature, Geometry } from "geojson";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { GlobeRenderer } from "@/lib/globe-renderer";
+import type { GlobeView, RouteHover } from "@/lib/globe-view";
+import GlobeMarkers from "./GlobeMarkers";
+import type { MapPoint } from "@/lib/marker-clusters";
 import type { CaseMapPoint } from "@/types/case";
-
-const GEO_URL = "/data/land-110m.json";
-const DEFAULT_ALTITUDE = 2.4;
-
-interface RoutePoint {
-  lat: number;
-  lng: number;
-  label: string;
-  isPrimary: boolean;
-  caseId: string;
-  caseTitle: string;
-}
-
-interface RouteArc {
-  startLat: number;
-  startLng: number;
-  endLat: number;
-  endLng: number;
-  caseId: string;
-  selected: boolean;
-}
-
-function escapeHtml(s: string) {
-  return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-}
-
-function tooltipHtml(title: string, sub: string) {
-  return `<div style="
-    background: #1f1a13;
-    border: 1px solid #4a4128;
-    color: #ece3d0;
-    padding: 6px 10px;
-    border-radius: 2px;
-    font-family: var(--font-sans, Inter, sans-serif);
-    font-size: 12px;
-    line-height: 1.4;
-    max-width: 220px;
-    box-shadow: 0 4px 16px rgba(0,0,0,0.45);
-  "><div style="font-weight: 500;">${escapeHtml(title)}</div><div style="margin-top:2px; color:#a1926e;">${escapeHtml(sub)}</div></div>`;
-}
+import { buildRoutes, validLocation } from "@/lib/globe-routes";
+import { useHistoricalMap } from "@/lib/use-historical-map";
+import { formatTimelineYear } from "@/lib/map-timeline";
+import GlobeCountryLabels from "./GlobeCountryLabels";
 
 export default function Globe3D({
   cases,
   selectedId,
   onSelect,
   flyToNonce,
+  showAllRoutes,
+  mapYear = null,
 }: {
   cases: CaseMapPoint[];
   selectedId: string | null;
   onSelect: (id: string | null) => void;
   flyToNonce: number;
+  showAllRoutes: boolean;
+  mapYear?: number | null;
 }) {
-  const globeRef = useRef<GlobeMethods | undefined>(undefined);
+  const globeRef = useRef<GlobeView | undefined>(undefined);
+  const rendererRef = useRef<GlobeRenderer | undefined>(undefined);
+  const hostRef = useRef<HTMLDivElement>(null);
+  const selectRef = useRef(onSelect);
+  useLayoutEffect(() => { selectRef.current = onSelect; }, [onSelect]);
+  const lastFlyToNonce = useRef(0);
   const containerRef = useRef<HTMLDivElement>(null);
-  const hasInteracted = useRef(false);
   const [size, setSize] = useState({ width: 800, height: 520 });
-  const [landPolygons, setLandPolygons] = useState<Feature<Geometry>[]>([]);
+  const [ready, setReady] = useState(false);
+  const [status, setStatus] = useState<"loading" | "ready" | "error">("loading");
+  const [attempt, setAttempt] = useState(0);
+  const [routeHover, setRouteHover] = useState<RouteHover | null>(null);
+  const history = useHistoricalMap(mapYear);
 
   useEffect(() => {
+    const host = hostRef.current;
+    if (!host) return;
     let cancelled = false;
-    fetch(GEO_URL)
-      .then((r) => r.json())
-      .then((topology: Topology) => {
-        if (cancelled) return;
-        const obj = topology.objects.land as GeometryCollection;
-        const result = feature(topology, obj);
-        const features = result.type === "FeatureCollection" ? result.features : [result];
-        setLandPolygons(features as Feature<Geometry>[]);
-      })
-      .catch(() => {
-        // Land outline is decorative; the globe still functions with just points and arcs.
+    let failed = false;
+    let renderer: GlobeRenderer | undefined;
+    setReady(false);
+    setStatus("loading");
+    setRouteHover(null);
+    const release = (renderer: GlobeRenderer) => {
+      void Promise.resolve(renderer.dispose()).catch(() => {});
+    };
+    const fail = () => {
+      if (cancelled || failed) return;
+      failed = true;
+      globeRef.current = undefined;
+      rendererRef.current = undefined;
+      setReady(false);
+      setRouteHover(null);
+      setStatus("error");
+      if (renderer) release(renderer);
+    };
+    try {
+      renderer = new GlobeRenderer(host, {
+        onSelect: (id) => { if (!cancelled && !failed) selectRef.current(id); },
+        onHover: (hover) => { if (!cancelled && !failed) setRouteHover(hover); },
+        onError: fail,
       });
+      rendererRef.current = renderer;
+      const activeRenderer = renderer;
+      void renderer.init().then(() => {
+        if (cancelled || failed) return;
+        globeRef.current = activeRenderer;
+        setReady(true);
+        setStatus("ready");
+      }).catch(fail);
+    } catch {
+      fail();
+    }
     return () => {
       cancelled = true;
+      if (rendererRef.current === renderer) rendererRef.current = undefined;
+      if (globeRef.current === renderer) globeRef.current = undefined;
+      if (renderer) release(renderer);
     };
-  }, []);
+  }, [attempt]);
+
+  // Avoid spending GPU time when the map is off screen or the tab is hidden.
+  useEffect(() => {
+    if (!ready || !containerRef.current) return;
+    let visible = true;
+    const sync = () => {
+      rendererRef.current?.setPaused(!visible || document.hidden);
+    };
+    const observer = new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting;
+      sync();
+    });
+    observer.observe(containerRef.current);
+    document.addEventListener("visibilitychange", sync);
+    sync();
+    return () => {
+      observer.disconnect();
+      document.removeEventListener("visibilitychange", sync);
+    };
+  }, [ready]);
 
   useEffect(() => {
     const el = containerRef.current;
     if (!el) return;
     const observer = new ResizeObserver((entries) => {
       const width = entries[0]?.contentRect.width ?? 800;
-      setSize({ width, height: Math.max(420, Math.min(600, width * 0.68)) });
+      const next = { width: Math.round(width), height: Math.round(Math.max(360, Math.min(600, width * 0.68))) };
+      setSize((previous) => previous.width === next.width && previous.height === next.height ? previous : next);
     });
     observer.observe(el);
     return () => observer.disconnect();
   }, []);
 
   useEffect(() => {
-    if (flyToNonce === 0) return;
+    if (!ready || flyToNonce === lastFlyToNonce.current) return;
+    lastFlyToNonce.current = flyToNonce;
     const c = cases.find((x) => x.id === selectedId);
-    if (!c || !globeRef.current) return;
-    globeRef.current.pointOfView(
+    if (!c || !validLocation(c.primaryLocation) || !rendererRef.current) return;
+    rendererRef.current.pointOfView(
       { lat: c.primaryLocation.latitude, lng: c.primaryLocation.longitude, altitude: 1.4 },
-      900
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 900
     );
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [flyToNonce]);
+  }, [cases, selectedId, flyToNonce, ready]);
 
-  const points = useMemo<RoutePoint[]>(() => {
-    const pts: RoutePoint[] = [];
+  const points = useMemo<MapPoint[]>(() => {
+    const pts: MapPoint[] = [];
     for (const c of cases) {
+      if (!validLocation(c.primaryLocation)) continue;
       pts.push({
         lat: c.primaryLocation.latitude,
         lng: c.primaryLocation.longitude,
@@ -117,7 +142,9 @@ export default function Globe3D({
         caseId: c.id,
         caseTitle: c.title,
       });
+      if (!showAllRoutes && c.id !== selectedId) continue;
       for (const loc of c.relatedLocations) {
+        if (!validLocation(loc)) continue;
         pts.push({
           lat: loc.latitude,
           lng: loc.longitude,
@@ -129,103 +156,55 @@ export default function Globe3D({
       }
     }
     return pts;
-  }, [cases]);
+  }, [cases, selectedId, showAllRoutes]);
 
-  const arcs = useMemo<RouteArc[]>(() => {
-    const list: RouteArc[] = [];
-    for (const c of cases) {
-      for (const loc of c.relatedLocations) {
-        list.push({
-          startLat: c.primaryLocation.latitude,
-          startLng: c.primaryLocation.longitude,
-          endLat: loc.latitude,
-          endLng: loc.longitude,
-          caseId: c.id,
-          selected: c.id === selectedId,
-        });
-      }
+  const arcs = useMemo(() => buildRoutes(cases, selectedId, showAllRoutes), [cases, selectedId, showAllRoutes]);
+
+  useEffect(() => {
+    if (ready) rendererRef.current?.resize(size.width, size.height);
+  }, [ready, size]);
+
+  useEffect(() => {
+    if (ready) rendererRef.current?.setHistoricalMap(history.data, history.geometry);
+  }, [ready, history.data, history.geometry]);
+
+  useEffect(() => {
+    if (ready) {
+      rendererRef.current?.setRoutes(arcs);
     }
-    return list;
-  }, [cases, selectedId]);
-
-  const globeMaterial = useMemo(() => {
-    return new THREE.MeshPhongMaterial({
-      color: new THREE.Color("#1f1a13"),
-      shininess: 2,
-    });
-  }, []);
-
-  function stopAutoRotate() {
-    if (hasInteracted.current) return;
-    hasInteracted.current = true;
-    const controls = globeRef.current?.controls();
-    if (controls) controls.autoRotate = false;
-  }
+  }, [ready, arcs]);
 
   return (
     <div
       ref={containerRef}
       className="relative overflow-hidden rounded-sm border border-border bg-paper-raised"
-      onPointerDown={stopAutoRotate}
-      onWheel={stopAutoRotate}
-      role="img"
+      role="group"
       aria-label="An interactive 3D globe. Each case has a marker at its approximate point of origin. A curved arc links a marker to any related place along its route of travel, adoption, or resistance. Drag to rotate, scroll to zoom, and select a case from the list to fly to it."
     >
-      <GlobeGL
-        ref={globeRef}
-        width={size.width}
-        height={size.height}
-        backgroundColor="rgba(0,0,0,0)"
-        globeMaterial={globeMaterial}
-        showAtmosphere
-        atmosphereColor="#c9a24c"
-        atmosphereAltitude={0.12}
-        showGraticules
-        polygonsData={landPolygons}
-        polygonCapColor={() => "#4a4128"}
-        polygonSideColor={() => "#332c1f"}
-        polygonStrokeColor={() => "#16130f"}
-        polygonAltitude={0.006}
-        polygonsTransitionDuration={0}
-        pointsData={points}
-        pointLat="lat"
-        pointLng="lng"
-        pointAltitude={0.012}
-        pointRadius={(d: object) => ((d as RoutePoint).isPrimary ? ((d as RoutePoint).caseId === selectedId ? 0.55 : 0.4) : 0.22)}
-        pointColor={(d: object) => {
-          const p = d as RoutePoint;
-          if (p.isPrimary) return p.caseId === selectedId ? "#e0b95c" : "#4d6e58";
-          return "#a1926e";
-        }}
-        pointLabel={(d: object) => {
-          const p = d as RoutePoint;
-          return tooltipHtml(p.caseTitle, p.label);
-        }}
-        pointsTransitionDuration={300}
-        onPointClick={(d: object) => onSelect((d as RoutePoint).caseId)}
-        arcsData={arcs}
-        arcStartLat="startLat"
-        arcStartLng="startLng"
-        arcEndLat="endLat"
-        arcEndLng="endLng"
-        arcColor={(d: object) => ((d as RouteArc).selected ? "#e0b95c" : "#4a4128")}
-        arcAltitudeAutoScale={0.3}
-        arcStroke={(d: object) => ((d as RouteArc).selected ? 0.4 : 0.25)}
-        arcDashLength={0.4}
-        arcDashGap={0.2}
-        arcDashAnimateTime={(d: object) => ((d as RouteArc).selected ? 2500 : 0)}
-        arcsTransitionDuration={300}
-        onArcClick={(d: object) => onSelect((d as RouteArc).caseId)}
-        enablePointerInteraction
-        onGlobeReady={() => {
-          const controls = globeRef.current?.controls();
-          if (controls) {
-            controls.autoRotate = true;
-            controls.autoRotateSpeed = 0.35;
-          }
-          globeRef.current?.pointOfView({ lat: 15, lng: 10, altitude: DEFAULT_ALTITUDE }, 0);
-        }}
-      />
+      <div ref={hostRef} style={{ width: size.width, height: size.height }} aria-hidden="true" />
+      {status === "loading" && <p role="status" className="absolute inset-0 flex items-center justify-center text-sm text-ink-muted">Loading globe…</p>}
+      {status === "error" && (
+        <div role="alert" className="absolute inset-0 flex flex-col items-center justify-center gap-3 p-4 text-center text-sm text-ink-muted">
+          <p>The interactive globe could not start. You can still choose cases from the list.</p>
+          <button type="button" className="focus-ring rounded-sm border border-border px-3 py-2 text-ink" onClick={() => setAttempt((previous) => previous + 1)}>Retry globe</button>
+        </div>
+      )}
+      {ready && <GlobeMarkers globeRef={globeRef} ready={ready} points={points} selectedId={selectedId} onSelect={onSelect} width={size.width} height={size.height} />}
+      {ready && history.data && <GlobeCountryLabels globeRef={globeRef} labels={history.data.labels} width={size.width} height={size.height} />}
+      {ready && mapYear !== null && (
+        <div className="absolute left-3 top-3 z-10 max-w-[calc(100%-24px)] rounded-sm border border-border bg-paper-raised/90 px-2.5 py-1.5 text-xs text-ink-muted" aria-live="polite">
+          {history.displayedSnapshot && <>Historical regions · circa {formatTimelineYear(history.displayedSnapshot.year)}{history.status !== "ready" && <br />}</>}
+          {history.status === "loading" && <>Loading historical regions · {history.snapshot && formatTimelineYear(history.snapshot.year)}…</>}
+          {history.status === "off" && <>No historical snapshot available for this date.</>}
+          {history.status === "error" && <>Historical regions could not load. <button type="button" onClick={history.retry} className="focus-ring rounded-sm text-accent underline">Retry</button></>}
+        </div>
+      )}
+      {ready && routeHover && (
+        <div role="tooltip" className="pointer-events-none absolute z-20 max-w-55 rounded-sm border border-border-strong bg-paper-raised px-2.5 py-1.5 text-xs shadow-xl" style={{ left: Math.max(8, Math.min(size.width - 228, routeHover.x + 12)), top: Math.max(8, Math.min(size.height - 64, routeHover.y + 12)) }}>
+          <p className="font-medium">{routeHover.route.caseTitle}</p>
+          <p className="mt-0.5 text-ink-muted">Direction of spread · origin → related place</p>
+        </div>
+      )}
     </div>
   );
 }
