@@ -5,50 +5,83 @@
 import type {
   AdjustmentStage,
   CaseCategory,
+  CaseTheme,
   ResearchStatus,
   Reversibility,
   Scale,
 } from "@/types/case";
 
 export const categoryLabels: Record<CaseCategory, string> = {
-  "ways-of-seeing": "Ways of seeing",
-  "ways-of-measuring": "Ways of measuring",
-  "ways-of-communicating": "Ways of communicating",
-  "ways-of-healing": "Ways of healing",
-  "ways-of-making-and-moving": "Ways of making and moving",
-  "ways-of-knowing": "Ways of knowing",
-  "ways-of-organizing-society": "Ways of organizing society",
+  "the-body": "The body",
+  "knowledge-and-communication": "Knowledge and communication",
+  "work-and-materials": "Work and materials",
+  "power-and-order": "Power and order",
 };
 
 export const categoryOrder: CaseCategory[] = [
-  "ways-of-seeing",
-  "ways-of-measuring",
-  "ways-of-communicating",
-  "ways-of-healing",
-  "ways-of-making-and-moving",
-  "ways-of-knowing",
-  "ways-of-organizing-society",
+  "the-body",
+  "knowledge-and-communication",
+  "work-and-materials",
+  "power-and-order",
 ];
 
 export const categoryGuidingQuestion: Record<CaseCategory, string> = {
-  "ways-of-seeing": "What changed when people could see something that had been hidden before?",
-  "ways-of-measuring": "What became governable once it could be counted, compared, or standardized?",
-  "ways-of-communicating": "What happened when ideas moved faster, reached new publics, or slipped past older gatekeepers?",
-  "ways-of-healing": "How did a new treatment change trust, authority, risk, and the experience of the body?",
-  "ways-of-making-and-moving": "How did new infrastructure reorganize time, work, distance, and daily life?",
-  "ways-of-knowing": "What happened when a theory changed how people understood nature, themselves, or their place in the world?",
-  "ways-of-organizing-society": "How did a technical system redistribute authority, responsibility, and visibility?",
+  "the-body": "How did a new treatment, substance, or product change trust, risk, and the experience of the body?",
+  "knowledge-and-communication": "What happened when people could record, send, see, measure, or explain something they could not before?",
+  "work-and-materials": "How did new machines, materials, and infrastructure reorganize labor, distance, and daily life?",
+  "power-and-order": "How did a technical system redistribute force, money, authority, and accountability?",
 };
 
-export const categoryExamples: Record<CaseCategory, string> = {
-  "ways-of-seeing": "telescope, microscope, X-ray, photography, satellite imaging",
-  "ways-of-measuring": "clocks, censuses, statistics, standard measures, risk calculation, computing",
-  "ways-of-communicating": "printing, telegraph, radio, television, internet, social media",
-  "ways-of-healing": "inoculation, vaccination, anesthesia, germ theory, antisepsis, antibiotics, contraception",
-  "ways-of-making-and-moving": "steam power, railroads, electricity, industrial machinery, automobiles",
-  "ways-of-knowing": "Copernican astronomy, evolution, plate tectonics, climate science, genetics, computing",
-  "ways-of-organizing-society": "bureaucratic records, public-health surveillance, identification systems, algorithms, communication networks",
+export const themeLabels: Record<CaseTheme, string> = {
+  "medicine-and-surgery": "Medicine and surgery",
+  "public-health": "Public health and sanitation",
+  "reproduction-and-sexuality": "Reproduction and sexuality",
+  "food-drink-and-drugs": "Food, drink, and drugs",
+  "appearance-and-care": "Appearance, clothing, and care",
+  "writing-print-and-post": "Writing, print, and post",
+  "signals-sound-and-broadcast": "Signals, sound, and broadcast",
+  "computing-and-networks": "Computing and networks",
+  "instruments-and-images": "Instruments and images",
+  "measures-and-standards": "Measures and standards",
+  "sciences-and-theories": "Sciences and theories",
+  "farming-and-food-supply": "Farming and food supply",
+  "factories-and-machines": "Factories and machines",
+  "energy-and-power": "Energy and power",
+  "materials-and-chemistry": "Materials and chemistry",
+  "building-and-infrastructure": "Building and infrastructure",
+  transport: "Transport",
+  "home-and-leisure": "Home and leisure",
+  "war-and-weapons": "War and weapons",
+  "money-and-commerce": "Money and commerce",
+  "law-and-administration": "Law, policing, and administration",
 };
+
+/** Which domain each theme sits in; the order here is the display order. */
+export const themeDomain: Record<CaseTheme, CaseCategory> = {
+  "medicine-and-surgery": "the-body",
+  "public-health": "the-body",
+  "reproduction-and-sexuality": "the-body",
+  "food-drink-and-drugs": "the-body",
+  "appearance-and-care": "the-body",
+  "writing-print-and-post": "knowledge-and-communication",
+  "signals-sound-and-broadcast": "knowledge-and-communication",
+  "computing-and-networks": "knowledge-and-communication",
+  "instruments-and-images": "knowledge-and-communication",
+  "measures-and-standards": "knowledge-and-communication",
+  "sciences-and-theories": "knowledge-and-communication",
+  "farming-and-food-supply": "work-and-materials",
+  "factories-and-machines": "work-and-materials",
+  "energy-and-power": "work-and-materials",
+  "materials-and-chemistry": "work-and-materials",
+  "building-and-infrastructure": "work-and-materials",
+  transport: "work-and-materials",
+  "home-and-leisure": "work-and-materials",
+  "war-and-weapons": "power-and-order",
+  "money-and-commerce": "power-and-order",
+  "law-and-administration": "power-and-order",
+};
+
+export const themeOrder = Object.keys(themeDomain) as CaseTheme[];
 
 export const scaleLabels: Record<Scale, string> = {
   "individual-household": "Individual or household",
@@ -121,4 +154,37 @@ export const adjustmentStageHelp: Record<AdjustmentStage, string> = {
   "opposition-or-hesitation": "Who hesitated or resisted, and on what grounds.",
   "new-practices-and-infrastructures": "What had to be built, trained, licensed, or rebuilt around it.",
   "longer-term-consequences": "What followed later, including effects early adopters could not see coming.",
+};
+
+/* --- Course of a technology -------------------------------------------------
+   The adjustment stages are read through the discovery → invention →
+   innovation → diffusion sequence (Wissler, Dixon, Linton; Schumpeter;
+   Rogers). See the methodology page for the references and the framework's
+   known limits. */
+
+export type CoursePhase = "origin" | "innovation" | "diffusion" | "consequences";
+
+export const coursePhaseOrder: CoursePhase[] = ["origin", "innovation", "diffusion", "consequences"];
+
+export const coursePhaseLabels: Record<CoursePhase, string> = {
+  origin: "Discovery or invention",
+  innovation: "Innovation",
+  diffusion: "Diffusion",
+  consequences: "Consequences",
+};
+
+export const coursePhaseHelp: Record<CoursePhase, string> = {
+  origin: "Something about nature is found out, or a new device or process is made.",
+  innovation: "It is put to use in a particular setting, by particular people, against what was already there.",
+  diffusion: "It spreads, or fails to, through imitation, adaptation, resistance, and the building of what it needs.",
+  consequences: "What its adoption changed, including what no one intended.",
+};
+
+export const adjustmentStagePhase: Record<AdjustmentStage, CoursePhase> = {
+  "new-thing": "origin",
+  "existing-habits": "innovation",
+  "early-adopters": "innovation",
+  "opposition-or-hesitation": "diffusion",
+  "new-practices-and-infrastructures": "diffusion",
+  "longer-term-consequences": "consequences",
 };

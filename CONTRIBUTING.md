@@ -35,11 +35,12 @@ under uncertainty.
    full model and inline comments). Nothing is optional. If you don't
    know something yet, say so honestly in `uncertaintyNotes` or `caution`
    rather than guessing.
-4. Choose a `category` from the seven values in `types/case.ts`
-   (`ways-of-seeing`, `ways-of-measuring`, `ways-of-communicating`,
-   `ways-of-healing`, `ways-of-making-and-moving`, `ways-of-knowing`,
-   `ways-of-organizing-society`), and a `scale` and `reversibility` from
-   their own union types. TypeScript will catch a typo or an invalid
+4. Choose a `theme` from the values of `CaseTheme` in `types/case.ts`,
+   and set `category` to the domain that theme belongs to (listed in
+   `themeDomain` in `data/taxonomy.ts`): `the-body`,
+   `knowledge-and-communication`, `work-and-materials`, or
+   `power-and-order`. Pick a `scale` and `reversibility` from their own
+   union types. TypeScript will catch a typo or an invalid
    value at build time.
 5. Set `researchStatus` honestly:
    - `"prototype-verification-in-progress"` — the default for a new case;
@@ -117,7 +118,7 @@ a case (`whatArrived`, `firstResistance`, and so on) and to page copy in
 
 ## Editing taxonomy labels
 
-If you need to change how a category is labeled or ordered across the
+If you need to change how a domain or theme is labeled or ordered across the
 whole site, edit `data/taxonomy.ts`, not individual components. Every
 page reads labels from there.
 

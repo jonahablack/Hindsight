@@ -12,9 +12,10 @@ import CompareView from "@/components/CompareView";
 const MAX_COMPARE = 3;
 const PAGE_SIZE = 12;
 
-/** Query params the home page's category cards and other deep links use. */
+/** Query params that deep links into the index can set. */
 const FILTER_PARAMS = [
   "category",
+  "theme",
   "scale",
   "reversibility",
   "researchStatus",
@@ -110,7 +111,7 @@ export default function ExploreClient({ cases }: { cases: CaseSummary[] }) {
         <button
           type="button"
           onClick={() => setCompareMode((v) => !v)}
-          className="focus-ring label-caps rounded-sm border-b border-dotted border-accent/50 text-accent transition-colors hover:border-accent hover:text-accent-strong"
+          className="underline decoration-1 underline-offset-4 focus-ring label-caps rounded-sm text-accent transition-colors hover:text-accent-strong"
           aria-pressed={compareMode}
         >
           {compareMode ? "Exit compare mode" : "Start comparing"}
@@ -154,12 +155,10 @@ export default function ExploreClient({ cases }: { cases: CaseSummary[] }) {
                 </div>
 
                 <div>
-                  {shown.map((c, i) => (
+                  {shown.map((c) => (
                     <CaseIndexRow
                       key={c.id}
                       caseItem={c}
-                      index={i + 1}
-                      showCategory={false}
                       compareMode={compareMode}
                       selected={selectedIds.includes(c.id)}
                       selectionDisabled={selectedIds.length >= MAX_COMPARE}
@@ -177,7 +176,7 @@ export default function ExploreClient({ cases }: { cases: CaseSummary[] }) {
                         [group.type]: visible + PAGE_SIZE * 3,
                       }))
                     }
-                    className="focus-ring label-caps mt-4 rounded-sm border-b border-dotted border-border-strong text-ink-muted transition-colors hover:border-accent hover:text-accent"
+                    className="underline decoration-1 underline-offset-4 focus-ring label-caps mt-4 rounded-sm text-ink-muted transition-colors hover:text-accent"
                   >
                     Show {Math.min(remaining, PAGE_SIZE * 3)} more
                     <span className="num ml-1.5 text-ink-faint">({remaining})</span>

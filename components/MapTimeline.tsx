@@ -22,7 +22,7 @@ export default function MapTimeline({ centerYear, window, minYear, maxYear, coun
     <section aria-label="Map timeline" className="rounded-sm border border-border bg-paper-raised px-3 py-3 sm:px-4">
       <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
         <div>
-          <label htmlFor={`${id}-year`} className="label-caps text-accent">Timeline</label>
+          <label htmlFor={`${id}-year`} className="label-caps font-medium text-ink">Timeline</label>
           <p className="mt-1 text-sm text-ink">
             {formatTimelineYear(range.start)} – {formatTimelineYear(range.end)}
           </p>

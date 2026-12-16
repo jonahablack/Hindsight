@@ -2,22 +2,50 @@
 // Every field here is meant to stay legible to a non-technical contributor
 // editing data/cases.ts by hand — see CONTRIBUTING.md.
 //
-// The project's question: what happens after a society acquires a new way
-// of seeing, healing, communicating, measuring, making, or organizing
-// life, before it has learned how to live with it? Each case follows one
+// The project's question: what happens after a society acquires a new
+// capability, before it has learned how to live with it? Each case follows one
 // science, technology, or system of knowledge from its
 // arrival in an existing social world through what had to change around
 // it.
 
-/** The seven primary categories. See data/taxonomy.ts for labels and guiding questions. */
+/**
+ * The four domains of life a new thing could change. They are meant to be
+ * as mutually exclusive as possible: a case belongs to exactly one.
+ * See data/taxonomy.ts for labels and guiding questions.
+ */
 export type CaseCategory =
-  | "ways-of-seeing"
-  | "ways-of-measuring"
-  | "ways-of-communicating"
-  | "ways-of-healing"
-  | "ways-of-making-and-moving"
-  | "ways-of-knowing"
-  | "ways-of-organizing-society";
+  | "the-body"
+  | "knowledge-and-communication"
+  | "work-and-materials"
+  | "power-and-order";
+
+/** The narrower theme inside a domain. Each theme belongs to one domain (see themeDomain in data/taxonomy.ts). */
+export type CaseTheme =
+  // The body
+  | "medicine-and-surgery"
+  | "public-health"
+  | "reproduction-and-sexuality"
+  | "food-drink-and-drugs"
+  | "appearance-and-care"
+  // Knowledge and communication
+  | "writing-print-and-post"
+  | "signals-sound-and-broadcast"
+  | "computing-and-networks"
+  | "instruments-and-images"
+  | "measures-and-standards"
+  | "sciences-and-theories"
+  // Work and materials
+  | "farming-and-food-supply"
+  | "factories-and-machines"
+  | "energy-and-power"
+  | "materials-and-chemistry"
+  | "building-and-infrastructure"
+  | "transport"
+  | "home-and-leisure"
+  // Power and order
+  | "war-and-weapons"
+  | "money-and-commerce"
+  | "law-and-administration";
 
 /** How far the new thing's reach extended, as a rough secondary filter. */
 export type Scale =
@@ -73,7 +101,9 @@ export interface Case {
   title: string;
   subtitle: string;
 
+  /** The domain. Must match the domain of `theme`. */
   category: CaseCategory;
+  theme: CaseTheme;
   scale: Scale;
   reversibility: Reversibility;
   researchStatus: ResearchStatus;
@@ -134,6 +164,7 @@ export type CaseSummary = Pick<
   | "periodStartYear"
   | "geography"
   | "category"
+  | "theme"
   | "scale"
   | "reversibility"
   | "researchStatus"
@@ -148,6 +179,7 @@ export type CaseMapPoint = Pick<
   | "periodStartYear"
   | "geography"
   | "category"
+  | "theme"
   | "researchStatus"
   | "primaryLocation"
   | "relatedLocations"
@@ -160,6 +192,7 @@ export type CaseComparison = Pick<
   | "title"
   | "period"
   | "category"
+  | "theme"
   | "scale"
   | "reversibility"
   | "researchStatus"

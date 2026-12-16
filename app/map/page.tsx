@@ -13,7 +13,6 @@ export default function MapPage() {
   return (
     <div className="w-full px-2 py-4 sm:px-4 sm:py-5">
       <header className="mb-4 flex flex-wrap items-baseline gap-x-4 gap-y-1">
-        <p className="label-caps text-accent">Geography</p>
         <h1 className="font-serif-display text-3xl font-semibold leading-tight text-ink sm:text-4xl">
           Routes and Networks
         </h1>

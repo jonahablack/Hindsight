@@ -90,10 +90,10 @@ export class GlobeRenderer implements GlobeView {
     this.orbit.addEventListener("change", this.updateRotateSpeed);
     this.orbit.addEventListener("change", this.requestFrame);
     this.orbit.addEventListener("start", this.onControlStart);
-    this.scene.add(new Mesh(new SphereGeometry(GLOBE_RADIUS, 96, 64), new MeshPhongMaterial({ color: "#211d16", shininess: 2 })));
+    this.scene.add(new Mesh(new SphereGeometry(GLOBE_RADIUS, 96, 64), new MeshPhongMaterial({ color: "#e4e9ec", shininess: 2 })));
     const grid = new BufferGeometry();
     grid.setAttribute("position", new Float32BufferAttribute(graticulePositions(), 3));
-    this.scene.add(new LineSegments(grid, new LineBasicMaterial({ color: "lightgrey", transparent: true, opacity: 0.1 })));
+    this.scene.add(new LineSegments(grid, new LineBasicMaterial({ color: "#161513", transparent: true, opacity: 0.08 })));
     this.scene.add(new AmbientLight(0xcccccc, Math.PI), new DirectionalLight(0xffffff, 0.6 * Math.PI), this.geography, this.routes);
     canvas.addEventListener("pointerdown", this.onPointerDown);
     canvas.addEventListener("pointermove", this.onPointerMove);
@@ -133,8 +133,8 @@ export class GlobeRenderer implements GlobeView {
     this.options.onHover(null);
     this.arrows = undefined;
     releaseTree(this.routes);
-    const plain = new LineBasicMaterial({ color: "#756747" });
-    const selected = new LineBasicMaterial({ color: "#e0b95c" });
+    const plain = new LineBasicMaterial({ color: "#8a8478" });
+    const selected = new LineBasicMaterial({ color: "#8f1d14" });
     const layouts: RouteArrowLayout[] = [];
     for (const route of routes) {
       const points = routePoints(route);
@@ -289,7 +289,7 @@ export class GlobeRenderer implements GlobeView {
       const positions = new Float32Array(total * ROUTE_ARROW_FLOATS), colors = new Float32Array(total * ROUTE_ARROW_COLORS);
       const owners: RouteArc[] = [];
       this.arrows.slots.forEach(({ start, capacity }, i) => {
-        const color = new Color(routes[i].selected ? "#e0b95c" : "#756747");
+        const color = new Color(routes[i].selected ? "#8f1d14" : "#8a8478");
         for (let triangle = start; triangle < start + capacity; triangle++) {
           owners[triangle] = routes[i];
           for (let vertex = 0; vertex < 3; vertex++) color.toArray(colors, triangle * ROUTE_ARROW_COLORS + vertex * 4);

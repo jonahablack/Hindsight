@@ -1,7 +1,13 @@
 "use client";
 
 import { useState } from "react";
-import { adjustmentStageHelp, adjustmentStageLabels, adjustmentStageOrder } from "@/data/taxonomy";
+import {
+  adjustmentStageHelp,
+  adjustmentStageLabels,
+  adjustmentStageOrder,
+  adjustmentStagePhase,
+  coursePhaseLabels,
+} from "@/data/taxonomy";
 
 export default function WhatChangedPathway() {
   const [active, setActive] = useState(adjustmentStageOrder[0]);
@@ -14,7 +20,7 @@ export default function WhatChangedPathway() {
         role="tablist"
         aria-label="Stages of a case"
       >
-        {adjustmentStageOrder.map((stage, i) => {
+        {adjustmentStageOrder.map((stage) => {
           const isActive = active === stage;
           return (
             <button
@@ -25,17 +31,11 @@ export default function WhatChangedPathway() {
               onClick={() => setActive(stage)}
               className={`focus-ring group flex items-baseline gap-3 border-b border-border px-2 py-3 text-left transition-colors ${
                 isActive
-                  ? "bg-accent-soft/60 text-accent-strong"
-                  : "text-ink-muted hover:bg-accent-soft/25 hover:text-ink"
+                  ? "bg-paper text-ink font-semibold border-l-2 border-l-accent"
+                  : "text-ink-muted hover:text-ink"
               }`}
             >
-              <span
-                aria-hidden
-                className={`num text-[11px] ${isActive ? "text-accent" : "text-ink-faint/60"}`}
-              >
-                {String(i + 1).padStart(2, "0")}
-              </span>
-              <span className="font-serif-display text-base font-medium">
+              <span className="text-base">
                 {adjustmentStageLabels[stage]}
               </span>
             </button>
@@ -44,10 +44,11 @@ export default function WhatChangedPathway() {
       </div>
 
       <div role="tabpanel" className="lg:pt-2">
-        <p className="label-caps text-accent/70">
-          Stage {String(activeIndex + 1).padStart(2, "0")}
+        <p className="label-caps text-ink-faint">
+          Stage {activeIndex + 1} of {adjustmentStageOrder.length} ·{" "}
+          {coursePhaseLabels[adjustmentStagePhase[active]]}
         </p>
-        <p className="mt-3 max-w-xl font-serif-display text-2xl leading-relaxed text-ink/90">
+        <p className="mt-3 max-w-xl font-serif-display text-xl leading-relaxed text-ink">
           {adjustmentStageHelp[active]}
         </p>
       </div>

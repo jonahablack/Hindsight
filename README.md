@@ -7,8 +7,10 @@ This project tracks the impact of a scientific or technological innovation, to d
 happens after a society acquires a new way of seeing, healing,
 communicating, measuring, making, or organizing life, and what choices are made to adapt.
 
-Cases are grouped by what kind of new thing arrived. Categories include ways of seeing, measuring, communicating,
-healing, making and moving, knowing, or organizing society.
+Cases are classified by the part of life a new thing changed: four domains
+(the body; knowledge and communication; work and materials; power and order),
+each split into a handful of themes. The Classification page narrows them
+further by era and reach.
 
 ## Stack
 
@@ -57,7 +59,7 @@ components/              Reusable UI components
   WhatChangedPathway.tsx    The small interactive pathway on the home page
 data/
   cases.ts                 257 cases (edit this to add/change a case): 6 originally hand-written, 242 built from the 1001-inventions seed list (239 from the automated notability pass, plus 3 Industrial Revolution cases added by hand afterward), and 9 from a triaged subset of the Haven seed list
-  taxonomy.ts               Labels and guiding questions for the seven categories
+  taxonomy.ts               Labels and guiding questions for the four domains and their themes
   haven-seed-candidates.json  Kendall Haven's 100-title list, used as a non-authoritative seed list; each entry now carries a final `candidateStatus` (`built`, `excluded-duplicate`, or `excluded-thin-social-narrative`) recording why it did or didn't become a case
   1001-inventions-seed-candidates.json  All 1,001 chapters of Jack Challoner's edited collection, extracted and read individually; the 239 entries flagged `notableForFullCase: true` are the ones built into cases
 types/

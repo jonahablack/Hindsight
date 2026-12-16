@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import type { CaseComparison } from "@/types/case";
 import {
   categoryLabels,
+  themeLabels,
   reversibilityLabels,
   scaleLabels,
 } from "@/data/taxonomy";
@@ -19,7 +20,8 @@ interface CompareRow {
 }
 
 const rows: CompareRow[] = [
-  { label: "Category", render: (c) => categoryLabels[c.category] },
+  { label: "Domain", render: (c) => categoryLabels[c.category] },
+  { label: "Theme", render: (c) => themeLabels[c.theme] },
   { label: "Scale", render: (c) => scaleLabels[c.scale] },
   { label: "Reversibility", render: (c) => reversibilityLabels[c.reversibility] },
   { label: "What arrived", render: (c) => stripFootnotes(c.whatArrived) },

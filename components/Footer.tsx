@@ -3,6 +3,7 @@ import Link from "next/link";
 const navLinks = [
   { href: "/", label: "Home" },
   { href: "/explore", label: "Explore" },
+  { href: "/classification", label: "Classification" },
   { href: "/map", label: "Routes" },
   { href: "/methodology", label: "Methodology" },
   { href: "/about", label: "About" },
@@ -37,7 +38,7 @@ export default function Footer() {
 
         <nav
           aria-label="Footer"
-          className="label-caps flex flex-wrap gap-x-6 gap-y-2 text-ink-faint sm:flex-col sm:gap-y-2.5 sm:text-right"
+          className="flex flex-wrap text-sm gap-x-6 gap-y-2 text-ink-faint sm:flex-col sm:gap-y-2.5 sm:text-right"
         >
           {navLinks.map((link) => (
             <Link

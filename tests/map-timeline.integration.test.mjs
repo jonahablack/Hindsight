@@ -14,7 +14,7 @@ const FakeGlobe = ({ cases, selectedId, mapYear, onSelect, flyToNonce }) => Reac
 mock.module('next/dynamic', { defaultExport: () => FakeGlobe });
 mock.module('next/link', { defaultExport: ({ children, href, ...props }) => React.createElement('a', { ...props, href }, children) });
 const { default: WorldMap } = await import('../components/WorldMap.tsx');
-const makeCase = (id, year) => ({ id, periodStartYear: year, title: `Case ${id}`, period: String(year), geography: 'Place', category: 'ways-of-communicating', researchStatus: 'prototype-verification-in-progress' });
+const makeCase = (id, year) => ({ id, periodStartYear: year, title: `Case ${id}`, period: String(year), geography: 'Place', category: 'knowledge-and-communication', theme: 'signals-sound-and-broadcast', researchStatus: 'prototype-verification-in-progress' });
 
 test('timeline controls keep map cases, selection, and list synchronized', async () => {
   const root = createRoot(document.getElementById('root'));

@@ -18,7 +18,7 @@ export default function FootnoteText({ text }: { text: string }) {
           <sup key={i} className="num text-[0.62em] leading-none">
             <a
               href={`#source-${n}`}
-              className="focus-ring rounded-sm px-[0.1em] text-accent/80 no-underline transition-colors hover:text-accent-strong"
+              className="focus-ring rounded-sm px-[0.1em] text-accent no-underline transition-colors hover:text-accent-strong"
               aria-label={`Footnote ${n}`}
             >
               {n}

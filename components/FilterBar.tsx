@@ -3,6 +3,9 @@
 import {
   categoryLabels,
   categoryOrder,
+  themeDomain,
+  themeLabels,
+  themeOrder,
   researchStatusLabels,
   researchStatusOrder,
   reversibilityLabels,
@@ -61,6 +64,7 @@ function Select({
 export default function FilterBar({ filters, onChange, resultCount }: FilterBarProps) {
   const hasActiveFilters =
     filters.category !== "all" ||
+    filters.theme !== "all" ||
     filters.scale !== "all" ||
     filters.reversibility !== "all" ||
     filters.researchStatus !== "all" ||
@@ -68,13 +72,23 @@ export default function FilterBar({ filters, onChange, resultCount }: FilterBarP
 
   return (
     <div className="border-y border-border-strong py-5">
-      <div className="grid grid-cols-1 gap-x-8 gap-y-5 sm:grid-cols-2 lg:grid-cols-5">
+      <div className="grid grid-cols-1 gap-x-8 gap-y-5 sm:grid-cols-2 lg:grid-cols-6">
         <Select
           id="filter-category"
-          label="Category"
+          label="Domain"
           value={filters.category}
-          onChange={(v) => onChange({ ...filters, category: v as CaseFilters["category"] })}
+          // A theme from another domain would match nothing, so changing domain clears it.
+          onChange={(v) => onChange({ ...filters, category: v as CaseFilters["category"], theme: "all" })}
           options={categoryOrder.map((t) => ({ value: t, label: categoryLabels[t] }))}
+        />
+        <Select
+          id="filter-theme"
+          label="Theme"
+          value={filters.theme}
+          onChange={(v) => onChange({ ...filters, theme: v as CaseFilters["theme"] })}
+          options={themeOrder
+            .filter((t) => filters.category === "all" || themeDomain[t] === filters.category)
+            .map((t) => ({ value: t, label: themeLabels[t] }))}
         />
         <Select
           id="filter-scale"
@@ -107,7 +121,7 @@ export default function FilterBar({ filters, onChange, resultCount }: FilterBarP
             placeholder="1844, Vienna…"
             value={filters.periodQuery}
             onChange={(e) => onChange({ ...filters, periodQuery: e.target.value })}
-            className={`focus-ring w-full border-b bg-transparent py-1.5 text-sm text-ink transition-colors placeholder:text-ink-faint/60 ${
+            className={`focus-ring w-full border-b bg-transparent py-1.5 text-sm text-ink transition-colors placeholder:text-ink-faint ${
               filters.periodQuery.trim()
                 ? "border-accent"
                 : "border-border-strong hover:border-ink-faint"
@@ -125,7 +139,7 @@ export default function FilterBar({ filters, onChange, resultCount }: FilterBarP
           <button
             type="button"
             onClick={() => onChange({ ...defaultFilters })}
-            className="focus-ring label-caps rounded-sm border-b border-dotted border-accent/50 text-accent transition-colors hover:border-accent hover:text-accent-strong"
+            className="underline decoration-1 underline-offset-4 focus-ring label-caps rounded-sm text-accent transition-colors hover:text-accent-strong"
           >
             Clear filters
           </button>

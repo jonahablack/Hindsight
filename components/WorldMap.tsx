@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import type { CaseMapPoint } from "@/types/case";
-import { categoryLabels } from "@/data/taxonomy";
+import { themeLabels } from "@/data/taxonomy";
 import MapTimeline from "./MapTimeline";
 import { casePeriodCenter, casesInTimeWindow, timelineBounds, type TimeWindow } from "@/lib/map-timeline";
 import MapViewport from "./MapViewport";
@@ -93,25 +93,25 @@ export default function WorldMap({ cases }: { cases: CaseMapPoint[] }) {
 
       <div className="flex flex-col gap-5">
         {selected && (
-          <div className="fade-in border-l-2 border-accent/50 pl-4" aria-live="polite">
-            <p className="num text-xs text-ink-faint">{selected.period}</p>
+          <div className="border-l-2 border-border-strong pl-4" aria-live="polite">
+            <p className="num label-caps text-ink-faint">{selected.period}</p>
             <h3 className="mt-1 font-serif-display text-xl font-semibold leading-snug text-ink">
               {selected.title}
             </h3>
             <p className="mt-1.5 text-sm leading-relaxed text-ink-muted">
               {selected.geography}
             </p>
-            <p className="label-caps mt-2.5 text-accent/70">
-              {categoryLabels[selected.category]}
+            <p className="label-caps mt-2.5 text-ink-faint">
+              {themeLabels[selected.theme]}
             </p>
             <div className="mt-2">
               <ResearchStatusBadge status={selected.researchStatus} />
             </div>
             <Link
               href={`/case/${selected.id}`}
-              className="focus-ring label-caps mt-4 inline-block rounded-sm border-b border-dotted border-accent/60 pb-0.5 text-accent transition-colors hover:border-accent hover:text-accent-strong"
+              className="focus-ring label-caps mt-4 inline-block rounded-sm text-accent underline decoration-1 underline-offset-4 transition-colors hover:text-accent-strong"
             >
-              Read the full case →
+              Read the full case
             </Link>
           </div>
         )}
@@ -124,7 +124,7 @@ export default function WorldMap({ cases }: { cases: CaseMapPoint[] }) {
 
         <div className="border-t border-border-strong pt-3">
           <p className="label-caps mb-1 text-ink-faint">
-            Cases in this window <span className="num text-ink-faint/70">{visibleCases.length}</span>
+            Cases in this window <span className="num text-ink-faint">{visibleCases.length}</span>
           </p>
           {visibleCases.length === 0 && (
             <p className="py-4 text-sm leading-relaxed text-ink-faint">
@@ -143,8 +143,8 @@ export default function WorldMap({ cases }: { cases: CaseMapPoint[] }) {
                   aria-pressed={c.id === visibleSelectedId}
                   className={`focus-ring w-full border-b border-border py-2 pl-2 pr-1 text-left text-sm transition-colors ${
                     c.id === visibleSelectedId
-                      ? "bg-accent-soft/60 text-accent-strong"
-                      : "text-ink-muted hover:bg-accent-soft/25 hover:text-ink"
+                      ? "bg-accent-soft text-accent-strong"
+                      : "text-ink-muted hover:bg-paper-raised hover:text-ink"
                   }`}
                 >
                   {c.title}

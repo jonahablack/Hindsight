@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { getAllCases, getCaseById } from "@/data/cases";
 import {
   categoryLabels,
+  themeLabels,
   reversibilityLabels,
   scaleLabels,
 } from "@/data/taxonomy";
@@ -30,29 +31,11 @@ export async function generateMetadata({
   };
 }
 
-/** A numbered section with the numeral hanging in the left margin. */
-function Section({
-  number,
-  title,
-  children,
-}: {
-  number: number;
-  title: string;
-  children: ReactNode;
-}) {
+function Section({ title, children }: { title: string; children: ReactNode }) {
   return (
-    <section className="border-t border-border pt-7">
-      <div className="flex gap-4 sm:gap-6">
-        <span aria-hidden className="num w-6 shrink-0 pt-1 text-xs text-accent/60">
-          {String(number).padStart(2, "0")}
-        </span>
-        <div className="min-w-0 flex-1">
-          <h2 className="font-serif-display text-xl font-semibold text-ink">
-            {title}
-          </h2>
-          <div className="mt-2.5 leading-relaxed text-ink-muted">{children}</div>
-        </div>
-      </div>
+    <section>
+      <h2 className="font-serif-display text-xl font-semibold text-ink">{title}</h2>
+      <div className="mt-2 max-w-[68ch] leading-relaxed text-ink-muted">{children}</div>
     </section>
   );
 }
@@ -60,7 +43,7 @@ function Section({
 function RailItem({ label, children }: { label: string; children: ReactNode }) {
   return (
     <div>
-      <dt className="label-caps text-ink-faint/70">{label}</dt>
+      <dt className="label-caps text-ink-faint">{label}</dt>
       <dd className="mt-1 text-sm leading-snug text-ink-muted">{children}</dd>
     </div>
   );
@@ -86,8 +69,8 @@ export default async function CaseDetailPage({
 
       {/* Title block spans the full measure; the rail starts below it. */}
       <header className="mt-6 border-b border-border-strong pb-8">
-        <p className="num text-xs text-accent/70">{caseItem.period}</p>
-        <h1 className="mt-2.5 max-w-4xl font-serif-display text-4xl font-semibold leading-[1.1] text-ink sm:text-5xl">
+        <p className="num label-caps text-ink-faint">{caseItem.period}</p>
+        <h1 className="mt-2.5 max-w-4xl font-serif-display text-4xl font-medium leading-[1.1] tracking-tight text-ink sm:text-5xl">
           {caseItem.title}
         </h1>
         <p className="mt-4 max-w-2xl text-lg leading-relaxed text-ink-muted">
@@ -101,8 +84,9 @@ export default async function CaseDetailPage({
         <aside className="order-2 lg:order-1 lg:sticky lg:top-24 lg:self-start">
           <dl className="flex flex-col gap-5 border-l border-border-strong pl-4">
             <RailItem label="Classification">
-              <span className="text-accent/90">
-                {categoryLabels[caseItem.category]}
+              <span className="text-ink">{themeLabels[caseItem.theme]}</span>
+              <span className="block text-ink-faint">
+                in {categoryLabels[caseItem.category]}
               </span>
             </RailItem>
             <RailItem label="Geography">{caseItem.geography}</RailItem>
@@ -115,8 +99,8 @@ export default async function CaseDetailPage({
             </RailItem>
           </dl>
 
-          <div className="mt-6 border-l border-accent/30 pl-4">
-            <p className="label-caps text-ink-faint/70">Fact vs. framing</p>
+          <div className="mt-6 border-l border-border-strong pl-4">
+            <p className="label-caps text-ink-faint">Fact vs. framing</p>
             <p className="mt-1.5 text-xs leading-relaxed text-ink-muted">
               {caseItem.caution}
             </p>
@@ -126,42 +110,42 @@ export default async function CaseDetailPage({
         {/* Narrative */}
         <div className="order-1 min-w-0 lg:order-2">
           <div className="flex flex-col gap-7">
-            <Section number={1} title="What arrived">
-              <p className="drop-cap">
+            <Section title="What arrived">
+              <p>
                 <FootnoteText text={caseItem.whatArrived} />
               </p>
             </Section>
 
-            <Section number={2} title="What it entered">
+            <Section title="What it entered">
               <p><FootnoteText text={caseItem.whatItEntered} /></p>
             </Section>
 
-            <Section number={3} title="The first promise">
+            <Section title="The first promise">
               <p><FootnoteText text={caseItem.firstPromise} /></p>
             </Section>
 
-            <Section number={4} title="The first resistance">
+            <Section title="The first resistance">
               <p><FootnoteText text={caseItem.firstResistance} /></p>
             </Section>
 
-            <Section number={5} title="What had to change">
+            <Section title="What had to change">
               <p><FootnoteText text={caseItem.whatHadToChange} /></p>
             </Section>
 
-            <Section number={6} title="What people could not yet see">
+            <Section title="What people could not yet see">
               <p><FootnoteText text={caseItem.whatPeopleCouldNotYetSee} /></p>
             </Section>
 
-            <Section number={7} title="The turning point">
+            <Section title="The turning point">
               <p><FootnoteText text={caseItem.turningPoint} /></p>
             </Section>
 
-            <Section number={8} title="Questions for the present">
+            <Section title="Questions for the present">
               <ul className="flex flex-col gap-3">
                 {caseItem.questionsForPresent.map((q) => (
                   <li
                     key={q}
-                    className="border-l-2 border-accent/30 pl-4 font-serif-display text-lg leading-relaxed text-ink/90"
+                    className="border-l-2 border-border pl-4 text-lg italic leading-relaxed text-ink"
                   >
                     <FootnoteText text={q} />
                   </li>
@@ -176,8 +160,15 @@ export default async function CaseDetailPage({
               Social Adjustment Map
             </h2>
             <p className="mt-2 max-w-2xl text-sm leading-relaxed text-ink-faint">
-              A path from arrival to consequence. Stages often overlap or run
-              in parallel.
+              The case&apos;s course, read as discovery or invention,
+              innovation, diffusion, and consequences. Stages often overlap
+              or run in parallel.{" "}
+              <Link
+                href="/methodology#course"
+                className="focus-ring rounded-sm underline decoration-border underline-offset-4 hover:text-accent hover:decoration-accent"
+              >
+                About this framework
+              </Link>
             </p>
             <div className="mt-6">
               <SocialAdjustmentMap steps={caseItem.adjustmentMap} />
@@ -204,8 +195,8 @@ export default async function CaseDetailPage({
                     id={`source-${i + 1}`}
                     className="scroll-mt-24 flex gap-3 text-sm"
                   >
-                    <span aria-hidden className="num shrink-0 text-xs text-accent/60">
-                      {i + 1}
+                    <span aria-hidden className="num w-5 shrink-0 text-right text-ink-faint">
+                      {i + 1}.
                     </span>
                     <span className="min-w-0">
                       {s.url ? (

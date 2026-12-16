@@ -159,7 +159,7 @@ export default function GlobeMarkers({ globeRef, ready, points, selectedId, onSe
         </div>
       )}
       {opened && (
-        <div ref={chooserRef} id={chooserId} data-marker-key={opened.key} role="dialog" aria-label="Cases at this marker" className="globe-cluster-chooser pointer-events-auto absolute z-30 overflow-y-auto overscroll-contain rounded-sm border border-accent/60 bg-paper-raised p-3 shadow-xl" onKeyDown={(event) => { if (event.key === "Escape") close(); }}>
+        <div ref={chooserRef} id={chooserId} data-marker-key={opened.key} role="dialog" aria-label="Cases at this marker" className="globe-cluster-chooser pointer-events-auto absolute z-30 overflow-y-auto overscroll-contain rounded-sm border border-border-strong bg-paper p-3 shadow-xl" onKeyDown={(event) => { if (event.key === "Escape") close(); }}>
           <div className="mb-2 flex items-center justify-between gap-3">
             <p className="text-sm text-ink-muted">Choose a case · {clusterCases(opened).length}</p>
             <button ref={closeRef} type="button" className="focus-ring rounded-sm px-2 py-1 text-sm text-ink-faint hover:text-ink" onClick={close} aria-label="Close case list">✕</button>

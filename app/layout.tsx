@@ -4,26 +4,20 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import "./globals.css";
 
-const garamond = localFont({
-  src: "./fonts/eb-garamond-latin.woff2",
-  variable: "--font-garamond",
-  weight: "400 700",
-  display: "swap",
-});
-
-const inter = localFont({
-  src: "./fonts/inter-latin.woff2",
-  variable: "--font-inter",
-  weight: "100 900",
-  display: "swap",
-});
-
-const plexMono = localFont({
+const sourceSerif = localFont({
   src: [
-    { path: "./fonts/ibm-plex-mono-latin-400.woff2", weight: "400" },
-    { path: "./fonts/ibm-plex-mono-latin-500.woff2", weight: "500" },
+    { path: "./fonts/source-serif-4-latin.woff2", style: "normal" },
+    { path: "./fonts/source-serif-4-italic-latin.woff2", style: "italic" },
   ],
-  variable: "--font-plex-mono",
+  variable: "--font-source-serif",
+  weight: "200 900",
+  display: "swap",
+});
+
+const franklin = localFont({
+  src: "./fonts/libre-franklin-latin.woff2",
+  variable: "--font-franklin",
+  weight: "100 900",
   display: "swap",
 });
 
@@ -40,7 +34,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${garamond.variable} ${inter.variable} ${plexMono.variable} h-full antialiased`}
+      className={`${sourceSerif.variable} ${franklin.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col bg-paper text-ink">
         <a
