@@ -11,7 +11,7 @@ test('reduced map payloads preserve every case date and timeline result', () => 
   for (let i = 0; i < projected.length; i++) {
     assert.equal(projected[i].periodStartYear, full[i].periodStartYear);
     assert.ok(Number.isFinite(projected[i].periodStartYear));
-    assert.equal('whatArrived' in projected[i], false);
+    assert.equal('course' in projected[i], false);
   }
   assert.deepEqual(timelineBounds(projected), timelineBounds(full));
   assert.deepEqual(casesInTimeWindow(projected, 1517, 100).map((c) => c.id), casesInTimeWindow(full, 1517, 100).map((c) => c.id));

@@ -68,18 +68,21 @@ export type ResearchStatus =
   | "research-backed-sources-linked"
   | "interpretive-framing-under-development";
 
-/** One stage in the Social Adjustment Map, shown on the case detail page. */
-export type AdjustmentStage =
-  | "new-thing"
-  | "existing-habits"
-  | "early-adopters"
-  | "opposition-or-hesitation"
-  | "new-practices-and-infrastructures"
-  | "longer-term-consequences";
-
-export interface AdjustmentStep {
-  stage: AdjustmentStage;
-  summary: string;
+/**
+ * The four phases of a sociotechnical transition (Rotmans, Kemp, and van
+ * Asselt 2001; Geels 2002). Each is one or more paragraphs; separate
+ * paragraphs with a blank line ("\n\n"). Inline citation markers like
+ * "[2]" point into the case's `sources`.
+ */
+export interface CourseNarrative {
+  /** What arrived, and the established order it entered: habits, institutions, authorities. */
+  predevelopment: string;
+  /** Who took it up first and what they promised; who resisted, and why. */
+  takeOff: string;
+  /** The turning point, and what had to change around it. */
+  acceleration: string;
+  /** The new normal, and what people at the time could not yet see. */
+  stabilization: string;
 }
 
 export interface CaseLocation {
@@ -120,32 +123,15 @@ export interface Case {
   /** Additional points along the route of circulation, adoption, or resistance. */
   relatedLocations: CaseLocation[];
 
-  // The nine sections of the case detail page.
-  /** 1. What arrived: the thing itself, plainly described. */
-  whatArrived: string;
-  /** 2. What it entered: the habits, institutions, beliefs, and authorities already in place. */
-  whatItEntered: string;
-  /** 3. The first promise: what its earliest advocates said it would do. */
-  firstPromise: string;
-  /** 4. The first resistance: who hesitated or objected, and on what grounds. */
-  firstResistance: string;
-  /** 5. What had to change: the practices, roles, or institutions that had to adjust around it. */
-  whatHadToChange: string;
-  /** 6. What people could not yet see: consequences that were not visible to people at the time. */
-  whatPeopleCouldNotYetSee: string;
-  /** 7. The turning point: when and how it moved from contested to ordinary. */
-  turningPoint: string;
-  /** 8. Questions for the present: open questions this case raises, not conclusions. */
+  /** The case's course, in the four phases of a transition. */
+  course: CourseNarrative;
+  /** Open questions this case raises, not conclusions. */
   questionsForPresent: string[];
-
-  /** The Social Adjustment Map shown on the case detail page. */
-  adjustmentMap: AdjustmentStep[];
 
   /** Distinguishes established historical fact from this project's interpretive framing. */
   caution: string;
   uncertaintyNotes: string;
 
-  // 9. Sources and research status.
   sources: CaseSource[];
 }
 
@@ -196,11 +182,6 @@ export type CaseComparison = Pick<
   | "scale"
   | "reversibility"
   | "researchStatus"
-  | "whatArrived"
-  | "whatItEntered"
-  | "firstPromise"
-  | "firstResistance"
-  | "whatHadToChange"
-  | "turningPoint"
+  | "course"
   | "questionsForPresent"
 >;

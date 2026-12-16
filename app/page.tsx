@@ -1,11 +1,16 @@
 import Link from "next/link";
 import { getAllCases, getCaseSummaries } from "@/data/cases";
 import { Suspense } from "react";
-import { categoryOrder } from "@/data/taxonomy";
+import { categoryOrder, coursePhaseLabels, coursePhaseOrder } from "@/data/taxonomy";
 import ClassificationTree from "@/components/ClassificationTree";
-import SocialAdjustmentMap from "@/components/SocialAdjustmentMap";
 
 const featuredCaseId = "germ-theory-antisepsis-hospital-practice";
+
+/** The opening sentence of a phase, without its citation markers. */
+function firstSentence(text: string) {
+  const plain = text.replace(/\[\d+\]/g, "").split(/\n\n/)[0];
+  return plain.split(/(?<=[.!?])\s+(?=[A-Z])/)[0];
+}
 
 function formatYear(year: number) {
   return year < 0 ? `${Math.abs(year)} BCE` : `${year} CE`;
@@ -98,9 +103,7 @@ export default function HomePage() {
               <p className="mt-4 text-lg leading-relaxed text-ink-muted">
                 {featured.subtitle}
               </p>
-              <p className="mt-4 leading-relaxed text-ink-faint">
-                {featured.whatArrived.replace(/\[\d+\]/g, "")}
-              </p>
+
               <Link
                 href={`/case/${featured.id}`}
                 className="underline decoration-1 underline-offset-4 focus-ring label-caps mt-7 inline-block rounded-sm text-accent transition-colors hover:text-accent-strong"
@@ -109,10 +112,19 @@ export default function HomePage() {
               </Link>
             </div>
             <div className="border-l border-border-strong pl-6 lg:pl-10">
-              <p className="label-caps mb-5 text-ink-faint">
-                Social Adjustment Map
-              </p>
-              <SocialAdjustmentMap steps={featured.adjustmentMap} />
+              <p className="label-caps mb-5 text-ink-faint">Its course, in four phases</p>
+              <ol className="flex flex-col gap-5">
+                {coursePhaseOrder.map((phase) => (
+                  <li key={phase}>
+                    <h4 className="font-serif-display font-semibold italic text-ink">
+                      {coursePhaseLabels[phase]}
+                    </h4>
+                    <p className="mt-1 text-sm leading-relaxed text-ink-muted">
+                      {firstSentence(featured.course[phase])}
+                    </p>
+                  </li>
+                ))}
+              </ol>
             </div>
           </div>
         </div>

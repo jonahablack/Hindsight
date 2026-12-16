@@ -1,15 +1,31 @@
 import type { Metadata } from "next";
-import WhatChangedPathway from "@/components/WhatChangedPathway";
-import {
-  adjustmentStageLabels,
-  adjustmentStageOrder,
-  adjustmentStagePhase,
-  coursePhaseHelp,
-  coursePhaseLabels,
-  coursePhaseOrder,
-} from "@/data/taxonomy";
+import { coursePhaseHelp, coursePhaseLabels, coursePhaseOrder } from "@/data/taxonomy";
 
 const references = [
+  <>
+    Jan Rotmans, René Kemp, and Marjolein van Asselt, &ldquo;More Evolution
+    than Revolution: Transition Management in Public Policy,&rdquo;{" "}
+    <i>Foresight</i> 3, no. 1 (2001): 15&ndash;31.
+  </>,
+  <>
+    Frank W. Geels, &ldquo;Technological Transitions as Evolutionary
+    Reconfiguration Processes: A Multi-Level Perspective and a
+    Case-Study,&rdquo; <i>Research Policy</i> 31, no. 8&ndash;9 (2002):
+    1257&ndash;1274.
+  </>,
+  <>
+    Frank W. Geels and Johan Schot, &ldquo;Typology of Sociotechnical
+    Transition Pathways,&rdquo; <i>Research Policy</i> 36, no. 3 (2007):
+    399&ndash;417.
+  </>,
+  <>
+    Frank W. Geels, &ldquo;The Dynamics of Transitions in Socio-technical
+    Systems: A Multi-level Analysis of the Transition Pathway from
+    Horse-drawn Carriages to Automobiles (1860&ndash;1930),&rdquo;{" "}
+    <i>Technology Analysis &amp; Strategic Management</i> 17, no. 4 (2005):
+    445&ndash;476.
+  </>,
+  <>Everett M. Rogers, <i>Diffusion of Innovations</i> (New York: Free Press, 1962; 5th ed., 2003).</>,
   <>Clark Wissler, <i>Man and Culture</i> (New York: Thomas Y. Crowell, 1923).</>,
   <>Roland B. Dixon, <i>The Building of Cultures</i> (New York: Charles Scribner&apos;s Sons, 1928).</>,
   <>Ralph Linton, <i>The Study of Man: An Introduction</i> (New York: D. Appleton-Century, 1936).</>,
@@ -18,7 +34,6 @@ const references = [
     Redvers Opie (Cambridge, MA: Harvard University Press, 1934; first
     published in German, 1911).
   </>,
-  <>Everett M. Rogers, <i>Diffusion of Innovations</i> (New York: Free Press, 1962; 5th ed., 2003).</>,
   <>
     Benoît Godin, &ldquo;The Linear Model of Innovation: The Historical
     Construction of an Analytical Framework,&rdquo; <i>Science, Technology,
@@ -64,113 +79,64 @@ export default function MethodologyPage() {
           </p>
         </section>
 
-        <section id="reading">
-          <h2 className="font-serif-display text-lg font-semibold text-ink">
-            How to read a case
-          </h2>
-          <p className="mt-2 leading-relaxed text-ink-muted">
-            Each case moves from what arrived, through the first promise and
-            the first resistance, to what had to change and what people could
-            not yet see. Every case shows its own research status and lists
-            the sources behind it. Select a stage below to see what it asks.
-          </p>
-          <div className="mt-6">
-            <WhatChangedPathway />
-          </div>
-        </section>
-
         <section id="course" className="scroll-mt-24">
           <h2 className="font-serif-display text-lg font-semibold text-ink">
-            The course of a technology
+            How a case is told
           </h2>
           <div className="mt-2 space-y-4 leading-relaxed text-ink-muted">
             <p>
-              Each case describes the public course of a new thing with a
-              sequence long used in anthropology, economics, and the study of
-              technology: discovery, invention, innovation, and diffusion.
+              Every case follows one new thing through four phases, taken from
+              research on sociotechnical transitions: how a society moves from
+              one established way of doing things to another.<Ref n={1} /><Ref n={2} />{" "}
+              That research starts from the same question as this archive. A
+              new technology does not arrive in empty space; it meets a
+              &ldquo;regime&rdquo; of habits, institutions, industries, and
+              authorities that already works, that resists, and that has to
+              reorganize before the new thing becomes ordinary.
             </p>
             <dl className="space-y-3 border-l border-border pl-4">
-              <div>
-                <dt className="font-semibold text-ink">Discovery</dt>
-                <dd>
-                  Finding out something about nature that already existed but
-                  was unknown, through observation, reasoning, or experiment,
-                  as when Galileo first saw the moons of Jupiter.
-                </dd>
-              </div>
-              <div>
-                <dt className="font-semibold text-ink">Invention</dt>
-                <dd>
-                  Making a new device or process by applying knowledge in a new
-                  way, usually first as a prototype that is then improved.
-                </dd>
-              </div>
-              <div>
-                <dt className="font-semibold text-ink">Innovation</dt>
-                <dd>
-                  Putting a discovery or an invention to use for a particular
-                  purpose, in a particular setting.
-                </dd>
-              </div>
-              <div>
-                <dt className="font-semibold text-ink">Diffusion</dt>
-                <dd>
-                  The spread of an innovation through firms and societies by
-                  imitation, adaptation, and adoption.
-                </dd>
-              </div>
+              {coursePhaseOrder.map((phase) => (
+                <div key={phase}>
+                  <dt className="font-semibold text-ink">{coursePhaseLabels[phase]}</dt>
+                  <dd>{coursePhaseHelp[phase]}</dd>
+                </div>
+              ))}
             </dl>
             <p>
-              The sequence goes back to early twentieth-century
-              anthropologists studying how cultures change. Clark Wissler,
-              Roland Dixon, and Ralph Linton treated discovery, invention, and
-              diffusion as the main ways a culture comes to hold something
-              new.<Ref n={1} /><Ref n={2} /><Ref n={3} /> Joseph Schumpeter
-              separated invention from innovation: until an invention is
-              carried into practice, it changes nothing in economic
-              life.<Ref n={4} /> Everett Rogers&apos;s <i>Diffusion of
-              Innovations</i> drew these traditions together and gave
-              diffusion its working vocabulary, including adopter categories
-              such as innovators and early adopters, and the consequences of
-              adoption.<Ref n={5} />
+              Rotmans, Kemp, and van Asselt describe these phases as an
+              S-shaped curve: a long stretch in which the established order
+              hardly moves, a take-off as change begins, an acceleration in
+              which changes in technology, markets, rules, and culture
+              reinforce one another, and a stabilization at a new
+              equilibrium.<Ref n={1} /> The curve echoes Everett
+              Rogers&apos;s S-curve of adoption, whose terms, such as early
+              adopters and the consequences of innovations, the cases also
+              use.<Ref n={5} /> Frank Geels built the approach out of
+              historical cases, including the shift from horse-drawn carriages
+              to automobiles, and later showed that transitions follow
+              several different pathways rather than one.<Ref n={3} /><Ref n={4} />
             </p>
             <p>
-              On each case page, the six stages of the Social Adjustment Map
-              are grouped under these phases:
+              An older sequence, discovery, invention, innovation, and
+              diffusion, informs the archive&apos;s vocabulary. It goes back
+              to the anthropologists Clark Wissler, Roland Dixon, and Ralph
+              Linton, who treated discovery, invention, and diffusion as the
+              main ways a culture comes to hold something
+              new,<Ref n={6} /><Ref n={7} /><Ref n={8} /> and to Joseph
+              Schumpeter, who separated invention from innovation: until an
+              invention is carried into practice, it changes nothing in
+              economic life.<Ref n={9} /> The archive uses the transition
+              phases instead because that sequence says little about
+              resistance, or about what an established society had to change.
+              Read as a one-way pipeline from laboratory to society, it has
+              also been widely criticized.<Ref n={10} />
             </p>
-            <table className="w-full border-collapse text-sm">
-              <thead>
-                <tr className="border-b border-border-strong text-left">
-                  <th scope="col" className="py-2 pr-4 font-semibold text-ink">Phase</th>
-                  <th scope="col" className="py-2 pr-4 font-semibold text-ink">Stages in a case</th>
-                </tr>
-              </thead>
-              <tbody>
-                {coursePhaseOrder.map((phase) => (
-                  <tr key={phase} className="border-b border-border align-top">
-                    <th scope="row" className="py-2.5 pr-4 text-left font-normal">
-                      <span className="block italic text-ink">{coursePhaseLabels[phase]}</span>
-                      <span className="mt-0.5 block text-xs text-ink-faint">{coursePhaseHelp[phase]}</span>
-                    </th>
-                    <td className="py-2.5 pr-4">
-                      {adjustmentStageOrder
-                        .filter((stage) => adjustmentStagePhase[stage] === phase)
-                        .map((stage) => adjustmentStageLabels[stage])
-                        .join("; ")}
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
             <p>
-              Historians of science and technology have criticized reading
-              this sequence as a one-way pipeline from laboratory to society,
-              often called the linear model of innovation.<Ref n={6} /> Real
-              cases loop back, skip steps, and run phases at the same time. A
-              technology can spread long before anyone understands why it
-              works, as aspirin did. The archive uses the four phases as a way
-              to organize evidence, not as a claim that every technology
-              passed through them in order.
+              The phases are a way to organize evidence, not a claim that
+              every technology passed through them in order. Real cases loop
+              back, stall, and overlap, and a technology can spread long before
+              anyone understands why it works, as aspirin did. Each case ends
+              with open questions for the present rather than conclusions.
             </p>
           </div>
         </section>

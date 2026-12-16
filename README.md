@@ -48,7 +48,7 @@ app/                    Routes (App Router)
   page.tsx               Home
   explore/                Explore page (filters, grouping, compare mode)
   map/                    Routes and Networks page
-  case/[id]/              Case detail page (the nine-section structure)
+  case/[id]/              Case detail page (four phases: predevelopment, take-off, acceleration, stabilization)
   methodology/            Methodology page
   about/                  About page
 components/              Reusable UI components

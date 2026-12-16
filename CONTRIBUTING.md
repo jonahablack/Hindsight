@@ -49,16 +49,18 @@ under uncertainty.
      are backed by real, checked sources in the `sources` array.
    - `"interpretive-framing-under-development"` — for a case whose facts
      are reasonably solid but whose framing is still being worked out.
-6. Write the eight narrative fields in order: `whatArrived`,
-   `whatItEntered`, `firstPromise`, `firstResistance`, `whatHadToChange`,
-   `whatPeopleCouldNotYetSee`, `turningPoint`, and `questionsForPresent`
-   (an array of open questions, not conclusions). These map directly to
-   sections 1 through 8 on the case detail page; `sources` is the 9th.
-7. Fill in `adjustmentMap`: six steps following the fixed sequence
-   `new-thing → existing-habits → early-adopters →
-   opposition-or-hesitation → new-practices-and-infrastructures →
-   longer-term-consequences`, each with a one- or two-sentence summary
-   specific to your case.
+6. Write the `course`: four short narratives, one per phase of a
+   transition (see "How a case is told" on the methodology page). Each
+   says what happened and why, in one or more paragraphs separated by a
+   blank line (`\n\n`):
+   - `predevelopment`: what arrived, and the established order it entered.
+   - `takeOff`: who took it up first and what they promised; who
+     resisted, and why.
+   - `acceleration`: the turning point, and what had to change around it.
+   - `stabilization`: the new normal, and what people at the time could
+     not yet see.
+7. Write `questionsForPresent`: an array of open questions, not
+   conclusions.
 8. Fill in `sources`. If you don't have a real source yet, use:
    ```ts
    { citation: "[Source to be added]", note: "What kind of source is needed and why." }
@@ -112,7 +114,7 @@ and startup or policy-consultancy language. Avoid words like
 "transformative," "game-changing," "revolutionary," "robust,"
 "seamless," "leverage," "harness," "navigate," and "landscape." Prefer
 direct questions over declarations. This applies to every text field in
-a case (`whatArrived`, `firstResistance`, and so on) and to page copy in
+a case (each phase of `course`, `caution`, and so on) and to page copy in
 `app/`. It does not apply to the fixed category labels in
 `data/taxonomy.ts`, which are part of the site's data model.
 

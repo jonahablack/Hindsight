@@ -5,12 +5,14 @@ import { notFound } from "next/navigation";
 import { getAllCases, getCaseById } from "@/data/cases";
 import {
   categoryLabels,
+  coursePhaseHelp,
+  coursePhaseLabels,
+  coursePhaseOrder,
   themeLabels,
   reversibilityLabels,
   scaleLabels,
 } from "@/data/taxonomy";
 import ResearchStatusBadge from "@/components/ResearchStatusBadge";
-import SocialAdjustmentMap from "@/components/SocialAdjustmentMap";
 import FootnoteText from "@/components/FootnoteText";
 
 export function generateStaticParams() {
@@ -109,36 +111,46 @@ export default async function CaseDetailPage({
 
         {/* Narrative */}
         <div className="order-1 min-w-0 lg:order-2">
-          <div className="flex flex-col gap-7">
-            <Section title="What arrived">
-              <p>
-                <FootnoteText text={caseItem.whatArrived} />
-              </p>
-            </Section>
+          {/* The course, in the four phases of a transition. */}
+          <nav
+            aria-label="Phases of this case"
+            className="mb-8 flex flex-wrap items-baseline gap-x-3 gap-y-1 border-b border-border pb-3 text-sm"
+          >
+            {coursePhaseOrder.map((phase, i) => (
+              <span key={phase} className="flex items-baseline gap-x-3">
+                {i > 0 && <span aria-hidden className="text-border">—</span>}
+                <a
+                  href={`#${phase}`}
+                  className="focus-ring rounded-sm text-ink-muted hover:text-accent hover:underline underline-offset-4"
+                >
+                  {coursePhaseLabels[phase]}
+                </a>
+              </span>
+            ))}
+            <Link
+              href="/methodology#course"
+              className="focus-ring ml-auto rounded-sm text-ink-faint underline decoration-border underline-offset-4 hover:text-accent hover:decoration-accent"
+            >
+              About these phases
+            </Link>
+          </nav>
 
-            <Section title="What it entered">
-              <p><FootnoteText text={caseItem.whatItEntered} /></p>
-            </Section>
-
-            <Section title="The first promise">
-              <p><FootnoteText text={caseItem.firstPromise} /></p>
-            </Section>
-
-            <Section title="The first resistance">
-              <p><FootnoteText text={caseItem.firstResistance} /></p>
-            </Section>
-
-            <Section title="What had to change">
-              <p><FootnoteText text={caseItem.whatHadToChange} /></p>
-            </Section>
-
-            <Section title="What people could not yet see">
-              <p><FootnoteText text={caseItem.whatPeopleCouldNotYetSee} /></p>
-            </Section>
-
-            <Section title="The turning point">
-              <p><FootnoteText text={caseItem.turningPoint} /></p>
-            </Section>
+          <div className="flex flex-col gap-9">
+            {coursePhaseOrder.map((phase) => (
+              <section key={phase} id={phase} className="scroll-mt-24">
+                <h2 className="font-serif-display text-xl font-semibold text-ink">
+                  {coursePhaseLabels[phase]}
+                </h2>
+                <p className="label-caps mt-0.5 text-ink-faint">{coursePhaseHelp[phase]}</p>
+                <div className="mt-3 max-w-[68ch] space-y-4 leading-relaxed text-ink-muted">
+                  {caseItem.course[phase].split(/\n\n+/).map((para, i) => (
+                    <p key={i}>
+                      <FootnoteText text={para} />
+                    </p>
+                  ))}
+                </div>
+              </section>
+            ))}
 
             <Section title="Questions for the present">
               <ul className="flex flex-col gap-3">
@@ -152,27 +164,6 @@ export default async function CaseDetailPage({
                 ))}
               </ul>
             </Section>
-          </div>
-
-          {/* Social Adjustment Map */}
-          <div className="mt-12 border-t-2 border-border-strong pt-8">
-            <h2 className="font-serif-display text-xl font-semibold text-ink">
-              Social Adjustment Map
-            </h2>
-            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-ink-faint">
-              The case&apos;s course, read as discovery or invention,
-              innovation, diffusion, and consequences. Stages often overlap
-              or run in parallel.{" "}
-              <Link
-                href="/methodology#course"
-                className="focus-ring rounded-sm underline decoration-border underline-offset-4 hover:text-accent hover:decoration-accent"
-              >
-                About this framework
-              </Link>
-            </p>
-            <div className="mt-6">
-              <SocialAdjustmentMap steps={caseItem.adjustmentMap} />
-            </div>
           </div>
 
           {/* Sources */}

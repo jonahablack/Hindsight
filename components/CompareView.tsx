@@ -3,6 +3,8 @@ import type { ReactNode } from "react";
 import type { CaseComparison } from "@/types/case";
 import {
   categoryLabels,
+  coursePhaseLabels,
+  coursePhaseOrder,
   themeLabels,
   reversibilityLabels,
   scaleLabels,
@@ -24,12 +26,14 @@ const rows: CompareRow[] = [
   { label: "Theme", render: (c) => themeLabels[c.theme] },
   { label: "Scale", render: (c) => scaleLabels[c.scale] },
   { label: "Reversibility", render: (c) => reversibilityLabels[c.reversibility] },
-  { label: "What arrived", render: (c) => stripFootnotes(c.whatArrived) },
-  { label: "What it entered", render: (c) => stripFootnotes(c.whatItEntered) },
-  { label: "First promise", render: (c) => stripFootnotes(c.firstPromise) },
-  { label: "First resistance", render: (c) => stripFootnotes(c.firstResistance) },
-  { label: "What had to change", render: (c) => stripFootnotes(c.whatHadToChange) },
-  { label: "The turning point", render: (c) => stripFootnotes(c.turningPoint) },
+  ...coursePhaseOrder.map((phase) => ({
+    label: coursePhaseLabels[phase],
+    render: (c: CaseComparison) => (
+      <div className="space-y-3">
+        {stripFootnotes(c.course[phase]).split(/\n\n+/).map((para, i) => <p key={i}>{para}</p>)}
+      </div>
+    ),
+  })),
   { label: "Questions for the present", render: (c) => (
       <ul className="list-disc space-y-1 pl-4">
         {c.questionsForPresent.map((q) => <li key={q}>{stripFootnotes(q)}</li>)}

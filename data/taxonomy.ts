@@ -3,7 +3,7 @@
 // the filter UI and case detail pages always render consistent language.
 
 import type {
-  AdjustmentStage,
+  CourseNarrative,
   CaseCategory,
   CaseTheme,
   ResearchStatus,
@@ -129,62 +129,31 @@ export const researchStatusOrder: ResearchStatus[] = [
   "interpretive-framing-under-development",
 ];
 
-export const adjustmentStageLabels: Record<AdjustmentStage, string> = {
-  "new-thing": "New thing introduced",
-  "existing-habits": "Existing habits and institutions",
-  "early-adopters": "Early adopters",
-  "opposition-or-hesitation": "Opposition or hesitation",
-  "new-practices-and-infrastructures": "New practices and infrastructures",
-  "longer-term-consequences": "Longer-term consequences",
-};
+/* --- The course of a case ---------------------------------------------------
+   Every case narrates its course in the four phases of a sociotechnical
+   transition (Rotmans, Kemp, and van Asselt 2001; Geels 2002; Geels and
+   Schot 2007). See the methodology page for references and limits. */
 
-export const adjustmentStageOrder: AdjustmentStage[] = [
-  "new-thing",
-  "existing-habits",
-  "early-adopters",
-  "opposition-or-hesitation",
-  "new-practices-and-infrastructures",
-  "longer-term-consequences",
+export type CoursePhase = keyof CourseNarrative;
+
+export const coursePhaseOrder: CoursePhase[] = [
+  "predevelopment",
+  "takeOff",
+  "acceleration",
+  "stabilization",
 ];
 
-export const adjustmentStageHelp: Record<AdjustmentStage, string> = {
-  "new-thing": "The science, technology, or system of knowledge that arrived.",
-  "existing-habits": "The habits, institutions, beliefs, and forms of authority already in place when it arrived.",
-  "early-adopters": "Who took it up first, and why.",
-  "opposition-or-hesitation": "Who hesitated or resisted, and on what grounds.",
-  "new-practices-and-infrastructures": "What had to be built, trained, licensed, or rebuilt around it.",
-  "longer-term-consequences": "What followed later, including effects early adopters could not see coming.",
-};
-
-/* --- Course of a technology -------------------------------------------------
-   The adjustment stages are read through the discovery → invention →
-   innovation → diffusion sequence (Wissler, Dixon, Linton; Schumpeter;
-   Rogers). See the methodology page for the references and the framework's
-   known limits. */
-
-export type CoursePhase = "origin" | "innovation" | "diffusion" | "consequences";
-
-export const coursePhaseOrder: CoursePhase[] = ["origin", "innovation", "diffusion", "consequences"];
-
 export const coursePhaseLabels: Record<CoursePhase, string> = {
-  origin: "Discovery or invention",
-  innovation: "Innovation",
-  diffusion: "Diffusion",
-  consequences: "Consequences",
+  predevelopment: "Predevelopment",
+  takeOff: "Take-off",
+  acceleration: "Acceleration",
+  stabilization: "Stabilization",
 };
 
+/** What each phase covers in a case, in plain words. */
 export const coursePhaseHelp: Record<CoursePhase, string> = {
-  origin: "Something about nature is found out, or a new device or process is made.",
-  innovation: "It is put to use in a particular setting, by particular people, against what was already there.",
-  diffusion: "It spreads, or fails to, through imitation, adaptation, resistance, and the building of what it needs.",
-  consequences: "What its adoption changed, including what no one intended.",
-};
-
-export const adjustmentStagePhase: Record<AdjustmentStage, CoursePhase> = {
-  "new-thing": "origin",
-  "existing-habits": "innovation",
-  "early-adopters": "innovation",
-  "opposition-or-hesitation": "diffusion",
-  "new-practices-and-infrastructures": "diffusion",
-  "longer-term-consequences": "consequences",
+  predevelopment: "What arrived, and the established order it entered: the habits, institutions, and authorities already in place.",
+  takeOff: "Who took it up first and what they promised, and who resisted it, and why.",
+  acceleration: "The turning point, and what had to change around it: rules, training, industries, infrastructure.",
+  stabilization: "The new normal it settled into, and what people at the time could not yet see.",
 };
