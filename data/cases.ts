@@ -18,7 +18,7 @@ export const cases: Case[] = [
   {
   "id": "print-vernacular-scripture-reformation-publics",
   "title": "Print, vernacular scripture, and Reformation publics",
-  "subtitle": "A new press and a German Bible built a reading public that no single church office could fully answer to.",
+  "subtitle": "The printing press and Luther's German Bible built a reading public that no single church office could fully answer to.",
   "category": "knowledge-and-communication",
   "theme": "writing-print-and-post",
   "scale": "civilizational-long-horizon",
@@ -42,39 +42,59 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "A German translation of the Bible, the New Testament in 1522 and the complete text by 1534, printed and sold in large numbers alongside a flood of short pamphlets.\n\nIt entered a church that read and taught scripture in Latin, led by clergy trained to interpret it, inside a printing trade that already existed but had not yet been used at this scale to reach ordinary readers directly.",
-    "takeOff": "Luther and his printers argued that people should be able to read scripture in their own language and judge religious claims for themselves, instead of depending entirely on a priest's Latin reading of it.\n\nChurch authorities challenged Luther's teaching directly, and Cardinal Cajetan dismissed the idea of putting core texts in German as speaking to the \"stupid people.\" The 1521 Edict of Worms declared Luther an outlaw, though it could not be enforced once his printed work was already circulating widely.",
-    "acceleration": "Once the 1522 New Testament sold through its first printing in a matter of weeks and pamphlet reproduction outpaced any single authority's ability to track or stop it, the practical question stopped being whether the German Bible would spread and became how existing institutions would live alongside a reading public they could no longer fully control.\n\nPrinters scaled up production quickly. Teaching people to read German became a more organized part of ordinary religious life, since the translation doubled as a reading primer. Written German itself moved toward a shared standard, since readers across regions with different dialects were reading the same text.",
-    "stabilization": "Nobody involved could see how permanently the ability to publish and circulate an argument outside official channels would change the relationship between religious authority and ordinary readers, or how many separate reform movements this same tool would go on to enable, not all of which Luther welcomed."
+    "predevelopment": "A German translation of the Bible by Martin Luther, the New Testament in September 1522 [1] and the complete text in 1534 [2], printed and sold in large numbers alongside a flood of short pamphlets [6].\n\nIt entered a church whose official Bible was the Latin Vulgate, led by clergy trained to interpret it, inside a printing trade that already existed. Luther's was not the first German Bible, as is sometimes assumed. Eighteen printed German Bibles had appeared between 1466 and 1522, but they followed the Latin closely in older German, and their printing stopped once his New Testament came out [7]. What was new was the scale at which print now reached lay readers in their own language [6].",
+    "takeOff": "Luther argued that all baptized Christians were priests, and so had the power to judge \"what is right or wrong in matters of faith\" by their own understanding of scripture, instead of depending on the pope's reading of it [3]. He also wanted the Gospel taught daily in schools, to girls as well as boys, \"either in German or Latin\" [3].\n\nChurch and secular authorities pushed back. In 1521 the Edict of Worms placed Luther under the imperial ban and forbade anyone to buy, sell, read, copy, or print his books [4][5]. Duke Georg of Albertine Saxony ordered his subjects to hand in their copies of Luther's New Testament, and in 1523 Hieronymus Emser published a treatise arguing that the translation should be forbidden to the common man [6]. The edict could not stop the presses. Printers outside Wittenberg left Luther's name off their reprints, which also widened their market [6], and the ban and the burning of his books did not hold back his ideas [5].",
+    "acceleration": "The first edition of the 1522 New Testament was unusually large, between three and five thousand copies. It sold out at once, and a second Wittenberg edition followed in December [6]. About forty-three editions appeared between September 1522 and the end of 1525, at least 86,000 copies on a conservative estimate, even though an unbound copy cost about two weeks' wages for a baker [6]. Pamphlets multiplied even faster: over six thousand editions appeared from 1520 to 1526 [6]. Once reprints were coming from so many cities, the practical question stopped being whether the German Bible would spread and became how existing institutions would live alongside a reading public they could no longer fully control.\n\nPrinters scaled up production quickly and moved from costly folio reprints to smaller, cheaper quarto and octavo editions [6]. Most people could not read. One estimate puts literacy in early sixteenth-century Germany at around 5 percent, higher among men in the cities, so many people met these texts read aloud or through preaching [6]. Luther's choices of words and word order, revised from edition to edition, shaped the development of written German [7].",
+    "stabilization": "Nobody involved could see how permanently the ability to publish and circulate an argument outside official channels would change the relationship between religious authority and ordinary readers, or how many separate reform movements this same tool would go on to enable, not all of which Luther welcomed. He was already troubled by what he saw as misreadings among his own supporters, and he filled his New Testament with prefaces and marginal notes to guide how readers took the text [6]. Other reformers soon produced their own Bibles, such as the Zurich Bible prepared under Ulrich Zwingli between 1524 and 1529 [7]."
   },
   "questionsForPresent": [
     "When a technology lets people bypass an established authority's control over a text, who gets to decide what counts as a careful or careless reading of it?",
     "How much of the Reformation's spread was about the strength of Luther's argument, and how much was about a printing capacity that had been building for decades and happened to be ready?"
   ],
-  "caution": "Luther's translation, its early sales figures, and the Edict of Worms are well documented. The exact scale of pamphlet circulation across the empire, often cited as six to seven million copies in the Reformation's first decade, comes from historical estimates rather than a complete surviving count and should be read as an order of magnitude, not an exact figure.",
-  "uncertaintyNotes": "This is a prototype case. Its claims are drawn from the secondary sources below rather than direct archival research, and specific circulation numbers in particular need checking against current scholarly consensus.",
+  "caution": "Luther's translation, the size of its first printing, and the Edict of Worms are well documented. Pamphlet totals are estimates. The figure often repeated as six to seven million copies comes from Hans-Joachim Köhler's study of the pamphlet editions of 1500 to 1530, as reported by Mark Edwards: over six thousand editions from 1520 to 1526, which Edwards puts conservatively at over 6.6 million copies [6]. It counts all pamphlets, Catholic and Evangelical, not Luther's alone. Köhler credits Luther with about a fifth of all pamphlet editions from 1500 to 1530, and only about 3,000 of an estimated 10,000 editions from those years were collected by his project [6]. Read the figure as an order of magnitude, not an exact count.",
+  "uncertaintyNotes": "Claims now rest on a digitized copy of the 1522 New Testament, Luther's 1520 Address to the Christian Nobility, the text of the Edict of Worms, and the scholarship cited. The quotation attributed to Cardinal Cajetan, calling German readers \"stupid people,\" was cut because no source for it could be found. The claim that Luther's printers argued for lay reading was narrowed to Luther's own published argument. The claim that the first printing sold out \"in a matter of weeks\" was narrowed to Edwards's statement that it sold out at once and was reprinted in December. The claim that the translation doubled as a reading primer and made teaching reading more organized was cut, since no source checked here supports it; the text now gives the literacy estimate Edwards reports. The claim that written German moved toward a shared standard was narrowed to the sourced point that Luther's wording shaped written German. The pamphlet figure in the caution was corrected: the estimate covers 1520 to 1526 and all pamphlets, not Luther's alone.",
   "sources": [
     {
-      "citation": "Wikipedia, \"Propaganda during the Reformation\"",
-      "url": "https://en.wikipedia.org/wiki/Propaganda_during_the_Reformation",
-      "note": "Overview of pamphlet circulation and Luther's share of it."
+      "citation": "Martin Luther, trans., *Das Newe Testament Deůtzsch* (Wittenberg: Melchior Lotter, 1522), folio, 222 leaves, VD16 B 4318. Digitized copy, Richard C. Kessler Reformation Collection, Pitts Theology Library, Emory University, call no. 1522 BIBL 1.",
+      "url": "https://digital.pitts.emory.edu/s/digital-collections/item/5549",
+      "note": "Primary source. The first printing of Luther's German New Testament, the September Testament, Wittenberg, 1522."
     },
     {
-      "citation": "Bible Researcher, \"Luther's Translation of the Bible\"",
-      "url": "https://www.bible-researcher.com/luther02.html",
-      "note": "Detail on the translation process and its editions."
+      "citation": "German Historical Institute Washington, \"The Luther Bible (1534),\" *German History in Documents and Images*, vol. 1, From the Reformations to the Thirty Years War, 1500–1648. Image of the title page, Lutherhaus Wittenberg.",
+      "url": "https://germanhistorydocs.org/de/von-den-reformationen-bis-zum-dreissigjaehrigen-krieg-1500-1648/the-luther-bible-1534",
+      "note": "Supports that Luther's complete German Bible was printed by Hans Lufft in Wittenberg in 1534."
     },
     {
-      "citation": "Rare Book Hub, \"Martin Luther in Print\"",
-      "url": "https://www.rarebookhub.com/articles/2281",
-      "note": "Book-history account of Luther's use of the press."
+      "citation": "Martin Luther, \"Address to the Christian Nobility of the German Nation\" (1520), trans. C. A. Buchheim, in *First Principles of the Reformation*, ed. Henry Wace and C. A. Buchheim (London: John Murray, 1883), 27, 82.",
+      "url": "https://archive.org/details/firstprinciples00wacegoog",
+      "note": "Primary source. Luther argues that all Christians are priests with the power to judge matters of faith from scripture (p. 27) and that schools should teach the Gospel daily, to girls too, in German or Latin (p. 82)."
+    },
+    {
+      "citation": "Charles V, Edict of Worms (May 1521), trans. in Hans J. Hillerbrand, ed., *The Reformation* (New York: Harper & Row, 1964), 89–91, 94, 99–100; reproduced in German Historical Institute Washington, \"Luther and Emperor Charles V at the Diet of Worms (1521),\" *German History in Documents and Images*.",
+      "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/luther-and-emperor-charles-v-at-the-diet-of-worms-1521",
+      "note": "Primary source. The edict puts Luther under the imperial ban and forbids anyone to buy, sell, read, copy, or print his books."
+    },
+    {
+      "citation": "Deutsche Nationalbibliothek, Deutsches Buch- und Schriftmuseum, \"The Edict of Worms, 1521,\" in *Media History: Censorship* (online exhibition), with the title page of the printed edict.",
+      "url": "https://mediengeschichte.dnb.de/DBSMZBN/Content/EN/Censorship/06-wormser-edikt-en.html",
+      "note": "Supports that the edict declared Luther an outlaw and banned printing of his works, and that the ban and the June 1521 book burning did not hold back his ideas."
+    },
+    {
+      "citation": "Mark U. Edwards Jr., *Printing, Propaganda, and Martin Luther* (Berkeley: University of California Press, 1994), 8–9, 11–12, 16–21, 37–39, 109–111, 118–127.",
+      "url": "https://publishing.cdlib.org/ucpressebooks/public/book/printing-propaganda-and-martin-luther.html",
+      "note": "Supports the pamphlet estimates from Köhler, Luther's share of them, the literacy estimate, the size, sale, price, and reprints of the 1522 New Testament, Duke Georg's order and Emser's 1523 treatise, printers omitting Luther's name because of the Edict of Worms, the move to cheaper formats, and Luther's prefaces and glosses meant to guide readers."
+    },
+    {
+      "citation": "Karl-Heinz Göttert, \"Luther Bible: I. Christianity,\" in *Encyclopedia of the Bible and Its Reception*, vol. 17 (Berlin: De Gruyter, 2019), cols. 218–222.",
+      "url": "https://mod-langs.ox.ac.uk/sites/default/files/users/fmml2152/laehnemann2019-ebr-lutherbible.pdf",
+      "note": "Supports that eighteen printed German Bibles preceded 1522 and stopped after the September Testament, that the complete Bible followed in 1534, that Luther's wording shaped written German, and that the Zurich Bible was made from 1524 to 1529."
     }
   ]
 },
   {
   "id": "smallpox-inoculation-and-vaccination",
   "title": "Smallpox inoculation and vaccination",
-  "subtitle": "A practice learned from Ottoman households, and a later method built on a farmhand's observation, moved from private demonstration to compulsory law.",
+  "subtitle": "A practice learned from Ottoman households, and a later method built on dairy farmers' knowledge of cowpox, moved from private demonstration to compulsory law.",
   "category": "the-body",
   "theme": "medicine-and-surgery",
   "scale": "national-government",
@@ -98,32 +118,77 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "Variolation, a deliberate exposure to a mild dose of smallpox material, brought to England in 1721, followed decades later by Edward Jenner's safer cowpox-based vaccination in 1796.\n\nIt entered a society with no effective defense against a disease that killed and disfigured widely, and a medical culture with little established practice of deliberately exposing a healthy person to disease as a form of protection.",
-    "takeOff": "Lady Mary Wortley Montagu argued, and then demonstrated by inoculating her own daughter and later a group of prisoners and orphaned children, that a controlled exposure could make a person safe from a far worse natural infection.\n\nBoth variolation and vaccination faced skepticism as foreign or unnatural practices. Variolation carried a real, if smaller, risk of causing smallpox itself, and once vaccination became compulsory by law in 1853, an organized public resistance movement grew quickly.",
-    "acceleration": "The Vaccination Act 1853 turned decades of voluntary, demonstration-based acceptance into a national legal requirement, and public resistance to the mandate grew quickly enough that a later 1898 law had to add a conscientious-objector exemption.\n\nPhysicians needed a new practical skill and a new professional comfort with deliberately exposing patients to disease material. Public health administration needed a system to track, encourage, and eventually require a medical procedure performed on healthy people, including infants.",
-    "stabilization": "Nobody involved in the 1720s or 1790s could see that making protection compulsory would generate its own distinct resistance, separate from doubts about the medicine itself, or that this pattern of voluntary adoption followed by mandate followed by organized pushback would recur with other vaccines for centuries afterward."
+    "predevelopment": "Variolation, a deliberate exposure to a mild dose of smallpox material, was brought into use in England in 1721 [2][3]. Decades later, in 1796, Edward Jenner tested a method based on cowpox, later called vaccination, which in his account caused only a mild illness and then protected against smallpox [5].\n\nIt entered a society with no effective defense against a disease that killed and disfigured widely, and a medical culture with little established practice of deliberately exposing a healthy person to disease as a form of protection [1][2].",
+    "takeOff": "Lady Mary Wortley Montagu saw variolation in the Ottoman Empire in 1717. In a letter she described it, said she meant to try it on her son, and hoped to bring it into fashion in England; she later wrote about its advantages to the court and to friends [1][3]. The embassy surgeon Charles Maitland, with an old Greek inoculator, inoculated her son near Constantinople in March 1717. In April 1721, at her request, he inoculated her young daughter in London, and physicians of the College came to see the child [2][4]. In August 1721, on the orders of the Prince and Princess of Wales, Maitland inoculated six condemned prisoners at Newgate, and Princess Caroline then had a group of charity children from St James's parish inoculated [2][3]. Montagu is often said to have inoculated her daughter and run these trials herself, as an earlier version of this case did, but the surgeon did the operations and the trials were royal undertakings [2][3].\n\nBoth variolation and vaccination faced skepticism. In 1722 a London physician dismissed variolation as a practice of a few ignorant women among an illiterate people, and critics called inoculation an interference with Providence and vaccination a pollution of the blood [6][11]. Variolation carried a real, if smaller, risk of causing severe smallpox. James Jurin reckoned in 1724 that at worst about 1 in 50 inoculated people died, against about 1 in 6 of those who caught smallpox naturally, and people who had been variolated could spread the disease [7][8]. Once vaccination became compulsory by law in 1853, resistance began at once [10][11].",
+    "acceleration": "The Vaccination Act 1853 required parents in England and Wales to have each child born after 1 August 1853 vaccinated within three months of birth, on pain of a fine of up to twenty shillings [9]. It turned decades of voluntary, demonstration-based acceptance into a legal requirement. A pamphlet attacking the compulsory act appeared in 1854, but the organized leagues formed mainly after a stricter Act in 1867 allowed repeated fines. After three decades of organized resistance, an 1898 Act let parents escape the penalty if they satisfied magistrates of a conscientious objection [10][11][12].\n\nPhysicians needed a new practical skill and a new professional comfort with deliberately exposing patients to disease material. Public health administration needed a system to track, encourage, and eventually require a medical procedure performed on healthy people, including infants [9][11].",
+    "stabilization": "Nobody involved in the 1720s or 1790s could see that making protection compulsory would generate its own distinct resistance, separate from doubts about the medicine itself [11], or that this pattern of voluntary adoption followed by mandate followed by organized pushback would recur with other vaccines long afterward."
   },
   "questionsForPresent": [
     "Decades of open, repeatable public demonstration were not enough on their own to produce a national mandate. What made the state finally act in 1853, and could a comparable demonstration do the same work today?",
-    "The pushback in 1853 focused on compulsion itself, not only on the underlying practice. How does that distinction show up in debates about mandatory versus voluntary adoption of a new health technology now?"
+    "The pushback against the vaccination laws focused on compulsion itself, not only on the underlying practice. How does that distinction show up in debates about mandatory versus voluntary adoption of a new health technology now?"
   ],
-  "caution": "The three central events, Montagu's 1721 demonstration, Jenner's 1796 experiment, and the 1853 Act, are well documented. The scale and organization of public resistance before and after 1853 is described here in general terms, since period public opinion is harder to measure precisely than a legal record.",
-  "uncertaintyNotes": "This is a prototype case built from the secondary sources below rather than archival research into Parliamentary debate or contemporary medical records directly.",
+  "caution": "The three central events, the 1721 inoculations in London, Jenner's 1796 experiment, and the 1853 Act, are documented in primary sources [2][5][9]. The scale and organization of public resistance before and after 1853 is described here in general terms, since period public opinion is harder to measure precisely than a legal record.",
+  "uncertaintyNotes": "The earlier version said Montagu inoculated her daughter and later the prisoners and children herself; Maitland's and Sloane's accounts show that Maitland performed the operations and that the Newgate and charity-children trials were ordered by the Prince and Princess of Wales, so the text now says so. The earlier version called the children orphans; Sloane calls them charity children of St James's parish, and that wording is used now. The earlier version said an organized resistance movement grew quickly after 1853; Porter and Porter show protest from 1854 but organized leagues mainly after the 1867 Act, so the text was narrowed. The claim that resistance grew quickly enough that the 1898 law had to add an exemption was reworded, because the sources show the exemption came after decades of resistance and a Royal Commission. The 1853 Act applied to England and Wales, so national was replaced with that wording. Jenner's method is now described as causing a mild illness in his account, in place of the unqualified word safer. The subtitle's single farmhand was replaced with dairy farmers' knowledge, because Jenner reports what was well known among dairy farmers. The closing claim that the pattern recurred with later vaccines is the case's own interpretation and is not footnoted; for centuries was changed to long afterward because the 1853 Act is less than two centuries old.",
   "sources": [
     {
-      "citation": "The Conversation, \"Lady Mary Wortley Montagu – the forgotten immunisation pioneer\"",
-      "url": "https://theconversation.com/lady-mary-wortley-montagu-the-forgotten-immunisation-pioneer-164256",
-      "note": "Account of Montagu's introduction of variolation to England."
+      "citation": "Lady Mary Wortley Montagu, Letter XXXI, to Mrs. S. C., Adrianople, April, O.S. [1717], in *Letters of the Right Honourable Lady M--y W---y M----e: Written, during Her Travels in Europe, Asia and Africa*, 2nd ed., vol. 2 (London: T. Becket and P. A. De Hondt, 1763), 57–63.",
+      "url": "https://archive.org/details/bim_eighteenth-century_letters-of-the-right-hon_montagu-mary-wortley-l_1763_2",
+      "note": "Primary source. Montagu's description of engrafting by old women in Turkey, her view of smallpox as fatal and general in England, her intent to try it on her son, and her wish to bring it into fashion in England."
     },
     {
-      "citation": "History of Vaccines, \"Edward Jenner, FRS FRCPE\"",
-      "url": "https://historyofvaccines.org/history/edward-jenner-frs-frcpe/overview/",
-      "note": "Background on Jenner's 1796 experiment and its reception."
+      "citation": "Charles Maitland, *Mr. Maitland's Account of Inoculating the Small Pox* (London, 1722).",
+      "url": "https://archive.org/details/bim_eighteenth-century_mr-maitlands-account-o_maitland-charles-surge_1722",
+      "note": "Primary source. Maitland's own account of inoculating Montagu's son at Pera in March 1717 and her daughter in London in April 1721, the practice being unknown in England until then, and his journal of inoculating six condemned criminals at Newgate on 9 August 1721 by command of the Prince and Princess of Wales."
     },
     {
-      "citation": "Wikipedia, \"Vaccination Act\"",
-      "url": "https://en.wikipedia.org/wiki/Vaccination_Act",
-      "note": "Text and history of the 1853 and 1898 Vaccination Acts."
+      "citation": "Hans Sloane, \"An Account of Inoculation by Sir Hans Sloane, Bart. Given to Mr. Ranby, to Be Published, Anno 1736,\" communicated by Thomas Birch, *Philosophical Transactions* 49 (1755): 516–520, https://doi.org/10.1098/rstl.1755.0073.",
+      "url": "https://archive.org/details/philtrans08800175",
+      "note": "Primary source. Sloane's account that the Montagus wrote to the court about inoculation, that Princess Caroline obtained six condemned criminals for Maitland to inoculate, and that she then had charity children of St James's parish inoculated."
+    },
+    {
+      "citation": "Arthur Boylston, \"The Origins of Inoculation,\" *Journal of the Royal Society of Medicine* 105, no. 7 (2012): 309–313.",
+      "url": "https://doi.org/10.1258/jrsm.2012.12k044",
+      "note": "Supports that Montagu asked Charles Maitland, who had been with her in Constantinople, to inoculate her daughter in April 1721."
+    },
+    {
+      "citation": "Edward Jenner, *An Inquiry into the Causes and Effects of the Variolae Vaccinae, a Disease Discovered in Some of the Western Counties of England, Particularly Gloucestershire, and Known by the Name of the Cow Pox* (London: printed for the author by Sampson Low, 1798).",
+      "url": "https://archive.org/details/b24759247",
+      "note": "Primary source. Jenner's Case XVII: cowpox matter from the dairymaid Sarah Nelmes inserted into a boy's arm on 14 May 1796, a slight illness, and no smallpox after variolous matter was inserted on 1 July; also his note of what was well known among dairy farmers."
+    },
+    {
+      "citation": "William Wagstaffe, *A Letter to Dr. Freind; Shewing the Danger and Uncertainty of Inoculating the Small Pox* (London, 1722).",
+      "url": "https://archive.org/details/bim_eighteenth-century_a-letter-to-dr-freind-_wagstaffe-william-md_1722",
+      "note": "Primary source. A physician of St Bartholomew's Hospital dismissing inoculation as an experiment practised by a few ignorant women among an illiterate and unthinking people."
+    },
+    {
+      "citation": "James Jurin, *An Account of the Success of Inoculating the Small Pox in Great Britain, with a Comparison between the Miscarriages in That Practice, and the Mortality of the Natural Small Pox* (London, 1724).",
+      "url": "https://archive.org/details/bim_eighteenth-century_an-account-of-the-succes_jurin-james_1724",
+      "note": "Primary source. Jurin's estimate that at worst 1 in 49 or 50 inoculated people died, against about 1 in 6 of those who had natural smallpox (p. 32)."
+    },
+    {
+      "citation": "Stefan Riedel, \"Edward Jenner and the History of Smallpox and Vaccination,\" *Proceedings (Baylor University Medical Center)* 18, no. 1 (2005): 21–25.",
+      "url": "https://doi.org/10.1080/08998280.2005.11928028",
+      "note": "Supports that about 2 to 3 percent of variolated people died and that variolated people could spread smallpox to others."
+    },
+    {
+      "citation": "Great Britain, *An Act Further to Extend and Make Compulsory the Practice of Vaccination* (16 & 17 Vict. c. 100), passed 20 August 1853 (London: George E. Eyre and William Spottiswoode, 1853).",
+      "url": "https://archive.org/details/b22279714",
+      "note": "Primary source. The Act's text: children born in England or Wales after 1 August 1853 to be vaccinated within three months of birth (s. 2), and a fine of up to twenty shillings for default."
+    },
+    {
+      "citation": "John Gibbs, *Our Medical Liberties, or the Personal Rights of the Subject, as Infringed by Recent and Proposed Legislation: Comprising Observations on the Compulsory Vaccination Act* (London: Sotheran, Son, and Draper, 1854).",
+      "url": "https://archive.org/details/39002086340610.med.yale.edu",
+      "note": "Primary source. A pamphlet against the compulsory vaccination act published the year after it passed."
+    },
+    {
+      "citation": "Dorothy Porter and Roy Porter, \"The Politics of Prevention: Anti-Vaccinationism and Public Health in Nineteenth-Century England,\" *Medical History* 32, no. 3 (1988): 231–252.",
+      "url": "https://doi.org/10.1017/S0025727300048225",
+      "note": "Supports resistance from the outset of compulsion, the founding of the Anti-Compulsory Vaccination League in 1867 and later leagues, the 1867 Act's repeated penalties, the 1898 conscientious objection clause, the movement's hostility to compulsion itself, religious objections to inoculation and the pollution rhetoric, and the new administrative and training machinery."
+    },
+    {
+      "citation": "Great Britain, Local Government Board, *Vaccination: Return of Statement Showing in Respect of Each Poor Law Union in England and Wales the Number of Certificates of Conscientious Objection under Section 2 of the Vaccination Act, 1898*, House of Commons paper 354 (London: HMSO, 1900).",
+      "url": "https://archive.org/details/b21360832",
+      "note": "Primary source. Its memorandum sets out section 2(1) of the Vaccination Act 1898, which spared a parent the penalty on satisfying two justices or a magistrate of a conscientious belief that vaccination would harm the child."
     }
   ]
 },
@@ -160,32 +225,47 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "The idea that invisible living organisms, not bad air or chance, caused infectious disease, first suggested by Ignaz Semmelweis's 1847 handwashing results,[1] then given a mechanism by Louis Pasteur's research, then turned into surgical practice by Joseph Lister's antiseptic method.[2]\n\nIt entered a hospital culture with no working theory of contagion, no routine handwashing between patients, and no professional discomfort with the idea that a doctor's own hands and instruments might be spreading disease.[1]",
-    "takeOff": "Semmelweis showed that a simple chlorinated hand rinse cut maternal deaths on his ward from about 18 percent to under 2 percent.[1] Decades later, Lister argued that antiseptic technique during surgery could prevent the infections that killed a large share of surgical patients.[3]\n\nSemmelweis's own colleagues rejected his findings for over a decade, in part because accepting them meant accepting that doctors' own hands had been killing patients. He died in 1865, still largely unrecognized, and it took Pasteur's later research to give his observation a mechanism doctors would accept.[1][2]",
-    "acceleration": "Pasteur's research into microorganisms gave germ theory a scientific mechanism, and Lister's antiseptic surgical results gave it a proven clinical application. Together they turned what had been one rejected doctor's statistical finding into an accepted basis for hospital practice within a few decades.[2][3]\n\nHospitals had to build handwashing and antiseptic technique into routine practice rather than leaving it to individual doctors' discretion. Surgical training had to treat sterile technique as a core skill, and hospital design itself gradually adjusted around infection control.[3]",
-    "stabilization": "Semmelweis could show that his method worked without being able to explain why, and this gap let his colleagues treat a strong statistical result as unproven rather than as evidence needing an explanation. It took Pasteur's germ theory to supply the mechanism that made the same evidence persuasive to a wider medical establishment.[2]"
+    "predevelopment": "The idea that disease could be carried to patients on doctors' hands, and stopped by cleaning them, came first from Ignaz Semmelweis's 1847 hand-washing results in Vienna.[1] Louis Pasteur's experiments then traced the life that grew in boiled organic liquids to germs carried in the air.[2] Joseph Lister built on Pasteur's work to turn the idea into surgical practice with his antiseptic method.[3]\n\nIt entered a hospital where the high death rate in one maternity clinic was blamed on many causes, such as epidemic influences, the women's fear, and rough examinations by male students. Students came to examine women in labour after working on corpses in the autopsy room, and no rule yet required them to disinfect their hands.[1]",
+    "takeOff": "Semmelweis had students and doctors wash their hands in a chlorine solution from mid-May 1847. In his clinic, maternal deaths had been 11.4 percent in 1846 and 18.3 percent in April 1847. In 1848, with washing all year, they were 1.27 percent.[1] Twenty years later, Lister argued that antiseptic treatment of wounds could prevent the infections, such as pyaemia and hospital gangrene, that had made his wards at the Glasgow Royal Infirmary among the unhealthiest in its surgical division.[3]\n\nMany of Semmelweis's colleagues rejected his findings. The dispute was still open in 1861, when he wrote open letters accusing two leading obstetrics professors of spreading errors about childbed fever.[4][5] His finding also implied that doctors' own examinations had been killing patients. In his 1861 book he wrote that only God knew how many women had gone to an early grave because of him.[1] He was dismissed from his post in Vienna, and he died in 1865 before his work won wide recognition. Pasteur's later research and standing helped bring that recognition.[5]",
+    "acceleration": "Lister based his method on Pasteur's finding that germs in the air caused putrefaction. He reported that pyaemia, hospital gangrene, and erysipelas had not occurred in his wards in the nine months after he fully adopted it.[3] Pasteur's scientific standing helped the idea win acceptance among doctors.[5] The spread was slow and contested. Many surgeons were never persuaded, and others used only parts of the method.[6]\n\nLister set out strict protocols, codified routine steps such as hand washing and wound cleaning, and treated constant care in practice as a surgeon's duty.[5][6] His students carried his methods to other hospitals, and by the early 1880s textbooks gave step-by-step instructions. Over the same years the antiseptic system was adapted to the new bacteriology and to aseptic practice.[6]",
+    "stabilization": "Semmelweis could show that his method worked. His explanation was that decaying organic matter from corpses, carried on examiners' hands, caused the disease.[1] Many colleagues were not persuaded, and the argument continued into the 1860s.[4][5] Pasteur's germ research, and his scientific prestige, later helped make the same kind of evidence persuasive to a wider medical establishment.[5]"
   },
   "questionsForPresent": [
     "Semmelweis had strong evidence and no accepted mechanism. How should an institution weigh a result it cannot yet explain against one it can explain but has not yet strongly confirmed?",
     "Part of the resistance to Semmelweis came from what accepting his finding implied about the reviewers' own past conduct. Where might a similar dynamic shape how an institution evaluates evidence about its own tools or practices today?"
   ],
   "caution": "Semmelweis's mortality data and the broad sequence connecting his work to Pasteur's and Lister's are well documented and a standard case in the history of medicine. The precise mix of motives behind his colleagues' rejection is debated by historians and is not settled here.",
-  "uncertaintyNotes": "This is a prototype case built from the secondary sources below. It has not yet been checked against Semmelweis's original hospital records or contemporary correspondence.",
+  "uncertaintyNotes": "The case now rests on Semmelweis's 1861 book and open letters, Pasteur's 1861 lecture, Lister's 1867 paper, and two peer-reviewed historical articles. The earlier claim that Semmelweis first suggested living organisms as the cause was corrected: he blamed decaying organic matter, and Pasteur's work supplied the link to germs. The earlier claim that Semmelweis could not explain his result was corrected for the same reason. The mortality figures were made exact from Semmelweis's own tables (11.4 percent in 1846, 18.3 percent in April 1847, 1.27 percent in 1848), and the clinic is no longer called his ward, since he was an assistant there. The claim that the hospital had no theory of contagion and no discomfort about doctors' hands was narrowed to the causes Semmelweis says were blamed at the time. The claim that colleagues rejected him because his finding implicated their own hands was narrowed: the sources show the implication and Semmelweis's own admission, but not that it caused the rejection. The claim that antisepsis became accepted hospital practice within a few decades was narrowed, because recent scholarship stresses that its spread was slow and partial. The claim that hospital design adjusted around infection control was cut, as no source checked here supports it. Semmelweis's original hospital records and private correspondence were not consulted.",
   "sources": [
     {
-      "citation": "Wikipedia, \"Ignaz Semmelweis\"",
-      "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis",
-      "note": "Overview of his findings, rejection, and later vindication."
+      "citation": "Ignaz Philipp Semmelweis, *Die Aetiologie, der Begriff und die Prophylaxis des Kindbettfiebers* (Pest: C. A. Hartleben's Verlags-Expedition, 1861), 5–7, 33–35, 50, 54–57, 65–66. Digitised from the Wellcome Collection copy.",
+      "url": "https://archive.org/details/b33953740",
+      "note": "Primary source. Semmelweis's own account of the causes blamed for the clinic's deaths, his cadaveric-matter explanation, the start of chlorine washing in May 1847, the mortality tables (18.27 percent in April 1847, 11.4 percent in 1846, 1.27 percent in 1848), and his admission that women died because of him."
     },
     {
-      "citation": "Cureus, \"Louis Pasteur, Ignaz Semmelweis, Joseph Lister and the Link Between Their Works Toward the Development of Antisepsis\"",
-      "url": "https://www.cureus.com/articles/218004-louis-pasteur-1822-1895-ignaz-semmelweis-1818-1865-joseph-lister-1827-1912-and-the-link-between-their-works-toward-the-development-of-antisepsis-a-narrative-review",
-      "note": "Narrative review connecting the three figures' contributions."
+      "citation": "Louis Pasteur, *Sur les corpuscules organisés qui existent dans l'atmosphère: examen de la doctrine des générations spontanées. Leçon professée à la Société chimique de Paris le 19 mai 1861* (Paris: Ch. Lahure et Cie, 1861), 35–36.",
+      "url": "https://archive.org/details/b30478248",
+      "note": "Primary source. Pasteur's statement that all the organisms developing in boiled infusions come from germs suspended in the air."
     },
     {
-      "citation": "EBSCO Research Starters, \"Lister Publishes His Theory on Antiseptic Surgery\"",
-      "url": "https://www.ebsco.com/research-starters/history/lister-publishes-his-theory-antiseptic-surgery/",
-      "note": "Background on Lister's antiseptic method and its reception."
+      "citation": "Joseph Lister, \"On the Antiseptic Principle in the Practice of Surgery,\" *The Lancet* 90, no. 2299 (September 21, 1867): 353–356.",
+      "url": "https://doi.org/10.1016/S0140-6736(02)51827-4",
+      "note": "Primary source. Lister's credit to Pasteur's work on airborne organisms and putrefaction, the earlier unhealthiness of his Glasgow Royal Infirmary wards, and the absence of pyaemia, hospital gangrene, and erysipelas in the nine months after full adoption of the antiseptic treatment."
+    },
+    {
+      "citation": "Ignaz Philipp Semmelweis, *Zwei offene Briefe an Hofrath Dr. Eduard Casp. Jac. v. Siebold und an Hofrath Dr. F. W. Scanzoni* (Pest: Gustav Emich, 1861).",
+      "url": "https://archive.org/details/b33674164",
+      "note": "Primary source. Semmelweis's 1861 open letters accusing the obstetrics professors Siebold (Göttingen) and Scanzoni (Würzburg) of spreading errors about puerperal fever, showing the dispute was still open fourteen years after 1847."
+    },
+    {
+      "citation": "Theocharis Lepenos, Despina Sanoudou, Athanase Protogerou, Konstantinos Laios, Georgios Androutsos, and Marianna Karamanou, \"Louis Pasteur (1822–1895), Ignaz Semmelweis (1818–1865), Joseph Lister (1827–1912) and the Link Between Their Works Toward the Development of Antisepsis: A Narrative Review,\" *Cureus* 16, no. 6 (2024): e62543.",
+      "url": "https://doi.org/10.7759/cureus.62543",
+      "note": "Peer-reviewed review supporting the criticism Semmelweis faced for years, his dismissal from Vienna, his death in 1865 before wide recognition, Pasteur's role in his belated recognition and in winning acceptance, and Lister's codified routine of hand washing and wound cleaning."
+    },
+    {
+      "citation": "Michael Worboys, \"Joseph Lister and the Performance of Antiseptic Surgery,\" *Notes and Records of the Royal Society* 67, no. 3 (2013): 199–209.",
+      "url": "https://doi.org/10.1098/rsnr.2013.0028",
+      "note": "Peer-reviewed history showing that the spread of antiseptic methods was slow and contested, that Lister set strict protocols and made vigilance a surgeon's duty, that his students carried his methods, that textbooks appeared in 1880 and 1882, and that the system was later adapted to bacteriology and asepsis."
     }
   ]
 },
@@ -205,43 +285,83 @@ export const cases: Case[] = [
     "label": "Washington, D.C.",
     "latitude": 38.9,
     "longitude": -77,
-    "role": "Where the first commercial telegraph line opened to Baltimore in 1844"
+    "role": "Where the government-funded test line to Baltimore opened in 1844"
   },
   "relatedLocations": [
     {
       "label": "London",
       "latitude": 51.5,
       "longitude": -0.1,
-      "role": "Where Cooke's commercial telegraph line operated on the Slough-Paddington railway"
+      "role": "Where Cooke and Wheatstone's railway telegraph ran from Paddington, extended to Slough in 1843"
     }
   ],
   "course": {
-    "predevelopment": "The electric telegraph, opened commercially between Washington and Baltimore in May 1844, able to carry a short text message in minutes rather than the days or weeks a letter or rider needed.\n\nIt entered markets, newspapers, and governments that had built their routines around the travel time of a physical message, and whose sense of current information was set by how fast a person or document could move.",
-    "takeOff": "Early telegraph promoters argued the technology would let commodity and financial markets react to real conditions instead of stale reports, let newspapers print news within hours instead of days, and let governments and railways coordinate at a distance in close to real time.\n\nAdoption of the telegraph itself moved quickly once its value was shown, but the speed it introduced created new problems almost immediately: markets had to adjust to price information moving faster than the goods themselves, and false or exaggerated reports could travel exactly as fast as accurate ones.",
-    "acceleration": "Once telegraph lines connected major cities by the late 1840s and news organizations and markets built their daily routines around wire dispatches, near-instant long-distance communication stopped being a novelty and became the baseline that later technologies would be measured against.\n\nNews organizations built new practices around brief, fast dispatches rather than long, delayed letters from correspondents. Financial markets that had operated on local, delayed information adjusted to near-simultaneous knowledge of prices in distant cities. Railways used the same wires to coordinate train movements safely.",
-    "stabilization": "Early telegraph users could see that messages moved faster. It was less obvious at first how thoroughly that speed would reshape the value of being first with news, how it would concentrate control of long-distance communication into a small number of telegraph companies, or how readily false information could travel exactly as fast as true information once distance no longer slowed it down."
+    "predevelopment": "The electric telegraph could carry a short message between cities in minutes. Samuel Morse's 40-mile test line, paid for by a $30,000 grant from Congress, linked the Capitol in Washington to a railroad depot in Baltimore and carried the message \"What hath God wrought\" on May 24, 1844 [2][4]. That line is often described as the first commercial telegraph, but it was a government experiment, and paid public service on it began only on April 1, 1845, under the Post Office [4]. In Britain, William Cooke's telegraph already ran beside the Great Western Railway from Paddington, and it was extended to Slough in 1843 [5].\n\nIt entered markets, newspapers, and governments that had built their routines around the travel time of a physical message. Before the telegraph, news and prices moved between distant places only as fast as a person, a train, or a ship could carry them [2][8][9].",
+    "takeOff": "Early promoters argued that the telegraph would serve commerce, the press, and government. Morse reported in June 1844 that the test line had carried the proceedings of Congress and of the party conventions in Baltimore, and that it could confirm a bank balance in a few minutes [2]. In December 1844 he wrote that news from every major city could soon be \"simultaneously known\" in all of them, and that government agents everywhere could be in instant contact with headquarters [3]. In Britain, Cooke saw the telegraph first as a signalling device to make train operation safer [6].\n\nCongress did not buy the system, so Morse and his partners built and licensed private lines. By the end of 1846, wires linked Washington and New York, with lines reaching Buffalo, Boston, and Pittsburgh [4]. Business took up the telegraph quickly, and its effects crossed regions from the start [7]. The speed raised worries at once. Morse had warned Congress in 1838 that speculators who monopolized the telegraph could enrich themselves at the cost of \"the bankruptcy of thousands,\" and in 1845 the Postmaster General warned that private owners could use it for \"sudden and large speculations\" [1][4].",
+    "acceleration": "By 1851 the census counted 75 telegraph companies with 21,147 miles of wire [8]. By 1852 some Wall Street businessmen sent nearly as many telegrams as letters [4]. Near-instant long-distance messages stopped being a novelty and became part of the daily routine of business and the press.\n\nNewspapers pooled the cost of telegraphed news through the Associated Press, formed in New York in the 1840s, and a few such wire services came to supply most of the daily news that papers printed [8][10]. Markets that had worked on delayed information drew together. In 1846 grain prices in Buffalo lagged four days behind those in New York; once the two cities were linked by wire in 1848, prices were set at the same time [8]. Financiers used the telegraph for much faster arbitrage between markets [9]. American railways began to use the wires to coordinate train departures in 1851 [8].",
+    "stabilization": "Early telegraph users could see that messages moved faster, and some of them foresaw that control of the wires might end up in a few hands [1][4]. That came true. By 1866 Western Union had absorbed its last two main rivals and held over 90 percent of the American market [8], and four wire services, including the Associated Press, supplied most daily news [10]. It was less obvious at first how much the speed would raise the value of being first, or how hard it would be to trust what the wires carried. Financiers raced to profit from price gaps between markets [9], and in late-nineteenth-century London almost everyone in finance regarded ticker-tape prices as unreliable and suspected that clerks could be bribed to send fake prices [11]."
   },
   "questionsForPresent": [
-    "The telegraph let false or exaggerated information travel exactly as fast as accurate information for the first time. How much of that structural problem persists, in a different form, in today's fastest communication systems?",
-    "Nineteenth-century observers called the telegraph a \"highway of thought\" and struggled to predict its full effects in advance. What would it look like to take that same humility seriously when assessing a new communication technology today?"
+    "Morse warned in 1838 that whoever monopolized the telegraph could profit at others' expense, and later traders doubted the prices it carried [1][11]. How much of those two problems persists, in a different form, in today's fastest communication systems?",
+    "In June 1844, days after the first message, Morse wrote that \"time alone can determine\" what the telegraph could do [2]. What would it look like to take that same humility seriously when assessing a new communication technology today?"
   ],
-  "caution": "The 1844 opening date, the Washington-Baltimore and Slough-Paddington lines, and the telegraph's effect on markets and news are well documented, including in Tom Standage's widely cited history The Victorian Internet. Specific claims about how individual newsrooms or trading houses changed their practices are described here in general terms.",
-  "uncertaintyNotes": "This is a prototype case built from the secondary sources below rather than primary telegraph company or newspaper archives.",
+  "caution": "The 1843 grant, the 1844 test line, the 1845 start of paid public service, and Western Union's dominance by 1866 rest on period government documents, the Postal Service historian's account, and economic history scholarship [2][4][8]. The telegraph's effects on markets and news are described here in general terms from scholarly studies [8][9][10]. The practices of individual newsrooms and trading houses were not checked.",
+  "uncertaintyNotes": "The earlier version called the 1844 Washington-Baltimore line commercial; it was a government test line, and paid public service began on April 1, 1845 [4]. The earlier version said concentration of control was not obvious at first, but Morse in 1838 and the Postmaster General in 1845 both warned of it, so the text now says so [1][4]. Sources differ on whether the New York Associated Press formed in 1846 or 1848, so the text says only the 1840s. The claim that false reports traveled as fast as true ones in the early years could not be tied to an acceptable source, so it was narrowed to contemporaries' fears of speculation and later doubts about ticker prices [1][4][11]. The phrase \"highway of thought\" could not be found in a period source that could be opened, so the question now quotes Morse's own words [2]. The claim that the telegraph became the baseline for later technologies was cut as unsupported. The Library of Congress copy of the 1844 message tape and the Statutes at Large could not be opened, so the 1843 act and the first message rest on Morse's reports and the Postal Service historian's account [2][4]. The Du Boff article was checked through its abstract only [7].",
   "sources": [
     {
-      "citation": "Victorian Web, \"The Electric Telegraph, Telecommunications Wonder of the Railway Age\"",
-      "url": "https://victorianweb.org/technology/telecom/telegraph.html",
-      "note": "Detailed account of the telegraph's early development and reach."
+      "citation": "Samuel F. B. Morse to F. O. J. Smith, Chairman of the House Committee on Commerce, February 15, 1838, in Alfred Vail, *The American Electro Magnetic Telegraph: With the Reports of Congress, and a Description of All Telegraphs Known* (Philadelphia: Lea & Blanchard, 1845), 81–82.",
+      "url": "https://archive.org/details/bub_gb_PGw8AAAAYAAJ",
+      "note": "Primary source. Morse's warning that a telegraph monopolized by speculators could enrich them at the cost of \"the bankruptcy of thousands.\""
     },
     {
-      "citation": "Wikipedia, \"Telegraphy in the United States\"",
-      "url": "https://en.wikipedia.org/wiki/Telegraphy_in_the_United_States",
-      "note": "Timeline of American telegraph expansion."
+      "citation": "Samuel F. B. Morse to McClintock Young, Acting Secretary of the Treasury, June 3, 1844, in Alfred Vail, *The American Electro Magnetic Telegraph: With the Reports of Congress, and a Description of All Telegraphs Known* (Philadelphia: Lea & Blanchard, 1845), 98–101.",
+      "url": "https://archive.org/details/bub_gb_PGw8AAAAYAAJ",
+      "note": "Primary source. Morse's report that the 40-mile test line built under the 1843 act linked the Capitol to the Pratt Street depot, carried congressional and convention news, answered queries in minutes, and that \"time alone can determine\" its full use."
     },
     {
-      "citation": "Smithsonian Magazine, review of \"The Victorian Internet\"",
-      "url": "https://www.smithsonianmag.com/arts-culture/review-of-the-victorian-internet-the-remarkable-story-of-the-telegraph-and-the-nineteenth-centurys-on-line-pioneers-162122762/",
-      "note": "Overview of Tom Standage's history of the telegraph's social effects."
+      "citation": "Samuel F. B. Morse to George M. Bibb, Secretary of the Treasury, December 12, 1844, in Alfred Vail, *The American Electro Magnetic Telegraph: With the Reports of Congress, and a Description of All Telegraphs Known* (Philadelphia: Lea & Blanchard, 1845), 102–107.",
+      "url": "https://archive.org/details/bub_gb_PGw8AAAAYAAJ",
+      "note": "Primary source. Morse's prediction that news from all major cities could be \"simultaneously known\" in each and that government agents could be in instant contact with headquarters."
+    },
+    {
+      "citation": "Historian, United States Postal Service, \"Telegraph: Early Postal Role\" (Washington, DC: USPS, May 2015).",
+      "url": "https://about.usps.com/who/profile/history/pdf/telegraph.pdf",
+      "note": "Institutional history, drawing on the Statutes at Large and Postmaster General reports, for the March 3, 1843 grant, the May 24, 1844 message, paid public service from April 1, 1845, the Postmaster General's 1845 warning about speculation, private lines by 1846, and telegram use on Wall Street by 1852."
+    },
+    {
+      "citation": "Science Museum Group, \"Cooke and Wheatstone double needle telegraph, 1844,\" object no. co32901, collection record.",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co32901",
+      "note": "Museum record stating the instrument was installed at Paddington when the Great Western Railway telegraph was extended to Slough in 1843."
+    },
+    {
+      "citation": "Jean-François Fava-Verde, \"A Tale of Two Telegraphs: Cooke and Wheatstone's Differing Visions of Electric Telegraphy,\" *Science Museum Group Journal* 8 (Autumn 2017), https://doi.org/10.15180/170804.",
+      "url": "https://doi.org/10.15180/170804",
+      "note": "Peer-reviewed study showing that Cooke saw the telegraph as a signalling device to make train operation safer."
+    },
+    {
+      "citation": "Richard B. Du Boff, \"Business Demand and the Development of the Telegraph in the United States, 1844–1860,\" *Business History Review* 54, no. 4 (1980): 459–479, https://doi.org/10.2307/3114215.",
+      "url": "https://doi.org/10.2307/3114215",
+      "note": "Peer-reviewed article (checked through its abstract only) arguing that American business adopted the telegraph quickly and that its effects were interregional from the start."
+    },
+    {
+      "citation": "Tomas Nonnenmacher, \"History of the U.S. Telegraph Industry,\" *EH.Net Encyclopedia*, ed. Robert Whaples (Economic History Association, August 14, 2001).",
+      "url": "https://eh.net/encyclopedia/history-of-the-u-s-telegraph-industry/",
+      "note": "Scholarly reference by an economic historian for the 1851 census of telegraph companies and mileage, Buffalo and New York grain prices in 1846 and 1848, the Associated Press pooling telegraph news, railway use from 1851, and Western Union's dominance by 1866."
+    },
+    {
+      "citation": "John Handel, \"Wiring Markets: The Telegraph as Financial Infrastructure in the First Age of Globalization,\" in *The Cambridge Global Handbook of Financial Infrastructure*, ed. Carola Westermeier, Malcolm Campbell-Verduyn, and Barbara Brandl (Cambridge: Cambridge University Press, 2025), 116–127, https://doi.org/10.1017/9781009428118.012.",
+      "url": "https://doi.org/10.1017/9781009428118.012",
+      "note": "Academic-press chapter showing that before the telegraph market information moved at the speed of sailing ships and that financiers quickly used it for much faster arbitrage between markets."
+    },
+    {
+      "citation": "Alex Nalbach, \"'Poisoned at the Source'? Telegraphic News Services and Big Business in the Nineteenth Century,\" *Business History Review* 77, no. 4 (2003): 577–610, https://doi.org/10.2307/30041230.",
+      "url": "https://doi.org/10.2307/30041230",
+      "note": "Peer-reviewed article showing that four telegraphic news services, including the Associated Press, supplied most daily news to newspapers and governments in the nineteenth century."
+    },
+    {
+      "citation": "John Handel, \"The Material Politics of Finance: The Ticker Tape and the London Stock Exchange, 1860s–1890s,\" *Enterprise & Society* 23, no. 3 (2022): 857–887, https://doi.org/10.1017/eso.2021.3.",
+      "url": "https://doi.org/10.1017/eso.2021.3",
+      "note": "Peer-reviewed article showing that people in late-nineteenth-century London finance regarded ticker prices as unreliable and suspected clerks could be bribed to send fake prices."
     }
   ]
 },
@@ -272,32 +392,62 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "Enovid, the first oral contraceptive pill, approved by the U.S. Food and Drug Administration for birth control use in 1960.\n\nIt entered a society where reliable contraception required abstinence, barrier methods used at the time of intercourse, or nothing at all, under laws and church teachings that in many states and denominations treated contraception as illegal, sinful, or both.",
-    "takeOff": "The pill's developers and early advocates argued it would give women reliable, private control over whether and when to have children, requiring no action at the moment of intercourse.\n\nThe Roman Catholic Church opposed the pill as unnatural, a position Pope Paul VI made official doctrine in 1968. One of the pill's own developers, John Rock, was Catholic and had hoped its hormonal basis would let the Church accept it as a natural method, a hope the 1968 ruling ended.",
-    "acceleration": "Within two years of its 1960 approval, 1.2 million American women were using the pill, and adoption kept growing even after the Vatican's 1968 declaration against it, showing that individual practice had already moved further and faster than either state law or religious doctrine.\n\nPhysicians needed new prescribing practice for a drug taken daily by healthy women rather than to treat an illness. Family planning clinics and pharmacies needed new distribution practice, and several U.S. states had to change or stop enforcing laws that had restricted contraception's sale or use.",
-    "stabilization": "Early advocates emphasized the pill's effect on individual reproductive control. It was less immediately clear how widely and quickly it would intersect with the era's broader feminist movement and shifts in women's workforce participation, or how a majority of American Catholics would go on using the pill despite their own Church's formal opposition."
+    "predevelopment": "Enovid, the first oral contraceptive pill, approved by the U.S. Food and Drug Administration for birth control use in 1960. The same drug had already been approved in 1957 to treat menstrual disorders [1][2]. The contraceptive approval is often dated 9 May 1960, but FDA records list only a conditional approval on that date; final approval came on 23 June 1960 [2].\n\nIt entered a society where contraception meant condoms, diaphragms, the rhythm method, or nothing at all [2]. By 1960, 30 states banned advertising birth control and 22 had some general ban on the sale of contraceptives [3]. Connecticut made it a crime for anyone to use a drug or device to prevent conception [4]. The Roman Catholic Church taught that artificial means of birth control were wrong [5].",
+    "takeOff": "The research behind the pill was backed by the birth control advocate Margaret Sanger and the philanthropist Katharine McCormick [2]. Compared with condoms, diaphragms, and rhythm, the pill came to be seen as simple and very reliable, and it asked nothing of a couple at the moment of intercourse [2]. Economists later described its direct effect as almost removing the chance of pregnancy, and so the cost of having sex [3].\n\nThe Roman Catholic Church opposed the pill as an artificial method. In 1963 Boston's Cardinal Richard Cushing publicly denied that the Church would approve it [5]. John Rock, a Catholic gynecologist and a collaborator of Gregory Pincus in the pill's development, argued that same year that the pill copied the action of the hormone progesterone. That made it, in his words, an \"adjunct to nature,\" close to the rhythm method the Church allowed, and he hoped the Church might accept it [2][5][6]. In 1968 Pope Paul VI's encyclical Humanae Vitae ruled out any act meant to prevent procreation and allowed only the use of the body's infertile periods, which ended that hope [7].",
+    "acceleration": "The pill spread fast among married women. More than 4 million women had used Searle's pill by the end of 1964 [2]. By 1965, more than 40 percent of married women under thirty were taking it, and the share of all married women on the pill peaked around 1967 [3]. Practice also moved away from doctrine. By 1970, two-thirds of American Catholic women were using birth control methods their Church disapproved of, and the authors of that survey judged that U.S. Catholics had rejected the 1968 encyclical [8].\n\nRegulators had to judge a drug taken daily, for long periods, by healthy women rather than to treat an illness [1][2]. The FDA's first guidelines limited each woman's prescription to two years, a rule that proved hard to enforce as women changed doctors and brands [2]. The law changed too. In 1965 the Supreme Court struck down Connecticut's ban on contraceptive use, reversing the convictions of the head of the state's Planned Parenthood League and its medical director for advising married couples and prescribing contraceptives at a New Haven clinic [4]. Young single women gained wide access only from the late 1960s, as states lowered the age of majority and let \"mature minors\" obtain contraception [3].",
+    "stabilization": "Early advocates emphasized the pill's effect on individual reproductive control. It was less clear at first how the pill would bear on women's working lives. Economists Claudia Goldin and Lawrence Katz later linked its spread among young single women around 1970 to a rise in women entering professional programs and a later age at first marriage, while noting that other factors were involved [3]. It was also not clear in advance that most American Catholic women would come to use methods their own Church formally opposed [8]."
   },
   "questionsForPresent": [
-    "A majority of Catholic women in the United States used the pill despite their Church's formal opposition. What does that gap between an institution's official position and individual practice suggest about how quickly people adopt a technology that changes something as personal as reproductive control?",
+    "By 1970 most Catholic women in the United States used birth control methods their Church formally opposed [8]. What does that gap between an institution's official position and individual practice suggest about how quickly people adopt a technology that changes something as personal as reproductive control?",
     "The pill separated a biological process from a decision, letting a choice be made in advance rather than in the moment. Where might that same structural shift, moving a decision earlier and making it easier to act on later, show up with AI-enabled tools?"
   ],
-  "caution": "The pill's 1960 FDA approval, its adoption numbers, and the 1968 papal declaration are well documented. Broader claims connecting the pill causally to specific feminist or workforce outcomes are contested among historians, who generally treat it as one factor among several rather than a single cause.",
-  "uncertaintyNotes": "This is a prototype case built from the secondary sources below, including FDA's own historical materials. It has not yet been checked against contemporary medical or church records directly.",
+  "caution": "The pill's 1960 FDA approval, its early spread among married women, and the 1968 encyclical are well documented [2][3][7]. Broader claims that the pill caused specific feminist or workforce outcomes are contested. Even economists who find real effects on women's careers and on the falling birth rate of the 1960s say the causes remain debated and that other factors were involved [3][9].",
+  "uncertaintyNotes": "The often repeated figure of 1.2 million American users within two years of approval was cut, because no acceptable source for it was found; it was replaced with the 1964 and 1965 figures in [2] and [3]. The earlier claim that overall adoption kept growing after 1968 was corrected, because [3] reports that the share of married women on the pill peaked around 1967; the text now gives the Catholic survey evidence in [8] instead. The claim that a majority of Catholic women used the pill was narrowed to methods their Church disapproved of, which is what [8] reports. Claims about contraception laws in many states and the teachings of many denominations were narrowed to the 1960 state counts in [3], the Connecticut law in [4], and Catholic teaching in [5]. The claim that several states had to change or stop enforcing contraception laws was narrowed to the 1965 Griswold ruling [4] and the later age-of-majority changes [3], and the claim about new pharmacy distribution practice was cut as unsourced. Rock's hope that the Church would accept the pill rests on the 1963 newspaper report of his book [5]; the book itself [6] was reachable only as a catalogue record, and the statement that Humanae Vitae ended that hope is drawn from the encyclical's text [7]. The Junod and Marks article [2] was read in a full-text copy and is cited by its DOI; the Goldin and Katz paper [3] was read in its 2000 working-paper version; [8] and [9] were checked at the level of their published abstracts.",
   "sources": [
     {
-      "citation": "U.S. Food and Drug Administration, \"FDA's Approval of the First Oral Contraceptive, Enovid\"",
+      "citation": "Suzanne White Junod, \"FDA's Approval of the First Oral Contraceptive, Enovid,\" U.S. Food and Drug Administration, FDA History. Originally published in Update (Food and Drug Law Institute), July–August 1998.",
       "url": "https://www.fda.gov/media/110456/download",
-      "note": "FDA's own historical account of the approval."
+      "note": "FDA historian's account that Enovid was first submitted in 1957 for menstrual disorders and in 1960 as a contraceptive, and that regulators then had to weigh healthy women taking a drug for long periods."
     },
     {
-      "citation": "Wikipedia, \"Oral contraceptive pill\"",
-      "url": "https://en.wikipedia.org/wiki/Oral_contraceptive_pill",
-      "note": "General background and adoption timeline."
+      "citation": "Suzanne White Junod and Lara Marks, \"Women's Trials: The Approval of the First Oral Contraceptive Pill in the United States and Great Britain,\" Journal of the History of Medicine and Allied Sciences 57, no. 2 (2002): 117–160.",
+      "url": "https://doi.org/10.1093/jhmas/57.2.117",
+      "note": "Supports the 10 June 1957 and 23 June 1960 approvals (with 9 May 1960 as only a conditional approval), Sanger's and McCormick's backing, Rock as Pincus's collaborator, the pill's perceived reliability against barrier methods and rhythm, regulators' concern about long-term use by healthy women, the two-year prescription limit, and more than 4 million users by the end of 1964."
     },
     {
-      "citation": "AMA Journal of Ethics, \"History of Oral Contraception\"",
-      "url": "https://journalofethics.ama-assn.org/article/history-oral-contraception/2000-06",
-      "note": "Medical-history account of the pill's development and reception."
+      "citation": "Claudia Goldin and Lawrence F. Katz, \"The Power of the Pill: Oral Contraceptives and Women's Career and Marriage Decisions,\" NBER Working Paper 7527 (Cambridge, MA: National Bureau of Economic Research, February 2000); published in Journal of Political Economy 110, no. 4 (2002): 730–770.",
+      "url": "https://www.nber.org/papers/w7527",
+      "note": "Supports the 1960 state counts of advertising and sales bans, pill use by more than 40 percent of married women under thirty by 1965 and the peak around 1967, the late-1960s state law changes for young single women, the link to professional careers and marriage age, and the authors' statement that other factors were involved."
+    },
+    {
+      "citation": "Griswold v. Connecticut, 381 U.S. 479 (1965), U.S. Reports, Library of Congress.",
+      "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep381/usrep381479/usrep381479.pdf",
+      "note": "Primary source. The Supreme Court decision of 7 June 1965 striking down Connecticut's statute making it a crime to use any drug or article to prevent conception, and describing the New Haven clinic case."
+    },
+    {
+      "citation": "\"Cardinal Cushing Denies Contention Church May Approve Contraceptive,\" The Harvard Crimson, April 23, 1963.",
+      "url": "https://www.thecrimson.com/article/1963/4/23/cardinal-cushing-denies-contention-church-may/",
+      "note": "Primary source. Period report of Rock's argument that the pill copies progesterone and is an \"adjunct to nature\" like the rhythm method, and of Cardinal Cushing's reply that the Church opposed artificial birth control and would not approve the pill."
+    },
+    {
+      "citation": "John Rock, The Time Has Come: A Catholic Doctor's Proposals to End the Battle over Birth Control (New York: Knopf, 1963).",
+      "url": "https://archive.org/details/timehascomecatho0000rock",
+      "note": "Primary source. Catalogue record of Rock's 1963 book, whose title and chapters (including \"New light on the natural law\" and \"The pill\") show his effort to reconcile the pill with Catholic teaching."
+    },
+    {
+      "citation": "Pope Paul VI, Humanae Vitae: Encyclical Letter on the Regulation of Birth, July 25, 1968, Holy See.",
+      "url": "https://www.vatican.va/content/paul-vi/en/encyclicals/documents/hf_p-vi_enc_25071968_humanae-vitae.html",
+      "note": "Primary source. The encyclical's ruling (section 14) excluding any action intended to prevent procreation, and its allowance (section 16) of recourse to infertile periods."
+    },
+    {
+      "citation": "Charles F. Westoff and Larry Bumpass, \"The Revolution in Birth Control Practices of U.S. Roman Catholics,\" Science 179, no. 4068 (January 5, 1973): 41–44.",
+      "url": "https://doi.org/10.1126/science.179.4068.41",
+      "note": "Survey-based finding that by 1970 two-thirds of U.S. Catholic women used methods their Church disapproved of, and the authors' judgment that U.S. Catholics had rejected the 1968 encyclical."
+    },
+    {
+      "citation": "Martha J. Bailey, \"'Momma's Got the Pill': How Anthony Comstock and Griswold v. Connecticut Shaped US Childbearing,\" American Economic Review 100, no. 1 (2010): 98–129.",
+      "url": "https://doi.org/10.1257/aer.100.1.98",
+      "note": "Supports that the causes of the 1960s fertility decline remain debated, and finds that the pill accelerated the post-1960 decline in marital fertility."
     }
   ]
 },
@@ -310,8 +460,8 @@ export const cases: Case[] = [
   "scale": "international-transnational-network",
   "reversibility": "effectively-irreversible",
   "researchStatus": "research-backed-sources-linked",
-  "period": "1994–2008",
-  "periodStartYear": 1994,
+  "period": "1995–2008",
+  "periodStartYear": 1995,
   "geography": "United States, then globally as internet publishing tools spread",
   "primaryLocation": {
     "label": "San Francisco Bay Area",
@@ -321,39 +471,79 @@ export const cases: Case[] = [
   },
   "relatedLocations": [
     {
-      "label": "Washington, D.C.",
-      "latitude": 38.9,
-      "longitude": -77,
-      "role": "Where the Drudge Report's 1998 story preempted major networks"
+      "label": "Hollywood, Los Angeles",
+      "latitude": 34.1,
+      "longitude": -118.33,
+      "role": "Where Matt Drudge ran the Drudge Report, which in January 1998 revealed that Newsweek was holding its Lewinsky story"
     }
   ],
   "course": {
-    "predevelopment": "Cheap, easy self-publishing tools, from the Drudge Report in 1994 through blogging platforms like Blogger and LiveJournal in 1999, that let a single person publish to a wide audience without an editor's prior review.\n\nIt entered a media system built for most of the twentieth century around a small number of newspapers, broadcasters, and publishers who reviewed and selected content before it reached an audience, a structure sometimes called editorial scarcity, where the bottleneck was the cost of a printing press or a broadcast license.",
-    "takeOff": "Early bloggers and web publishers argued that removing the editorial bottleneck would let more voices reach an audience directly, including stories or perspectives traditional outlets were unwilling or slow to cover.\n\nTraditional news organizations were initially slow to treat blogs and self-published reports as credible, and questioned whether unedited, unverified publishing could be trusted the way an edited outlet's reporting could.",
-    "acceleration": "The Drudge Report's 1998 publication of the Monica Lewinsky story, ahead of and without the review of any major news organization, showed concretely that a single self-publisher could break a major story and force traditional outlets to follow rather than lead, a pattern blogging platforms then made available to millions of publishers at once.\n\nThe publishing question shifted from \"why publish this\" to \"why not,\" as writer Clay Shirky later put it, and the work of filtering what was worth reading moved from before publication, an editor's decision, to after it, a reader's or a community's decision. Readers and platforms had to build new ways of judging credibility without relying only on a publication's name.",
-    "stabilization": "Early self-publishing advocates emphasized the value of more voices reaching an audience. It was far less visible at the time how the same removal of editorial review would also let false or manipulated information spread with no more friction than accurate information, or how attention itself, not information, would become the scarce resource later platforms would compete to capture."
+    "predevelopment": "Cheap, easy ways to publish online let a single person reach a wide audience without an editor's prior review. Matt Drudge began e-mailing the Drudge Report to a small following in April 1995. It is sometimes dated to 1994, but that was the year Drudge got his first computer [1]. Blogging tools followed in 1999: LiveJournal in March [2], then Pitas in July and Blogger in August [3].\n\nThey entered a media system built for most of the twentieth century around a small number of newspapers, broadcasters, and publishers who reviewed and selected content before it reached an audience. The bottleneck was the cost of printing presses and delivery trucks, or the small number of broadcast networks [4]. Clay Shirky later called this order \"filter-then-publish\" and argued that it rested on a scarcity of media [5].",
+    "takeOff": "Early web publishers argued that removing the editorial bottleneck would let more voices reach an audience directly, including stories or perspectives traditional outlets were unwilling or slow to cover. Drudge told the National Press Club in 1998 that \"every citizen can be a reporter,\" with \"no middle man\" [6]. The blogger Rebecca Blood wrote in 2000 that weblogs pointed readers to articles from lesser-known sources and to alternative views [3].\n\nTraditional news organizations were slow to treat self-published reports as credible, and questioned whether unedited, unverified publishing could be trusted the way an edited outlet's reporting could. In 1998 Marvin Kalb described Drudge as \"widely ridiculed within the journalism community\" and set his \"unconfirmed information\" against a reporter's checked news [4]. A study of journalists' own early blogs found that most still tried to act as gatekeepers and linked mainly to other mainstream outlets [7].",
+    "acceleration": "Late on January 17, 1998, the Drudge Report posted that Newsweek had killed Michael Isikoff's story about the president and a White House intern [8]. In fact Newsweek's editor had decided to hold the story for another week [4]. Drudge is often said to have broken the Lewinsky story, but the reporting was Isikoff's. What Drudge did was tell thousands of readers that Newsweek had the story and was sitting on it, which pushed Newsweek and other outlets to report it themselves [1]. He named Monica Lewinsky the next evening, days before the Washington Post and the Los Angeles Times published details on January 21. His only editorial review, he said that year, was his own judgment of a source [4]. The episode showed that a single self-publisher could force traditional outlets to follow rather than lead. Blogging tools then opened the same kind of publishing to many more people: by 2006 about 12 million American adults kept a blog [10].\n\nThe publishing question shifted from \"Why publish this?\" to \"Why not?\", as Clay Shirky later put it [5]. In 2002 Shirky wrote that print publishing \"acts as a filter, weblogs do not,\" and that any filtering of weblogs happened after the fact [9]. The work of filtering what was worth reading moved from before publication, an editor's decision, to after it, a reader's or a community's decision [5]. Readers came to rely on search engines such as Google, link trackers such as Blogdex [9], and other weblogs acting as filters [3] to decide what was worth reading.",
+    "stabilization": "Early self-publishing advocates emphasized the value of more voices reaching an audience [3][6]. Fewer asked how the same removal of editorial review would also let false or manipulated information spread with no more friction than accurate information, though a 1998 Harvard paper on the Lewinsky coverage warned that rumor and opinion were being \"passed off as fact\" [4]. The idea that attention, not information, would become the scarce resource was also voiced early. In 1997 Michael Goldhaber argued that information on the Net was \"overflowing\" and that attention was \"an intrinsically scarce resource\" [11]."
   },
   "questionsForPresent": [
     "Clay Shirky described a shift from filtering before publication to filtering after it. AI systems can now generate large volumes of content directly. Does the same before-or-after filtering framework still describe what needs to happen, or does automated generation require a third kind of filter neither editors nor post-publication communities were built for?",
     "The collapse of editorial scarcity made attention the scarce resource competed for. What does it mean for trust and verification when an AI system can also generate the content competing for that same scarce attention?"
   ],
-  "caution": "The Drudge Report's 1998 Lewinsky story, the 1999 launch of Blogger and LiveJournal, and Clay Shirky's \"mass amateurization\" argument are all well documented. The broader claim that trust in online information has declined since this shift draws on survey research cited by secondary sources rather than one authoritative study, and is stated here in general terms.",
-  "uncertaintyNotes": "This is a prototype case, and the most contemporary one in this set. Its longer-term consequences are still unfolding, and some claims here reflect ongoing analysis rather than settled historical assessment.",
+  "caution": "The Drudge Report's January 1998 item on Newsweek's withheld story, the 1999 launches of LiveJournal and Blogger, and Clay Shirky's \"mass amateurization\" argument are all documented in period sources. Accounts differ on some details. The Drudge Report is often dated to 1994, but a 1998 profile places its start in April 1995 [1]. Drudge said Newsweek \"killed\" the story [8], while Kalb's account says its editor held it for a week [4].",
+  "uncertaintyNotes": "This is the most contemporary case in this set. Its longer-term consequences are still unfolding, and some claims here reflect ongoing analysis rather than settled historical assessment. The phrase \"editorial scarcity\" was not found in the sources, so the text now describes the old system in the terms Shirky and Kalb used. The claim that readers and platforms built new ways of judging credibility was narrowed to the filtering tools named in period sources. The claim that blogging opened Drudge's pattern to \"millions\" was replaced by a 2006 Pew estimate of about 12 million American adult bloggers. The claim that the risks of unedited publishing were little noticed at the time was narrowed, because a 1998 Shorenstein Center paper warned of them. The claim that attention as the scarce resource was little foreseen was corrected, because Goldhaber argued it in 1997, and the clause about later platforms competing for attention was cut for lack of a source. The LiveJournal date rests on the service's own FAQ. The page on which Shirky's \"Why not?\" phrase appears in Here Comes Everybody was not confirmed.",
   "sources": [
     {
-      "citation": "Wikipedia, \"Mass amateurization\"",
-      "url": "https://en.wikipedia.org/wiki/Mass_amateurization",
-      "note": "Summary of Clay Shirky's argument about publishing and filtering."
+      "citation": "David McClintick, \"Town Crier for the New Age,\" Brill's Content, November 1998 (archived web edition).",
+      "url": "https://web.archive.org/web/20000819015036/http://www.brillscontent.com/features/cryer_1198.html",
+      "note": "Primary source. Contemporary magazine profile: Drudge got a computer in fall 1994 and started the Drudge Report in April 1995; puts \"broke\" in quotation marks and says Drudge spread word that Newsweek had the Lewinsky story and was sitting on it, prompting Newsweek and others to report it."
     },
     {
-      "citation": "Wikipedia, \"History of blogging\"",
-      "url": "https://en.wikipedia.org/wiki/History_of_blogging",
-      "note": "Timeline of early blogging platforms and their adoption."
+      "citation": "LiveJournal, \"FAQ Question #4: How did LiveJournal get started? Who runs it now?\" LiveJournal.com support FAQ, c. 2006 (archived 18 March 2006).",
+      "url": "https://web.archive.org/web/20060318105724/http://www.livejournal.com/support/faqbrowse.bml?faqid=4&view=full",
+      "note": "Primary source. The service's own account that Brad Fitzpatrick created LiveJournal in March 1999."
     },
     {
-      "citation": "Wikipedia, \"Citizen journalism\"",
-      "url": "https://en.wikipedia.org/wiki/Citizen_journalism",
-      "note": "Background on self-published reporting bypassing editorial review."
+      "citation": "Rebecca Blood, \"Weblogs: A History and Perspective,\" Rebecca's Pocket, 7 September 2000.",
+      "url": "http://www.rebeccablood.net/essays/weblog_history.html",
+      "note": "Primary source. A participant's contemporary account: Pitas launched July 1999 and Blogger August 1999; weblogs surfaced lesser-known sources and alternative views, acted as filters, and promised that \"a thousand voices could flourish.\""
+    },
+    {
+      "citation": "Marvin Kalb, The Rise of the \"New News\": A Case Study of Two Root Causes of the Modern Scandal Coverage, Discussion Paper D-34 (Cambridge, MA: Joan Shorenstein Center on the Press, Politics and Public Policy, Harvard University, October 1998).",
+      "url": "https://shorensteincenter.org/wp-content/uploads/2012/03/d34_kalb.pdf",
+      "note": "Supports the loss of the old media monopoly (printing presses, three networks), Newsweek's decision to hold Isikoff's story, Drudge naming Lewinsky first, the Post and LA Times stories of January 21, Drudge's statement that his editorial review was his own judgment, his ridicule by journalists, and the warning that rumor was passed off as fact."
+    },
+    {
+      "citation": "Clay Shirky, Here Comes Everybody: The Power of Organizing Without Organizations (London: Allen Lane, 2008), chap. 3, \"Everyone Is a Media Outlet\" (from p. 55), and chap. 4, \"Publish, Then Filter\" (from p. 81).",
+      "url": "https://archive.org/details/herecomeseverybo0000shir_y9s9",
+      "note": "Primary source for Shirky's argument: the switch from \"Why publish this?\" to \"Why not?\", publish-then-filter, and that filter-then-publish rested on a scarcity of media (checked by full-text search of the scan)."
+    },
+    {
+      "citation": "Matt Drudge, \"Speech to the National Press Club on Media and the Internet,\" Washington, D.C., 2 June 1998, transcript from audio, American Rhetoric.",
+      "url": "https://www.americanrhetoric.com/speeches/mattdrugdenationalpressclub.htm",
+      "note": "Primary source. Drudge says that \"every citizen can be a reporter\" and that with a modem anyone can report \"no middle man,\" and describes Newsweek's handling of the Lewinsky story."
+    },
+    {
+      "citation": "Jane B. Singer, \"The Political J-Blogger: 'Normalizing' a New Media Form to Fit Old Norms and Practices,\" Journalism 6, no. 2 (2005): 173–198.",
+      "url": "https://doi.org/10.1177/1464884905051009",
+      "note": "Peer-reviewed study (cited from its abstract) finding that most journalist bloggers sought to remain gatekeepers and linked mostly to mainstream media sites."
+    },
+    {
+      "citation": "Matt Drudge, \"Newsweek Kills Story on White House Intern,\" Drudge Report, web posted 17 January 1998, 23:32 PST (archived copy of drudgereport.com/ml.htm).",
+      "url": "https://web.archive.org/web/20060901114541/http://www.drudgereport.com/ml.htm",
+      "note": "Primary source. The original item saying Newsweek killed Isikoff's story about a former White House intern."
+    },
+    {
+      "citation": "Clay Shirky, \"Weblogs and the Mass Amateurization of Publishing,\" Clay Shirky's Writings About the Internet, 3 October 2002.",
+      "url": "https://www.shirky.com/writings/weblogs_publishing.html",
+      "note": "Primary source. Shirky's essay: print publishing acts as a filter and weblogs do not; filtering happens after the fact through tools like Blogdex and Google."
+    },
+    {
+      "citation": "Amanda Lenhart and Susannah Fox, \"Bloggers,\" Pew Internet & American Life Project, Pew Research Center, 19 July 2006.",
+      "url": "https://www.pewresearch.org/internet/2006/07/19/bloggers/",
+      "note": "Survey report estimating that about 12 million American adults kept a blog in 2006."
+    },
+    {
+      "citation": "Michael H. Goldhaber, \"The Attention Economy and the Net,\" First Monday 2, no. 4 (7 April 1997).",
+      "url": "https://doi.org/10.5210/fm.v2i4.519",
+      "note": "Primary source. Goldhaber's 1997 argument that information on the Net is overflowing and attention is an intrinsically scarce resource."
     }
   ]
 },
@@ -380,43 +570,68 @@ export const cases: Case[] = [
       "label": "Border Cave, South Africa",
       "latitude": -27.0167,
       "longitude": 31.9833,
-      "role": "Site of the Lebombo bone, one of the oldest known notched tally artifacts"
+      "role": "Site of a notched bone about 44,000 years old, one of the oldest known notched artifacts"
     }
   ],
   "course": {
-    "predevelopment": "Notched sticks and bones used to record counts are among the oldest deliberate marks known; the Lebombo bone from South Africa's Border Cave, roughly 44,000 years old, carries 29 notches that may be a tally.[1] Around 1100 CE, England's King Henry I turned the same basic idea into a formal instrument of government: a squared hazelwood stick notched to represent sums of money, then split lengthwise into two matching halves so neither side could alter the record without it showing.[1][2]\n\nIt entered a royal government that needed to track tax payments and debts across a kingdom where most transactions still happened without paper, printing, or widespread literacy. The Exchequer needed a record that sheriffs, tax collectors, and lenders scattered across England could all trust without a central paper archive.[1][2]",
-    "takeOff": "The split tally solved a hard problem in an age without reliable paper records everywhere they were needed: how to prove a debt had, or hadn't, been paid, in a way two strangers could trust on sight. The longer half, the stock, went to the creditor; the shorter foil went to the debtor, and because no two pieces of wood split identically, a forged match was nearly impossible.[1][2] The system worked well enough that tallies began circulating as transferable IOUs, effectively a form of money used to finance royal spending.[1]\n\nResistance to the tally system showed up late, and aimed at keeping it rather than replacing it. By the 18th and 19th centuries, paper ledgers were standard practice elsewhere in government and commerce, but the Exchequer kept cutting sticks. Charles Dickens, in an 1855 speech attacking bureaucratic inertia, said officials treated the notched sticks 'as if they were pillars of the constitution,' and compared the practice to Robinson Crusoe marking days on a desert island.[1] The resistance ran the opposite direction from the usual pattern: it was the government resisting a newer technology, paper accounting, not the public resisting the tally.",
-    "acceleration": "The Burning of Parliament on 16 October 1834 is usually told as a story about fire, but it began as a story about disposal: workmen fed two cartloads of discarded tally sticks into furnaces meant for coal, the furnaces overheated, and flames spread until the old palace was gone.[1][3] It closed the tally system's seven-century run with an accident that made it more famous in its destruction than in its centuries of ordinary use.\n\nOnce paper bookkeeping was normal practice elsewhere, the Exchequer's continued reliance on hand-cut wood looked less like continuity and more like waste. An act passed in 1783 aimed to end the tally system, but it was not actually enforced until 1826, after the death of the last official whose post depended on it.[1] Clearing out the resulting stockpile of obsolete tallies then became its own bureaucratic problem.",
-    "stabilization": "No one who ordered the old tally sticks burned in 1834 anticipated that overloading the House of Lords' coal furnaces with dry, seasoned wood would set the flues alight and destroy most of the Palace of Westminster, the very institution the sticks had once served.[1][3] A method built to prevent one kind of loss, forged debt, ended by causing a very different one."
+    "predevelopment": "Notched sticks and bones used to record counts are among the oldest deliberate marks known. A baboon fibula from South Africa's Border Cave, dated to between 44,000 and 42,000 years ago, carries an incomplete row of 29 notches. Study under the microscope shows they were cut at different times with several tools, and the researchers read it as an early device for storing numbers.[1] In twelfth-century England the tally became a formal instrument of government: a stick, usually of hazel, notched to show a sum of money, with the width of each cut standing for a set amount, and then split lengthwise into two matching parts.[2][3][4] Henry I is often said to have introduced the tally around 1100, but tallies are older than the Exchequer. What took shape under Henry I was the Exchequer itself, first named in one of his writs before 1118, and it made the tally a receipt cut by fixed rules.[2][3]\n\nIt entered a royal government that needed to track tax payments and debts across a kingdom where most people, including many of the sheriffs who collected the king's revenue, could not read or write. A notched stick was a record they could understand, and wood lasted longer and was easier to find than parchment.[5]",
+    "takeOff": "The split tally solved a hard problem in an age when written records were scarce: how to prove that a payment had been made, in a way both sides could check. The two parts were called the stock and the foil. Many accounts say the stock went to the creditor and the foil to the debtor, but for the Exchequer's receipts it was the other way round. The sheriff who paid money in kept the larger stock as his proof of payment, and the Exchequer kept the foil.[2][3][4] Because the two halves matched only each other, forgery was hard, though not impossible: in 1297 a messenger was caught adding notches to a tally and was jailed for a year and a day.[3][6] In time the Crown also used tallies to borrow against future taxes. A lender received a tally that let him collect a named tax later, and such tallies were assigned and discounted, so they worked something like money.[5][6]\n\nResistance to the tally system showed up late, and aimed at keeping it rather than replacing it. During the eighteenth century the government raised money more and more through Exchequer bills and other paper, but the Exchequer kept cutting sticks. The chamberlains and other officials who earned fees from tally cutting had a vested interest in keeping them.[5] Charles Dickens, in an 1855 speech calling for administrative reform, said official routine clung to the notched sticks 'as if they were pillars of the constitution,' and compared the practice to Robinson Crusoe keeping his calendar on a desert island.[7] The resistance ran the opposite direction from the usual pattern: it was the government resisting a newer technology, paper accounting, not the public resisting the tally.",
+    "acceleration": "The Burning of Parliament on 16 October 1834 is usually told as a story about fire, but it began as a story about disposal. The Treasury ordered the old tallies cleared out of the Exchequer's tally room. The first plan was to burn them in the Exchequer yard, but the Clerk of Works, Mr. Weobley, had them burned instead in the furnaces under the House of Lords. Two workmen fed in about two one-horse cartloads of sticks over some ten hours, and one told the inquiry they were burning wood instead of coal. The flues overheated, and by six that evening the building was on fire. The blaze destroyed both Houses and most of their offices.[8] It closed the tally system's seven-century run with an accident that made it more famous in its destruction than in its centuries of ordinary use.\n\nOnce paper bookkeeping was normal practice elsewhere, the Exchequer's continued reliance on hand-cut wood looked less like continuity and more like waste. An act of 1783 abolished tallies, but it was written to take effect only on the death or surrender of the two chamberlains then in office, so tallies were cut until October 1826.[3][8] Clearing out the resulting stockpile of obsolete tallies then became its own bureaucratic problem: the room that held them was wanted for the Court of Bankruptcy.[8]",
+    "stabilization": "No one who ordered the old tally sticks burned in 1834 seems to have seen the danger. The Privy Council found that the burning of the tallies caused the fire. It said the Clerk of Works should have supervised the work more closely, that the danger never seems to have struck him, and that the workmen were guilty of gross neglect but not of any design.[8] A method built to prevent one kind of loss, forged debt, ended by causing a very different one."
   },
   "questionsForPresent": [
-    "When an old record-keeping system finally gets replaced, who decides how the discarded version is disposed of, and what could go wrong in that handoff?[3]",
-    "How long can an institution keep using an outdated method after a better one exists, and what keeps it in place past the point of usefulness?[1]"
+    "When an old record-keeping system finally gets replaced, who decides how the discarded version is disposed of, and what could go wrong in that handoff?[8]",
+    "How long can an institution keep using an outdated method after a better one exists, and what keeps it in place past the point of usefulness?[5]"
   ],
-  "caution": "Notched tally sticks as a general counting device are far older and more geographically widespread than the medieval English Exchequer story told here; the Lebombo bone shows the underlying idea goes back tens of thousands of years with no single point of origin, and this case focuses on the specific, well-documented English institutional adoption because it has a clear adoption-resistance-consequence arc, not because it was the first or only tally tradition.",
-  "uncertaintyNotes": "Exact dates for prehistoric notched artifacts like the Lebombo bone are contested among archaeologists and cited with wide error ranges. Whether the 1834 fire was caused solely by burning tally sticks or compounded by other factors, such as the furnace design and a delayed response, is described with slightly different emphasis across sources; this case follows the mainstream account.",
+  "caution": "Notched tally sticks as a general counting device are far older and more widespread than the medieval English Exchequer story told here. Split and unsplit tallies have been used in many parts of the world and in many trades,[3] and the Border Cave bone shows that the underlying idea goes back tens of thousands of years.[1] This case focuses on the English institutional adoption because it is well documented and has a clear arc of adoption, resistance, and consequence. It was neither the first nor the only tally tradition.",
+  "uncertaintyNotes": "The date of the Border Cave bone comes from the dating of its layer (44,000 to 42,000 years ago), and reading its notches as a record of numbers is the researchers' interpretation.[1] The Privy Council's account of the 1834 fire rests on witnesses who disagreed about how fast the furnaces were fed, and it also noted that the flue had not been swept since the start of the last session.[8] The old text said Henry I introduced the tally around 1100; this was narrowed because tallies are older than the Exchequer, which is first named in a writ of Henry I earlier than 1118.[2][3] The old text said the stock went to the creditor; for Exchequer receipt tallies this was corrected, since the paying sheriff kept the stock.[2][3][4] The claim that tallies were trusted 'without a central paper archive' was replaced with the reasons the sources give, which are literacy and the durability of wood.[5] The claim that tallies circulated as 'transferable IOUs' to finance royal spending was narrowed to their assignment and discounting when the Crown borrowed against future taxes.[5] The claim that the 1783 act 'was not actually enforced' until 1826 was corrected: the act itself delayed its effect until the death or surrender of the two chamberlains then in office.[3] The 1834 account now follows the Privy Council's report, including the change of plan from the Exchequer yard to the House of Lords furnaces.[8]",
   "sources": [
     {
-      "citation": "Wikipedia, \"Tally stick\"",
-      "url": "https://en.wikipedia.org/wiki/Tally_stick",
-      "note": "Overview of prehistoric notched-bone origins, the medieval Exchequer split-tally mechanism, its legal status, and its 1826/1834 end."
+      "citation": "Francesco d'Errico, Luc Doyon, Ivan Colagé, Alain Queffelec, Emma Le Vraux, Giacomo Giacobini, Bernard Vandermeersch, and Bruno Maureille, \"From Number Sense to Number Symbols: An Archaeological Perspective,\" *Philosophical Transactions of the Royal Society B* 373, no. 1740 (2018): 20160518, https://doi.org/10.1098/rstb.2016.0518.",
+      "url": "https://hal.science/hal-02140078v1",
+      "note": "Peer-reviewed study (open-access copy in HAL) describing the Border Cave baboon fibula, dated 44,000 to 42,000 years ago, with an incomplete row of 29 notches cut at different times, read as an early device for storing numbers."
     },
     {
-      "citation": "Science Museum Group Collection, \"Medieval Exchequer Tally Sticks\"",
+      "citation": "Reginald Lane Poole, *The Exchequer in the Twelfth Century: The Ford Lectures Delivered in the University of Oxford in Michaelmas Term, 1911* (Oxford: Clarendon Press, 1912), 39-40, 86-89.",
+      "url": "https://archive.org/details/exchequerintwelf00pooluoft",
+      "note": "Scholarly history showing the Exchequer first named in a writ of Henry I earlier than May 1118, the tally as a stick usually of hazel, and that the sheriff kept the larger part (stock) while the Exchequer kept the foil."
+    },
+    {
+      "citation": "Hilary Jenkinson, \"Exchequer Tallies,\" *Archaeologia* 62, no. 2 (1911): 367-380, https://doi.org/10.1017/S0261340900008213.",
+      "url": "https://zenodo.org/records/2118328",
+      "note": "Scholarly article by a Public Record Office archivist: tallies are older than the Exchequer and found worldwide, the Exchequer tally was usually hazel, the payer kept the stock and the Exchequer the foil, a 1297 forgery case, and the 1783 statute taking effect only on the death or surrender of the two chamberlains, with tallies cut until October 1826."
+    },
+    {
+      "citation": "Richard fitz Nigel, *Dialogus de Scaccario* (c. 1179), English translation as \"The Dialogue concerning the Exchequer,\" The Avalon Project, Lillian Goldman Law Library, Yale Law School, from the text in William Stubbs, *Select Charters*, 168.",
+      "url": "https://avalon.law.yale.edu/medieval/excheq.asp",
+      "note": "Primary source. The Exchequer's own twelfth-century manual, giving the notch sizes for each sum and showing that the sheriff took back the longer tally as his record of payment."
+    },
+    {
+      "citation": "Rudolph Robert, \"A Short History of Tallies,\" in *Studies in the History of Accounting*, ed. A. C. Littleton and B. S. Yamey (London: Sweet & Maxwell, 1956), 75-85.",
+      "url": "https://www.mgh-bibliothek.de/dokumente/a/a146433.pdf",
+      "note": "Accounting-history essay explaining why tallies suited a largely illiterate kingdom, how tallies came to be assigned and discounted when the Crown borrowed against future revenue, and how fee-earning Exchequer officials kept them in use."
+    },
+    {
+      "citation": "Science Museum Group Collection, \"Medieval Exchequer Tally Sticks,\" object no. 1952-431, c. 1440.",
       "url": "https://collection.sciencemuseumgroup.org.uk/objects/co60506/medieval-exchequer-tally-sticks",
-      "note": "Museum description of surviving physical tally sticks and how the split-tally system worked."
+      "note": "Museum record of surviving tally stocks, stating that matching halves made forgery difficult, that tallies also circulated as money, and that the system ended in 1826."
     },
     {
-      "citation": "UK Parliament Heritage Collections, \"The Fire of 1834\"",
-      "url": "https://heritagecollections.parliament.uk/stories/the-fire-of-1834/",
-      "note": "Account of how burning obsolete tally sticks in the Exchequer's furnaces started the fire that destroyed the old Palace of Westminster."
+      "citation": "Charles Dickens, speech to the Administrative Reform Association, Theatre Royal, Drury Lane, 27 June 1855, in *Speeches: Literary and Social* (London: Chatto and Windus, 1880), transcribed by Project Gutenberg, eBook no. 824.",
+      "url": "https://www.gutenberg.org/ebooks/824",
+      "note": "Primary source. Dickens's speech saying official routine clung to the notched sticks 'as if they were pillars of the constitution' and comparing the practice to Robinson Crusoe's calendar."
+    },
+    {
+      "citation": "Lords of the Privy Council, report on the causes of the fire that destroyed the two Houses of Parliament, Council Chamber, Whitehall, 8 November 1834, printed in *The Annual Register, or a View of the History, Politics, and Literature of the Year 1834*, vol. 76 (London: Baldwin and Cradock et al., 1835), Chronicle, 155-164.",
+      "url": "https://archive.org/details/s25id13212310",
+      "note": "Primary source. The official inquiry report and the Register's account of 16 October 1834: the Treasury order to clear the tally room, the change from burning in the Exchequer yard to the House of Lords furnaces, about two one-horse cartloads burned over ten hours, the witnesses' warnings, the Council's finding on the cause, and the end of tallies on 10 October 1826."
     }
   ]
 },
   {
   "id": "alcoholic-drink-fermentation-to-prohibition",
   "title": "Alcoholic Drink",
-  "subtitle": "A fermented mix of rice, honey, and fruit became a household staple, a status marker, and, for thirteen American years, a banned substance.",
+  "subtitle": "A fermented mix of rice, honey, and fruit became an everyday drink and a ritual offering, and for thirteen years the United States banned its manufacture and sale.",
   "category": "the-body",
   "theme": "food-drink-and-drugs",
   "scale": "civilizational-long-horizon",
@@ -440,90 +655,125 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "Chemical analysis of residue inside pottery jars from Jiahu, a Neolithic village in China's Yellow River valley, shows a mixed fermented drink of rice, honey, and hawthorn fruit or grape dating to roughly 7000-6600 BCE, the earliest alcoholic beverage yet chemically confirmed anywhere.[1] Fermentation, sugar converted to alcohol by wild or cultivated yeast, likely arose independently in several regions once people were already storing grain, fruit, and honey in containers where it would ferment on its own.[1]\n\nIt entered small early farming and foraging communities that were already storing food surplus in pottery containers, and later, much larger and more regulated societies, from ancient Egyptian households to the twentieth-century United States, that had to decide how, or whether, to permit its production and sale.[1][2][3]",
-    "takeOff": "A fermented drink offered calories, a way to preserve surplus grain, fruit, or honey past its fresh shelf life, and, once its effects were noticed, an altered state that could be woven into ritual and communal life.[1] In ancient Egypt, beer was so common that ordinary households brewed their own, while wine, more costly and labor-intensive to produce, became a marker of status; elites were buried with it to carry that status into the afterlife.[2]\n\nFor most of its history, resistance to alcohol was religious or moral rather than a rejection of the drink's usefulness, and it long predates any modern regulatory state. The clearest large-scale organized resistance came far later: the American temperance movement's decades-long campaign culminated in the Eighteenth Amendment, which banned the manufacture, sale, and transport of alcohol nationwide starting January 17, 1920.[3]",
-    "acceleration": "Prohibition was repealed on December 5, 1933, with the ratification of the Twenty-first Amendment, ending a thirteen-year experiment that had tried to remove alcohol from American life entirely rather than tax, license, or regulate it.[3] The episode is the clearest instance in the drink's roughly nine-thousand-year history of a state trying to fully reverse its presence rather than manage it.\n\nProhibition required the U.S. government to build an entirely new federal enforcement apparatus, and it pushed a once-open commodity underground into bootlegging and speakeasies, which organized crime moved quickly to control.[3] Millions of Americans kept drinking illegally, and the widening gap between the law and actual behavior became one of the main arguments for repeal.[3]",
-    "stabilization": "The temperance movement's framers could not foresee that banning a substance so deeply embedded in daily economic and social life would not eliminate demand, only move its supply into criminal hands, an outcome that helped fuel the rise of organized crime in the 1920s and drove repeal within thirteen years.[3]"
+    "predevelopment": "Chemical analysis of residue inside pottery jars from Jiahu, a Neolithic village in China's Yellow River valley, shows a mixed fermented drink of rice, honey, and fruit, probably hawthorn and/or grape, dating to roughly 7000-6600 BCE.[1][2] It is the earliest alcoholic beverage confirmed by chemical analysis so far, more than 500 years older than the earliest known grape wine from the Middle East.[2] A 2018 study of stone mortars at Raqefet Cave, Israel, reported older evidence: cereal-based beer brewing by Natufian foragers about 13,700-11,700 years ago, based on use-wear and plant residues in the mortars. Another archaeologist has questioned that reading.[3][4] Because grain contains no yeast, the Jiahu brewers likely needed sugary fruit or honey to start fermentation, in which yeast turns sugar into alcohol.[1]\n\nIt entered small early farming communities that already stored food in pottery containers, and later much larger and more regulated societies, from ancient Egypt to the twentieth-century United States, that had to decide how, or whether, to permit its production and sale.[1][5][8]",
+    "takeOff": "Fermented drinks were soon woven into ritual life. In early China, drink vessels were buried with the dead to sustain them in the afterlife, and in Shang and Western Zhou times fermented drinks were offered to royal ancestors. The excavators suggest that ritual specialists may have drunk them to reach an altered state.[1] In ancient Egypt, beer was the most popular and affordable drink, and both beer and wine were regular offerings in funerary and temple rituals.[5] Wine was listed in funerary offerings from the Old Kingdom on, and three wine jars were placed around Tutankhamun's sarcophagus.[5][6]\n\nThe clearest large-scale organized resistance came far later. In the United States, a century of temperance movements, many of them driven by religious faith, led to the Eighteenth Amendment.[7] It banned the manufacture, sale, and transportation of intoxicating liquors for beverage purposes, and it took effect on January 17, 1920, one year after ratification.[8][9]",
+    "acceleration": "Prohibition ended on December 5, 1933, when the thirty-sixth state ratified the Twenty-first Amendment, which repealed the Eighteenth.[9][10] The law is often described as an attempt to remove alcohol from American life entirely, but it did not ban drinking itself. The Volstead Act let people keep liquor in their own homes, and sacramental wine and medicinal liquor were allowed.[7]\n\nProhibition required new federal enforcement, through a Prohibition Bureau that Congress chronically underfunded, and Prohibition cases helped more than quadruple the number of new federal criminal cases each year.[7][9] Smuggling and bootlegging flourished, and people who wanted liquor could still find it.[7] Organized crime is often said to have been created by Prohibition, but it existed before and lasted after, so Prohibition did not cause its appearance.[7] Drinking still fell: after repeal, consumption per person was less than half the pre-Prohibition level.[7]",
+    "stabilization": "The common view that Prohibition simply failed rests on weak evidence, according to the historian Jack Blocker. It did lower drinking, and it kept political support until the Great Depression.[7] Repeal came mainly from that sudden change in conditions, including the hope that legal liquor would restore lost tax revenue.[7] Even so, the ban did not end demand. It moved much of the supply into illegal hands, and in 1933 President Roosevelt asked that no state allow the return of the saloon.[7][10]"
   },
   "questionsForPresent": [
-    "Fermented drink moved from household staple to status marker to, in one country for thirteen years, a banned substance; what determines whether a society tries to regulate a risky but embedded technology instead of banning it outright?[3]",
-    "Prohibition shows that banning something people already rely on can create a black market rather than eliminate the underlying demand; when does that lesson apply to other technologies societies try to restrict after the fact?[3]"
+    "Fermented drink moved from everyday staple and ritual offering to, in one country for thirteen years, a product that could not legally be made or sold; what determines whether a society tries to regulate a risky but embedded technology instead of banning it outright?[5][8]",
+    "Prohibition lowered drinking but also fed smuggling and bootlegging; when does that mixed result apply to other technologies societies try to restrict after the fact?[7]"
   ],
-  "caution": "Fermentation almost certainly arose independently in many places and times before written or chemical records exist; the c. 7000-6600 BCE Jiahu date is the earliest chemically confirmed instance found so far, not necessarily the first instance anywhere. The draft note's stated c. 10,000 BCE date is a plausible rough estimate for when fermented drinks of some kind first appeared, but no confirmed residue evidence that old has been published; this case uses the better-documented Jiahu date and flags the gap.",
-  "uncertaintyNotes": "Some sources place the earliest confirmed Middle Eastern fermented-beverage evidence more than 500 years after the Jiahu date, and exact practices at Jiahu (deliberate cultivation of yeast versus accidental fermentation) remain debated among archaeologists. The framing of wine as more elite than beer in Egypt is well supported but should not be read as a universal pattern across every ancient society that fermented drinks.",
+  "caution": "Fermentation may well have arisen in many places and times that left no trace; the c. 7000-6600 BCE Jiahu date is the earliest chemically confirmed alcoholic beverage found so far, not necessarily the first anywhere.[1][2] The draft note's stated c. 10,000 BCE date is a rough estimate. Older evidence has been claimed: the Raqefet Cave study dates possible beer brewing to about 13,700-11,700 years ago, but it rests on use-wear and plant residues in stone mortars, and its interpretation has been disputed.[3][4] This case uses the better-documented Jiahu date and flags the gap.",
+  "uncertaintyNotes": "Exact practices at Jiahu, such as how fermentation was started and controlled, are inferred from residues and remain open.[1] The earlier text said no residue evidence older than Jiahu had been published; that was changed because the 2018 Raqefet Cave study reports such evidence, though it is disputed.[3][4] The earlier claims that Egyptian households brewed their own beer and that wine was a costlier status marker for elites were narrowed, because no accessible acceptable source could be checked for them; the text now says only that beer was the most popular and affordable drink and that wine appeared in funerary offerings and a royal tomb.[5][6] The claim that early fermented drinks were valued for calories and for preserving surplus food was cut for lack of a checkable source. The claim that resistance to alcohol was mostly religious or moral throughout history was cut, and only the religious motives of many American prohibitionists are kept.[7] The sentence calling Prohibition the clearest case in history of a state trying to reverse a technology was cut as unsourced interpretation. The statements that Prohibition created organized crime and that the gap between law and behavior drove repeal were corrected to follow Blocker's study.[7]",
   "sources": [
     {
-      "citation": "Penn Museum, \"The Earliest Alcoholic Beverage in the World\"",
+      "citation": "Patrick E. McGovern, Juzhong Zhang, Jigen Tang, Zhiqing Zhang, Gretchen R. Hall, Robert A. Moreau, Alberto Nuñez, Eric D. Butrym, Michael P. Richards, Chen-shan Wang, Guangsheng Cheng, Zhijun Zhao, and Changsui Wang, \"Fermented Beverages of Pre- and Proto-historic China,\" *Proceedings of the National Academy of Sciences* 101, no. 51 (2004): 17593–17598, https://doi.org/10.1073/pnas.0407921102.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC539767/",
+      "note": "Primary source. The original residue study reporting a mixed fermented drink of rice, honey, and hawthorn and/or grape at Jiahu, c. 7000-6600 BCE, the need for fruit or honey to start fermentation, and the burial and ancestral-offering uses of fermented drinks in early China."
+    },
+    {
+      "citation": "Penn Museum, \"The Earliest Alcoholic Beverage in the World,\" research project page, University of Pennsylvania Museum of Archaeology and Anthropology, accessed December 22, 2026.",
       "url": "https://www.penn.museum/research/project.php?pid=12",
-      "note": "Research project page on the chemically confirmed Jiahu fermented beverage residue, c. 7000-6600 BCE."
+      "note": "Museum research record on the Jiahu findings, giving the date c. 7000-6600 BCE and stating that the drink predates the earliest Middle Eastern grape wine by more than 500 years."
     },
     {
-      "citation": "Britannica, \"Alcohol consumption - Alcohol and society\"",
-      "url": "https://www.britannica.com/topic/alcohol-consumption/Alcohol-and-society",
-      "note": "Overview of alcohol's historical role in ancient societies, including its status functions in Egypt."
+      "citation": "Li Liu, Jiajing Wang, Danny Rosenberg, Hao Zhao, György Lengyel, and Dani Nadel, \"Fermented Beverage and Food Storage in 13,000 y-old Stone Mortars at Raqefet Cave, Israel: Investigating Natufian Ritual Feasting,\" *Journal of Archaeological Science: Reports* 21 (2018): 783–793, https://doi.org/10.1016/j.jasrep.2018.08.008.",
+      "url": "https://digitalcommons.usf.edu/kip_articles/1910",
+      "note": "Primary source. The original study (abstract and repository record checked) reporting evidence of cereal-based beer brewing at Raqefet Cave, c. 13,700-11,700 cal. BP, from use-wear and residue analysis of stone mortars."
     },
     {
-      "citation": "Britannica, \"Prohibition | Definition, History, Eighteenth Amendment, & Repeal\"",
-      "url": "https://www.britannica.com/event/Prohibition-United-States-history-1920-1933",
-      "note": "Overview of U.S. Prohibition's legislative history, enforcement, and 1933 repeal."
+      "citation": "Li Liu, Jiajing Wang, Danny Rosenberg, Hao Zhao, György Lengyel, and Dani Nadel, \"Response to Comments on Archaeological Reconstruction of 13,000-y old Natufian Beer Making at Raqefet Cave, Israel,\" *Journal of Archaeological Science: Reports* 28 (2019): 101914, https://doi.org/10.1016/j.jasrep.2019.101914.",
+      "url": "https://sdg.haifa.ac.il/?p=11564",
+      "note": "University of Haifa record of the authors' reply, showing that David Eitam questioned their beer-brewing interpretation."
+    },
+    {
+      "citation": "Mu-chou Poo, \"Liquids in Temple Ritual,\" in *UCLA Encyclopedia of Egyptology*, ed. Willeke Wendrich (Los Angeles: UCLA, 2010).",
+      "url": "https://escholarship.org/uc/item/7gh1n151",
+      "note": "Peer-reviewed reference article stating that beer was the most popular and affordable drink in ancient Egypt, that wine appeared in funerary offering lists from the Old Kingdom, and that both were funerary and temple offerings."
+    },
+    {
+      "citation": "Maria Rosa Guasch Jané, \"The Meaning of Wine in Egyptian Tombs: The Three Amphorae from Tutankhamun's Burial Chamber,\" *Antiquity* 85, no. 329 (2011): 851–858, https://doi.org/10.1017/S0003598X00068356.",
+      "url": "https://www.cambridge.org/core/journals/antiquity/article/meaning-of-wine-in-egyptian-tombs-the-three-amphorae-from-tutankhamuns-burial-chamber/E7B38EC4EA99E2063FCE60C0B292A834",
+      "note": "Peer-reviewed article (abstract checked) on the three wine jars placed east, west, and south of Tutankhamun's sarcophagus."
+    },
+    {
+      "citation": "Jack S. Blocker Jr., \"Did Prohibition Really Work? Alcohol Prohibition as a Public Health Innovation,\" *American Journal of Public Health* 96, no. 2 (2006): 233–243, https://doi.org/10.2105/AJPH.2005.065409.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1470475/",
+      "note": "Peer-reviewed history supporting the religious roots of temperance, the Volstead Act's home-custody, sacramental, and medicinal exemptions, the underfunded Prohibition Bureau, bootlegging, the point that Prohibition did not create organized crime, the fall in consumption, and the Depression as the main cause of repeal."
+    },
+    {
+      "citation": "U.S. Constitution, amend. XVIII (proposed December 18, 1917; ratified January 16, 1919), with \"Proposal and Ratification of the Eighteenth Amendment,\" in Congressional Research Service, *Constitution of the United States of America: Analysis and Interpretation*, via Legal Information Institute, Cornell Law School.",
+      "url": "https://www.law.cornell.edu/constitution-conan/amendment-18/proposal-and-ratification-of-the-eighteenth-amendment",
+      "note": "Primary source. Text of Section 1 banning the manufacture, sale, or transportation of intoxicating liquors for beverage purposes, and the dates of proposal, ratification, and effect (January 17, 1920)."
+    },
+    {
+      "citation": "Federal Judicial Center, \"Prohibition in the Federal Courts: A Timeline,\" Federal Judicial Center, Washington, D.C., accessed December 22, 2026.",
+      "url": "https://www.fjc.gov/history/exhibits/prohibition-in-federal-courts-timeline",
+      "note": "Federal judiciary history exhibit giving the ratification dates of the Eighteenth (January 16, 1919) and Twenty-first (December 5, 1933) Amendments, the Volstead Act taking effect January 17, 1920, and the more than fourfold rise in new federal criminal cases attributed mainly to Prohibition."
+    },
+    {
+      "citation": "Franklin D. Roosevelt, Proclamation 2065, \"Date of Repeal of the Eighteenth Amendment,\" December 5, 1933, 48 Stat. 1720, in Gerhard Peters and John T. Woolley, *The American Presidency Project*.",
+      "url": "https://www.presidency.ucsb.edu/documents/proclamation-2065-date-repeal-the-eighteenth-amendment",
+      "note": "Primary source. Proclaims the Eighteenth Amendment repealed on December 5, 1933, after ratification by conventions in thirty-six states, and asks that no state allow the return of the saloon."
     }
   ]
 },
   {
   "id": "granary-dhra-food-storage",
   "title": "Granary",
-  "subtitle": "Before people domesticated a single plant in the Jordan Valley, they had already learned to save the wild grain they gathered.",
+  "subtitle": "Before people domesticated a single plant in the Jordan Valley, they had already learned to store the wild grain they used.",
   "category": "work-and-materials",
   "theme": "farming-and-food-supply",
   "scale": "local-institution",
   "reversibility": "hard-to-reverse",
-  "researchStatus": "research-backed-sources-linked",
-  "period": "c. 9500-9300 BCE",
-  "periodStartYear": -9500,
+  "researchStatus": "prototype-verification-in-progress",
+  "period": "c. 9350-9225 BCE",
+  "periodStartYear": -9350,
   "geography": "Dhra', southern Jordan Valley near the Dead Sea, Jordan",
   "primaryLocation": {
     "label": "Dhra', Jordan Valley, Jordan",
     "latitude": 31.05,
     "longitude": 35.55,
-    "role": "Site of the oldest known granaries built specifically for systematic food storage"
+    "role": "Site of granaries its excavators describe as the oldest known built for food storage"
   },
   "relatedLocations": [],
   "course": {
-    "predevelopment": "Excavations at Dhra', a Pre-Pottery Neolithic A settlement near the Dead Sea in Jordan, uncovered four granaries built with raised, suspended floors that let air circulate beneath stored grain and helped protect it from rodents and damp.[1] Radiocarbon dating places them at roughly 11,300 to 11,175 years before present, around 9500-9300 BCE, making them the oldest known structures built specifically for systematic food storage.[1][2]\n\nIt entered a small community of early cultivators and gatherers who had not yet domesticated the plants they relied on; the granaries were built between residential structures, close enough to living space to be watched over, alongside separate installations for processing grain.[1]",
-    "takeOff": "The granaries let residents of Dhra' and nearby settlements store surplus wild cereals rather than eat them immediately, smoothing out the gap between harvest and hunger and making it possible to stay in one place year-round roughly a thousand years before domesticated crops are known to have existed there.[1][2]\n\nThe archaeological record does not preserve a clear account of resistance to granaries; storing surplus grain appears to have offered such a direct survival advantage that no organized opposition shows up in the available evidence.[1][2] What the record does show is a tradeoff rather than a conflict: reliance on a narrower set of storable cereals over time likely reduced the dietary variety earlier communities had drawn from a wider range of wild foods.[1]",
-    "acceleration": "The Dhra' granaries matter as a turning point in the historical record because they predate confirmed plant domestication in the Jordan Valley by roughly a thousand years, overturning a simple story where farming came first and storage followed; storing wild grain may instead have been one of the conditions that made settling down, and eventually farming, possible.[1][2]\n\nStoring surplus grain required new social coordination that a more mobile, immediate-consumption way of life had not needed: someone had to decide how much to store, guard it from pests and theft, and manage who could draw on it and when. The granaries' placement between houses suggests communal or household-level oversight rather than centralized control, since Dhra' predates the large redistributive economies of later Mesopotamian cities.[1]",
-    "stabilization": "The people who built these granaries could not have known they were laying groundwork for a fundamentally different kind of settlement, permanent villages that could grow into towns and eventually cities, because surplus storage removed one of the main limits on how long a community could stay in one place.[1][2] Researchers now argue the granaries came before, not after, plant domestication in the region, meaning stored food security may have helped enable the shift to farming rather than simply following from it.[1]"
+    "predevelopment": "Excavations at Dhra', a Pre-Pottery Neolithic A settlement near the Dead Sea in Jordan, uncovered purpose-built granaries with suspended floors. The excavators say the floors were designed to let air circulate and to protect the stored food from rodents.[1] Radiocarbon dates place the granaries at about 11,300 to 11,175 calibrated years before present, or roughly 9350 to 9225 BCE.[1] The excavators described them as the world's oldest known granaries.[2]\n\nThe granaries were built between residential structures that held installations for processing plants.[1] They belonged to a community that had not yet domesticated the plants it relied on, though the excavators argue that its people were already deliberately cultivating wild cereals.[1]",
+    "takeOff": "The granaries let the people of Dhra' store wild cereals instead of eating them right away. The excavators describe this as a new form of risk reduction, and they argue that it came at least 1,000 years before domesticated plants and large settled communities appeared.[1][2] Ian Kuijt, one of the excavators, suggested that building granaries may have been the single most important feature in the move toward more settled life.[2]\n\nThe archaeological record shows no resistance to granaries. This is an absence of evidence, and it does not prove that nobody objected. The excavators also describe no change in what people ate. By their account, the residents did not use new food sources; they changed how they stored and used the wild foods they already relied on.[2]",
+    "acceleration": "The Dhra' granaries matter because they come before plant domestication. This challenges the simple story in which farming came first and storage followed.[1][2] The excavators argue that food storage instead helped bring about plant domestication and more settled ways of life.[1]\n\nThe excavators argue that this more settled life required active community participation in new ways of living.[2] The granaries sit between houses, close to living space.[1] The sources reviewed here do not show who controlled the stored grain, or whether households or the whole community managed it.",
+    "stabilization": "Kuijt called food storage \"the missing link that helps us understand how so many people were able to live together.\"[2] The people who built these granaries could not have known that storage would help make permanent villages possible. The excavators argue that storage came before domestication in the region, so food storage may have helped bring about the shift to farming.[1]"
   },
   "questionsForPresent": [
-    "Storing surplus appears to have come before domestication in this case, not after it; how often does adopting a new capability change what a society becomes, rather than simply serving a plan it already had?[1]",
-    "The shift toward stored, storable grains may have narrowed dietary variety even as it improved food security; what tradeoffs of that kind are easy to miss when a new system of storage or access clearly works?[1]"
+    "Storing surplus appears to have come before domestication in this case, not after it; how often does adopting a new capability change what a society becomes, instead of simply serving a plan it already had?[1]",
+    "The excavators argue that the people of Dhra' changed how they stored familiar foods before they changed which plants they grew; what other large shifts begin with a change in how existing resources are kept?[2]"
   ],
-  "caution": "Dates for Dhra' are calibrated archaeological estimates (roughly 11,300-11,175 years before present) with a real margin of uncertainty, not a precise single year; c. 9500 BCE is a commonly cited approximation and broadly consistent with the book's stated date. Evidence for resistance to granaries specifically does not exist in the record for this period, so this case is honest that its account of resistance, under take-off, reflects an absence of evidence rather than a documented lack of conflict.",
-  "uncertaintyNotes": "Whether Dhra's granaries stored purely wild or already partly managed grain, and exactly how communal versus household-controlled they were, remain active research questions; the foundational 2009 study's interpretation has been influential but is one team's reading of the evidence.",
+  "caution": "Dates for Dhra' are calibrated radiocarbon estimates (about 11,300-11,175 calibrated years before present, roughly 9350-9225 BCE) with a real margin of uncertainty. The often quoted \"c. 9500 BCE\" is a rounder and slightly earlier figure. \"Oldest known\" was the excavators' claim when they published in 2009, and later finds could change it. No evidence of resistance to granaries survives for this period, so the take-off section reflects an absence of evidence, not a documented lack of conflict.",
+  "uncertaintyNotes": "Whether Dhra's granaries stored purely wild or already partly managed grain, and how far households or the whole community controlled them, remain open research questions; the 2009 study's reading has been influential but is one team's interpretation. The full text of the 2009 PNAS paper could not be opened, so claims here rest on its abstract and on the University of Notre Dame's release quoting the lead author. The claim that four granaries were found was cut because neither source reached states the number. The claim that reliance on storable cereals narrowed diets was cut because no source supports it; the excavators' release says the residents did not use new food sources. The claim that the granaries' placement shows communal or household oversight rather than central control, with a comparison to later Mesopotamian cities, was cut because no source reached makes it. The claim that the granaries let people stay in one place year-round was narrowed to the excavators' argument that storage came before large settled communities and helped make settled life possible. \"Oldest known\" is now attributed to the excavators instead of stated as fact. The date range was corrected from c. 9500-9300 BCE to roughly 9350-9225 BCE, converting the paper's 11,300-11,175 cal B.P.",
   "sources": [
     {
-      "citation": "Finlayson, Mithen, et al., \"Evidence for food storage and predomestication granaries 11,000 years ago in the Jordan Valley\", PNAS",
-      "url": "https://www.pnas.org/doi/10.1073/pnas.0812764106",
-      "note": "Peer-reviewed excavation report establishing the age, structure, and significance of the Dhra' granaries."
+      "citation": "Ian Kuijt and Bill Finlayson, \"Evidence for Food Storage and Predomestication Granaries 11,000 Years Ago in the Jordan Valley,\" *Proceedings of the National Academy of Sciences* 106, no. 27 (2009): 10966-10970, https://doi.org/10.1073/pnas.0812764106.",
+      "url": "https://doi.org/10.1073/pnas.0812764106",
+      "note": "Primary source. The excavators' peer-reviewed report; its abstract (read via the PubMed Central record, PMC2700141) gives the date of about 11,300-11,175 cal B.P., the suspended floors for air circulation and rodent protection, the placement between residential structures with plant-processing installations, deliberate cultivation of wild cereals, and storage preceding domestication and large sedentary communities by at least 1,000 years."
     },
     {
-      "citation": "ScienceDaily, \"World's Oldest Known Granaries Predate Agriculture\"",
-      "url": "https://www.sciencedaily.com/releases/2009/06/090623150619.htm",
-      "note": "Accessible summary of the PNAS findings and their implications for the timing of the Neolithic transition."
+      "citation": "University of Notre Dame, \"Notre Dame Study Describes Evidence of World's Oldest Known Granaries,\" news release, June 23, 2009, distributed by EurekAlert! (AAAS).",
+      "url": "https://www.eurekalert.org/news-releases/585932",
+      "note": "Primary source. The lead excavator's university release, quoting Ian Kuijt, supports the \"world's oldest known granaries\" claim as the excavators' own, the framing as risk reduction, the statement that residents did not use new food sources, Kuijt's remarks on sedentism and community participation, and the \"missing link\" quotation."
     }
   ]
 },
   {
   "id": "map-catalhoyuk-to-columbus",
   "title": "Map",
-  "subtitle": "A wall painting that might be the world's oldest map, and a world map that misled Columbus by a quarter of the Earth's true size.",
+  "subtitle": "A wall painting that might be the world's oldest map, and an ancient geography whose errors helped Columbus put Japan at under a quarter of its true distance.",
   "category": "knowledge-and-communication",
   "theme": "instruments-and-images",
   "scale": "civilizational-long-horizon",
   "reversibility": "effectively-irreversible",
   "researchStatus": "research-backed-sources-linked",
-  "period": "c. 6200 BCE (disputed earliest example) to 1492 CE",
-  "periodStartYear": -6200,
+  "period": "c. 6600 BCE (disputed earliest example) to 1492 CE",
+  "periodStartYear": -6600,
   "geography": "Çatalhöyük, central Anatolia, Turkey (earliest disputed example); later, Ptolemy's 2nd-century CE world map, redrawn in Renaissance Europe, shaped Columbus's 1492 voyage",
   "primaryLocation": {
     "label": "Çatalhöyük, central Anatolia, Turkey",
@@ -542,36 +792,61 @@ export const cases: Case[] = [
       "label": "Lisbon, Portugal",
       "latitude": 38.7223,
       "longitude": -9.1393,
-      "role": "Where Columbus planned his 1492 voyage relying on Ptolemy-influenced distance estimates"
+      "role": "Where Columbus planned his 1492 voyage, using distance estimates drawn from Ptolemy and Marinus of Tyre"
     }
   ],
   "course": {
-    "predevelopment": "A roughly 3-meter-long, 8,200-year-old wall painting at Çatalhöyük in central Anatolia, discovered in 1963, shows a dense cluster of rectangular shapes beneath a double-peaked form some researchers identify as a volcano; it has been proposed as the world's oldest known map, a town plan of the settlement itself with a nearby peak, likely Mount Hasan, in the background.[1][2] Other researchers argue the same image is more likely a geometric or leopard-skin design rather than a true map, so its status as a map is genuinely disputed rather than settled.[2]\n\nIt entered a small farming settlement in the case of the Çatalhöyük mural, and, centuries later, a Mediterranean scholarly world that compiled travelers' and surveyors' reports into single reference documents, and eventually the practical, high-stakes world of transatlantic navigation.[1][3]",
-    "takeOff": "Whether or not the Çatalhöyük mural is a literal map, it points to something maps generally promised once they existed: a way to represent land and the relationships between places on a surface, so knowledge of a wider world could be shared and carried beyond what any one person had personally walked.[1][2] Centuries later, the 2nd-century CE geographer Ptolemy compiled a systematic world map and gazetteer, Geography, that let readers picture the inhabited world's shape from a single document rather than from scattered travelers' accounts.[3]\n\nMaps built before satellite measurement or standardized survey inevitably encoded their makers' errors as fact, and those errors could be trusted long after better information existed simply because the map itself carried authority. Ptolemy underestimated Earth's circumference and stretched the length of Asia, shrinking the apparent ocean distance between Europe and East Asia; this was not resistance to maps so much as a case of an authoritative map resisting correction for over a thousand years.[3]",
-    "acceleration": "Columbus's 1492 voyage, planned around Ptolemy-derived distances that made the crossing look survivable, is the clearest turning point in this history: it showed how consequential an inherited, uncorrected error in a trusted map could be, and the voyages that followed steadily replaced classical cartographic authority with direct, empirical measurement of the world.[3]\n\nRenaissance European navigators had to decide how much to trust inherited classical authorities like Ptolemy versus newer observation. Columbus explicitly relied on Ptolemy's smaller-than-actual circumference figure and on other distance-shrinking assumptions when he calculated that Asia lay only a few thousand nautical miles west of Europe, an estimate off by roughly a quarter of the true distance.[3] It took the accumulated experience of transoceanic voyages, not just better instruments, to correct the map.",
-    "stabilization": "Ptolemy could not have known his circumference estimate was wrong by such a wide margin, and Columbus could not see that the error in his inherited maps was large enough to lead him to misidentify an entire unknown continent as the edge of Asia; his 1492 landfall depended on a mistake in cartography as much as on his own navigation.[3] A map's authority can outlast its accuracy for a very long time when there is no easy way to check it against reality."
+    "predevelopment": "A wall painting nearly 3 meters long at Çatalhöyük in central Anatolia was found in 1963, during James Mellaart's third season of excavation there. It shows about eighty closely packed rectangles beneath a double-peaked form.[1][2] Mellaart read it as a picture of a Neolithic town, probably Çatalhöyük itself, with the two cones of the volcano Hasan Dağ behind it, possibly erupting. On that reading it would be the only known town plan from the prehistoric Old World.[2][3] The painting is often called 8,200 years old, from an early radiocarbon date of about 6200 BCE; later dating of its building level puts it at about 6600 BCE.[2][3] Other researchers argue that the image is more likely a leopard skin above a geometric panel, which was the excavator's own first reading, so its status as a map is disputed.[3][4]\n\nThe image came from a Neolithic settlement. Much later, mapmaking passed through a Mediterranean scholarly world in which geographers such as Marinus of Tyre and Ptolemy turned travelers' and merchants' reports into systematic accounts of the known world. Later still, it entered the high-stakes practice of ocean navigation.[5][7]",
+    "takeOff": "Whether or not the Çatalhöyük mural is a map, maps offered a way to show places and the relations between them on a surface, so that knowledge of a wider world could be shared beyond what any one person had walked. In the Roman world, Marinus of Tyre built his maps by turning travelers' and merchants' records of days spent on the road or at sea into distances.[5] Claudius Ptolemy (c. 90–168 CE), who is generally believed to have lived in Alexandria, criticized and revised Marinus in his Geography. The book explained how to draw a map of the inhabited world and passed on its content mainly as coordinates for some 8,000 places. The maps in surviving manuscripts may be later reconstructions.[5][7]\n\nMaps made before modern survey carried their makers' errors, and Ptolemy's coordinates gave a false air of precision.[7] Ptolemy used a figure for the Earth's circumference about one-sixth too small, rejecting Eratosthenes' better estimate. He also stretched Eurasia, from the Canaries to China, over 180 degrees of longitude instead of about 140, which shrank the ocean between Europe and East Asia.[5][7] Historians still debate how much of this error came from Ptolemy and how much from his sources.[6] Ptolemy's map is often pictured as holding authority for more than a thousand years, but from the second century to the early fifteenth his Geography had little influence on Western mapmaking, though Arab scholars knew it. Its authority in Europe dates from its Latin translation in the early 1400s.[5][7]",
+    "acceleration": "Columbus's 1492 voyage shows how much an inherited error in a trusted geography could matter. Ptolemy's shrunken globe was Columbus's minimal case, and without it he would probably not have won backing for the voyage.[7] Even before 1492, Portuguese sailors working down the African coast had set aside Ptolemy's picture of Africa joined to Asia, and were building up direct knowledge of winds, currents, and sailing routes.[7]\n\nRenaissance navigators had to decide how far to trust classical authorities like Ptolemy over newer observation. Columbus is often described, as this case once did, as simply relying on Ptolemy's figures, but he went further. He adopted the longer eastward reach for Eurasia given by Marinus of Tyre, which Ptolemy had cited and rejected. By bending every uncertain value his way, he put Japan about 4,445 km from the Canaries, well under a quarter of the true distance.[7] It took the experience of ocean voyages to correct the map.[7]",
+    "stabilization": "Ptolemy chose a smaller figure for the Earth than Eratosthenes had given, and Columbus did not realize how large the errors in his inherited geography were.[6][7] After his 1492 landfall he believed the islands he had reached lay near Cipango (Japan), and he wrote that he meant to go on to the mainland city of Quinsay and deliver his sovereigns' letters to the Grand Khan.[8] A map's authority can outlast its accuracy for a long time when there is no easy way to check it against reality."
   },
   "questionsForPresent": [
-    "Ptolemy's map carried authority for over a thousand years despite a large error nobody could easily check; what gives any map or model that kind of durable authority today, and what would it take to catch a comparably large error early?[3]",
-    "Whether the Çatalhöyük mural is really a map is still disputed among researchers looking at the same physical evidence; how do we usually decide when a new representation counts as the 'first' example of something, and does that judgment matter?[2]"
+    "Ptolemy's Geography gained new authority in fifteenth-century Europe, more than twelve centuries after it was written, despite large errors few could check; what gives any map or model that kind of authority today, and what would it take to catch a comparably large error early?[5][7]",
+    "Whether the Çatalhöyük mural is really a map is still disputed among researchers looking at the same physical evidence; how do we usually decide when a new representation counts as the 'first' example of something, and does that judgment matter?[3][4]"
   ],
-  "caution": "Whether the Çatalhöyük mural is actually a map at all is genuinely disputed among archaeologists; this case presents both the map interpretation and the competing view rather than treating either as settled. Dates for the mural (commonly cited as roughly 6200 BCE, with a stated margin of about a century) and its exact meaning should be read as an active area of scholarly disagreement, not a fixed fact.",
-  "uncertaintyNotes": "Some sources cite the mural's age as approximately 8,200 years, others date the settlement layer it was found in to roughly 6600 BCE; small variations exist across sources. How personally persuaded Columbus was by Ptolemy specifically, versus other contemporary estimates he may have preferred because they were even more favorable to his plan, is debated among historians of exploration.",
+  "caution": "Whether the Çatalhöyük mural is a map at all is disputed among archaeologists; this case gives both the town-plan reading and the leopard-skin reading without treating either as settled.[3][4] Its date is also uncertain: an early radiocarbon date put it at about 6200 BCE, while later dating of its building level gives about 6600 BCE.[2][3] Schmitt and colleagues add that it is not certain the painting was made at the same time as the eruption they dated.[3]",
+  "uncertaintyNotes": "The mural's date was changed from about 8,200 years old to about 6600 BCE, because the 6200 BCE figure comes from an early radiocarbon date and the 2014 study dates its building level to about 6600 BCE. The statement that the leopard-skin reading was the excavator's first reading rests on Meece's abstract; Mellaart's 1964 report itself could not be read in full. The claim that Ptolemy's map resisted correction for over a thousand years was cut, because the History of Cartography shows his Geography had little influence on Western mapmaking until its Latin translation in the early fifteenth century. The description of Ptolemy's Geography was narrowed to a book of instructions and coordinates, since the maps in surviving manuscripts may be later reconstructions. The claim that Columbus explicitly relied on Ptolemy's circumference was replaced: he used Ptolemy's small globe as a minimum but took the longer Eurasia of Marinus of Tyre, which Ptolemy rejected. The claim that Columbus's estimate was off by roughly a quarter was corrected: his Canaries-to-Japan figure was well under a quarter of the true distance. The statement that Ptolemy could not have known his circumference was wrong was cut, because he rejected Eratosthenes' larger estimate; historians still debate the causes of his longitude error. The claim that Columbus misidentified a continent was narrowed to what his journal shows: he believed the islands he reached lay near Japan and the Asian mainland. The claim that the voyages after 1492 steadily replaced classical authority was narrowed to the Portuguese African voyages that Spate documents before 1492. Columbus also drew on other authorities, such as Pierre d'Ailly and Toscanelli's letter, which this case does not examine in detail.",
   "sources": [
     {
-      "citation": "National Geographic Education Blog, \"Explosive Evidence for the World's Oldest Map\"",
-      "url": "https://blog.education.nationalgeographic.org/2014/01/15/explosive-evidence-for-the-worlds-oldest-map/",
-      "note": "Background on the Çatalhöyük mural and the map interpretation of it."
+      "citation": "James Mellaart, \"Excavations at Çatal Hüyük, 1963: Third Preliminary Report,\" Anatolian Studies 14 (1964): 39–119, https://doi.org/10.2307/3642466.",
+      "url": "https://doi.org/10.2307/3642466",
+      "note": "Primary source. The excavator's own report on the 1963 season, which ran from 10 June to 30 August 1963 (cited from the publisher's record and opening text, since the full text was not reachable)."
     },
     {
-      "citation": "Schmitt et al., \"Identifying the Volcanic Eruption Depicted in a Neolithic Painting at Çatalhöyük, Central Anatolia, Turkey\", PLOS ONE (via NCBI)",
-      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3885600/",
-      "note": "Peer-reviewed study on the mural's dating and the scholarly debate over whether it depicts a town plan and volcano or a different, non-cartographic design."
+      "citation": "Catherine Delano Smith, \"Cartography in the Prehistoric Period in the Old World: Europe, the Middle East, and North Africa,\" in The History of Cartography, vol. 1, Cartography in Prehistoric, Ancient, and Medieval Europe and the Mediterranean, ed. J. B. Harley and David Woodward (Chicago: University of Chicago Press, 1987), 54–101, esp. 73–74 and appendix 4.1, no. 54.",
+      "url": "https://press.uchicago.edu/books/HOC/HOC_V1/HOC_VOLUME1_chapter4.pdf",
+      "note": "Supports that the painting was found in 1963, is nearly 3 m long with about eighty rectangles, carried a radiocarbon date of 6200 ± 97 BC, and was read by Mellaart (1964, p. 55) as a Neolithic town, probably Çatalhöyük, with the double peak of Hasan Dağ behind it, and that it appears to be the only prehistoric 'urban plan' in the Old World."
     },
     {
-      "citation": "IEEE Spectrum, \"Columbus's Geographical Miscalculations\"",
-      "url": "https://spectrum.ieee.org/columbuss-geographical-miscalculations",
-      "note": "Analysis of Ptolemy's circumference error, how it propagated into Columbus's calculations, and its role in his 1492 voyage."
+      "citation": "Axel K. Schmitt, Martin Danišík, Erkan Aydar, Erdal Şen, İnan Ulusoy, and Oscar M. Lovera, \"Identifying the Volcanic Eruption Depicted in a Neolithic Painting at Çatalhöyük, Central Anatolia, Turkey,\" PLOS ONE 9, no. 1 (2014): e84711, https://doi.org/10.1371/journal.pone.0084711.",
+      "url": "https://doi.org/10.1371/journal.pone.0084711",
+      "note": "Peer-reviewed study supporting the painting's size and setting (shrine 14, level VII), its date of about 6600 BCE, the village-plan and Hasan Dağ readings, the leopard-skin alternative (Meece 2006), a Hasan Dağ eruption dated to 8.97 ± 0.64 ka, and the remaining doubt over whether painting and eruption were contemporary."
+    },
+    {
+      "citation": "Stephanie Meece, \"A Bird's Eye View – of a Leopard's Spots: The Çatalhöyük 'Map' and the Development of Cartographic Representation in Prehistory,\" Anatolian Studies 56 (2006): 1–16, https://doi.org/10.1017/S0066154600000727.",
+      "url": "https://doi.org/10.1017/S0066154600000727",
+      "note": "Peer-reviewed article (abstract read) arguing that the excavator's original reading, a leopard skin above a geometric panel, is more plausible than the map-and-volcano reading."
+    },
+    {
+      "citation": "O. A. W. Dilke, with additional material supplied by the editors, \"The Culmination of Greek Cartography in Ptolemy,\" in The History of Cartography, vol. 1, Cartography in Prehistoric, Ancient, and Medieval Europe and the Mediterranean, ed. J. B. Harley and David Woodward (Chicago: University of Chicago Press, 1987), 177–200, esp. 177–181 and 184.",
+      "url": "https://press.uchicago.edu/books/HOC/HOC_V1/HOC_VOLUME1_chapter11.pdf",
+      "note": "Supports Ptolemy's dates (c. 90–168 CE) and probable life in Alexandria, Marinus of Tyre's use of travelers' and merchants' records, Ptolemy's critique of Marinus, his use of the 180,000-stade circumference, the transmission of his map content as coordinates, the debate over the surviving maps, and his small influence on Western mapmaking before the early fifteenth-century Latin translation."
+    },
+    {
+      "citation": "Dmitry A. Shcheglov, \"The Accuracy of Ancient Cartography Reassessed: The Longitude Error in Ptolemy's Map,\" Isis 107, no. 4 (2016): 687–706, https://doi.org/10.1086/689763.",
+      "url": "https://doi.org/10.1086/689763",
+      "note": "Peer-reviewed article (abstract read) supporting that Ptolemy's map greatly exaggerated the east-west extent of the known world and that the error had several causes, shared among Eratosthenes, Ptolemy, ancient surveyors, and others."
+    },
+    {
+      "citation": "O. H. K. Spate, The Spanish Lake, vol. 1 of The Pacific since Magellan (Canberra: ANU E Press, 2004; first published 1979), chap. 1, \"The World without the Pacific,\" 7–10, https://doi.org/10.22459/SL.11.2004.",
+      "url": "https://press-files.anu.edu.au/downloads/press/p66561/html/ch01s02.html",
+      "note": "University-press history supporting Ptolemy's circumference about one-sixth too small, his 180° Eurasia against a true 140°, the false precision of his coordinates, the Latin version of about 1406, Portuguese voyages setting aside his view of Africa, Columbus's use of Marinus's 225° figure, his Canaries-to-Japan estimate of 4,445 km (well under a quarter of the true distance), and the judgment that Ptolemy was his 'minimal case.'"
+    },
+    {
+      "citation": "Christopher Columbus, The Journal of Christopher Columbus (during His First Voyage, 1492–93), abstracted by Bartolomé de las Casas, trans. and ed. Clements R. Markham (London: Hakluyt Society, 1893), 55–57 (entries for 21 and 24 October 1492).",
+      "url": "https://archive.org/details/journalofchristo00colurich",
+      "note": "Primary source. Columbus's journal, as abstracted by Las Casas, records his belief that Cuba was Cipango and his plan to go on to the mainland city of Quinsay and deliver his sovereigns' letters to the Grand Khan."
     }
   ]
 },
@@ -602,47 +877,57 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "By around 6000 BCE, farmers along the upper Tigris and Euphrates were channeling river water onto fields rather than relying on rainfall alone, using networks of small canals, dikes, and gates; small-scale irrigation appears even earlier, in the 7th millennium BCE, in parts of the southern Levant.[1] What distinguished Mesopotamia was scale and organization: irrigation there was built according to a plan and required an organized workforce to build and maintain it, not just individual farmers digging ditches.[1]\n\nIt entered farming communities on an arid floodplain where rainfall alone could not reliably support agriculture, and where controlling river water became closely tied to the region's earliest experiments in large-scale social organization and city-building.[1][2]",
-    "takeOff": "Early Sumerian irrigation is estimated to have lifted crop yields by roughly 50 percent over rain-fed farming, turning land that would otherwise depend on unreliable rainfall into some of the most productive farmland in the ancient world.[1] A 2025 survey near Eridu, regarded as one of the oldest cities in the world, mapped more than 200 primary canals, some stretching up to 9 kilometers, supporting roughly 700 farms, showing how extensive these systems eventually became.[2]\n\nThe written record does not preserve organized resistance to irrigation itself; the incentive to increase and stabilize yield on an arid floodplain appears to have made adoption widespread and largely uncontested at the time.[1] The resistance that does show up in the record came later, and from the land itself rather than from people: irrigation in an arid climate raised the water table and concentrated salts in the topsoil faster than natural processes could flush them out.[3]",
-    "acceleration": "The most-cited scholarly account of this shift, Thorkild Jacobsen and Robert Adams' 1958 paper in Science, 'Salt and Silt in Ancient Mesopotamian Agriculture,' argued that progressive soil salinity and sedimentation contributed to the decline of past Mesopotamian civilizations, reframing irrigation's long-term legacy as double-edged: the same technology that built the region's earliest cities also degraded the land under some of them.[3]\n\nSustaining irrigated agriculture over centuries required real social organization, canal maintenance, water allocation between users, and eventually state-level coordination for larger networks, because a system that brought major benefits when it worked could fail badly if it silted up or was not shared fairly.[1] Later, as salt accumulated in fields, farmers had to change what they grew; historians believe rising soil salinity pushed farmers from wheat to more salt-tolerant barley between roughly 2100 and 1900 BCE.[3]",
-    "stabilization": "Farmers who irrigated their fields for short-term yield gains could not see that the same water was slowly loading their soil with salt left behind by evaporation, a process too slow to notice season to season but severe enough that, by around 1800 BCE, even salt-tolerant barley struggled to grow in parts of southern Mesopotamia.[3] Historians have connected this slow-building soil failure to reduced food supply and unrest in some Mesopotamian cities.[3]"
+    "predevelopment": "By the early sixth millennium BCE, around 6000 BCE, villages near Mandali, on the Zagros foothills east of the Tigris, already depended in part on local irrigation systems.[1] At one of them, Choga Mami, excavators in 1967-68 traced an ancient canal bed running toward the site from the direction of Mandali, and found water channels of Samarra date that very probably served for irrigation.[2] Irrigation is often said to have needed central planning and a state-organized workforce from the start, a view linked to Karl Wittfogel. Robert Adams's survey of the Diyala plains found that early irrigation there used temporary dams, small ditches, and small canal systems that grew slowly and stayed within a few kilometers of the streams, work well within the means of local groups without state intervention.[3]\n\nIt entered farming communities on a hot, dry floodplain. At Baghdad, mean yearly rainfall in 1937-56 was about 139 mm, and in summer all life shrinks back toward the rivers and major canals.[3] In the far south, settled life on the plain seems to have been worked out not far from the Gulf shore, under conditions very different from the rainfall zone along the foothills, where irrigation mattered much less.[1]",
+    "takeOff": "Irrigated grain could yield well. Temple records from Girsu late in the Early Dynastic period give barley yields averaging about 2,030 liters per hectare, with some fields close to 2,800.[1] The oldest known settlements of the southern plain include Eridu.[1] A survey of the Eridu region published in 2025 mapped more than 200 primary canals, between 1 and 9 kilometers long, along with more than 4,000 smaller canals and more than 700 farms.[4] The authors caution that the canals were probably not all in use at the same time. The network sums up activity from the sixth millennium BCE to the early first millennium BCE.[4]\n\nThe resistance that does show up in the record came later, and from the land itself rather than from people. In this dry climate, heavy irrigation raises the salty groundwater toward the surface, and capillary action carries salts into the root zone, cutting yields and taking some land out of cultivation.[3]",
+    "acceleration": "An influential account of this problem is Thorkild Jacobsen and Robert Adams's 1958 paper in Science, 'Salt and Silt in Ancient Mesopotamian Agriculture,' which argued that progressive soil salinity and sedimentation contributed to the breakup of past civilizations in the region. Salinization caused by irrigation is still one of the most often cited environmental reasons for abandoned settlements and even the collapse of early states.[5] The main evidence is written: from about 2500 BCE, scribes classed some fields as ki-mun, 'saline ground,' and field surveys list saline plots left uncultivated.[5]\n\nSustaining irrigated agriculture over centuries required real social organization. Under the Third Dynasty of Ur, late in the third millennium BCE, the state extended canal networks and settlement, and many new villages along these canals stayed viable only while the state could keep them secure.[1] Adams argued that this push for maximum output, including cropping fields every year instead of leaving them fallow every other year, doubled the water applied and hastened the rise of salty groundwater.[1] By the end of the third millennium BCE, southern Mesopotamia relied overwhelmingly on salt-tolerant barley, after a rough balance of wheat and barley in the mid-fourth millennium.[1] Jacobsen tied this shift to salinization and placed it at the start of the Akkadian period (2335-2120 BCE).[5] Others disagree. M. A. Powell questioned the translation of key texts and suggested barley was grown for its higher yield and hardiness, and Adams noted that barley was also the main fodder for the state's large sheep herds.[5][1]",
+    "stabilization": "Farmers who irrigated for short-term yield had little way to see that the same water was slowly loading their soil with salt. Adams judged that cultivators of the time saw the link between overirrigation and long-term loss of output only imperfectly.[1] Average yields fell from about 2,030 liters per hectare late in the Early Dynastic period to about 1,134 under the Third Dynasty of Ur, while seeding rates more than doubled.[1] Jacobsen found that by 1700 BCE, shortly before many settlements in southern Babylonia were abandoned, yields around Larsa had dropped to about 718 liters per hectare.[1] In Adams's survey area, the occupied area of settlements by Middle Babylonian times was 77 percent smaller than at the end of the Ur III period. He saw this long decline as in some ways a direct result of the earlier success, and stressed that salinization depended on how hard the land was worked and how it was watered.[1]"
   },
   "questionsForPresent": [
-    "Mesopotamian irrigation's benefits showed up almost immediately while its costs, rising soil salinity, took centuries to become visible; what technologies today carry a similarly long lag between adoption and full consequence?[3]",
-    "Farmers responded to early salinization by switching to a more tolerant crop rather than abandoning irrigation altogether; when is adapting around a growing problem the right call, and when does it just delay a bigger reckoning?[3]"
+    "Mesopotamian irrigation's benefits showed up quickly, while its costs, rising soil salinity, built up over centuries and were only dimly understood by the farmers involved; what technologies today carry a similarly long lag between adoption and full consequence?[1]",
+    "Farmers may have answered salinization by shifting toward a more tolerant crop instead of giving up irrigation; when is adapting around a growing problem the right call, and when does it just delay a bigger reckoning?[1][5]"
   ],
-  "caution": "Dates for the earliest irrigation are broad archaeological estimates that vary by region and source; c. 6000 BCE is commonly cited for organized Tigris-Euphrates systems, but smaller-scale irrigation appears earlier in parts of the Levant, and specific well-dated large canal networks, like the one recently mapped near Eridu, are centuries or millennia later than the earliest channeling of water onto fields.",
-  "uncertaintyNotes": "The estimate that early irrigation raised yields by about 50 percent over rain-fed farming is a commonly cited figure but is difficult to verify precisely for prehistoric agriculture. The Jacobsen and Adams salinization thesis, though influential and still widely cited, has also been debated and refined by later researchers regarding its exact role in Mesopotamian political decline relative to other contributing factors.",
+  "caution": "Dates for the earliest irrigation are broad archaeological estimates. The date of about 6000 BCE rests on villages near Mandali on the Zagros foothills, at the edge of the plain.[1] The Choga Mami excavators' own estimate in 1968 put the Samarra levels there at about 5500 to 5000 BCE.[2] Large mapped networks, like the one near Eridu, sum up activity over thousands of years and cannot yet be dated canal by canal.[4] The link between salinization and the shift to barley is debated.[5]",
+  "uncertaintyNotes": "The earliest irrigation was moved from 'the upper Tigris and Euphrates' to the Mandali area on the Zagros foothills, which is where the cited evidence comes from. The claim that small-scale irrigation appears in the 7th millennium BCE in the southern Levant was cut because no acceptable source for it was found. The claim that Mesopotamian irrigation was planned and needed an organized workforce from the start was replaced with Adams's finding that early systems were small and locally run. The estimate that early irrigation raised yields by about 50 percent over rain-fed farming was cut because no acceptable source for it was found; recorded Early Dynastic yields from Girsu are given instead. The statement that adoption was largely uncontested was cut because no source addresses it. The wheat-to-barley shift was redated from 'roughly 2100 to 1900 BCE' to 'by the end of the third millennium BCE', following Adams, with Jacobsen's Akkadian-period dating noted. The claim that barley struggled by around 1800 BCE was replaced with Jacobsen's yield figure for Larsa in 1700 BCE as reported by Adams. The claim that salinization was linked to unrest was cut because no source used here supports it; the text now refers to settlement abandonment. The Jacobsen and Adams 1958 paper could not be opened, so its argument is described from later scholars who cite it. Powell's 1985 critique could not be opened and is described from Altaweel and colleagues.",
   "sources": [
     {
-      "citation": "World History Encyclopedia, \"Agriculture in the Fertile Crescent & Mesopotamia\"",
-      "url": "https://www.worldhistory.org/article/9/agriculture-in-the-fertile-crescent--mesopotamia/",
-      "note": "Overview of the origins and organization of Mesopotamian irrigation agriculture."
+      "citation": "Robert McC. Adams, *Heartland of Cities: Surveys of Ancient Settlement and Land Use on the Central Floodplain of the Euphrates* (Chicago: University of Chicago Press, 1981), 55–57, 86, 149–152.",
+      "url": "https://etana.org/sites/default/files/coretexts/20243.pdf",
+      "note": "Supports irrigation-dependent villages near Mandali by the early sixth millennium BCE, Eridu among the oldest southern sites, Girsu and later yields, Ur III expansion and overirrigation, the shift to barley and its debated causes, and the later decline in yields and settlement."
     },
     {
-      "citation": "Archaeology Magazine, \"Massive Network of Ancient Canals Mapped in Mesopotamia\"",
-      "url": "https://archaeology.org/news/2025/03/05/massive-network-of-ancient-canals-mapped-in-mesopotamia/",
-      "note": "Report on the 2025 survey mapping over 200 primary irrigation canals near Eridu."
+      "citation": "British School of Archaeology in Iraq, *Report and Accounts for the Year Ended 31st May, 1968*, Director's report signed by David Oates (London, 28 October 1968).",
+      "url": "https://www.bisi.ac.uk/wp-content/uploads/report-and-accounts-for-the-year-ended-31-may-1968.pdf",
+      "note": "Primary source. The excavating institution's report of the first Choga Mami season, describing an ancient canal bed and Samarra-period water channels that very probably served for irrigation, and dating the Samarra levels to about 5500 to 5000 BCE."
     },
     {
-      "citation": "Jacobsen, T. and Adams, R. M., \"Salt and Silt in Ancient Mesopotamian Agriculture\", Science, 1958",
-      "url": "https://www.science.org/doi/10.1126/science.128.3334.1251",
-      "note": "Foundational study linking progressive irrigation-driven soil salinization to agricultural decline in ancient southern Mesopotamia."
+      "citation": "Robert McC. Adams, *Land Behind Baghdad: A History of Settlement on the Diyala Plains* (Chicago: University of Chicago Press, 1965), 4, 17–18, 40–41, 112–114.",
+      "url": "https://doi.org/10.83354/frg8-3f58",
+      "note": "Supports Baghdad rainfall figures, the mechanism by which overirrigation raises saline groundwater, and the finding that early Diyala irrigation was small and locally maintained, with large state-built works only much later."
+    },
+    {
+      "citation": "Jaafar Jotheri, Mohammed Rokan, Ali Al-Ghanim, Louise Rayne, Michelle de Gruchy, and Raheem Alabdan, \"Identifying the Preserved Network of Irrigation Canals in the Eridu Region, Southern Mesopotamia,\" *Antiquity* 99, no. 405 (2025): e20, https://doi.org/10.15184/aqy.2025.19.",
+      "url": "https://doi.org/10.15184/aqy.2025.19",
+      "note": "Primary source. The survey team's own report of more than 200 primary canals 1 to 9 km long, more than 4,000 minor canals and more than 700 farms near Eridu, with the caution that the canals were not all in use at once."
+    },
+    {
+      "citation": "Mark Altaweel, Anke Marsh, Jaafar Jotheri, et al., \"New Insights on the Role of Environmental Dynamics Shaping Southern Mesopotamia: From the Pre-Ubaid to the Early Islamic Period,\" *Iraq* 81 (2019): 23–46, https://doi.org/10.1017/irq.2019.2.",
+      "url": "https://doi.org/10.1017/irq.2019.2",
+      "note": "Supports the place of Jacobsen and Adams (1958) in the salinization argument, the ki-mun 'saline ground' texts from about 2500 BCE, Jacobsen's Akkadian-period dating of the barley shift, and Powell's 1985 critique."
     }
   ]
 },
   {
   "id": "plaster-lime-gypsum-fire-safety",
   "title": "Plaster",
-  "subtitle": "A material Neolithic builders used to smooth their walls became, six thousand years later, a king's answer to a city's fire risk.",
+  "subtitle": "A material Neolithic builders used to smooth their walls became, thousands of years later, a legal requirement against fire in Paris.",
   "category": "work-and-materials",
   "theme": "building-and-infrastructure",
   "scale": "city-regional-authority",
   "reversibility": "hard-to-reverse",
   "researchStatus": "research-backed-sources-linked",
-  "period": "c. 7500 BCE (large-scale architectural use) to 1667 CE (Paris fire ordinance)",
-  "periodStartYear": -7500,
-  "geography": "Ain Ghazal, Jordan, and Çatalhöyük, Turkey (earliest large-scale architectural plaster); Giza, Egypt (monumental use); Paris, France (fire-safety mandate)",
+  "period": "c. 8500 BCE (large-scale architectural use at 'Ain Ghazal) to 1667 CE (Paris fire ordinance)",
+  "periodStartYear": -8500,
+  "geography": "'Ain Ghazal, Jordan, and Çatalhöyük, Turkey (early architectural plaster); Giza, Egypt (monumental use); Paris, France (fire-safety mandate)",
   "primaryLocation": {
     "label": "Ain Ghazal, Jordan",
     "latitude": 31.98,
@@ -654,62 +939,82 @@ export const cases: Case[] = [
       "label": "Giza, Egypt",
       "latitude": 29.9792,
       "longitude": 31.1342,
-      "role": "Site where gypsum and lime mortars were used at monumental scale in pyramid construction, 3rd millennium BCE"
+      "role": "Site where gypsum mortar and plaster were used at monumental scale in pyramid construction, 3rd millennium BCE"
     },
     {
       "label": "Paris, France",
       "latitude": 48.8566,
       "longitude": 2.3522,
-      "role": "Site of Louis XIV's 1667 ordinance mandating gypsum plaster on timber buildings for fire safety"
+      "role": "Site of the 1667 ordinance requiring plaster on timber-framed walls for fire safety"
     }
   ],
   "course": {
-    "predevelopment": "Lime plaster, made by burning limestone and mixing the resulting quicklime with water and sand, is one of humanity's oldest processed building materials. The largest-scale early architectural use appears around 7500 BCE at Ain Ghazal in Jordan and at Çatalhöyük in Anatolia, where residents plastered floors, walls, and hearths and renewed the coating every few years.[1][2] Even earlier evidence, roughly 12,000 years old, shows lime plaster used to cover human remains, predating its widespread architectural use by millennia.[2]\n\nIt entered Neolithic households building with mud, mudbrick, and unfinished stone, who adopted plaster for its clean, durable, decoratable surface; millennia later it entered a very different context, a 17th-century European capital rebuilding its regulatory approach to fire after watching a neighboring city burn.[1][2][3]",
-    "takeOff": "Plaster gave Neolithic builders a durable, washable, paintable surface over rough stone or mudbrick, and by the 3rd millennium BCE ancient Egyptians were using gypsum and lime mortars in monumental construction, including as a lubricant to help drag the massive stones of the Giza pyramids into place.[1][3] The material's quality in this period was, by some assessments, comparable to or better than commercially produced plaster today.[1]\n\nThere is little direct evidence of resistance to plaster's early adoption as a building material; its practical benefits, a cleaner, more durable surface, and its ritual uses seem to have made it a straightforward addition to existing building techniques.[1][2] Resistance shows up much later and in a different form: getting builders to adopt plaster specifically as fire protection, rather than decoration, required a government mandate rather than voluntary uptake.[3]",
-    "acceleration": "Louis XIV's 1667 ordinance marks a turning point because it reclassified plaster from an optional finishing material into a compulsory fire-safety requirement backed by royal authority, alongside a related rule banning certain roof orientations that let fire jump easily between buildings.[3] It is an early example of a building material's role being redefined by regulation after a disaster elsewhere rather than by gradual craft tradition.\n\nAfter the Great Fire of London in 1666 destroyed much of that city's densely built wooden core, France's King Louis XIV issued an ordinance in 1667 requiring that exposed timber in Paris buildings be lathed and covered with gypsum plaster, inside and out, specifically for its fire-retarding properties.[3] Paris had a practical advantage that made the mandate feasible: the city sits on Montmartre, a hill rich in high-quality gypsum, which made plaster production and enforcement of the rule realistic at scale.[3]",
-    "stabilization": "Builders using plaster purely for its surface qualities for thousands of years could not have anticipated that a catastrophic fire in a different city, London in 1666, would turn the same material into a mandatory safety code in Paris the following year; a material's role can be redefined overnight by a disaster somewhere else entirely.[3]"
+    "predevelopment": "Lime plaster is made by burning limestone into lime. At 'Ain Ghazal in Jordan, plastering was at its height between about 8500 and 7500 BCE. Almost every house had its stone walls coated inside and out, and floors were replastered again and again, often three, four or more times.[1] At Çatalhöyük in Anatolia, another large Neolithic town, walls were also plastered in repeated layers. Çatalhöyük is often grouped with the lime-plaster sites, but analysis shows that its wall plasters were made from natural sediments: local marl, and a whiter \"softlime\" brought from 6.5 km away.[2] Earlier evidence, about 12,000 years old, shows lime plaster covering burials at Nahal Ein Gev II, a Natufian site in the southern Levant, some 2,000 years before lime plaster became common in buildings.[3]\n\nIt entered Neolithic households building with mud and rough stone, who adopted plaster for its clean, durable surface that could be painted; thousands of years later it entered a very different context, a 17th-century European capital tightening its fire rules.[1][5][7]",
+    "takeOff": "Plaster gave Neolithic builders a smooth white surface over rough stone walls, and at 'Ain Ghazal people painted it with red and white panels.[1] In Egypt, builders used burnt gypsum, not lime, for mortar and plaster in stone buildings. The chemist Alfred Lucas, who analysed many samples, knew of no use of lime in Egypt before the reign of Ptolemy I (323 to 285 BCE). He explained the preference for gypsum by the scarcity of fuel, since lime needs far more heat.[4] Accounts sometimes say Egyptian builders used lime mortar; Lucas showed that the calcium carbonate found in their gypsum is a natural impurity, which had misled some into thinking lime was added.[4] He also noted that in large, finely dressed stonework the mortar often served less as a binder than as a cushion on which heavy blocks could slide into place without pulleys or cranes.[4] Some of the gypsum plaster in the Giza pyramids and nearby tombs was very pure; one sample he analysed was 99.5 per cent gypsum.[4]\n\nThe sources used here record no resistance to plaster's early adoption. At 'Ain Ghazal people kept renewing it for centuries, and at Nahal Ein Gev II it was part of burial practice.[1][3] Pressure shows up much later and in a different form: in Paris, plastering timber walls against fire was made compulsory by ordinance, under threat of a fine.[5]",
+    "acceleration": "The 1667 Paris rule marks a turning point because it made plaster on timber framing a legal duty, enforced by fines.[5] Plaster's fire resistance was already known, and in France wood had been covered with plaster since the 15th century; what changed was that the choice was no longer left to owners.[7] The same text also forbade pointed gables on houses.[5]\n\nThe ordinance, dated 18 August 1667, ordered owners to cover timber walls with lath, nails and plaster, inside and out, \"so that they are able to resist fire.\"[5][6] Later accounts usually call it an edict of Louis XIV, and this case did too; the law collections record it as an ordinance of the Paris authorities, issued during his reign, naming the Bureau des finances in one collection and calling it a police ordinance in another.[5][6][7] Some historians link it to the Great Fire of London in September 1666, though the text as reprinted does not mention London.[7][5] Paris had large gypsum quarries close by, at Montmartre and Belleville, known since the 13th century for excellent plaster.[7][6]",
+    "stabilization": "Builders used plaster mainly for its surface for thousands of years. Its fire resistance was recognised in France by the 15th century, and in 1667 Paris turned that knowledge into a legal requirement, a year after London burned.[7][5] Some historians see the London fire as the trigger; if so, a disaster in one city changed a material's legal role in another.[7]"
   },
   "questionsForPresent": [
-    "Plaster had been used for thousands of years before a disaster in one city, London's Great Fire, turned it into a mandatory safety requirement in another; how often does a disaster elsewhere drive local regulation of a technology whose risks were already known?[3]",
-    "Paris could enforce its plaster mandate partly because it happened to sit on an accessible gypsum deposit; how much does the feasibility of a safety regulation depend on resources or infrastructure a place simply happens to have?[3]"
+    "Plaster's fire resistance was known in France long before 1667, yet it took an ordinance, issued a year after London's Great Fire, to make it compulsory on Paris timber walls; how often does a disaster elsewhere drive local regulation of a technology whose risks and remedies were already known?[5][7]",
+    "Paris had gypsum quarries on its doorstep when it required plaster on timber walls; how much does the feasibility of a safety regulation depend on resources or infrastructure a place simply happens to have?[7]"
   ],
-  "caution": "Dates in this case span an enormous range, from roughly 12,000-year-old evidence of lime plaster on human remains to a precisely dated 1667 royal ordinance, and the earlier end of that range carries real archaeological uncertainty. The draft note's stated date of c. 5500 BCE falls between the earliest known uses and the large-scale Ain Ghazal/Çatalhöyük evidence at roughly 7500 BCE; this case uses the better-sourced 7500 BCE date for large-scale architectural plaster and flags the discrepancy.",
-  "uncertaintyNotes": "Sources vary in how they date 'the earliest' plaster depending on whether they mean any lime-based application, plaster used ceremonially on remains, or plaster used at architectural scale; these are different claims with different evidence bases and should not be treated as interchangeable.",
+  "caution": "Dates in this case span an enormous range, from roughly 12,000-year-old lime plaster on burials to a precisely dated 1667 ordinance, and the earlier end of that range carries real archaeological uncertainty. Not every white Neolithic plaster was burnt lime: at Çatalhöyük the wall plasters were made from natural marl and softlime sediments.[2] The earlier draft's date of c. 5500 BCE is too late for large-scale architectural plaster; at 'Ain Ghazal the heaviest use falls between about 8500 and 7500 BCE.[1]",
+  "uncertaintyNotes": "Sources vary in how they date 'the earliest' plaster depending on whether they mean any lime-based application, plaster used on burials, or plaster used at architectural scale; these are different claims with different evidence bases.[1][3] The claim that the old plaster was as good as or better than modern commercial plaster could not be confirmed in an acceptable source and was replaced with Lucas's purity analysis of Giza gypsum.[4] The claim that Çatalhöyük residents renewed their plaster every few years was narrowed to repeated layering, and the dated renewal pattern is given only for 'Ain Ghazal.[1][2] The earlier text's 'gypsum and lime mortars' at Giza was corrected to gypsum, following Lucas, whose statement rests on the samples known to him by 1948.[4] The claim that the ordinance banned roof orientations that let fire jump between buildings was narrowed to what the reprinted text says, a ban on pointed gables, with no stated reason.[5] The sources differ on the fine (150 livres in the 1809 collection) and on which Paris body issued the ordinance; the case states only that a fine applied.[5][6] The link to the London fire rests on historians' interpretation, not on the ordinance's reprinted text.[5][7] The claim that the Montmartre deposit made enforcement realistic was narrowed to the existence of nearby quarries, since no source here assesses enforcement.[7]",
   "sources": [
     {
-      "citation": "Walls & Ceilings, \"The History of Plaster in Architecture: The Ancient and Classical Periods\"",
-      "url": "https://www.wconline.com/articles/88086-the-history-of-plaster-in-architecture-the-ancient-and-classical-periods",
-      "note": "Overview of early plaster use from the Neolithic through ancient Egypt."
+      "citation": "Denise Schmandt-Besserat, \"Murals and Floor Paintings at 'Ain Ghazal,\" in Symbols at 'Ain Ghazal, ed. Denise Schmandt-Besserat, 'Ain Ghazal Excavation Reports 3 (Berlin: ex oriente, 2013), 337–338.",
+      "url": "https://sites.utexas.edu/dsb/files/2018/07/Murals-Floor-Paintings-.pdf",
+      "note": "Supports the 'Ain Ghazal chronology (Middle PPNB 8500–7500 BC as the most prolific period), lime made by burning limestone, plastering of nearly every house's walls and floors, repeated replastering, and painted panels (author's posted copy of the chapter)."
     },
     {
-      "citation": "\"Lime plaster cover of the dead 12,000 years ago: new evidence for the origins of lime plaster technology\" (NCBI/PMC)",
-      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10427327/",
-      "note": "Peer-reviewed study documenting the earliest known lime plaster use, on human remains, predating architectural plaster."
+      "citation": "Emma Anderson, Matthew J. Almond, and Wendy Matthews, \"Analysis of Wall Plasters and Natural Sediments from the Neolithic Town of Çatalhöyük (Turkey) by a Range of Analytical Techniques,\" Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy 133 (2014): 326–334.",
+      "url": "https://doi.org/10.1016/j.saa.2014.04.072",
+      "note": "Supports that Çatalhöyük wall plaster sequences were made from natural marl and a whiter softlime sediment sourced 6.5 km away (cited from the abstract)."
     },
     {
-      "citation": "Traditional Building Magazine, \"ABCs of Gypsum\"",
-      "url": "https://www.traditionalbuilding.com/opinions/abcs-of-gypsum",
-      "note": "Background on gypsum plaster and Louis XIV's 1667 Paris fire-safety ordinance."
+      "citation": "David E. Friesem, Itay Abadi, Dana Shaham, and Leore Grosman, \"Lime Plaster Cover of the Dead 12,000 Years Ago: New Evidence for the Origins of Lime Plaster Technology,\" Evolutionary Human Sciences 1 (2019): e9.",
+      "url": "https://doi.org/10.1017/ehs.2019.9",
+      "note": "Supports the use of pyrogenic lime plaster over Late Natufian burials at Nahal Ein Gev II about 12,000 years ago, some 2,000 years before the PPNB plaster tradition."
+    },
+    {
+      "citation": "A. Lucas, Ancient Egyptian Materials and Industries, 3rd ed. (London: Edward Arnold, 1948), 93–98.",
+      "url": "https://archive.org/details/in.ernet.dli.2015.69404",
+      "note": "Supports that Egyptian stone mortar and plaster before Greek times were gypsum, that Lucas knew of no lime before Ptolemy I, the fuel explanation, the calcium-carbonate impurity misreading, mortar as a sliding cushion for blocks, and the purity of Giza gypsum plaster."
+    },
+    {
+      "citation": "Ordonnance du bureau des finances de Paris, 18 August 1667, as reprinted in M. Fleurigeon, Code de la voirie, ou Recueil des lois et règlemens anciens et nouveaux (Paris: Garnery, 1809), 196.",
+      "url": "https://archive.org/details/codedelavoirieo00frangoog",
+      "note": "Primary source. Period law collection reprinting the 1667 ordinance that banned pointed gables and required timber walls to be covered with lath, nails and plaster inside and out to resist fire, on pain of a fine."
+    },
+    {
+      "citation": "Julien Salette, \"Les mortiers de plâtres utilisés dans les constructions de Toulouse aux XVIIIe et XIXe siècles,\" Patrimoines du Sud 19 (2024).",
+      "url": "https://doi.org/10.4000/pds.15234",
+      "note": "Supports the wording and date of the 'Ordonnance de Police à Paris sur les pignons et pans de bois du 18 août 1667' (citing Walker's 1835 law collection) and the Montmartre origin of Paris plaster."
+    },
+    {
+      "citation": "Bibliothèque nationale de France, \"Le plâtre,\" in \"Le plâtrier,\" BnF Passerelles (Les Essentiels), n.d.",
+      "url": "https://passerelles.essentiels.bnf.fr/fr/metier/4d2329d2-1fb7-45a2-bd7e-93e0ecae845d-platrier/article/ece397cf-e6a1-4d0d-825c-205587b24180-platre",
+      "note": "Supports the Montmartre and Belleville gypsum quarries known since the 13th century, the covering of wood with plaster in France from the 15th century, and the common account linking a 1667 rule of Louis XIV to the London fire of 1666."
     }
   ]
 },
   {
   "id": "canal-mesopotamia-to-railroad-decline",
   "title": "Canal",
-  "subtitle": "Waterways that moved goods for six thousand years lost most of that role to railroads within a few decades.",
+  "subtitle": "Canals watered Mesopotamian fields for thousands of years and carried Britain's coal for about a century, until railways matched their costs and beat their speed.",
   "category": "work-and-materials",
   "theme": "transport",
   "scale": "civilizational-long-horizon",
   "reversibility": "reversible-with-cost",
   "researchStatus": "research-backed-sources-linked",
-  "period": "c. 4000 BCE (earliest known canals) to 1830s-1840s CE (British railway displacement)",
+  "period": "Prehistoric Mesopotamia (earliest canals, start date uncertain) to the 1840s CE (railway competition in Britain)",
   "periodStartYear": -4000,
-  "geography": "Southern Mesopotamia (earliest known constructed canals); Great Britain (18th-19th century canal age and subsequent railroad-driven decline)",
+  "geography": "Southern Mesopotamia (early constructed canals); Great Britain (18th-19th century canal age and railway competition)",
   "primaryLocation": {
     "label": "Southern Mesopotamia, Iraq",
     "latitude": 31,
     "longitude": 46,
-    "role": "Region of the oldest known constructed canals, cut for irrigation from around 4000 BCE"
+    "role": "Region of some of the oldest known constructed canals, cut for irrigation"
   },
   "relatedLocations": [
     {
@@ -720,52 +1025,77 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "The oldest known constructed canals date to around 4000 BCE in Mesopotamia, in what is now Iraq and Syria, where controlling the water of the Tigris and Euphrates for irrigation was central to the region's early civilization.[1] A 2025 survey near Eridu, one of the oldest cities in the world, mapped more than 200 of these primary canals, some as long as 9 kilometers, showing how extensive and long-lived these networks became.[2] Millennia later, in 1761, England's Bridgewater Canal opened to move coal from the Duke of Bridgewater's mines to Manchester, launching a new, commercially driven wave of canal building.[3]\n\nIt entered ancient Mesopotamian farming communities that needed reliable water control, and, much later, an industrializing Britain that needed a cheaper way to move heavy goods like coal before railways existed.[1][3]",
-    "takeOff": "In Mesopotamia, canals extended fertile, farmable land well beyond what natural river flooding alone could support. In 18th-century Britain, the Bridgewater Canal proved so successful at cutting the cost of moving coal that it kicked off a period known as canal mania, and by the 1830s Britain's canal network had grown to more than 6,400 kilometers.[3]\n\nThe Mesopotamian record shows no clear account of resistance to canal-building; its benefits for irrigated farming appear to have made adoption straightforward.[1] The documented resistance in this case came from railroad companies rather than from canal opponents: as railways expanded across Britain in the mid-1800s, some railway companies bought up struggling canals specifically to eliminate them as competitors, filling many in or laying track over them.[3]",
-    "acceleration": "The mid-19th-century rise of the railway network is the clear turning point: it ended what histories of British transport call the 'Golden Age' of canals, and the speed of the decline, canals losing dominance within a few decades after more than half a century of expansion, shows how quickly established transport infrastructure can be displaced once a genuinely faster alternative exists.[3]\n\nCanal companies and the communities and industries that depended on slow, cheap water transport had to adjust to a faster, more flexible competitor. The decline was rapid once it began: within a few decades of the first major rail lines, much of the canal network that had defined British inland trade for a century fell into disuse or was deliberately dismantled by the railway companies that replaced it.[3]",
-    "stabilization": "The engineers and investors of Britain's canal mania in the 1770s-1830s could not foresee that the same drive for faster, cheaper transport that had made canals so valuable would, within a generation, make railroads value canals mainly as land and rights-of-way to be bought out and removed.[3] A technology's most successful era can also be the one right before its replacement arrives."
+    "predevelopment": "Irrigation canals in southern Mesopotamia, in what is now Iraq, are among the oldest known, and archaeologists see water management there as one of the 'prime movers' behind the rise of the earliest cities.[2] When canal-building began is not settled. Later networks covered or erased many earlier ones, and dates from canal sediments only set limits on when a canal was last in use.[1][2] Early irrigators began by digging a few meters of canal through breaks in the raised river banks, and the skills grew over generations.[1] A survey published in 2025 mapped more than 200 primary canals, 1 to 9 kilometers long, and more than 4,000 smaller ones around Eridu, a city occupied from the sixth until the early first millennium BC.[1] Millennia later, on 17 July 1761, the first boatload of coal crossed the Barton aqueduct on the Duke of Bridgewater's canal, built to carry coal from his mines at Worsley to Manchester.[3] Historians often date Britain's canal age from this canal.[4]\n\nIt entered ancient Mesopotamian farming communities that drew water by gravity from the raised banks of the rivers onto their fields, and, much later, an industrializing Britain that needed a cheaper way to move heavy goods like coal before railways existed.[1][4]",
+    "takeOff": "In Mesopotamia, canals let farmers claim land for farming on the floodplain, though they took great labor and skill in water management to run.[1] In Britain, the Bridgewater Canal cut the price of Worsley coal in Manchester by half.[3] It was a financial success, and promoters brought many more canal bills to Parliament from the 1770s to the mid-1820s, with a peak of building and investment in the canal mania of the 1790s.[4][5] Canal freight rates were around a third of road rates by 1800, and lower still by 1840.[5]\n\nThe sources used here record no resistance to canal-building in Mesopotamia. In Britain, many proposed canals were opposed by landowners and by existing canal companies, and raising the money was hard.[4] Railways later brought a different kind of pressure. Railway companies took over many canals, and an 1872 parliamentary committee reported that some railway owners suppressed canal traffic by closing locks and failing to keep up the water supply.[6]",
+    "acceleration": "The railways were the turning point. By the 1840s rail freight rates were similar to canal rates, and by 1865 they were lower. Railways were also fast, and they came to dominate passenger travel and the carriage of high-value goods.[5] The canal age is roughly dated 1761 to 1834.[4]\n\nCanal companies and the trades that relied on slow, cheap water transport had to adjust to a faster competitor that soon matched them on cost.[5] Many canals passed to railway control. In 1886 the Board of Trade counted 39 canals, 1,436 miles in all, under railway control, and 40 independent canals totalling 1,592 miles.[8] It is often said that railway companies bought canals in order to fill them in or lay track over them. The record shows a different main pattern. From 1873 the law required any railway company that owned or managed a canal to keep it repaired, dredged and open to all who wished to use it.[7] The complaint made at the time was neglect and high tolls, and railway supporters disputed even that.[6]",
+    "stabilization": "The engineers and investors of Britain's canal age could not foresee that within a few decades of the canal mania, railways would match canal freight rates and beat them on speed.[5] Many canals then passed into the hands of their rivals, and Parliament stepped in to make those owners keep them open.[7][8] A technology's most successful era can also be the one right before its replacement arrives."
   },
   "questionsForPresent": [
-    "British canals thrived for roughly sixty years before railroads displaced them within a few decades; how do you tell, from inside a boom, whether you're in the early stage of a long-lived system or its last good years before replacement?[3]",
-    "Some railway companies bought canals just to shut them down as competitors rather than to use them; when a new technology's owners actively suppress the old one rather than just outcompeting it, does that change how the transition should be judged?[3]"
+    "Britain's canal age ran roughly from 1761 to 1834, and within a few decades railways had matched canal freight rates; how do you tell, from inside a boom, whether you're in the early stage of a long-lived system or its last good years before replacement?[4][5]",
+    "Railway companies took over many canals, and critics in Parliament charged that some ran them down to push traffic onto rail; when a new technology's owners control the old one, does that change how the transition should be judged?[6][8]"
   ],
-  "caution": "The 4000 BCE Mesopotamian date refers to the earliest constructed canals identified in the broad archaeological record; specific well-documented networks, like the one recently mapped near Eridu, are dated to particular later periods within that broader multi-millennium history of Mesopotamian canal-building. The British canal story and the Mesopotamian origin are separated by more than five thousand years and are not directly continuous; this case treats them as two chapters of one longer human pattern rather than a single unbroken thread.",
-  "uncertaintyNotes": "Total figures for the British canal network's length and the exact pace of its decline vary somewhat between sources depending on what counts as a 'canal,' navigable canal versus all artificial waterways, and where the end date for the 'golden age' is drawn.",
+  "caution": "Archaeologists have not settled when canal-building began in Mesopotamia. Well-mapped networks, like the one near Eridu, combine canals from many periods that may not all have run at the same time.[1][2] The British canal story and the Mesopotamian origin are separated by thousands of years and are not directly continuous. This case treats them as two chapters of one longer human pattern. They are not a single unbroken thread.",
+  "uncertaintyNotes": "The earlier date of about 4000 BCE for the first canals could not be confirmed in an acceptable source and was removed; the sources used here say the start date is uncertain.[1][2] The figure of more than 6,400 kilometers of British canal by the 1830s could not be confirmed and was cut. The claim that the benefits of irrigation made adoption in Mesopotamia straightforward was cut as unsupported. The earlier claim that the only documented resistance came from railway companies was wrong, since many canal schemes were opposed by landowners and existing canal companies.[4] The claims that railway companies filled in many canals, and that much of the network fell into disuse within a few decades, could not be confirmed and were replaced with the record of railway ownership and the 1873 duty to maintain.[7][8] The 1886 mileage figures come from a Board of Trade answer in Parliament and count canals and canal navigations; network totals vary between sources depending on what counts as a canal. The 1872 committee finding is known here as it was quoted in a Commons debate in 1882.[6]",
   "sources": [
     {
-      "citation": "Wikipedia, \"Canal\"",
-      "url": "https://en.wikipedia.org/wiki/Canal",
-      "note": "General overview including the earliest known Mesopotamian canals, c. 4000 BCE."
+      "citation": "Jaafar Jotheri, Mohammed Rokan, Ali Al-Ghanim, Louise Rayne, Michelle de Gruchy, and Raheem Alabdan, \"Identifying the Preserved Network of Irrigation Canals in the Eridu Region, Southern Mesopotamia,\" *Antiquity* 99, no. 405 (2025): e20.",
+      "url": "https://doi.org/10.15184/aqy.2025.19",
+      "note": "Supports the mapping of more than 200 primary canals (1 to 9 km) and more than 4,000 minor canals near Eridu, the site's occupation from the sixth to the early first millennium BC, gravity irrigation from raised levees, early skills starting with short cuts through crevasse splays, the labor canals required, and the uncertain chronology of the canals."
     },
     {
-      "citation": "Archaeology Magazine, \"Massive Network of Ancient Canals Mapped in Mesopotamia\"",
-      "url": "https://archaeology.org/news/2025/03/05/massive-network-of-ancient-canals-mapped-in-mesopotamia/",
-      "note": "Report on the 2025 survey of more than 200 ancient irrigation canals near Eridu."
+      "citation": "Ella Egberts, Jaafar Jotheri, Angelo Di Michele, Antony Baxter, and Sebastien Rey, \"Dating Ancient Canal Systems Using Radiocarbon Dating and Archaeological Evidence at Tello/Girsu, Southern Mesopotamia, Iraq,\" *Radiocarbon* 65, no. 4 (2023): 979–1002.",
+      "url": "https://doi.org/10.1017/RDC.2023.40",
+      "note": "Supports the view of water management as a 'prime mover' behind the earliest Mesopotamian cities and shows that radiocarbon dates from canal deposits give only limits on when canals were last active."
     },
     {
-      "citation": "Wikipedia, \"History of the British canal system\"",
-      "url": "https://en.wikipedia.org/wiki/History_of_the_British_canal_system",
-      "note": "History of the Bridgewater Canal, canal mania, and the network's subsequent decline as railways expanded."
+      "citation": "Francis Espinasse, \"Egerton, Francis (1736–1803),\" in *Dictionary of National Biography*, vol. 17, ed. Leslie Stephen (London: Smith, Elder, 1889).",
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Egerton,_Francis_(1736-1803)",
+      "note": "Supports the canal's purpose of carrying the Duke's Worsley coal to Manchester, the first boatload over the Barton aqueduct on 17 July 1761, and the halving of the price of Worsley coal at Manchester."
+    },
+    {
+      "citation": "Dan Bogart, Michael Lefors, and A. E. M. Satchell, \"Canal Carriers and Creative Destruction in English Transport,\" *Explorations in Economic History* 71 (2019): 1–24.",
+      "url": "https://doi.org/10.1016/j.eeh.2018.08.005",
+      "note": "Supports the Bridgewater Canal's financial success, the wave of canal bills from the 1770s to the mid-1820s, opposition from landed interests and existing canal companies, financing difficulties, and the dating of the canal age to roughly 1761 to 1834 (checked in the authors' accepted manuscript)."
+    },
+    {
+      "citation": "Dan Bogart, \"The Transport Revolution in Industrialising Britain,\" in *The Cambridge Economic History of Modern Britain*, vol. 1, *1700–1870*, ed. Roderick Floud, Jane Humphries, and Paul Johnson (Cambridge: Cambridge University Press, 2014), 368–391. Author's preprint, \"The Transport Revolution in Industrializing Britain: A Survey\" (2013).",
+      "url": "https://sites.socsci.uci.edu/~dbogart/transport_revolution_surveyjan2013.pdf",
+      "note": "Supports the canal mania of the 1790s, canal freight rates at about a third of road rates by 1800 and less by 1840, rail rates similar to canal rates in the 1840s and lower by 1865, and railway dominance of passenger and high-value traffic (checked in the author's preprint; the published chapter is at cambridge.org)."
+    },
+    {
+      "citation": "House of Commons Debates, 7 March 1882, vol. 267, cols. 360–77, \"Regent's Canal, City, and Docks Railway Bill, Second Reading.\"",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1882/mar/07/second-reading-3",
+      "note": "Primary source. Records Arthur Peel quoting the 1872 Joint Committee report that railway owners suppressed canal traffic by closing locks and failing in the water supply, and other members disputing that railway ownership harmed canals."
+    },
+    {
+      "citation": "Regulation of Railways Act 1873 (36 & 37 Vict. c. 48), s. 17, \"Maintenance of canals by railway companies.\"",
+      "url": "https://www.legislation.gov.uk/ukpga/Vict/36-37/48/section/17",
+      "note": "Primary source. Requires every railway company owning or managing a canal to keep it repaired, dredged, supplied with water and open for all who wish to use it (revised text as shown on legislation.gov.uk)."
+    },
+    {
+      "citation": "House of Commons Debates, 6 May 1886, vol. 305, col. 374, \"Canals and Railway Companies.\"",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1886/may/06/canals-and-railway-companies",
+      "note": "Primary source. The President of the Board of Trade, A. J. Mundella, reports 39 canals and canal navigations totalling 1,436 miles under railway control and 40 others totalling 1,592 miles independent of it."
     }
   ]
 },
   {
   "id": "rivet-ancient-fastening-titanic",
   "title": "Rivet",
-  "subtitle": "A fastener good enough to hold pottery handles and Viking longboats together for five thousand years met its most famous failure in 1912.",
+  "subtitle": "A fastener that joined dagger blades to handles and Viking ship planks for thousands of years met its most famous failure in 1912.",
   "category": "work-and-materials",
   "theme": "building-and-infrastructure",
   "scale": "international-transnational-network",
   "reversibility": "reversible-with-cost",
-  "researchStatus": "research-backed-sources-linked",
-  "period": "c. 3000 BCE (earliest known rivets) to 1912 CE",
+  "researchStatus": "prototype-verification-in-progress",
+  "period": "Prehistoric Egypt (early riveted copper dagger) to 1912 CE",
   "periodStartYear": -3000,
-  "geography": "Ancient Egypt (earliest known rivets); Belfast, Northern Ireland (RMS Titanic construction, 1909-1911)",
+  "geography": "Ancient Egypt (early riveted copper dagger); Belfast, Northern Ireland (RMS Titanic construction, 1909-1911)",
   "primaryLocation": {
     "label": "Ancient Egypt",
     "latitude": 26.8206,
     "longitude": 30.8025,
-    "role": "Origin of the earliest known rivets, used to fix handles to pottery and tools"
+    "role": "Where an early riveted copper dagger was found, from prehistoric Egypt"
   },
   "relatedLocations": [
     {
@@ -776,46 +1106,81 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "Rivets, a development of the nail that passes a metal pin through pre-drilled holes in two pieces and hammers or deforms its end so it cannot slip back out, were first used in ancient Egypt more than 5,000 years ago to fix handles onto clay pots and other tools.[1] Archaeologists have also found Bronze Age swords and daggers where early metalworkers riveted blades to hilts using the same basic technique.[1]\n\nIt entered ancient craft traditions that needed a strong, permanent joint without the heat and skill welding or soldering required, and, thousands of years later, an industrial shipbuilding trade under intense commercial pressure to build the largest ocean liner in the world on a fixed schedule.[1][2][3]",
-    "takeOff": "A rivet offered a permanent, strong joint between two pieces of metal or other material without the heat and skill required for welding or soldering, which made it practical for a wide range of makers, not just specialists.[1] Rome adopted the technology heavily in construction, Viking longboats were held together largely by rivets, and by the mid-19th century wrought iron, steel, and aluminum rivets had become central to shipbuilding and large iron structures.[1]\n\nThere is little direct evidence of resistance to rivets as a fastening method across their long history; their advantages over other joins were straightforward enough that adoption spread steadily across cultures and centuries.[1] The clearest cautionary case is less about resistance to the technology. It is about a failure in how it was applied: shortcuts taken in rivet material quality during a specific, deadline-pressured shipbuilding project.[2][3]",
-    "acceleration": "The 1912 sinking of the Titanic, and the later metallurgical analysis of rivets recovered from the wreck in 1991 and 1996, turned an obscure question of shipyard sourcing into a widely cited case study in engineering failure, showing how a substandard version of a component used successfully for thousands of years could still fail catastrophically under the right conditions.[2][3]\n\nBuilding RMS Titanic in Belfast required roughly 3 million rivets, and to meet cost and schedule pressures, the ship's bow and stern sections used hand-forged wrought iron rivets rather than the stronger steel rivets used elsewhere on the hull; some of these iron rivets contained a high concentration of slag that made them more brittle, especially in cold water.[2][3] After the ship struck an iceberg in 1912, researchers who later recovered hull material and rivets from the wreck found the iron rivets had popped under stress, contributing to flooding across multiple watertight compartments.[2][3]",
-    "stabilization": "Shipbuilders in 1909-1911 could not have known that a routine, cost-driven material choice, using wrought iron rivets in hull sections that were harder for hydraulic riveting machines to reach, would combine with near-freezing North Atlantic water and a glancing iceberg collision to help sink what was marketed as one of the safest ships ever built.[2][3] A component small enough to be produced by the thousands turned out to be load-bearing for the whole ship's survival."
+    "predevelopment": "A rivet is a metal pin passed through holes in two pieces and hammered flat at its far end so it cannot slip back out. The technique is very old. Flinders Petrie described the earliest dagger in his Egyptian collection, from Egypt's second prehistoric period, as a flat copper blade set in an ivory handle with one small rivet.[1] Petrie also noted that the earliest European copper and bronze daggers were riveted onto their handles.[1]\n\nIt entered ancient metalworking traditions that needed a permanent joint between a blade and its handle.[1] Thousands of years later it became basic to iron and steel shipbuilding, where riveted joints held whole hulls together.[3] One of those hulls was RMS Titanic, in its day the largest moving object ever built.[6][7]",
+    "takeOff": "In Viking Age Scandinavia, shipbuilders joined the overlapping planks of their clinker-built ships with iron rivets and roves, along with wooden nails.[2] By the later 19th century, rivets held iron ships together. An 1874 treatise on building wood, iron and composite ships gave a full chapter to rivets and riveting: their forms, sizes and spacing, and the testing of the iron.[3]\n\nThis case found no record of organised resistance to rivets as a fastening method. The clearest cautionary case is about how the technology was applied: the quality of the rivet iron used in one large shipbuilding project.[6][7]",
+    "acceleration": "The 1912 sinking of the Titanic, and later metallurgical study of material recovered from the wreck, turned a question of rivet quality into a widely cited case in engineering failure.[6][7][8] A piece of hull steel was recovered in 1991. Hull plating and several rivets were raised in 1996, and more rivets were studied after a 1998 expedition.[6][7]\n\nTitanic was built by Harland & Wolff in Belfast. *The Shipbuilder*'s 1911 special number said each of the two sister ships would have \"something like three million rivets,\" and that hydraulic riveting was used \"whenever possible,\" including nearly all of the double bottom.[4] Later researchers reported that steel rivets were used in the middle three-fifths of the hull, where hydraulic machines could work, while wrought iron rivets were driven by hand at the bow and stern, where the hull curved too sharply.[9] Foecke found that one hull rivet held about 9.3 percent slag, more than three times the normal amount for wrought iron, and that the slag in the rivet heads ran across the direction of load. Slag of this kind can crack at low temperatures and start a fracture.[6][7] At 11.40 p.m. on 14 April 1912 the ship struck an iceberg, which damaged the starboard side across the forepeak, three holds and two boiler rooms.[5] The British inquiry put the damage over a length of about 300 feet, and this is often retold as one long gash. A sonar survey of the wreck instead found six thin openings with a total area of about one square metre, and Foecke called the 300-foot gash \"mythical.\"[5][6][8] Researchers argue that rivets lost their heads and popped out under the impact, opening seams between plates and letting water into the forward compartments.[6][8]",
+    "stabilization": "Shipbuilders in 1909-1911 worked with the knowledge of their time. In 1998 Foecke concluded that, given what engineers then knew, no apparent metallurgical mistakes were made in building the ship, and that tests for brittleness were barely developed.[6] McCarty and Foecke later suggested that the lower grade of iron in the bow and stern rivets may have been chosen to save cost, a view the builder Harland & Wolff disputes.[9][10] The popular press had called the ship \"unsinkable.\"[6][7] A component small enough to be made by the million turned out to matter for the whole ship's survival."
   },
   "questionsForPresent": [
-    "The Titanic's iron rivets had worked adequately in countless earlier ships; what made them fail here was an unusual combination of material shortcuts, cold water, and the angle of impact. How do engineers today judge which small, well-proven components might still fail under conditions no one tested for?[2][3]",
-    "Cost and schedule pressure led Titanic's builders to use a weaker rivet material in hard-to-reach sections of the hull; where else might similar pressure be quietly substituting a slightly weaker version of a proven component today?[2][3]"
+    "Riveted iron was long standard in shipbuilding. On Titanic, slag-rich rivet iron, cold water and a glancing blow along the starboard side may have combined to open the hull seams. How do engineers today judge which small, well-proven components might still fail under conditions no one tested for?[3][6][8]",
+    "McCarty and Foecke suggested that cost may have shaped the choice of rivet iron for parts of the hull, though the builder disputes this. Where else might similar pressure be quietly substituting a slightly weaker version of a proven component today?[9][10]"
   ],
-  "caution": "The claim that substandard rivets were a primary cause of the Titanic's sinking is a widely reported hypothesis backed by real metallurgical testing of recovered material, but it remains one contributing factor among several, including the ship's speed, iceberg warnings, and lifeboat capacity, rather than a single proven sole cause; serious historians treat it as significant but not exclusive. The 'more than 5,000 years ago' dating for the earliest Egyptian rivets is an approximate figure from secondary sources rather than a precisely dated single archaeological find.",
-  "uncertaintyNotes": "Some metallurgists and Titanic researchers have pushed back on how much weight to give the rivet-quality thesis relative to other explanations for the sinking; this case presents it as a well-evidenced but not universally agreed-upon contributing factor.",
+  "caution": "The rivet thesis is a hypothesis backed by metallurgical testing, but only a small share of the roughly three million rivets has been examined: two in Foecke's 1998 report and 35 in the later study by McCarty, Weihs and Foecke.[6][7] The British inquiry of 1912 found that the loss was due to collision with an iceberg, brought about by excessive speed, and noted that the boats could hold only 1,178 people; the rivets are one contributing factor among several, not a proven sole cause.[5] Petrie dates the early Egyptian dagger only to the second prehistoric period, not to a precise year.[1]",
+  "uncertaintyNotes": "The rivet thesis is contested: Harland & Wolff disputes it, and Foecke's own 1998 report judged that no apparent metallurgical mistakes were made given the knowledge of the time.[6][10] The claim that rivets were first used in Egypt more than 5,000 years ago to fix handles onto clay pots was cut, because no acceptable source supports it; it is replaced by Petrie's description of an early riveted copper dagger.[1] The claim that Rome used rivets heavily in construction was cut, because no acceptable source was found. The claim that aluminium rivets were central to mid-19th-century shipbuilding was cut, because no source supports it. The statement that Viking ships were held together largely by rivets was narrowed to iron rivets and roves used alongside wooden nails.[2] The statement that rivets were recovered in 1991 was corrected, because the 1991 recovery was hull steel; rivets were first raised in 1996.[6] The claim that iron rivets were used to meet schedule pressure was narrowed to the researchers' suggestion that cost may have played a part, because no open source confirming deadline pressure could be read.[9] The location of iron and steel rivets on the hull rests on a magazine account of McCarty and Foecke's 2008 book, which could not be opened.[9] \"Marketed as one of the safest ships\" was changed to the popular press calling the ship \"unsinkable.\"[6][7]",
   "sources": [
     {
-      "citation": "Wikipedia, \"Rivet\"",
-      "url": "https://en.wikipedia.org/wiki/Rivet",
-      "note": "Overview of rivet history from ancient Egypt through Roman, Viking, and industrial-era use."
+      "citation": "W. M. Flinders Petrie, *Tools and Weapons, Illustrated by the Egyptian Collection in University College, London, and 2,000 Outlines from Other Sources* (London: British School of Archaeology in Egypt and Constable, 1917), ch. VI, sec. 70 and 74, pls. XXXIII-XXXV.",
+      "url": "https://archive.org/details/toolsweaponsillu00petr",
+      "note": "Primary source. The excavator's catalogue describes the earliest Egyptian dagger in the collection (second prehistoric period) as a copper blade in an ivory handle with one small rivet, and notes that early European daggers were riveted onto their handles."
     },
     {
-      "citation": "Encyclopedia Titanica, \"Metallurgy of the RMS Titanic\"",
-      "url": "https://www.encyclopedia-titanica.org/metallurgy-of-the-rms-titanic.html",
-      "note": "Detailed account of the ship's rivet and hull materials and the metallurgical debate over their role in the sinking."
+      "citation": "Tríona Sørensen, \"Iron in the Viking Ships: Rivets and Roves,\" Viking Ship Museum, Roskilde, 29 September 2020.",
+      "url": "https://www.vikingeskibsmuseet.dk/en/news/iron-in-the-viking-ships-rivets-and-roves",
+      "note": "Supports that Viking shipbuilders used iron rivets and roves, along with wooden nails, to hold the planks of their clinker-built ships together."
     },
     {
-      "citation": "Johns Hopkins Engineering Magazine, \"A Riveting Solution to What Sank the Titanic\"",
-      "url": "https://engineering.jhu.edu/magazine-archive/2008/09/riveting-solution-sank-titanic",
-      "note": "Account of the research recovering and testing Titanic rivets and hull steel from the wreck site."
+      "citation": "Samuel J. P. Thearle, *Naval Architecture: A Treatise on Laying Off and Building Wood, Iron, and Composite Ships*, vol. 1 (London: William Collins, Sons & Co., 1874), ch. XXI, \"Rivets and Riveting.\"",
+      "url": "https://archive.org/details/navalarchitectu01theagoog",
+      "note": "Primary source. A period shipbuilding textbook with a full chapter on the forms, sizes and spacing of rivets and the testing of rivet iron, showing riveting as standard practice in iron shipbuilding."
+    },
+    {
+      "citation": "*The Shipbuilder*, vol. 6, Olympic and Titanic special number (Newcastle-on-Tyne: The Shipbuilder Press, Midsummer 1911), section on building the hulls (\"Riveting\").",
+      "url": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909",
+      "note": "Primary source. Names Harland & Wolff as builders and states that each ship would have about three million rivets weighing about 1,200 tons, with hydraulic riveting used wherever possible, including nearly all of the double bottom."
+    },
+    {
+      "citation": "Great Britain, Wreck Commissioner's Court (Lord Mersey), *Loss of the Steamship \"Titanic\": Report of a Formal Investigation into the Circumstances Attending the Foundering on April 15, 1912, of the British Steamship \"Titanic,\" of Liverpool* (dated 30 July 1912), reprinted as U.S. Senate Document no. 933, 62nd Cong., 2nd sess. (Washington: Government Printing Office, 1912).",
+      "url": "https://archive.org/details/losssteamshipti00titgoog",
+      "note": "Primary source. The official British inquiry gives the collision at 11.40 p.m., the damaged compartments, damage over about 300 feet, boat accommodation for 1,178 persons, and its finding that the loss was due to collision with an iceberg brought about by excessive speed."
+    },
+    {
+      "citation": "Tim Foecke, *Metallurgy of the RMS Titanic*, NIST-IR 6118 (Gaithersburg, MD: National Institute of Standards and Technology, February 1998).",
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir6118.pdf",
+      "note": "Primary source. The investigator's report records the 1991 hull steel and 1996 rivet recoveries, about 3,000,000 rivets, 9.3 percent slag in a hull rivet, the 'mythical' 300-foot gash, popped rivets as a likely cause of seam opening, and the conclusion that no apparent metallurgical mistakes were made given knowledge at the time."
+    },
+    {
+      "citation": "Jennifer Hooper McCarty, Timothy P. Weihs, and Tim Foecke, \"Microscopic Analysis of Wrought Iron Recovered from the Wreck of RMS Titanic,\" *infocus* (Royal Microscopical Society), no. 7 (September 2007): 80-85, https://doi.org/10.22443/rms.inf.1.26.",
+      "url": "https://doi.org/10.22443/rms.inf.1.26",
+      "note": "Research article analysing 35 recovered Titanic rivets; supports the mix of wrought iron and steel rivets, about three million rivets, highly variable slag, slag oriented across the rivet heads as a likely weak point, and the popular press calling the ship 'unsinkable'."
+    },
+    {
+      "citation": "National Institute of Standards and Technology, \"Science Showed How a Tiny Iron Flaw Doomed the Titanic,\" NIST, created 20 June 2017, updated 30 September 2025.",
+      "url": "https://www.nist.gov/preserving-past/ships-and-space/science-showed-how-tiny-iron-flaw-doomed-titanic",
+      "note": "Institutional summary of Foecke's work; supports the sonar finding of six thin openings totalling about one square metre and the account of rivet heads breaking off and letting water in."
+    },
+    {
+      "citation": "Richard Corfield, \"The Perfect Storm,\" *Physics World* (Institute of Physics), 2 April 2012.",
+      "url": "https://physicsworld.com/a/the-perfect-storm/",
+      "note": "Reports McCarty and Foecke's findings that steel rivets were used in the middle three-fifths of the hull where hydraulic presses could work, hand-driven 'best' rather than 'best-best' iron rivets at bow and stern, and their speculation that the choice saved cost."
+    },
+    {
+      "citation": "Carley Petesch, \"Book Blames Bad Rivets for Titanic Tragedy,\" Associated Press, via ABC News, 19 April 2008.",
+      "url": "https://abcnews.com/Technology/story?id=4688193",
+      "note": "Contemporary news report of the 2008 book by Foecke and McCarty; supports that Harland & Wolff disputes the idea that inferior rivets were at fault."
     }
   ]
 },
   {
   "id": "button-ornament-to-fastener",
   "title": "Button",
-  "subtitle": "A shell disc sewn on for show took roughly four thousand years to become something you actually fasten.",
+  "subtitle": "A small disc sewn onto clothing took roughly four thousand years to become something you fasten through a buttonhole.",
   "category": "the-body",
   "theme": "appearance-and-care",
   "scale": "individual-household",
   "reversibility": "effectively-irreversible",
   "researchStatus": "research-backed-sources-linked",
-  "period": "c. 3000 BCE (Indus Valley) to 13th century CE (functional buttonhole)",
-  "periodStartYear": -3000,
+  "period": "c. 2600–1900 BCE (Indus Valley) to 13th–14th century CE (buttons and buttonholes in European dress)",
+  "periodStartYear": -2600,
   "geography": "Indus Valley Civilization, later medieval and Renaissance Europe",
   "primaryLocation": {
     "label": "Mohenjo-daro, Indus Valley",
@@ -827,38 +1192,58 @@ export const cases: Case[] = [
       "label": "Germany",
       "latitude": 51.1657,
       "longitude": 10.4515,
-      "role": "Where the functional buttonhole first appears, 13th century CE"
+      "role": "Where sculptures of the 1230s give early images of buttons on clothing"
     }
   ],
   "course": {
-    "predevelopment": "Small pierced discs of carved shell, worn sewn onto clothing as ornaments rather than fasteners. The earliest known examples come from Mohenjo-daro in the Indus Valley, roughly 5,000 years old, cut from curved shell and drilled with a single hole.[1] For most of their early history buttons had no matching buttonhole to pass through; they functioned as decoration rather than closure.[1]\n\nIt entered a world of wrapped, draped, and pinned clothing, where garments were held closed with brooches, laces, or simply tucked and belted fabric, and tailoring in the modern sense did not yet exist.[1]",
-    "takeOff": "As a small, portable, reusable piece of worked shell or metal, the button offered a way to display wealth and craftsmanship on the body, something that could be moved from garment to garment.[1] Centuries later, once buttonholes existed, sewn buttons offered wealthy Europeans a way to fit clothing closely to the body instead of relying on loose, draped cloth.[2]\n\nThe friction wasn't over the button as an object so much as over what it enabled. Once buttonholes let clothing fit closely to the body, sumptuary laws in parts of Europe tried to restrict who could wear buttons made of costly materials like silk, silver, or jewels, treating an ordinary fastener as a rank marker that commoners should not be allowed to claim.[2]",
-    "acceleration": "The invention of the buttonhole in 13th-century Germany turned the button from pure ornament into a working fastener, and with it came the fitted, buttoned silhouette of late medieval and Renaissance dress.[2] Industrial-era mass manufacturing later did the reverse kind of work, turning what had been an aristocratic luxury item into a functional object too cheap to notice.\n\nTailoring itself had to be invented. A functional button needs a matching buttonhole, and buttonholes appear for the first time in the historical record in 13th-century Germany, thousands of years after the first ornamental buttons.[1][2] Fashion had to shift from loose, draped garments to fitted ones for the button's fastening function to matter at all.",
-    "stabilization": "Nobody wearing a jeweled Renaissance button, cut off one garment and resewn onto the next because it was too valuable to leave behind,[2] could have anticipated that industrial mass production would eventually make buttons so cheap and interchangeable that their old role as a wealth marker would simply dissolve."
+    "predevelopment": "Small pierced discs sewn onto clothing. Excavators at Mohenjo-daro in the Indus Valley found buttons \"very common\" at all levels of the city. Most were steatite or glazed faience, with a rounded face and two converging holes drilled into a flat back so they could be sewn to a garment.[1][2] The city flourished between about 2600 and 1900 BCE, so these buttons are roughly 4,000 to 4,600 years old.[3] Popular accounts often describe the first buttons as shell discs with a single hole. The excavators described mostly stone, faience, and metal buttons, and only one flat shell disc that \"could have served as ornament and button also.\"[1] They also noted that buttons with the same kind of holes were made in other early cultures, and judged that the method was probably invented independently in several places.[1][2] No matching buttonholes are known, and the excavators thought some of these objects may have been ornaments only.[1][2]\n\nIt entered a world of wrapped and draped clothing. Clay figurines from Mohenjo-daro show girdles, cloaks, and scarves, and the scarves are fastened near the ends \"by a brooch or button.\"[1] In medieval Europe, before buttons came into common use, a brooch did the same job at the collar.[4]",
+    "takeOff": "A button could be sewn on, worn for years, and repaired. One steatite button from Mohenjo-daro was used until the threads wore through the bridge between its holes. A second pair of holes was then cut at right angles to the first so it could be sewn on again.[1] Much later, in Europe, close-fitting fashions for outer garments from the 13th century onward created a wide need for simple fasteners at the collar and sleeves. By the middle of the 14th century a row of buttons down the front of the outer tunic had become fashionable.[4]\n\nThe friction wasn't over the button as an object so much as over who could wear costly ones. An English statute of 1363, aimed at the \"outrageous and excessive apparel of divers people, against their estate and degree,\" barred craftsmen and yeomen from wearing any button, ring, girdle, or similar item of gold or silver, along with silk and embroidery.[5] The law treated a precious-metal button as a mark of rank, one item among many kinds of costly dress.[5]",
+    "acceleration": "Buttons came into everyday dress in England and continental Europe in the early 13th century, and with them came the fitted, buttoned look of late medieval dress.[4] Sculptures in Germany dated to the 1230s show buttons, and a sculpture at Naumburg Cathedral shows buttons with matching holes at the collar.[4] These carvings are often read as the invention of the buttonhole in 13th-century Germany, as this case once said. Egan and Pritchard show the picture is wider: a button found in London dates to about 1200 to 1230, and garments with fastening buttons reached Scandinavia from the East as early as the 9th century, though their use did not last there.[4] In London, the first reliable physical evidence of buttons with matching holes comes from 14th-century clothing.[4] Industrial-era mass manufacturing later did the reverse kind of work, turning a luxury into an object too cheap to notice. In 1866 a Birmingham writer reported plain glass buttons selling for as little as twopence a gross, that is, for 144 buttons.[6]\n\nTailoring itself had to change. A functional button needs a matching buttonhole, and the new close-fitting fashions of the 13th century are what created the need for many small fasteners.[4] Even then, buttons did not always fasten anything. The costume historian Joseph Strutt, quoted in the same 1866 report, observed that paintings of the 14th and later centuries often show buttons without buttonholes, placed where they could not have been useful.[6] Fashion had to shift from loose, draped garments to fitted ones for the button's fastening function to matter at all.[4]",
+    "stabilization": "Nobody wearing a gold or silver button in the 14th century, a kind of button the law denied to craftsmen and yeomen,[5] could have anticipated that industrial mass production would eventually make buttons so cheap and interchangeable that their old role as a wealth marker would fade. By the 1860s a Birmingham writer could say that \"the gentleman of Victorian England wears the quietest possible buttons to his garment, and as few of them as is consistent with decency and convenience.\"[6]"
   },
   "questionsForPresent": [
-    "When a status marker becomes cheap enough for everyone to have, does the status just move to a different object, or does it disappear?[2]",
+    "When a status marker becomes cheap enough for everyone to have, does the status just move to a different object, or does it disappear?[5][6]",
     "How much of what looks like a purely functional design shift, like the buttonhole, is really being pulled along by a change in what people want clothing, or any object, to say about them?"
   ],
-  "caution": "Dates for the earliest buttons rest on archaeological finds at Mohenjo-daro and are approximate; 'about 5,000 years old' is a rounded estimate, not a precise year. Evidence for resistance to buttons specifically, as opposed to sumptuary laws about luxury dress generally, is thin, and this case represents it as such rather than inventing a dedicated anti-button movement.",
-  "uncertaintyNotes": "Sources agree buttons predate buttonholes by a very long span, but exact dating of when functional buttons appear varies slightly by source; 13th-century Germany is the most commonly cited claim across the sources found here.",
+  "caution": "Dates for the earliest buttons rest on finds at Mohenjo-daro, a city occupied from about 2600 to 1900 BCE. The buttons were found at all levels, so they cannot be given one date, and \"4,000 to 4,600 years old\" is a range, not a precise figure.[1][3] The excavators could not always tell whether an Indus button fastened clothing, decorated it, or did both.[1][2] Evidence for resistance to buttons specifically, as opposed to sumptuary laws about luxury dress generally, is thin. The 1363 English statute names buttons only in a list of gold and silver items, and this case represents it as such rather than inventing a dedicated anti-button movement.[5]",
+  "uncertaintyNotes": "The earlier text said the first buttons were curved shell discs with a single hole, about 5,000 years old; the excavation reports describe mostly steatite and faience buttons with two converging holes, and the city's dates make them about 4,000 to 4,600 years old, so the text was corrected. The claim that Mohenjo-daro buttons are the earliest known anywhere was narrowed, because the excavators themselves compared them with similar buttons from other early cultures. The claim that early buttons displayed wealth was cut for the Indus period, because no acceptable source found says so. The claim that the buttonhole was invented in 13th-century Germany was changed: German sculptures of the 1230s are early pictures of buttons, but buttons appear in London finds of about 1200 to 1230 and much earlier imports are known. The detail that jeweled Renaissance buttons were cut off and resewn onto new garments was cut, because no acceptable source could be opened that supports it. The sumptuary claim was narrowed to the 1363 English statute, which names gold and silver buttons; no source was checked for laws on silk or jeweled buttons.",
   "sources": [
     {
-      "citation": "Wikipedia, \"Button\"",
-      "url": "https://en.wikipedia.org/wiki/Button",
-      "note": "Overview of early Indus Valley buttons, the invention of the buttonhole, and later mass production."
+      "citation": "E. J. H. Mackay, Further Excavations at Mohenjo-daro: Being an Official Account of Archaeological Excavations at Mohenjo-daro Carried Out by the Government of India between the Years 1927 and 1931, vol. 1, Text (Delhi: Manager of Publications, 1938), 262, 542–545.",
+      "url": "https://archive.org/details/in.ernet.dli.2015.70071",
+      "note": "Primary source. The excavator's report says buttons were very common at all levels, describes their steatite, faience, paste, and silver forms and their two converging holes, records a button re-drilled after wear, a shell disc that could be ornament or button, figurine scarves fastened by a brooch or button, and his view that the hole method was invented independently in several places."
     },
     {
-      "citation": "Encyclopaedia Britannica, \"Button: History, Materials & Fashion\"",
-      "url": "https://www.britannica.com/topic/button-clothing-accessory",
-      "note": "Background on buttons as wealth and rank markers and sumptuary restrictions on ornate buttons."
+      "citation": "Ernest Mackay, \"Personal Ornaments,\" in Mohenjo-daro and the Indus Civilization: Being an Official Account of Archaeological Excavations at Mohenjo-daro Carried Out by the Government of India between the Years 1922 and 1927, ed. John Marshall, vol. 2 (London: Arthur Probsthain, 1931), 533.",
+      "url": "https://archive.org/details/in.ernet.dli.2015.15270",
+      "note": "Primary source. The first excavation report describes copper and faience buttons with sewing eyes or converging holes, suggests some were dress ornaments only, and notes buttons with V-shaped holes in other early cultures."
+    },
+    {
+      "citation": "Jonathan Mark Kenoyer, \"Indus Civilization,\" in Encyclopedia of Archaeology, ed. Deborah M. Pearsall, vol. 1 (New York: Academic Press, 2008), 715–733.",
+      "url": "https://southasiaoutreach.wisc.edu/wp-content/uploads/sites/757/2015/02/Kenoyer2008_Indus-Civilization.pdf",
+      "note": "Scholarly reference chapter dating the Harappa phase, when Mohenjo-daro grew to its largest extent, to about 2600 to 1900 BCE."
+    },
+    {
+      "citation": "Geoff Egan and Frances Pritchard, Dress Accessories, c. 1150–c. 1450, Medieval Finds from Excavations in London 3 (London: Museum of London, 1991; repr. Woodbridge: Boydell Press, 2002), 272–279.",
+      "url": "https://ci.nii.ac.jp/ncid/BA87549195",
+      "note": "Museum of London archaeological catalogue supporting close-fitting fashions from the 13th century, brooches at the collar, rows of front buttons by the mid-14th century, the German sculptures of the 1230s, the London button of about 1200 to 1230, 9th-century imported buttons in Scandinavia, and 14th-century clothing as the first reliable evidence of buttons with matching holes."
+    },
+    {
+      "citation": "\"A Statute concerning Diet and Apparel,\" 37 Edw. III (1363), in The Statutes of the Realm, vol. 1 (London, 1810; repr. London: Dawsons of Pall Mall, 1963), 378 ff.",
+      "url": "https://archive.org/details/statutes-of-the-realm-v-1-1101-1377",
+      "note": "Primary source. The statute's preamble against excessive apparel \"against their estate and degree\" and its article barring people of handicraft and yeomen from wearing a button, ring, girdle, or similar item of gold or silver."
+    },
+    {
+      "citation": "John P. Turner, \"The Birmingham Button Trade,\" in The Resources, Products, and Industrial History of Birmingham and the Midland Hardware District, ed. Samuel Timmins (London: Robert Hardwicke, 1866), 432–442.",
+      "url": "https://archive.org/details/bub_gb_S_w9AAAAcAAJ",
+      "note": "Primary source. A period report on the button industry that quotes Joseph Strutt on ornamental buttons without buttonholes in 14th-century paintings, describes the quiet buttons of Victorian gentlemen, and gives glass button prices as low as twopence a gross."
     }
   ]
 },
   {
   "id": "cuneiform-tokens-to-writing",
   "title": "Cuneiform",
-  "subtitle": "Sumerian bureaucrats needed a transaction record no one could quietly alter, and got the first writing system as a byproduct.",
+  "subtitle": "Uruk's temple administrators needed fuller records of goods and labor, and got what may be the world's first writing system.",
   "category": "knowledge-and-communication",
   "theme": "writing-print-and-post",
   "scale": "civilizational-long-horizon",
@@ -874,27 +1259,32 @@ export const cases: Case[] = [
   },
   "relatedLocations": [],
   "course": {
-    "predevelopment": "A system of wedge-shaped marks pressed into wet clay with a reed stylus, developed out of an older accounting practice that used small clay tokens shaped to represent specific goods like livestock or grain.[1] The earliest pictographic tablets appear around 3300 BCE at Uruk; true cuneiform, using signs for sounds as well as pictures, emerges over the following centuries.[2]\n\nIt entered a growing temple-and-palace economy in Sumerian cities that needed to track who owed what, in a world where the only prior record-keeping tool was a set of physical clay tokens, one shape per commodity, that had to be carried, counted, and sealed inside clay envelopes to prevent tampering.[1]",
-    "takeOff": "Cuneiform promised a durable, checkable record. Instead of exchanging or storing a bag of tokens that represented sheep or jars of oil, a scribe could press a symbol into clay, a mark that could be read later, copied, and used to settle a dispute over a transaction.[1] Administrators no longer needed to physically hold the goods, or their token stand-ins, to prove a claim about them.\n\nThe clearest evidence in the sources used here is technical rather than social: cuneiform itself took centuries to move from simple pictographs to a flexible script, and scribes kept relying on the older token system alongside emerging writing throughout much of that transition.[2] No organized resistance to writing itself shows up in the sources reviewed for this case.",
-    "acceleration": "By around 2600 BCE, cuneiform had developed enough flexibility to record abstract ideas and personal names, not merely counts of goods, opening the way to king lists, legal texts, and eventually literature.[2] What began as an accounting tool became a general-purpose writing system.\n\nSumerian institutions had to build an entire scribal apparatus: training for scribes, a stylus-and-clay production system, and conventions for what counted as an official record. The script itself had to evolve, from pictographs of specific objects toward signs that could represent sounds and abstract ideas, a shift that took several centuries after proto-writing first appeared around 3300 BCE.[2]",
-    "stabilization": "The bureaucrats who first pressed token shapes into clay envelopes to record grain deliveries could not have anticipated that the same medium would eventually carry law codes, literature, and personal letters, uses far beyond the commodity accounting that gave rise to it.[1]"
+    "predevelopment": "Cuneiform is a script of wedge-shaped marks pressed into wet clay with a reed stylus.[1] Its earliest known texts come from the Eana temple precinct at Uruk, in the Late Uruk period. The conventional date is about 3200 BCE, but the tablets were found in rubbish used as building fill and cannot be dated precisely.[1] In this first phase, called Uruk IV, most signs were pictures drawn with a pointed stylus. The straight, wedge-like strokes that give the script its name came about a century later, in the Uruk III phase, and the signs kept changing well into the third millennium.[1]\n\nIt entered a fast-growing city whose temple economy needed records of production, goods, and labor.[1] Several record-keeping devices were already in use: cylinder seals, numerical tablets, and small clay tokens, some of them sealed inside hollow clay balls called envelopes.[1] Schmandt-Besserat dates the earliest tokens to about 8000 BCE. Most envelopes carry seal impressions, and some also carry marks that repeat the tokens inside.[2] The tokens were pressed onto the outside before sealing so that the contents could be checked without breaking the envelope.[3]",
+    "takeOff": "Writing offered a fuller record than the earlier devices. About 90 percent of the earliest tablets are administrative: receipts and expenditures that name the goods, their quantities, and the people and institutions involved.[1] Woods describes writing as a more complete answer to bookkeeping problems that seals, tokens, and numerical tablets had each solved only in part.[1]\n\nThe clearest evidence in the sources used here is technical rather than social. Numerical tablets, with numbers but no word signs, came just before proto-cuneiform, and some of their numerals seem to have been made by pressing tokens into the clay.[1] In Schmandt-Besserat's chronology, tokens and writing overlapped from about 3200 to 3000 BCE, after which the token system declined.[2] A widely repeated account, made famous by Schmandt-Besserat, holds that the word signs of cuneiform grew directly out of the shapes of clay tokens.[1][2] Woods finds many of her matches between tokens and signs implausible: what can be shown is a link between token impressions and the number signs, while most word signs were probably invented along with writing itself.[1] No organized resistance to writing itself shows up in the sources reviewed for this case.",
+    "acceleration": "Signs used for their sound, made by the rebus principle, played only a minor role at first. They began to play a large and growing role in the first quarter of the third millennium.[1] Schmandt-Besserat ties this step to the writing of personal names on economic tablets around 3000 BCE.[3] Religious texts, historical documents, letters, and literature appear only from about the middle of the third millennium, some seven hundred years or more after the first tablets.[1] What began as an accounting tool became a general-purpose writing system.\n\nWriting needed trained scribes. Lexical lists, long thematic lists of words such as the Standard Professions List, were already used in the archaic period to teach signs and vocabulary, and a student's practice tablet survives from the Uruk III phase.[1] The script itself also changed over several centuries. Signs lost their pictorial look, the number of signs fell from about 900 to about 600, and the order of signs came to follow the order of speech only in the second half of the third millennium.[1]",
+    "stabilization": "The officials who first pressed tokens onto clay envelopes could not have foreseen that the same medium would later carry religious texts, historical records, letters, and literature.[1] Cuneiform was adapted to write many unrelated languages, among them Akkadian, Elamite, and Hittite, and it was still written in the first century CE, more than three thousand years after its invention.[1]"
   },
   "questionsForPresent": [
-    "How often does a record-keeping tool built for one narrow purpose, like tracking debts, end up becoming the substrate for something much larger, like law or literature?[1][2]",
+    "How often does a record-keeping tool built for one narrow purpose, like bookkeeping, end up carrying something much larger, like letters or literature?[1]",
     "When a new record format makes claims easier to verify, what happens to the older forms of trust, like a physical token or a witnessed handshake, that it displaces?"
   ],
-  "caution": "Dates for the earliest tokens (9th millennium BCE) and the emergence of true cuneiform (c. 3300-2600 BCE) are drawn from archaeological and epigraphic reconstruction and should be read as approximate scholarly ranges, not precise calendar dates. This is a prehistoric-to-early-historic case; direct evidence of individual reactions to the new technology is largely absent from the record, and this case says so rather than inventing it.",
-  "uncertaintyNotes": "The token-to-writing theory is most closely associated with archaeologist Denise Schmandt-Besserat and is widely cited, but it is a scholarly interpretation of fragmentary evidence, and some specialists debate details of the transition rather than treating it as settled.",
+  "caution": "Dates for the earliest tokens (about 8000 BCE in Schmandt-Besserat's chronology) and for the first tablets (conventionally about 3200 BCE) come from archaeological reconstruction and should be read as approximate ranges.[1][2] The Uruk tablets were found in secondary rubbish deposits, and the single radiocarbon sample from their context, about 3500 to 3390 BCE, must be used with caution.[1] Most scholars assume the earliest texts record Sumerian, but the direct evidence rests on perhaps fifteen phonetic writings.[1] This is a prehistoric-to-early-historic case; direct evidence of individual reactions to the new technology is largely absent from the record, and this case says so rather than inventing it.",
+  "uncertaintyNotes": "The token-to-writing theory is most closely associated with Denise Schmandt-Besserat; Woods, citing Paul Zimansky, rejects many of her token-to-sign matches and accepts only a link between token impressions and number signs. The earlier claim that envelopes were sealed to prevent tampering was narrowed, because the sources show seal impressions and outside marks for checking contents but do not state a tamper-proofing purpose. The earlier claim that tokens were the only prior record-keeping tool was corrected, because seals and numerical tablets were also in use. The date of the first tablets was changed from about 3300 BCE to the conventional date of about 3200 BCE, with a note that it is uncertain. The claim that scribes relied on tokens alongside writing through much of the transition was narrowed to Schmandt-Besserat's overlap of about 3200 to 3000 BCE. The claim that cuneiform could record abstract ideas and personal names by about 2600 BCE was replaced with the sources' timing for phonetic signs and for new kinds of texts. King lists, legal texts, and law codes were cut because the sources used here do not cover them. Claims that written records were used to settle disputes, that administrators no longer had to hold goods, that there were conventions for official records, and that the first envelopes recorded grain deliveries were cut because no source used here supports them.",
   "sources": [
     {
-      "citation": "Denise Schmandt-Besserat, \"From Accounting to Writing,\" University of Texas at Austin",
-      "url": "https://sites.utexas.edu/dsb/tokens/from-accounting-to-writing/",
-      "note": "Scholarly account of the token-to-cuneiform transition by the archaeologist who developed the theory."
+      "citation": "Christopher Woods, \"The Earliest Mesopotamian Writing,\" in Visible Language: Inventions of Writing in the Ancient Middle East and Beyond, ed. Christopher Woods, with Geoff Emberling and Emily Teeter, Oriental Institute Museum Publications 32 (Chicago: Oriental Institute of the University of Chicago, 2010), 33–50.",
+      "url": "https://oi-idb-static.uchicago.edu/multimedia/81/OIMP%2032%20-%20Woods,%20Chris%20-%20Visible%20Language.pdf",
+      "note": "Scholarly chapter from the University of Chicago's Oriental Institute supporting the Uruk origin and dating problems, the Uruk IV and Uruk III script phases, the administrative content of the archaic tablets, earlier devices (seals, numerical tablets, tokens and envelopes), the critique of Schmandt-Besserat's token-to-sign theory, the late rise of phonetic signs and of non-administrative genres, lexical lists and scribal training, and the script's later spread and long use."
     },
     {
-      "citation": "Wikipedia, \"Cuneiform\"",
-      "url": "https://en.wikipedia.org/wiki/Cuneiform",
-      "note": "Overview of cuneiform's timeline, from proto-writing at Uruk to its use for law, literature, and administration."
+      "citation": "Denise Schmandt-Besserat, \"Tokens: Facts and Interpretation,\" Visible Language 20, no. 3 (Summer 1986): 250–273.",
+      "url": "https://sites.utexas.edu/dsb/wp-content/uploads/sites/3043/2021/10/New-Tokens-FactsandInterpretationVisibleLanguage.pdf",
+      "note": "Journal article by the originator of the token theory, supporting her token chronology (from about 8000 BCE, overlap with writing about 3200 to 3000 BCE, then decline), the seal impressions and token markings on envelopes, and her argument that tokens led to writing."
+    },
+    {
+      "citation": "Denise Schmandt-Besserat, \"From Accounting to Writing,\" University of Texas at Austin, last updated April 25, 2015.",
+      "url": "https://sites.utexas.edu/dsb/tokens/from-accounting-to-writing/",
+      "note": "The token theorist's own summary on her university site, supporting that tokens were impressed on envelopes so the contents could be checked without breaking them, and that personal names written with phonetic signs appeared on economic tablets around 3000 BCE."
     }
   ]
 },
@@ -914,7 +1304,7 @@ export const cases: Case[] = [
     "label": "Richmond Palace, England",
     "latitude": 51.4613,
     "longitude": -0.3037,
-    "role": "Site of Harington's 1596 flush toilet, installed for Queen Elizabeth I"
+    "role": "Said to be where Harington's flush toilet was installed for Queen Elizabeth I, a story resting only on his own undated epigram"
   },
   "relatedLocations": [
     {
@@ -925,32 +1315,47 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "A toilet that used a rush of water to carry waste away through a valve, rather than relying on a pit, pot, or passive drain. Water-flushed latrines connected to covered drains existed in Indus Valley cities like Mohenjo-daro by around 2500 BCE.[3] Millennia later, English courtier Sir John Harington described a very different, self-contained mechanical version in 1596: an oval bowl sealed with pitch and wax, fed by an upstairs cistern, flushed by opening a leather-faced valve with a lever, using about 7.5 gallons of water per flush.[1]\n\nIn Renaissance England, a world where even wealthy households relied on chamber pots and close stools, and human waste was carried out by hand or dumped into streets and cesspits. Indoor plumbing in the modern sense did not exist.[1]",
-    "takeOff": "Harington's device promised what a chamber pot could not: waste carried away by water at the moment of use, without odor lingering in the room.[1] Queen Elizabeth I was impressed enough to have Harington install one at Richmond Palace in 1598.[1][2]\n\nDespite working and having royal backing, Harington's toilet barely spread. Some members of the nobility adopted it, but the broader public stayed with chamber pots, and no comparable device saw wide use for almost two hundred years.[1] Part of the barrier was structural: Harington's design still needed a functioning water supply and drain to be worth the trouble, infrastructure most households and towns simply did not have.",
-    "acceleration": "Cumming's 1775 patent for an S-shaped trap turned the flush toilet from a novelty into a device that could plausibly be installed in ordinary homes without making them smell worse.[1] Widespread adoption still waited on 19th-century urban water and sewer infrastructure.\n\nIt took a specific mechanical fix to make the flush toilet reliable enough to spread more widely: the S-trap valve patented by Scottish inventor Alexander Cumming in 1775, which trapped a plug of water that blocked sewer gas and odor from re-entering the room.[1] Beyond the device itself, cities eventually needed piped water supplies and sewer connections for flush toilets to function at scale, infrastructure that took another century of municipal investment to build out.",
-    "stabilization": "Neither Harington's contemporaries nor Cumming's had a germ theory of disease, so nobody installing an early flush toilet understood it as also solving a public health problem; the connection between sewage-contaminated water and disease transmission wasn't demonstrated until John Snow's cholera investigations in the 1850s, more than two centuries after Harington's device.[1]"
+    "predevelopment": "A flush toilet uses a rush of water to carry waste out of a bowl, instead of leaving it in a pit, pot, or open drain. Houses in Indus Valley cities such as Mohenjo-daro and Harappa had latrines by the middle of the third millennium BCE, with chutes that carried waste into street drains or cesspits.[3] Millennia later, the English courtier Sir John Harington published plans for a very different, self-contained version in 1596. A cistern holding \"a barrel or upward\" fed water through a lead pipe into an oval bowl lined with pitch, rosin, and wax. A brass sluice at the bottom of the bowl was opened with a key turned on a screw, and the bowl was then left with half a foot of clean water in it.[1][2]\n\nIn Renaissance England, most people used privies, called jakes, built over cesspits or running water, or close stools whose pots had to be emptied. Towns struggled to stop people throwing filth into streets and churchyards.[1][2]",
+    "takeOff": "Harington's device promised to keep a privy free of smell. Standing water in the bowl blocked air from the vault below, and a flush emptied it. If water was scarce, he wrote, once a day was enough.[1] The story is often told that Queen Elizabeth I was so impressed that she had one installed at Richmond Palace. The evidence is thinner. An undated epigram by Harington, addressed to the ladies of the queen's privy chamber, describes one of his devices working in their new privy at Richmond, while the book itself caused him political trouble.[1][2]\n\nHarington's toilet barely spread. He urged courtiers such as Lord Burghley and Robert Cecil to install it, and by 1602 several had been built, though some worked poorly because of workmen's errors. In 1611 King James asked him to alter the devices at Theobalds and Hampton Court.[2] But the book had little practical effect, and no similar device was patented until 1775.[2] Part of the barrier was structural. Harington's design used extra water but did nothing about where the waste went after it left the bowl. Without drains to carry it away, the extra water only filled cesspits faster.[2]",
+    "acceleration": "Water closets were already in use in some houses by 1775. That year the Scottish watchmaker Alexander Cumming received the first British patent for one.[4][5] His design used a sliding valve under the bowl and a soil pipe bent into a curve below it, which always held enough water to block smells from the drain.[5] Cumming is often credited with inventing the water trap, but his own specification says the stink-trap \"hitherto used for water-closets is too well known to require a description.\" His claim was a trap whose water was fully flushed out and replaced each time the closet was used.[4][5] Patents by Lemuel Prosser in 1777 and Joseph Bramah in 1778 followed.[4]\n\nThe device alone did not make the flush toilet common. Most houses had no running water, and there were no sewers for the waste to flow into.[4] Water closets came into wider use only in the mid-1800s. By 1849 they had largely replaced cesspools in London, and the sewage they sent into the Thames made the river far dirtier.[2][6]",
+    "stabilization": "Neither Harington's contemporaries nor Cumming's had a germ theory of disease. Even so, the idea that no one then saw the flush toilet as a health measure is wrong. Harington followed the common medical view that foul air from privies spread disease, and he told Robert Cecil his device was \"above all in tyme of infeccion most holsome.\"[2] The link between sewage in drinking water and disease came much later. In 1855 John Snow argued, with evidence from London's cholera epidemics, that cholera spread when the waste of the sick got into drinking water, through wells or through sewers that drained into rivers.[6]"
   },
   "questionsForPresent": [
-    "Harington's toilet worked and had royal endorsement, yet went almost unused for nearly two centuries. What made adoption depend on infrastructure and habit rather than function alone?[1]",
-    "How do you tell, at the time, whether a working invention is stalled because of a fixable technical flaw, like Cumming's later valve, or because the surrounding world simply is not built to use it yet?"
+    "Harington's toilet worked and was installed in royal palaces, yet it saw little use for nearly two centuries. What made adoption depend on infrastructure and habit rather than function alone?[2]",
+    "How do you tell, at the time, whether a working invention is stalled because of a fixable technical flaw, like the one Cumming's later trap addressed, or because the surrounding world simply is not built to use it yet?"
   ],
-  "caution": "The claim that the Indus Valley had water-flushed latrines by c. 2500 BCE describes archaeological drainage evidence, and precise dating, and how closely these systems resembled a modern flush toilet rather than a drained latrine, varies by source. Harington's 1596 device is well documented by his own writing, but the sources used here describe the roughly two-century adoption gap qualitatively rather than with hard adoption numbers.",
-  "uncertaintyNotes": "Sources credit Alexander Cumming's 1775 patent as the key technical fix; the underlying trap concept was refined further by Joseph Bramah shortly after, so the 18th-century improvement was the work of more than one inventor.",
+  "caution": "Whether the Indus latrines were flushed with water, and how closely they resembled a modern flush toilet rather than a drained latrine, is uncertain. Early excavators misidentified many of them as burial urns or sump pots, and only wealthier households had them.[3] Harington's 1596 device is well documented in his own book, but how many were built is known only from scattered letters and epigrams, and the roughly two-century adoption gap is described only in qualitative terms.[1][2]",
+  "uncertaintyNotes": "The earlier text said Harington's design used about 7.5 gallons per flush, had a leather-faced valve, and was worked by a lever; Harington's own description gives none of these, so they were replaced with his account of a brass sluice opened by a key. The earlier text dated the Richmond Palace toilet to 1598; no source found gives a date, so the date was cut. The claim that Harington's device carried waste away at the moment of use was narrowed, because he wrote that once a day was enough when water was scarce. The statement that indoor plumbing in the modern sense did not exist was cut as unsourced. The claim that Cumming's patent made the flush toilet fit for ordinary homes was cut, because the National Archives notes that most houses lacked running water and sewers. Joseph Bramah's 1778 patent improved Cumming's valve, replacing the slider with a valve worked by a handle that seated against the bowl; it did not refine the trap, as the earlier text said. Sources differ on how fast water closets spread: John Snow describes their near-universal adoption in London by 1849, while the National Archives says earth closets stayed more common in Britain for more than a hundred years after 1775.[4][6]",
   "sources": [
     {
-      "citation": "HISTORY.com, \"Who Invented the Flush Toilet?\"",
-      "url": "https://www.history.com/articles/who-invented-the-flush-toilet",
-      "note": "Overview of Harington's 1596 device, Elizabeth I's toilet, and Cumming's 1775 S-trap."
+      "citation": "Sir John Harington, *The Metamorphosis of Ajax: A Cloacinean Satire; with the Anatomy and Apology* (first published London: Richard Field, 1596; reprint, Chiswick: C. Whittingham, 1814), Anatomy, 7–13; epigram \"To the Ladies of the Queen's Privy Chamber, at the making of their perfumed Privy at Richmond,\" xvii–xviii.",
+      "url": "https://archive.org/details/b29340925",
+      "note": "Primary source. Harington's own description and costed plans of his privy (cistern, oval bowl dressed with pitch, rosin, and wax, brass sluice opened by a key, standing water, once-a-day flushing when water is scarce, close-stool comparison) and his epigram on the privy at Richmond."
     },
     {
-      "citation": "Historic UK, \"Sir John Harrington: inventor of the toilet or loo\"",
-      "url": "https://www.historic-uk.com/CultureUK/The-Throne-of-Sir-John-Harrington/",
-      "note": "Background on Harington's biography and the reception of his invention."
+      "citation": "Dolly Jørgensen, \"The Metamorphosis of Ajax, Jakes, and Early Modern Urban Sanitation,\" *Early English Studies* 3 (2010): 1–31.",
+      "url": "https://earlymodernstudiesjournal.org/wp-content/uploads/2022/05/jorgensen3.pdf",
+      "note": "Peer-reviewed study of Harington's privy: early modern jakes, cesspits, and street dumping; Harington's health reasoning; installations for courtiers, at Richmond, and for King James; the book's political trouble and little practical effect; the drainage problem; and wider water-closet use in the mid-1800s."
     },
     {
-      "citation": "Wikipedia, \"Sanitation of the Indus Valley Civilisation\"",
-      "url": "https://en.wikipedia.org/wiki/Sanitation_of_the_Indus_Valley_Civilisation",
-      "note": "Evidence for early water-flushed latrines and drains in Indus Valley cities."
+      "citation": "Georgios Antoniou, Giovanni De Feo, Franz Fardin, Aldo Tamburrino, Saifullah Khan, Fang Tie, Ieva Reklaityte, et al., \"Evolution of Toilets Worldwide through the Millennia,\" *Sustainability* 8, no. 8 (2016): 779, https://doi.org/10.3390/su8080779.",
+      "url": "https://doi.org/10.3390/su8080779",
+      "note": "Peer-reviewed review supporting mid-third-millennium BCE latrines at Mohenjo-daro and Harappa with chutes to street drains or cesspits, their use by wealthier households, and early misidentification of toilets as urns or sump pots."
+    },
+    {
+      "citation": "The National Archives (UK), \"Innovations in Toilet Design,\" In Pictures, describing Alexander Cumming's patent no. 1105 (11 November 1775, C 54/6441), Lemuel Prosser's patent no. 1160 (1777, C 210/18), and Joseph Bramah's patent no. 1177 (1778, C 54/6490).",
+      "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-topic/business-finance-and-innovation/toilet-design/",
+      "note": "Archival description of the first three British water-closet patents (Cumming 1775, Prosser 1777, Bramah 1778 with its handle-worked valves), and of the lack of running water and sewers that kept earth closets more common for over a century."
+    },
+    {
+      "citation": "S. Stevens Hellyer, *The Principles and Practice of Plumbing* (London: George Bell, 1891), 194–198.",
+      "url": "https://archive.org/details/principlespracti00hellrich",
+      "note": "Quotes the text and drawing of Cumming's 1775 specification (slider valve, recurved soil pipe holding water, earlier stink-traps \"too well known to require a description\"), notes that water closets and soil pipes were already in use, and compares Bramah's valve with Cumming's slider."
+    },
+    {
+      "citation": "John Snow, *On the Mode of Communication of Cholera*, 2nd ed. (London: John Churchill, 1855), 21–22, 60.",
+      "url": "https://archive.org/details/b28985266",
+      "note": "Primary source. Snow's argument that cholera spread through drinking water contaminated by the evacuations of the sick, and his statement that by 1849 water closets had almost everywhere replaced cesspools in London, making the Thames more impure."
     }
   ]
 },
@@ -986,32 +1391,42 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "Brick-lined channels running beneath city streets, carrying household and street waste away by flowing water into pits or waterways, rather than leaving it in the open. Mohenjo-daro's sewer network, dating to roughly 2600 BCE, is described as the oldest known example of a complex, citywide sewer system, with drains from individual houses connecting to larger public channels.[2] Rome later built its own large sewer, the Cloaca Maxima, which is still partly in use today.[1]\n\nIt entered dense early cities where waste disposal had previously meant open pits, street dumping, or no organized system at all. In the Indus Valley, this infrastructure was built alongside planned street grids and household bathing areas, suggesting sanitation was treated as a basic feature of urban design.[2]",
-    "takeOff": "Underground sewers promised cleaner streets and less standing waste near where people lived and drew water, an improvement in daily comfort and, unknowingly at the time, in disease control.[1][2] Roman sewers made a similar promise at a much larger scale, a functioning, waste-free city core for hundreds of thousands of residents.\n\nThe historical record shows less resistance to building sewers than to maintaining them. After the fall of the Roman Empire, sewer infrastructure and the broader practice of organized sanitation were largely abandoned in Western Europe for well over a thousand years, with little progress made until the 19th century.[1] That collapse reflected institutional loss rather than active opposition: the administrative capacity and public investment needed to run citywide sanitation systems disappeared along with the empire that had built them.",
-    "acceleration": "John Snow's 1854 investigation of a London cholera outbreak, tracing cases to a single contaminated water pump on Broad Street, gave 19th-century sanitary reformers the causal evidence needed to justify large, expensive sewer construction as a matter of public health rather than civic tidiness.[1] Municipal sewer-building accelerated sharply afterward.\n\nCities needed both a reason and the money to rebuild what Rome had lost. Repeated, deadly cholera epidemics starting in the 1830s supplied the reason, and a wave of municipal sanitation programs across the 19th century supplied the investment, restoring and expanding sewer systems that had been absent from most of Western Europe for centuries.[1]",
-    "stabilization": "For most of this history, from Mohenjo-daro through Rome to early 19th-century London, nobody understood the specific mechanism connecting sewage-contaminated water to disease. Builders of ancient sewers could observe that clean streets felt better; they could not have known they were also interrupting a chain of waterborne infection that would not be scientifically demonstrated until the 1850s.[1]"
+    "predevelopment": "Brick-lined channels ran along or beneath city streets, carrying household and street waste away by flowing water into pits or waterways, rather than leaving it in the open.[1][2] In the Indus Valley, centralized sanitation with sewers first appeared during the Mature Harappan period, about 2600 to 1900 BCE, at sites including Mohenjo-daro, Harappa and Lothal. Drains of standardized baked brick ran along the streets, and wastewater from houses passed through brick-lined pits into larger drains.[1] Mohenjo-daro's network is among the earliest known citywide sewer systems, though drainage systems of similar age are known from Minoan Crete.[1] Rome later built its own large sewer, the Cloaca Maxima. It began as an open channel under Rome's early kings, in the late seventh or sixth century BCE, and was later enlarged, extended and roofed over.[1][2] The historian Livy called it \"a subterranean tunnel to receive all the sewage of the City.\"[3]\n\nIt entered dense early cities where waste disposal otherwise meant pits, street dumping, or no organized system at all. Even in the Indus cities, houses not on the network still relied on soak-pits and pierced jars.[1] Bathrooms and lavatories were often placed on the street side of houses, next to the drains, with wells in an adjacent room, which suggests sanitation was treated as part of how houses and streets were laid out.[1]",
+    "takeOff": "Underground sewers promised cleaner streets and less standing waste near where people lived and drew water, an improvement in daily comfort and, unknowingly at the time, in disease control.[1][2] Roman sewers made a similar promise at a much larger scale, though plenty of excrement was still dumped in Rome's streets and public places.[2]\n\nThe historical record shows sewers failing more through lack of upkeep than through opposition to building them. The crisis in maintaining Roman city sewers came in the third and fourth centuries CE, and as urban government broke down in the Early Middle Ages, sewers were neither kept up nor newly built.[1] It is often said that sewers vanished from Europe entirely after Rome, and an earlier version of this case said so. In fact some Roman sewers stayed in use, as at Pavia and Fano, and historians have asked how much of the common view rests only on missing records.[1] Across most of Western Europe, little progress was made until the 19th century, while the medieval Islamic world kept such systems in use.[1][2]",
+    "acceleration": "Cholera epidemics struck London in 1831 to 1832, 1848 to 1849, and 1853 to 1854.[1] In 1854 John Snow traced a severe outbreak around Broad Street, Golden Square, to a single public pump, and the parish removed the pump's handle on his advice.[4] Snow is often credited with giving reformers the proof that justified London's new sewers. Yet few officials accepted his water theory before his death in 1858, and Parliament approved Joseph Bazalgette's main drainage plan only after the \"Great Stink\" of the Thames that summer.[5] Construction began in 1859.[2]\n\nCities needed both a reason and the money to rebuild what Rome had lost. Repeated cholera epidemics from the 1830s supplied much of the reason. In Paris, where poor sanitation was blamed for spreading cholera, the sewers were restored and enlarged after 1830, and modern sewerage spread across European cities mainly after 1850.[1] In London, Bazalgette built the intercepting sewers between 1859 and 1875. The 1866 epidemic, London's last, was confined to a small area of the East End that was not yet connected to the new system.[2][5]",
+    "stabilization": "For most of this history, from Mohenjo-daro through Rome to early 19th-century London, nobody understood the specific mechanism connecting sewage-contaminated water to disease. Builders of ancient sewers could observe that clean streets felt better; they could not have known they were also interrupting a chain of waterborne infection. Snow argued the waterborne case for cholera in the 1850s, but few were convinced by the time he died in 1858, and London's great sewers were approved after a summer of overwhelming smell rather than on the strength of his evidence.[4][5]"
   },
   "questionsForPresent": [
-    "Roman-level sewer infrastructure was allowed to decay and went unrebuilt for over a thousand years. What combination of institutional and economic conditions leads a society to let known, working infrastructure lapse rather than maintain it?[1]",
-    "It took a specific, legible causal story, Snow's pump, to convert general unease about dirty water into large public investment. What would an equivalent, legible piece of evidence look like for a diffuse, hard-to-trace harm today?"
+    "After Rome, sewers across most of Western Europe were left to decay as city government broke down, though a few cities kept theirs working. What combination of institutional and economic conditions leads a society to let known, working infrastructure lapse rather than maintain it?[1]",
+    "London approved its main drainage after a harm people could smell, the Great Stink, while Snow's evidence about drinking water was still doubted.[5] What would it take for a diffuse, hard-to-trace harm today to win that kind of public investment without a crisis people can sense directly?"
   ],
-  "caution": "This case spans roughly 4,500 years across multiple civilizations, and the dating for ancient sewers, c. 2600 BCE for Mohenjo-daro, is an archaeological estimate rather than a precise date. The claim that Roman sanitation concepts were largely abandoned after the empire's fall is a broad generalization drawn from a museum overview source; the actual picture across medieval Europe was more regionally uneven than a single sentence can capture.",
-  "uncertaintyNotes": "Sources vary on exactly how sophisticated Indus Valley sewer channels were compared to simple covered drains; this case describes them as brick-lined channels per the sources found, without asserting a level of hydraulic engineering sophistication beyond what those sources state.",
+  "caution": "This case spans roughly 4,500 years across multiple civilizations. The date of about 2600 BCE for the start of the Mature Harappan period, when the Indus sewers appeared, is an archaeological estimate rather than a precise date. Sanitation in medieval Europe is poorly documented and varied from city to city, so the broad statements here about decline after Rome are generalizations.[1]",
+  "uncertaintyNotes": "Sources vary on exactly how sophisticated Indus Valley sewer channels were compared to simple covered drains; this case describes them only as the sources found do. The earlier claim that Mohenjo-daro had the oldest known citywide sewer system was narrowed to \"among the earliest,\" because the review consulted dates Minoan drainage systems to the same era. The claim that Indus sewers were built alongside planned street grids was cut, because the sources that could be opened do not state it. The claim that the Cloaca Maxima is still partly in use today was cut, because no acceptable source opened for this case confirms how much it still carries. Ancient tradition credits the Cloaca Maxima to the Tarquin kings, but sources differ on which one (the review cited dates it to Tarquinius Priscus, while Livy describes it in the reign of Tarquinius Superbus), so the case gives only a broad date. The claim that Rome's sewers served hundreds of thousands of residents was cut as unsupported by the sources found. The claim that Snow's 1854 work supplied the evidence that justified sewer building was corrected, because the sources show his theory was not officially accepted when London's sewers were approved. The claim that municipal sewer building \"accelerated sharply\" after 1854 was narrowed to what the sources state about Paris, London and European cities after 1850. The claim that waterborne infection was scientifically demonstrated in the 1850s was narrowed to say that Snow argued it then but convinced few.",
   "sources": [
     {
-      "citation": "Science Museum (UK), \"Flushed away: Sewers through history\"",
+      "citation": "Giovanni De Feo, George Antoniou, Hilal Franz Fardin, Fatma El-Gohary, Xiao Yun Zheng, Ieva Reklaityte, David Butler, Stavros Yannopoulos, and Andreas N. Angelakis, \"The Historical Development of Sewers Worldwide,\" *Sustainability* 6, no. 6 (2014): 3936–3974.",
+      "url": "https://doi.org/10.3390/su6063936",
+      "note": "Peer-reviewed review supporting the Harappan sewer dates, construction and household connections, the Minoan comparison, the Cloaca Maxima's origin and enlargement, the post-Roman decline and its exceptions, the London cholera years, and the 19th-century rebuilding of sewers in Paris and Europe."
+    },
+    {
+      "citation": "Science Museum, \"Flushed Away: Sewers through History,\" Science Museum, London, published February 2, 2021.",
       "url": "https://www.sciencemuseum.org.uk/objects-and-stories/everyday-wonders/flushed-away-sewers-through-history",
-      "note": "Overview spanning Indus Valley, Roman, and 19th-century European sewer history, including the cholera link and Snow's 1854 investigation."
+      "note": "Museum overview supporting Indus waste carried by flowing water to watercourses or pits, the Cloaca Maxima's growth from open drains, street dumping in Rome, medieval Islamic sewers, the start of London's sewer construction in 1859, and the 1866 outbreak in unconnected districts."
     },
     {
-      "citation": "Wikipedia, \"Sanitation of the Indus Valley Civilisation\"",
-      "url": "https://en.wikipedia.org/wiki/Sanitation_of_the_Indus_Valley_Civilisation",
-      "note": "Detail on Mohenjo-daro's sewer network and household drainage connections."
+      "citation": "Livy, *History of Rome*, book 1, chapter 56, trans. Canon Roberts (New York: E. P. Dutton, 1912), Perseus Digital Library.",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0026:book=1:chapter=56",
+      "note": "Primary source. Ancient Roman account describing the Cloaca Maxima as an underground tunnel to receive the city's sewage, built under the Tarquin kings."
     },
     {
-      "citation": "MDPI Sustainability, \"The Historical Development of Sewers Worldwide\"",
-      "url": "https://www.mdpi.com/2071-1050/6/6/3936",
-      "note": "Academic review of sewer history across civilizations, used as corroborating background."
+      "citation": "John Snow, *On the Mode of Communication of Cholera*, 2nd ed., much enlarged (London: John Churchill, 1855), 38–55.",
+      "url": "https://archive.org/details/b28985266",
+      "note": "Primary source. Snow's own account of the 1854 Broad Street, Golden Square outbreak, his tracing of it to the street pump, and the removal of the pump handle on September 8 after he spoke to the parish Board of Guardians."
+    },
+    {
+      "citation": "Stephen Halliday, \"Death and Miasma in Victorian London: An Obstinate Belief,\" *BMJ* 323, no. 7327 (2001): 1469–1471.",
+      "url": "https://doi.org/10.1136/bmj.323.7327.1469",
+      "note": "Peer-reviewed history supporting that Snow's water theory was not accepted in official circles at his death in 1858, that the Great Stink of 1858 prompted Parliament to approve Bazalgette's plans, that Bazalgette built the intercepting sewers from 1859 to 1875, and that the 1866 epidemic was confined to part of Whitechapel."
     }
   ]
 },
@@ -1023,7 +1438,7 @@ export const cases: Case[] = [
   "theme": "farming-and-food-supply",
   "scale": "international-transnational-network",
   "reversibility": "hard-to-reverse",
-  "researchStatus": "research-backed-sources-linked",
+  "researchStatus": "prototype-verification-in-progress",
   "period": "c. 2500 BCE (Sumerian sulfur) to 1962-1972 (Silent Spring and the US ban)",
   "periodStartYear": -2500,
   "geography": "Sumer (ancient); global, especially the United States and malaria-endemic regions (DDT era)",
@@ -1042,34 +1457,54 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "Chemical substances applied deliberately to kill crop-damaging insects. The earliest recorded use is credited to the Sumerians, who applied sulfur compounds against insects around 2500 BCE.[1] Millennia later, Swiss chemist Paul Müller identified DDT's insecticidal properties in 1939, and it was deployed during World War II against mosquitoes carrying malaria and lice carrying typhus.[2]\n\nIn its ancient form, pesticide use entered subsistence agriculture where crop loss to insects was a direct threat to survival. In its DDT-era form, it entered a mid-20th-century world newly confident in industrial chemistry, fighting wartime disease outbreaks and, after the war, seeking ways to boost agricultural yield and eliminate disease-carrying insects on a mass scale.[2]",
-    "takeOff": "DDT was initially seen as remarkably effective and safe, credited with sharply reducing malaria cases starting in the 1940s and used in major public health campaigns; in Sri Lanka it helped bring malaria to near elimination.[2] It looked like a clean technical solution to an old and deadly problem.\n\nResistance came from two directions. Biologically, mosquitoes began developing resistance to DDT by the mid-1950s, undermining its effectiveness within about a decade of widespread use.[2] Culturally and scientifically, Rachel Carson's 1962 book Silent Spring argued that DDT accumulated in the environment and harmed wildlife and potentially human health, catalyzing broad public concern about chemical pesticides generally.[2]",
-    "acceleration": "Silent Spring's publication in 1962 reframed DDT from a public health triumph into an environmental hazard in the American public imagination, and this shift in perception, combined with mounting evidence of insect resistance, led directly to the US ban a decade later in 1972.[2] In malaria-endemic regions where DDT had been effective, the retreat from its use also carried a real cost: after DDT use declined in Sri Lanka, malaria cases surged back into the hundreds of thousands by the late 1960s.[2]\n\nRegulatory systems had to be built essentially from nothing. The United States banned DDT in 1972, a decade after Silent Spring's publication, following the creation of the Environmental Protection Agency and new frameworks for evaluating the environmental and health risk of agricultural chemicals.[2] Agricultural and public health practice had to develop alternative pest-control strategies, including a partial return to biological and organic methods.",
-    "stabilization": "When DDT was first deployed during World War II, nobody could have anticipated that the insects it targeted would evolve resistance within roughly a decade, or that a compound praised for saving lives from malaria would come to be seen, within a generation, as an emblem of environmental recklessness.[2]"
+    "predevelopment": "Chemical substances applied deliberately to kill crop-damaging insects. Histories of pesticides often say the Sumerians used sulfur compounds against insects around 2500 BCE, but this case found no ancient text or excavation report behind that claim. Millennia later, Swiss chemist Paul Müller showed DDT's insecticidal properties in 1939.[1] Means to fight insect-borne disease were in great demand in World War II, and DDT was used against the lice that carry typhus and the mosquitoes that carry malaria.[1][2]\n\nIn its DDT-era form, pesticide use entered a mid-20th-century world fighting wartime disease outbreaks. After the war, DDT became the main tool of the global malaria eradication programme of the 1950s and 1960s.[1] It was also used heavily in farming: US use peaked in 1959 at nearly 80 million pounds, and by 1971 most of it went on cotton.[2]",
+    "takeOff": "DDT was at first used with great effect against malaria, typhus, and other insect-borne diseases, and with few precautions; people and food were often dusted directly.[1][2] Accounts since the 1948 Nobel Prize often credit DDT alone with stopping the 1943-44 typhus epidemic in Naples.[1] The US team's own report says most of the early dusting there used a different louse powder, MYL. It credits dusting in general and could not say how much of each powder was used.[3] In Sri Lanka, DDT spraying was adopted in 1945, and by 1963 the country recorded only 17 malaria cases.[4] It looked like a clean technical solution to an old and deadly problem.\n\nResistance came from two directions. Biologically, houseflies in Greece resisted DDT from 1947, and in 1951 DDT began to fail against a local malaria mosquito after five years of house spraying.[5] Resistance became an obstacle to malaria eradication and one reason the global campaign was abandoned in 1969.[1] Culturally and scientifically, Rachel Carson's 1962 book Silent Spring described the harm DDT and other chemicals did to wildlife, the wider environment, and human health, and it stimulated widespread public concern about pesticides.[1][6]",
+    "acceleration": "Silent Spring's publication in 1962 stimulated widespread public concern over pesticide use in the United States.[6] Insect resistance helped cut US use of DDT, but the 1972 cancellation order rested on findings about DDT's persistence, its spread and build-up in food chains, and its toxic effects.[6] In Sri Lanka, spraying was halted in April 1963 because cases had fallen so low. New cases soon appeared, spraying resumed in affected areas, and over half a million cases were reported by 1969.[4] An earlier version of this case linked that surge to a retreat from DDT. In fact the halt was a decision based on the programme's apparent success, and a 2014 review says the exact reasons for the failure are unclear. DDT resistance was first found in Sri Lanka in 1969.[4]\n\nRegulation passed to a new agency. On 2 December 1970, major responsibility for federal pesticide regulation moved to the new Environmental Protection Agency; the US Department of Agriculture had already begun cancelling some DDT uses in 1969.[6] After a court order that followed a suit by the Environmental Defense Fund, and hearings with 125 expert witnesses, the EPA cancelled nearly all remaining DDT uses on 14 June 1972, a decade after Silent Spring.[6][2] The order took effect on 31 December 1972. Public health and quarantine uses, a few minor crop uses, and exports were exempted.[2]",
+    "stabilization": "Resistance was not wholly unforeseen. The 1948 Nobel Prize presentation speech for Müller already mentioned flies resistant to DDT, though at the time this was seen as a reason to develop new chemicals.[1] Malaria mosquitoes in Greece showed resistance within five years of house spraying.[5] Within a generation, a compound whose discovery had won a Nobel Prize in medicine was cancelled for nearly all uses in the United States on environmental and health grounds.[1][2]"
   },
   "questionsForPresent": [
-    "When a technology that saves lives in one domain, like malaria control, also causes slow, diffuse harm in another, like ecosystem accumulation, who gets to decide which risk outweighs the other, and on what timeline?[2]",
-    "Insects evolved resistance to DDT within about a decade of mass use. What is the equivalent adaptation dynamic to watch for with a technology that changes as fast as, or faster than, the countermeasures against it?"
+    "When a technology that saves lives in one domain, like malaria control, also causes slow, diffuse harm in another, like ecosystem accumulation, who gets to decide which risk outweighs the other, and on what timeline?[1]",
+    "Insects evolved resistance to DDT within a few years of mass use.[5] What is the equivalent adaptation dynamic to watch for with a technology that changes as fast as, or faster than, the countermeasures against it?"
   ],
-  "caution": "The 2500 BCE date for Sumerian sulfur use is a commonly repeated figure in secondary sources but could not be verified here against a primary archaeological or textual citation; treat it as an approximate, frequently cited claim rather than a precisely sourced date. The malaria resurgence figures for Sri Lanka come from a general secondary source rather than a specific epidemiological study and are best read as directionally accurate rather than exact.",
-  "uncertaintyNotes": "Sources vary in how much credit or blame to assign DDT, shaped by an ongoing scientific and policy debate over its ban; this case tries to present both the public health benefit and the environmental and resistance costs as reflected in the source material, rather than resolving that debate.",
+  "caution": "No primary or scholarly source was found for the Sumerian sulfur date of about 2500 BCE. It is repeated in many modern overviews and appears here only as a tradition, without a footnote. The often quoted Naples figure of 1.3 million people treated with DDT in three weeks comes from the 1948 Nobel presentation as repeated in a 2013 European Environment Agency chapter; the 1947 US field report gives different totals and does not separate DDT from MYL. The Sri Lanka figures come from a 2014 review, not the original surveillance records.",
+  "uncertaintyNotes": "Sources vary in how much credit or blame to assign DDT, shaped by an ongoing scientific and policy debate over its ban; this case tries to present both the public health benefit and the environmental and resistance costs as reflected in the source material, rather than resolving that debate. The Sumerian sulfur claim is now presented as an untraced tradition, because no ancient text, excavation report, or scholarly source for it could be found or opened. The sentence on ancient subsistence agriculture was cut because no source supports it. The start of mosquito resistance was moved from the mid-1950s to 1951, and \"within about a decade\" was changed to five years, following the 1953 Greek field report. The claim that resistance and Silent Spring together led directly to the 1972 ban was narrowed: EPA's own 1975 account says resistance reduced DDT use, while the cancellation rested on persistence, build-up in food chains, and toxicity. The Sri Lanka resurgence is no longer tied to a retreat from DDT, because the 2014 review shows spraying was halted in 1963 for apparent success and the causes of the failure remain unclear. \"Regulatory systems built essentially from nothing\" was narrowed, because the USDA was already restricting DDT in 1969 before the EPA took over. The sentence on a partial return to biological and organic methods was cut because no opened source supports it. The claim that nobody could have anticipated resistance was cut, because fly resistance was already noted in 1947 and in the 1948 Nobel presentation. The Naples typhus story was qualified, because the 1947 US field report says most early dusting used MYL powder.",
   "sources": [
     {
-      "citation": "Penn State Extension, \"Core Topic Briefs: History of Pesticides\"",
-      "url": "https://extension.psu.edu/core-topic-briefs-history-of-pesticides",
-      "note": "Overview of pesticide history including the Sumerian sulfur claim."
+      "citation": "Henk Bouwman, Riana Bornman, Henk van den Berg, and Henrik Kylin, \"DDT: Fifty Years since Silent Spring,\" in European Environment Agency, *Late Lessons from Early Warnings: Science, Precaution, Innovation*, EEA Report No. 1/2013 (Copenhagen: European Environment Agency, 2013), chap. 11, 240-259.",
+      "url": "https://www.eea.europa.eu/en/analysis/publications/late-lessons-2/late-lessons-chapters/late-lessons-ii-chapter-11/@@download/file",
+      "note": "Supports Müller's 1939 finding, wartime demand, the commonly repeated Naples account, few early precautions, the malaria eradication programme, resistance reported from 1951 and the 1969 abandonment of eradication, fly resistance in the 1948 Nobel speech, and Silent Spring's focus on harm to the environment and human health."
     },
     {
-      "citation": "US Environmental Protection Agency, \"DDT: A Brief History and Status\"",
-      "url": "https://www.epa.gov/ingredients-used-pesticide-products/ddt-brief-history-and-status",
-      "note": "Federal government account of DDT's discovery, use, resistance, Silent Spring, and the 1972 ban."
+      "citation": "US Environmental Protection Agency, \"DDT Ban Takes Effect,\" press release, December 31, 1972.",
+      "url": "https://www.epa.gov/archive/epa/aboutepa/ddt-ban-takes-effect.html",
+      "note": "Primary source. Supports wartime development and early effective use against malaria and typhus, the 1959 US peak of nearly 80 million pounds, use on cotton by 1971, the 14 June 1972 cancellation on environmental and health grounds, the 31 December 1972 effective date, and the exemptions."
+    },
+    {
+      "citation": "Fred L. Soper, W. A. Davis, F. S. Markham, and L. A. Riehl, \"Typhus Fever in Italy, 1943-1945, and Its Control with Louse Powder,\" *American Journal of Hygiene* 45, no. 3 (May 1947): 305-334, doi:10.1093/oxfordjournals.aje.a119139. Digitized in the Fred L. Soper Papers, National Library of Medicine.",
+      "url": "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101584650X40-doc",
+      "note": "Primary source. The US field team's report that most early dusting in Naples used MYL powder, that the shares of MYL and DDT cannot be determined, and that dusting in general controlled transmission."
+    },
+    {
+      "citation": "Nadira D. Karunaweera, Gawrie N. L. Galappaththy, and Dyann F. Wirth, \"On the Road to Eliminate Malaria in Sri Lanka: Lessons from History, Challenges, Gaps in Knowledge and Research Needs,\" *Malaria Journal* 13 (2014): 59, doi:10.1186/1475-2875-13-59.",
+      "url": "https://doi.org/10.1186/1475-2875-13-59",
+      "note": "Supports Sri Lanka's adoption of DDT spraying in 1945, 17 cases in 1963, the April 1963 halt, over half a million cases by 1969, first DDT resistance there in 1969, and the unclear causes of the failure."
+    },
+    {
+      "citation": "G. A. Livadas and G. Georgopoulos, \"Development of Resistance to DDT by Anopheles sacharovi in Greece,\" *Bulletin of the World Health Organization* 8, no. 4 (1953): 497-511.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2554166/",
+      "note": "Primary source. Field report that houseflies in Greece resisted DDT from 1947 and that DDT began to fail against the malaria mosquito A. sacharovi in 1951, after house spraying began in 1946."
+    },
+    {
+      "citation": "US Environmental Protection Agency, *DDT, A Review of Scientific and Economic Aspects of the Decision to Ban Its Use as a Pesticide*, EPA-540/1-75-022, prepared for the House Committee on Appropriations (July 1975), excerpted as \"DDT Regulatory History: A Brief Survey (to 1975).\"",
+      "url": "https://www.epa.gov/archive/epa/aboutepa/ddt-regulatory-history-brief-survey-1975.html",
+      "note": "Primary source. Government record that Silent Spring stimulated public concern, that resistance helped reduce DDT use, that pesticide regulation passed to the EPA on 2 December 1970, the 1969 USDA actions, the EDF suit and hearings, and the grounds of the 1972 order."
     }
   ]
 },
   {
   "id": "standard-measures-indus-mesopotamia-weights",
   "title": "Standard Measures",
-  "subtitle": "Traders on opposite ends of the Indus Valley used the same weight to a fraction of a gram, for roughly five hundred years.",
+  "subtitle": "Traders in Indus cities hundreds of miles apart used the same weight unit, matching to a fraction of a gram, for as long as the cities were occupied.",
   "category": "knowledge-and-communication",
   "theme": "measures-and-standards",
   "scale": "civilizational-long-horizon",
@@ -1092,27 +1527,47 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "A standardized system of small cubical stone weights, mostly cut from banded grey chert, built on a binary progression, 1, 2, 4, 8, 16, 32, and on up to 12,800 times a base unit, with the most common weight, about 13.7 grams, used across the civilization.[1] Weight-based standardization appears in the Indus region during the transition from Pre- to Mature Harappan phases, roughly 2800 to 2600 BCE, around the same general period comparable systems emerge in Mesopotamia, Egypt, and Elam.[1][2]\n\nIt entered a large, trade-dependent civilization spanning cities and towns across a wide geography, where merchants needed a way to guarantee that a unit of grain or a measure of precious goods meant the same thing in one city as in another, without the kind of centralized monumental state apparatus visible in contemporary Egypt or Mesopotamia.",
-    "takeOff": "A shared weight standard promised fair, verifiable trade: a buyer and seller in different cities could use the same physical reference to agree that a transaction was honest, and smaller weights let merchants price luxury goods precisely while larger weights suited bulk goods like grain.[1]\n\nThe sources used for this case describe no organized resistance to standardized weights; if anything, the evidence points the other way. Archaeologists found no statistically significant difference in weight values across excavation layers spanning about 500 years, suggesting the standard was maintained with unusual consistency rather than contested or eroded over time.[1] This is a case where the record shows durable compliance rather than friction.",
-    "acceleration": "The shift from small-scale binary ratios for everyday trade to a decimal system for larger weights, letting the same underlying standard scale from a pinch of luxury goods to a bulk shipment of grain, let one calibrated system serve the full range of Indus commerce.[1]\n\nWeight standardization required investment in precision manufacturing, cutting and calibrating stone cubes to consistent mass, and, implicitly, some form of shared authority or convention enforcing that a given weight in one town matched the same weight in another, across a civilization whose political structure remains poorly understood because its script is undeciphered.[1]",
-    "stabilization": "Indus merchants calibrating their weights against a shared 13.7-gram standard had no way to know their system would outlast their cities; the Indus script remains undeciphered, so much of what the weights tell historians about Indus governance is inferred from the weights themselves rather than from contemporary texts.[1]"
+    "predevelopment": "A standardized system of small stone weights, mostly cubes cut from chert, built on a binary progression, 1, 2, 4, 8, 16, 32, 64, and then larger multiples on up to 12,800 times a base unit of about 0.86 grams.[1][2] The most common weight was about 13.7 grams, sixteen times the unit.[2] Weighing equipment appears in the Indus Valley in the late Early Harappan period, roughly 2800 to 2600 BCE, a few centuries after the earliest known weights in Egypt (about 3100 BCE) and Mesopotamia (about 3000 BCE).[3]\n\nIt entered the first urban society of the greater Indus Valley, a civilization of cities and towns spread across a wide area, where trade between cities needed some way to make a unit of goods mean the same thing in one place as in another.[4]",
+    "takeOff": "A shared weight standard promised fair, checkable trade: a buyer and seller in different cities could use the same physical reference. A. S. Hemmy, who analysed the weights in the 1930s, found that weights from Mohenjo-daro and Harappa followed the same system, with base units of 0.856 and 0.860 grams, and that there was no local variation between the two sites.[1]\n\nThe sources used for this case describe no organized resistance to standardized weights; if anything, the evidence points the other way. Hemmy compared weights from the earlier and later levels at Mohenjo-daro, found the small differences had \"probably no significance,\" and concluded that the unit did not change during the whole period the site was occupied.[2] This is a case where the record shows durable compliance rather than friction.",
+    "acceleration": "The system was binary in the smaller weights and decimal in the larger ones, so the same underlying unit could scale from small amounts to large loads.[1] Hemmy judged it independent of the Babylonian system, and a 2021 statistical study of Bronze Age weights reached the same conclusion: the Indus unit was too different from the Mesopotamian one to have grown out of it.[2][3]\n\nWeight standardization required careful manufacture, cutting and calibrating stone cubes to a consistent mass. Hemmy found the cubical chert weights more accurate than other shapes and materials, and their spread of error much lower than in other countries of the period, which he took to suggest strict regulation of commerce.[2] Who did that regulating is unknown, because the Indus script remains undeciphered.[5]",
+    "stabilization": "Indus merchants calibrating their weights against a shared standard of about 13.7 grams could not know how long their system would matter; archaeologists trace the origins of some later South Asian weights and measures back to the Indus cities.[4] The Indus script remains undeciphered, so much of what the weights tell historians about Indus governance is inferred from the weights themselves rather than from contemporary texts.[2][5]"
   },
   "questionsForPresent": [
-    "A standard that outlives the institutions that created it, and whose original enforcement mechanism is now unknown, is hard to explain in hindsight. What does it take for a technical standard to become self-sustaining even without a visible central authority behind it?[1]",
+    "A standard that outlives the institutions that created it, and whose original enforcement mechanism is now unknown, is hard to explain in hindsight. What does it take for a technical standard to become self-sustaining even without a visible central authority behind it?[2][4]",
     "Weight standardization let strangers trust a transaction without trusting each other directly. What is the modern equivalent of a calibrated stone weight, a shared, checkable reference, for verifying claims made by or about an AI system?"
   ],
-  "caution": "This is a prehistoric Bronze Age case and all dates are archaeological estimates with real uncertainty; c. 2800-2600 BCE describes a transitional period established through stratigraphy and comparative dating, not a precise calendar date. The Indus script is undeciphered, so claims about who enforced the weight standard and how are necessarily inferred from physical evidence rather than confirmed by contemporary texts.",
-  "uncertaintyNotes": "The original book note referenced a Mesopotamian 'sleeping goose' or 'sleeping duck' stone weight standard as a point of comparison; this could not be independently verified in the sources found during this research pass, so it is not included as a confirmed fact. Only the broader, separately documented claim that Mesopotamia developed its own standardization system around the same period is used here.",
+  "caution": "This is a prehistoric Bronze Age case and all dates are archaeological estimates with real uncertainty; c. 2800-2600 BCE is the late Early Harappan period in which weighing equipment first appears, a range set by stratigraphy and comparative dating, not a precise calendar date.[3] Unit values also vary a little by study: Hemmy's figures put the common weight at about 13.7 grams, while a 2021 study gives the Harappan unit as about 13.4 to 13.6 grams.[2][3] The Indus script is undeciphered, so claims about who enforced the weight standard and how are necessarily inferred from physical evidence rather than confirmed by contemporary texts.[5]",
+  "uncertaintyNotes": "The original book note referred to a Mesopotamian 'sleeping goose' or 'sleeping duck' weight as a point of comparison. Duck-shaped Babylonian weights with the head turned back are documented in museum collections, but they are not part of this case's argument, so they are only noted here.[6] The claim that comparable weight systems emerged in Elam in the same period was cut, because no source reviewed dates Elamite weights; Egypt and Mesopotamia are kept, with dates.[3] The claim that the standard held for about 500 years was replaced with Hemmy's finding that the unit did not change during Mohenjo-daro's occupation, because no reviewed source gives a 500-year figure.[2] The claim that the weights were of banded grey chert was narrowed to chert, the material Hemmy reports.[2] The claim that the 13.7-gram weight was used across the whole civilization was narrowed to the two cities Hemmy compared, Mohenjo-daro and Harappa.[1] The claims that small weights served luxury goods and large ones grain, and that the Indus lacked the monumental state apparatus of Egypt or Mesopotamia, were cut, because no reviewed source supports them. The claim that Indus political structure is poorly understood was narrowed to the documented point that the script is undeciphered.[5]",
   "sources": [
     {
-      "citation": "Harappa.com, \"Weights\"",
-      "url": "https://www.harappa.com/slide/weights",
-      "note": "Detail on the Indus Valley binary and decimal weight system, base units, and consistency across archaeological layers."
+      "citation": "A. S. Hemmy, \"System of Weights at Mohenjo-daro,\" chap. 29 in John Marshall, ed., Mohenjo-daro and the Indus Civilization, vol. 2 (London: Arthur Probsthain, 1931), 589–598.",
+      "url": "https://archive.org/details/in.ernet.dli.2015.15270",
+      "note": "Primary source. Hemmy's analysis of the first excavated weights shows a series binary in the smaller weights and decimal in the larger, unit values of 0.856 g at Mohenjo-daro and 0.860 g at Harappa, mostly chert weights, and no local variation between the two sites."
     },
     {
-      "citation": "Wikipedia, \"History of measurement systems in India\"",
-      "url": "https://en.wikipedia.org/wiki/History_of_measurement_systems_in_India",
-      "note": "Broader context on the emergence of standardized weights and measures in the Indus Valley compared to contemporary civilizations."
+      "citation": "A. S. Hemmy, \"System of Weights,\" chap. 17 in E. J. H. Mackay, Further Excavations at Mohenjo-daro: Being an Official Account of Archaeological Excavations at Mohenjo-daro Carried Out by the Government of India between the Years 1927 and 1931, vol. 1 (Delhi: Manager of Publications, 1938), 601–612.",
+      "url": "https://archive.org/details/in.ernet.dli.2015.62021",
+      "note": "Primary source. Hemmy's analysis of 220 more weights gives a unit of about 0.857 g, a series reaching 12,800 units, the 13.712 g group and its double as the most common, chert as the main material and cubes as the main shape, no significant difference between earlier and later levels, an unchanging unit over the site's occupation, low error suggesting strict regulation of commerce, and independence from the Babylonian system."
+    },
+    {
+      "citation": "Nicola Ialongo, Raphael Hermann, and Lorenz Rahmstorf, \"Bronze Age Weight Systems as a Measure of Market Integration in Western Eurasia,\" Proceedings of the National Academy of Sciences 118, no. 27 (2021): e2105873118, https://doi.org/10.1073/pnas.2105873118.",
+      "url": "https://doi.org/10.1073/pnas.2105873118",
+      "note": "Peer-reviewed, open-access study dating the earliest weights in Egypt (about 3100 BCE), Mesopotamia (about 3000 BCE), and the Indus Valley (late Early Harappan, about 2800 to 2600 BCE), giving the Harappan unit as about 13.4 to 13.6 g, and concluding that the Indus system was likely independent of the Mesopotamian one."
+    },
+    {
+      "citation": "J. Mark Kenoyer, \"Measuring the Harappan World: Insights into the Indus Order and Cosmology,\" in The Archaeology of Measurement: Comprehending Heaven, Earth and Time in Ancient Societies, ed. Iain Morley and Colin Renfrew (Cambridge: Cambridge University Press, 2010), 106–122, https://doi.org/10.1017/CBO9780511760822.013.",
+      "url": "https://doi.org/10.1017/CBO9780511760822.013",
+      "note": "Cited only for its published summary: the Indus civilization as the first urban society of the greater Indus Valley, and the tracing of some later South Asian weights and measures back to its earliest cities."
+    },
+    {
+      "citation": "Rajesh P. N. Rao, Nisha Yadav, Mayank N. Vahia, Hrishikesh Joglekar, R. Adhikari, and Iravatham Mahadevan, \"Entropic Evidence for Linguistic Structure in the Indus Script,\" Science 324, no. 5931 (2009): 1165, https://doi.org/10.1126/science.1170391.",
+      "url": "https://doi.org/10.1126/science.1170391",
+      "note": "Peer-reviewed article whose abstract states that the script of the Indus civilization remains undeciphered."
+    },
+    {
+      "citation": "Science Museum Group, \"Babylonian 'duck' weight,\" haematite, Babylonia, c. 2000 BCE, object no. 1955-158/2, collection record.",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8006998/babylonian-duck-weight-ancient-babylonian-weight-sumerianbabylonian-shekel",
+      "note": "Museum record of a Babylonian duck-shaped weight with its head turned back, dated about 2000 BCE, confirming that such weights exist."
     }
   ]
 },
@@ -1125,57 +1580,72 @@ export const cases: Case[] = [
   "scale": "city-regional-authority",
   "reversibility": "hard-to-reverse",
   "researchStatus": "research-backed-sources-linked",
-  "period": "c. 2000-1500 BCE (ancient Egypt and India) to 1829-1855 (London sand filtration and Snow's cholera study)",
-  "periodStartYear": -2000,
+  "period": "c. 1500 BCE (ancient Egypt) and an ancient Sanskrit text of uncertain date, to 1829-1855 (London sand filtration, the 1852 Metropolis Water Act, and Snow's cholera studies)",
+  "periodStartYear": -1500,
   "geography": "Ancient Egypt and India; later London, England",
   "primaryLocation": {
     "label": "London, England",
     "latitude": 51.5072,
     "longitude": -0.1276,
-    "role": "Site of the first citywide slow sand filtration system in 1829, and John Snow's 1854 cholera investigation"
+    "role": "Where the Chelsea Waterworks Company introduced slow sand filtration in 1829, and site of John Snow's 1854 cholera investigation"
   },
   "relatedLocations": [
     {
       "label": "Egypt (Nile Valley)",
       "latitude": 26.8206,
       "longitude": 30.8025,
-      "role": "Early evidence of sedimentation and siphon-based water filtration, depicted in tomb art"
+      "role": "Tomb paintings of Amenophis II and Ramses II have been read as showing water settled and siphoned off"
     }
   ],
   "course": {
-    "predevelopment": "Methods for clarifying water by passing it through sand, gravel, or charcoal, or letting sediment settle out, judged effective by how clear and good-tasting the resulting water was. Sanskrit texts from around 1500 BCE describe boiling, sun exposure, charcoal filtering, and straining through cloth, and Egyptian tomb art from a similar era depicts sedimentation and siphon filtration.[1][3] Millennia later, London's Chelsea Waterworks installed the first large-scale municipal slow sand filter in 1829, engineered by James Simpson, which removed about 95 percent of impurities from Thames water.[2]\n\nIn the ancient world, filtration entered daily domestic and religious life, where water quality was judged by taste, appearance, and ritual purity. By the early 19th century, filtration entered a rapidly growing, industrializing London whose river water source, the Thames, was increasingly polluted and prone to turbidity, without any scientific understanding yet of why dirty water made people sick.[2]",
-    "takeOff": "Ancient filtration promised clearer, better-tasting water, valued for its own sake. The Chelsea Waterworks filter, over two thousand years later, promised the same basic thing at civic scale, dramatically clearer water for London's growing population, and it was copied by other water companies once its effectiveness was demonstrated.[2]\n\nThis is friction of a quieter kind: without any concept of invisible contamination, water that looked and tasted clean gave people little reason, by the standards of the time, to think filtration was necessary at all, even in places experiencing repeated outbreaks of waterborne disease.[1]",
-    "acceleration": "John Snow's 1855 essay \"On the Mode of Communication of Cholera\" reframed water filtration and supply from a matter of taste and civic convenience into a matter of life and death, giving reformers the evidence to push for further filtration and sanitary investment across London and other cities.[1][3]\n\nThe whole framework for judging water safety had to change, from taste and appearance to invisible biological contamination. That shift depended on John Snow's 1854 investigation of a cholera outbreak in Soho, which used a map of cases and statistical analysis to trace the outbreak to a single contaminated water pump, providing the first clear evidence that water itself, rather than bad air, could transmit infectious disease.[1][3] Only after that kind of evidence existed did filtration become understood as a health intervention rather than an aesthetic one.",
-    "stabilization": "Nobody filtering water for clarity in ancient Egypt or in 1820s London could have known that clean-looking water could still carry organisms invisible to the naked eye; the mechanism connecting water quality to disease transmission was not demonstrated until Snow's work in the 1850s, decades after functioning sand filters were already in use.[1][3]"
+    "predevelopment": "People cleaned water by letting dirt settle, by heating it, or by adding things to it, and they judged the result by how it looked, smelled, and tasted. The Sushruta Samhita, an ancient Sanskrit medical text whose date is uncertain, describes bad water by its colour, mud, sand, moss, and taste. It says such water can be purified by boiling, by heating it in the sun, or by dipping red-hot iron or hot sand or stones into it.[1] A review of ancient Egyptian water technology reads pictures in the tombs of Amenophis II and Ramses II as showing water settled with alum and the clear water siphoned off.[2] Millennia later, in 1829, James Simpson, chief engineer of London's Chelsea Waterworks Company, introduced slow sand filtration for the company's Thames water.[3]\n\nIn the ancient world, treating water was part of medical teaching, and good water was water that was clear, cool, and free of smell or taste.[1] By the early 19th century, filtration entered a growing, industrial London. The Chelsea company drew its water straight from the Thames, which was heavily polluted.[3] The dominant medical theories of the time did not tie cholera to drinking water.[6]",
+    "takeOff": "Ancient methods promised clearer, better-tasting water. The Chelsea filter promised the same thing at the scale of a city water company.[3] Filtering spread to other London companies. Writing in 1855, John Snow noted that Chelsea took great pains to filter its water, and that the Southwark and Vauxhall and the Lambeth companies said they filtered theirs, though they still supplied it in a very impure state.[5]\n\nThis is friction of a quieter kind. Without any idea of invisible contamination, water that looked and tasted clean gave people little reason to think it could be dangerous. Even in 1854, the Broad Street pump water looked clear when Snow first examined it, though he came to blame it for a deadly cholera outbreak.[6]",
+    "acceleration": "London's law moved before Snow's best-known evidence did. The Metropolis Water Act of 1 July 1852 aimed to secure \"pure and wholesome\" water. It required every company to filter all water supplied for domestic use from 31 December 1855, and barred most companies from taking water from the Thames below Teddington Lock after 31 August 1855.[4] That law came two years before Snow's Broad Street inquiry.[4][6]\n\nSnow had argued since 1849 that cholera spread through water fouled with sewage, a view at odds with the dominant theories of his day.[6] In the 1855 second edition of \"On the Mode of Communication of Cholera,\" he described the Broad Street outbreak of late summer 1854, where nearly all deaths were close to one pump, and the pump handle was removed on 8 September after he spoke to the local Board of Guardians. He also compared South London houses served by two water companies: deaths were eight to nine times higher in houses supplied by the Southwark and Vauxhall Company than in those supplied by the Lambeth Company, which had moved its intake upstream to Thames Ditton in 1852.[5] Snow is often said to have found the pump by plotting deaths on a map, but he suspected the pump from his earlier theory and first showed his map in December 1854, months after the handle came off.[6] His evidence did not settle the question at the time: the General Board of Health's scientific committee rejected the pump theory and blamed a cause in the air.[6] Over the longer run, this kind of evidence gave people a reason to judge water by its source and its contamination, and not only by how it looked.[5][6]",
+    "stabilization": "Nobody filtering water for clarity in ancient Egypt or in 1820s London could have known that clean-looking water could still carry an invisible cause of disease. Even Snow could only infer it. In 1855 he argued that the cholera poison probably had the structure of a cell and could reproduce itself, but he said it could not be recognised under the microscope.[5] Sand filters were working in London decades before this argument, and the law requiring filtration came before the Broad Street inquiry.[3][4]"
   },
   "questionsForPresent": [
-    "Water that looked clean was trusted for thousands of years before anyone had a way to see what was actually in it. What are the modern equivalents, information or systems that look clean by the only tests we currently have, but might be hiding a risk we do not yet have the tools to detect?[1][3]",
-    "It took a specific, mappable event, Snow's cholera cases plotted around one pump, to convert a vague sense that water 'might be bad' into decisive public action. What would an equivalent, legible piece of evidence look like for a diffuse concern about a new technology today?"
+    "Water that looked clean was trusted for thousands of years before anyone had a way to see what was actually in it. What are the modern equivalents, information or systems that look clean by the only tests we currently have, but might be hiding a risk we do not yet have the tools to detect?[1][6]",
+    "Snow's map of cholera deaths around one pump is now the famous image of his case, yet it did not convince the officials of his day. What would a clear, legible piece of evidence look like for a diffuse concern about a new technology today, and why might even good evidence fail to persuade at first?[6]"
   ],
-  "caution": "Ancient dates, roughly 2000-1500 BCE for Egyptian and Sanskrit filtration references, are approximate and drawn from secondary summaries of archaeological and textual evidence rather than primary sources reviewed directly. The 1829 Chelsea filtration date and the 1854-1855 Snow dates are well documented and consistent across the sources used.",
-  "uncertaintyNotes": "Sources differ slightly on whether to credit the Metropolitan Water Act of 1852 or Snow's 1854 cholera study as the more decisive turning point for filtration policy; both were part of the same broader mid-century shift, and this case presents them as connected rather than picking one as singularly decisive.",
+  "caution": "The date of the Sushruta Samhita is uncertain, and the reading of Egyptian tomb pictures as water treatment comes from a modern review, so this case gives no firm date for either beyond the review's \"after ca. 1500 BC\" for Egyptian settling with alum. The 1829 Chelsea filtration date, the 1852 Act, and Snow's 1854-1855 work are documented in the sources used.",
+  "uncertaintyNotes": "The earlier text dated Sanskrit water treatment to about 1500 BCE; no acceptable scholarly source on the date of the Sushruta Samhita could be opened, so the case now gives no date for it. Charcoal filtering and straining through cloth were cut, because the passages checked in the Sushruta Samhita list boiling, sun heating, and hot iron, sand, or stones, not those methods. Ritual purity and religious use of filtration were cut, because no source checked supports them. The Egyptian claim now follows what Ahmed and colleagues report: settling with alum and siphoning, shown in two royal tombs. The claim that Chelsea had the first large-scale municipal sand filter was narrowed to the 1829 introduction, because earlier sand filters in Scotland are reported elsewhere and were not checked. The figure of about 95 percent of impurities removed was cut, because no source checked supports it. The claim that Snow's evidence led reformers to push for filtration was corrected: the 1852 Act already required filtration before the Broad Street outbreak. The claim that Snow used a map to trace the outbreak, and gave the first clear evidence of waterborne disease, was corrected to what Snow and Brody and colleagues show. The earlier note on whether the 1852 Act or Snow's study was more decisive is resolved in sequence only: the Act came first, and this case does not rank them.",
   "sources": [
     {
-      "citation": "NCBI Bookshelf, \"Historical Note: Drinking Water and Health\"",
-      "url": "https://www.ncbi.nlm.nih.gov/books/NBK234165/",
-      "note": "Background on ancient filtration methods and John Snow's role in establishing the water-disease link."
+      "citation": "Sushruta, An English Translation of the Sushruta Samhita, Based on Original Sanskrit Text, trans. and ed. Kaviraj Kunja Lal Bhishagratna, vol. 1, Sutrasthanam (Calcutta: K. L. Bhishagratna, 1907), chap. XLV, 422-425.",
+      "url": "https://archive.org/details/in.ernet.dli.2015.62211",
+      "note": "Primary source (ancient text in a 1907 translation). Describes judging water by colour, taste, and clarity, and purifying it by boiling, sun heating, and immersing red-hot iron or hot sand or stones."
     },
     {
-      "citation": "Institution of Civil Engineers, \"London's Water Supply and the Introduction of Sand Filtration\"",
-      "url": "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/london-s-water-supply-and-the-introduction-of-sand-filtration",
-      "note": "Detail on the 1829 Chelsea Waterworks slow sand filter, its design, and its spread."
+      "citation": "A. T. Ahmed, F. El Gohary, V. A. Tzanakakis, and A. N. Angelakis, \"Egyptian and Greek Water Cultures and Hydro-Technologies in Ancient Times,\" Sustainability 12, no. 22 (2020): 9760.",
+      "url": "https://doi.org/10.3390/su12229760",
+      "note": "Peer-reviewed review stating that Egyptians settled water with alum after ca. 1500 BC, that tomb pictures of Amenophis II and Ramses II show this, and that the clear water was siphoned off."
     },
     {
-      "citation": "Wikipedia, \"History of water filters\"",
-      "url": "https://en.wikipedia.org/wiki/History_of_water_filters",
-      "note": "General timeline of water filtration methods from antiquity to the modern era."
+      "citation": "London Metropolitan Archives, \"Chelsea Waterworks Company: Purchase Records,\" collection record GB 0074 ACC/2558/CH/05, AIM25.",
+      "url": "https://atom.aim25.com/index.php/chelsea-waterworks-company-purchase-records",
+      "note": "Archive's administrative history stating that the company drew from the heavily polluted Thames and that chief engineer James Simpson introduced slow sand filtration in 1829."
+    },
+    {
+      "citation": "An Act to Make Better Provision Respecting the Supply of Water to the Metropolis (Metropolis Water Act), 15 & 16 Vict. c. 84 (1 July 1852), ss. 1-4.",
+      "url": "https://www.legislation.gov.uk/ukpga/Vict/15-16/84/contents",
+      "note": "Primary source. Sets the aim of pure and wholesome water, bars most companies from the Thames below Teddington Lock after 31 August 1855, and requires effectual filtration of domestic water from 31 December 1855."
+    },
+    {
+      "citation": "John Snow, On the Mode of Communication of Cholera, 2nd ed., much enlarged (London: John Churchill, 1855).",
+      "url": "https://www.gutenberg.org/ebooks/72894",
+      "note": "Primary source. Snow's account of the Broad Street outbreak and pump handle removal, the Lambeth and Southwark and Vauxhall comparison, the companies' filtering, and his view of the cholera poison as a cell-like, self-reproducing agent."
+    },
+    {
+      "citation": "Howard Brody, Michael Russell Rip, Peter Vinten-Johansen, Nigel Paneth, and Stephen Rachman, \"Map-Making and Myth-Making in Broad Street: The London Cholera Epidemic, 1854,\" The Lancet 356, no. 9223 (2000): 64-68.",
+      "url": "https://doi.org/10.1016/S0140-6736(00)02442-9",
+      "note": "Peer-reviewed history showing that Snow's theory dated from 1848-49 and opposed dominant views, that the pump water looked clear, that his map came after he suspected the pump, that the map story is widely repeated, and that the Board of Health rejected his pump theory."
     }
   ]
 },
   {
   "id": "anesthesia-laughing-gas-to-surgery",
   "title": "Anesthesia",
-  "subtitle": "The gas that made surgery painless had spent decades as paid party entertainment first.",
+  "subtitle": "The gases that made surgery painless had spent decades as entertainment first.",
   "category": "the-body",
   "theme": "medicine-and-surgery",
   "scale": "local-institution",
@@ -1195,36 +1665,56 @@ export const cases: Case[] = [
       "label": "Massachusetts General Hospital, Boston",
       "latitude": 42.363,
       "longitude": -71.0688,
-      "role": "Site of Wells's failed 1845 public demonstration and Morton's successful 1846 ether demonstration"
+      "role": "Site of Morton's 1846 ether demonstration"
     }
   ],
   "course": {
-    "predevelopment": "The use of inhaled gases, nitrous oxide and later ether, to block pain during medical procedures. Nitrous oxide was discovered in 1772, and Humphry Davy speculated about its possible surgical use as early as 1800, but both nitrous oxide and ether were used as nothing more than entertaining intoxicants for decades afterward.[3] Earlier practitioners in ancient Egypt and Assyria are said to have limited surgical pain through cruder methods, such as restricting blood flow to a limb and applying herbal preparations, though these were far less reliable than inhaled anesthesia would prove to be.\n\nIt entered a world where nitrous oxide and ether functioned mainly as public entertainment: traveling exhibitions where audiences paid to inhale the gas or watch others act out its 'frolics' for amusement, common through the early 1840s.[1][3] Surgery, meanwhile, was performed without any reliable method of pain control.",
-    "takeOff": "Dentist Horace Wells recognized the medical potential after watching a nitrous oxide demonstration in Hartford on December 10, 1844: he noticed a volunteer had injured his leg while intoxicated by the gas without appearing to feel pain.[1] The next day, Wells had his own tooth extracted under nitrous oxide and reportedly declared it 'the greatest discovery ever made,' since he felt no more than the prick of a pin.[1][2]\n\nWells's attempt to bring the discovery to the medical establishment failed badly. In January 1845, he demonstrated nitrous oxide before medical students and the chief of surgery at Massachusetts General Hospital, but he withdrew the gas bag too early and the patient cried out during the procedure. Even though the patient later said he felt no real pain, the audience judged the demonstration a failure and Wells was branded a fraud.[1] The setback devastated him; his dental practice declined, and he died in 1848, before nitrous oxide or ether anesthesia had become accepted surgical practice.[1]",
-    "acceleration": "Morton's ether demonstration, rather than Wells's earlier and arguably more original 1844 discovery, is what is most widely credited with launching the surgical use of anesthesia, a fact that fueled a bitter and lasting priority dispute between the two men.[1] Morton's successful public demonstration in October 1846 succeeded where Wells's 1845 demonstration had failed.\n\nIt took a second, better-executed public demonstration, this time with ether, by Wells's former student William Morton at Massachusetts General Hospital in October 1846, nearly two years after Wells's failed attempt, to convince the medical establishment that inhaled anesthesia was real and reliable.[1] Surgeons had to accept giving up a degree of control over a fully conscious, cooperative patient, and hospitals had to develop new protocols for administering and monitoring gases during procedures.",
-    "stabilization": "The audiences who paid to watch laughing gas exhibitions for decades before 1844 were, without realizing it, watching a live demonstration of a substance's pain-blocking properties, and it took someone specifically primed to notice, a dentist who had just watched an intoxicated man ignore a leg injury, to make the connection to surgery.[1]"
+    "predevelopment": "The use of inhaled gases, nitrous oxide and later ether, to block pain during medical procedures. Nitrous oxide was discovered by the English chemist Joseph Priestley in 1772.[2] In 1800 Humphry Davy wrote that, since the gas seemed able to destroy physical pain, it might be used during surgical operations in which there was little bleeding.[1] Davy also noted how much people who had enjoyed the gas wanted to breathe it again, and for decades afterward both nitrous oxide and ether were breathed mainly for their intoxicating effects.[1][4]\n\nIt entered a world where nitrous oxide and ether were mainly entertainments. The lecturer Gardner Q. Colton gave public exhibitions of the gas from the winter of 1843-44, at least twice a week in season, giving it to twelve or fifteen people each time.[3] In Georgia around 1842, young men breathed ether at evening gatherings for its effects, and the habit spread through several counties.[4] Surgery, meanwhile, was performed without any reliable method of pain control.[7]",
+    "takeOff": "Dentist Horace Wells saw the medical potential at one of Colton's exhibitions in Hartford on December 10, 1844. A volunteer, Samuel Cooley, cut and bruised his shins on the benches while under the gas, and said afterward he did not know he had been hurt.[3] The next day Colton gave Wells the gas, and the dentist John Riggs pulled one of Wells's molars. Witnesses later recalled Wells saying, 'A new era in tooth-pulling! It did not hurt me more than the prick of a pin!'[3] Wells and Riggs then gave the gas to other patients with the same result.[5]\n\nWells's attempt to bring the discovery to the medical establishment in Boston failed badly. He spoke to John C. Warren's medical class and then pulled a tooth in front of an audience of students. By his own account he removed the gas bag too soon, the man said he felt some pain, and the whole thing was denounced as an imposition.[5] One student who was there later swore that the patient cried out but said afterward that he had felt no pain.[3] The demonstration is often placed in the surgical amphitheater of Massachusetts General Hospital, but a study of the surviving statements found no primary evidence for that. It probably took place around the end of January 1845 in a public hall on Washington Street.[6] Wells wrote that the strain brought on an illness that kept him from his practice for many months.[5] He died in New York on January 24, 1848.[3] By then ether anesthesia was already in wide use: in March 1847 Wells himself wrote that it was causing great excitement throughout the medical world.[5]",
+    "acceleration": "Wells's former pupil William T. G. Morton, a Boston dentist, took up the idea using ether.[5] On October 16, 1846, nearly two years after Wells's failed attempt, Warren operated at Massachusetts General Hospital on a patient who had inhaled Morton's preparation. That first patient said the pain was considerable, though dulled. The next day a woman had a tumor removed from her arm and said she had felt no pain at all.[7] In November 1846 Henry Jacob Bigelow, a surgeon at the hospital, announced in the Boston Medical and Surgical Journal that an efficient agent against surgical pain had at last been found, and identified it by its smell as sulphuric ether.[7]\n\nThe news spread quickly through the medical journals. Crawford Long, a doctor in Georgia, read of it in December 1846 and found several articles on operations under ether a month later.[4] A bitter dispute over who deserved the credit followed between Morton, the chemist Charles T. Jackson, and Wells.[4][5] Long then published his own claim: he had removed a tumor from a patient under ether in March 1842.[4]",
+    "stabilization": "The people who breathed laughing gas and ether for fun had been showing their pain-blocking effect for years. Davy had suggested surgical use in 1800, but no one acted on it for more than four decades.[1] Both Wells and Long said the idea came from watching people hurt themselves without feeling it while under the gas or ether.[3][4] For Wells it was a volunteer at a stage exhibition who ignored a bleeding leg, and he tested the idea on himself the next day.[3]"
   },
   "questionsForPresent": [
-    "A technology that had been treated as public entertainment for decades turned out to contain the seed of a major medical breakthrough, but only once someone approached it looking for something other than amusement. How much unrecognized capability might currently be sitting in tools mostly treated as novelties?[1]",
-    "Wells's demonstration failed for a reason unrelated to whether the underlying idea worked, he pulled the gas bag too soon, yet that single failed performance nearly buried the discovery for good. How much does the success of a new idea depend on the specific staging of its first public test, separate from whether the idea itself is sound?"
+    "A substance that had been treated as entertainment for decades turned out to hold a major medical advance, but only once someone approached it looking for something other than amusement. How much unrecognized capability might sit in tools now treated mostly as novelties?[1][3]",
+    "Wells's demonstration failed for a reason unrelated to whether the idea worked: by his own account he pulled the gas bag too soon.[5] After that one failed performance, nitrous oxide came into wide dental use only after 1863.[3] How much does the success of a new idea depend on the staging of its first public test, separate from whether the idea itself is sound?"
   ],
-  "caution": "The claim that ancient Egyptians and Assyrians used blood-flow restriction and herbal mixtures to limit surgical pain is repeated in popular secondary sources but could not be verified here against a primary historical or archaeological source; it is kept as background context rather than a load-bearing claim. The core Wells-to-Morton narrative from 1844 to 1846 is well documented and consistent across the sources reviewed.",
-  "uncertaintyNotes": "Historians continue to debate how much credit Wells deserves relative to Morton, Crawford Long, who used ether surgically in 1842 but did not publish, and others; this case follows the widely cited Wells-to-Morton narrative found in the sources used, but priority for the discovery of anesthesia remains genuinely contested in the historical literature.",
+  "caution": "Much of the record of Wells's discovery comes from testimony gathered in 1847 and later to support his claim to priority, including Wells's own pamphlet and Truman Smith's 1867 book, both written as advocacy.[3][5] These sources disagree on details. Riggs's 1847 affidavit dates the first extraction to about November 1844, while Colton and later testimony give December 11, 1844; this case follows the December date, which modern scholarship also uses.[3][5][6] The witnesses also disagree on whether the Boston patient felt pain.[3][5] The earlier claim that ancient Egyptians and Assyrians limited surgical pain with blood-flow restriction and herbs has been removed, because no acceptable source for it was found.",
+  "uncertaintyNotes": "Historians still debate how much credit Wells deserves relative to Morton, Jackson, and Crawford Long, who used ether in surgery in 1842 but did not publish until 1849.[4] This case follows the Wells-to-Morton line, but priority remains contested. The claim about ancient Egyptian and Assyrian methods was cut because no acceptable source was found. The statement that audiences paid to inhale the gas was narrowed to public exhibitions, because no source checked showed an admission charge. Wells's quoted words were changed from 'the greatest discovery ever made' to the wording recorded in Smith's 1867 compilation, because the first could not be found in a primary source.[3] The place of Wells's Boston demonstration was corrected from Massachusetts General Hospital to a public hall, following Haridas and the 1847 affidavits.[5][6] The claim that Wells died before anesthesia was accepted was corrected, since ether was in wide use by January 1848.[5] The claim that Wells's practice declined was narrowed to his own statement that illness kept him from practice for many months.[5] The claim that Morton's demonstration is the one most widely credited, and the sentence about surgeons giving up control and hospitals developing new protocols, were cut because no acceptable source for them was found. The success of the October 16, 1846 operation was qualified using Bigelow's report that the first patient felt some pain.[7]",
   "sources": [
     {
-      "citation": "Wikipedia, \"Horace Wells\"",
-      "url": "https://en.wikipedia.org/wiki/Horace_Wells",
-      "note": "Detailed account of Wells's 1844 discovery, his failed 1845 demonstration, and his death in 1848."
+      "citation": "Humphry Davy, *Researches, Chemical and Philosophical; Chiefly Concerning Nitrous Oxide, or Dephlogisticated Nitrous Air, and Its Respiration* (London: J. Johnson, 1800), 556.",
+      "url": "https://archive.org/details/researcheschemic00davy",
+      "note": "Primary source. Davy's suggestion that nitrous oxide might be used in surgical operations with little bleeding, and his remark on people's wish to breathe the gas again for pleasure (p. 556)."
     },
     {
-      "citation": "ConnecticutHistory.org, \"Horace Wells Discovers Pain-free Dentistry\"",
-      "url": "https://connecticuthistory.org/horace-wells-discovers-pain-free-dentistry/",
-      "note": "Regional historical account of Wells's discovery and its Hartford context."
+      "citation": "V. Lew, E. McKay, and M. Maze, \"Past, Present, and Future of Nitrous Oxide,\" *British Medical Bulletin* 125, no. 1 (2018), https://doi.org/10.1093/bmb/ldx050.",
+      "url": "https://doi.org/10.1093/bmb/ldx050",
+      "note": "Peer-reviewed review, read in the authors' copy on eScholarship (UCSF); supports Priestley's discovery of nitrous oxide in 1772."
     },
     {
-      "citation": "PMC (NCBI), \"Notes on the History of Anaesthesia\"",
-      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10110019/",
-      "note": "Academic historical overview of the development of surgical anesthesia, including nitrous oxide's recreational period."
+      "citation": "Truman Smith, *An Inquiry into the Origin of Modern Anaesthesia*, with a life of Horace Wells by P. W. Ellsworth (Hartford: Brown and Gross, 1867), 12-13, 16-17, 73-74, 130-131, 146-147.",
+      "url": "https://archive.org/details/39002011123446.med.yale.edu",
+      "note": "Primary source (partisan compilation of sworn testimony for Wells's claim). Colton's exhibition of December 10, 1844, Cooley's injury, the December 11 extraction and Wells's words (pp. 16-17); Colton's exhibitions from 1843-44 (pp. 130-131); the revival of nitrous oxide in dentistry in 1863 (pp. 73-74); C. A. Taft's deposition on the Boston patient (pp. 146-147); Wells's death on January 24, 1848 (pp. 12-13)."
+    },
+    {
+      "citation": "Crawford W. Long, \"An Account of the First Use of Sulphuric Ether by Inhalation as an Anaesthetic in Surgical Operations,\" *Southern Medical and Surgical Journal*, n.s., 5, no. 12 (December 1849): 705-713.",
+      "url": "https://archive.org/details/southmed1849medi",
+      "note": "Primary source. Recreational ether inhalation in Georgia around 1842, painless injuries under ether, his operation of March 20, 1842, the journal reports he read in December 1846 and January 1847, and the Jackson-Morton-Wells controversy."
+    },
+    {
+      "citation": "Horace Wells, *A History of the Discovery of the Application of Nitrous Oxide Gas, Ether, and Other Vapors, to Surgical Operations* (Hartford: J. Gaylord Wells, 1847).",
+      "url": "https://archive.org/details/66950830R.nlm.nih.gov",
+      "note": "Primary source. Wells's own account (preface, pp. 5-8) of his first extractions, his talk to Warren's class, the gas bag removed too soon, his illness, and Morton as his former pupil, with the 1847 affidavits of Riggs, Curtis and others (pp. 15-21)."
+    },
+    {
+      "citation": "Rajesh P. Haridas, \"Horace Wells' Demonstration of Nitrous Oxide in Boston,\" *Anesthesiology* 119, no. 5 (2013): 1014-1022, https://doi.org/10.1097/ALN.0b013e3182a771ea.",
+      "url": "https://doi.org/10.1097/aln.0b013e3182a771ea",
+      "note": "Peer-reviewed study (abstract only checked): Wells first used nitrous oxide in December 1844; no primary evidence places his demonstration at the Massachusetts General Hospital amphitheater; it probably took place around the end of January 1845 in a public hall on Washington Street."
+    },
+    {
+      "citation": "Henry Jacob Bigelow, \"Insensibility during Surgical Operations Produced by Inhalation,\" *Boston Medical and Surgical Journal* 35, no. 16 (November 18, 1846): 309-317.",
+      "url": "https://archive.org/details/39002011124139.med.yale.edu",
+      "note": "Primary source. The operations of October 16 and 17, 1846 under Morton's preparation, the first patient's report of dulled pain, the identification of sulphuric ether, and the long-standing lack of a way to ease surgical pain (pp. 309-310)."
     }
   ]
 },
@@ -1237,7 +1727,7 @@ export const cases: Case[] = [
   "scale": "civilizational-long-horizon",
   "reversibility": "effectively-irreversible",
   "researchStatus": "research-backed-sources-linked",
-  "period": "c. 1850 BCE",
+  "period": "c. 1850–1750 BCE",
   "periodStartYear": -1850,
   "geography": "Egypt's Western Desert (Wadi el-Hol) and the Sinai Peninsula (Serabit el-Khadim)",
   "primaryLocation": {
@@ -1261,52 +1751,67 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "A set of about two dozen simple signs, borrowed from Egyptian hieroglyphs but stripped of their original meanings and reused to spell consonant sounds in a Semitic language.[1] The oldest known examples are graffiti carved into a limestone cliff at Wadi el-Hol, a desert road in Upper Egypt, and date to around 1850 BCE.[2][3]\n\nIt entered a world where writing meant Egyptian hieroglyphic or hieratic script, systems with hundreds of signs that took years of scribal training to master, and cuneiform in Mesopotamia, which was just as demanding.[1] The people who scratched the Wadi el-Hol graffiti were not scribes. They appear to have been West Semitic laborers or soldiers moving through Egypt's desert routes, literate enough to borrow familiar Egyptian signs but outside the trained scribal class.[2][3]",
-    "takeOff": "A person who knew only a couple dozen signs, one for each consonant sound, could write down a name or a short phrase, something that took a professional scribe years of training to do in hieroglyphs.[1][3] The signs were assigned sound values by the acrophonic principle: the sign for 'house' (Egyptian per, Semitic bayt) stood for the sound b, and so on.[1]\n\nNo surviving record shows scribes or officials denouncing the new script. What the evidence shows instead is indifference: Egypt's professional scribal class had no reason to give up a writing system that also marked their elite status, and the alphabet's first users were low-status outsiders whose graffiti nobody in power needed to read.[2][3] The script stayed marginal and largely pictographic for roughly five centuries before it hardened into the standardized Phoenician alphabet that later spread around the Mediterranean.[1]",
-    "acceleration": "The 1999 publication of the Wadi el-Hol inscriptions by John and Deborah Darnell, discovered during a survey of ancient desert roads in 1994 to 1995, pushed the birth of the alphabet back several centuries and located it inside Egypt itself, rather than only in the Sinai.[2][3] That reframed the alphabet's origin as an act of adaptation by outsiders, not an invention by a literate elite.\n\nNothing had to change for the Egyptian state, which kept using hieroglyphs and hieratic script for another two thousand years. What changed was who could write at all: a technology built for a few thousand trained specialists became something a trading city, a military garrison, or a merchant family could use.[1][3] Phoenician traders eventually carried a refined, twenty-two sign version of the idea around the Mediterranean, where it was adapted into Greek, then Latin, then nearly every alphabet in use today.[1]",
-    "stabilization": "Nobody scratching letters into a desert cliff around 1850 BCE could have known they were looking at the ancestor of a system that would eventually displace hieroglyphs, cuneiform, and most of the world's other scripts. For centuries the alphabet looked like a minor, low-status workaround, not the future of writing.[1]"
+    "predevelopment": "A small set of signs that borrowed the shapes of Egyptian hieroglyphs but were read in a Semitic language, each sign standing for one consonant.[1][5] Two of the oldest known examples are short inscriptions carved into the limestone cliffs at Wadi el-Hol, a halting place on an ancient desert road across the Qena Bend of the Nile between Thebes and Hou.[2][3] The Egyptian inscriptions around them date from the late Middle Kingdom, about 1850 to 1750 BCE, and scholars place the alphabetic texts in the late nineteenth or early eighteenth century BCE.[3][6]\n\nIt entered a world where writing meant Egyptian hieroglyphs and hieratic, or cuneiform in Mesopotamia. These were rich and complex systems of word signs and classifiers, and in Egypt only an estimated one to three percent of people could read and write.[5] The people who carved the early alphabetic texts were not trained scribes. Near the Wadi el-Hol inscriptions is an Egyptian text naming Bebi, a 'general of the Asiatics,' which points to Semitic-speaking soldiers or workers in Egyptian service.[3][5] At the Sinai mines, Goldwasser argues, the writers show little literacy of any kind and could not read hieroglyphs.[5]",
+    "takeOff": "A person who knew fewer than three dozen signs, one for each consonant, could write a name or a short phrase without learning the Egyptian system.[1][5] The signs got their sound values by acrophony: each picture stood for the first sound of its Semitic name. An ox's head, 'alf in Semitic, stood for the sound at the start of that word, and a house, bet, stood for b.[1][3]\n\nNo surviving record shows scribes or officials opposing the new script. The evidence points to indifference instead. Darnell said in 1999 that the alphabet had 'no benefit to the ancient Egyptians whatsoever,' since they had their own writing system.[3] Goldwasser calls it a 'script of the poor' that no school, temple or ruler had any reason to promote.[5] The signs stayed pictorial for centuries. A shift to linear letter shapes becomes visible only around the thirteenth and twelfth centuries BCE, and an alphabet of twenty-two linear signs, the Phoenician alphabet, appears in Syria around the tenth century BCE.[1][5]",
+    "acceleration": "The Theban Desert Road Survey, led by John and Deborah Darnell, began work at Wadi el-Hol in 1994.[2] The two alphabetic inscriptions were announced in November 1999 and fully published in 2005.[3][4] The find pushed the earliest known alphabetic writing back by two or three centuries and showed that the script was used in the Nile Valley as well as in Sinai.[3][6] It is sometimes described as proof that outsiders invented the alphabet with no help from scribes. Darnell himself argued that it grew out of contact between Egyptian military scribes and the Semitic-speaking soldiers and workers under their control.[3][4]\n\nThe Egyptian state kept its own scripts.[3] What changed was how writing could be learned. Goldwasser argues that caravan workers, soldiers and their families taught each other the letters so they could write their own names or the name of a god, with no schools or scribes involved.[5] In the ninth century BCE the official institutions of Near Eastern states took up this 'script of the poor' as their own, and through the Greeks, who adopted it, it became the script of most Western civilizations.[5] Scholars had long traced the European alphabets back through Greek to the Phoenician alphabet.[1]",
+    "stabilization": "Nobody carving letters at Wadi el-Hol or near the Sinai mines could have known that their signs were the ancestors of the Greek alphabet and the alphabets of Europe.[1][5] For centuries the alphabet was a fringe script of soldiers, miners and caravan workers. The established writing systems of the Near East kept their place, and Goldwasser notes that to trained scribes the new system probably looked clumsy and primitive.[5]"
   },
   "questionsForPresent": [
-    "When a simpler tool for recording and sharing information appears outside the institutions that control the existing one, how long does it typically take before those institutions notice?[2]",
-    "Does a technology's staying power depend more on who invents it, or on how easily it can be copied and taught to people the original elite never intended to reach?[1]"
+    "When a simpler tool for recording and sharing information appears outside the institutions that control the existing one, how long does it typically take before those institutions notice?[5]",
+    "Does a technology's staying power depend more on who invents it, or on how easily it can be copied and taught to people the original elite never intended to reach?[5]"
   ],
-  "caution": "Dates for the earliest alphabetic writing are debated among specialists and have shifted as new inscriptions are found; c. 1850 BCE reflects the most commonly cited dating for the Wadi el-Hol graffiti, not a fixed, universally agreed point.[2][3] Firm evidence of active resistance to the alphabet, as opposed to elite indifference, is thin, and this case says so rather than inventing a conflict that isn't documented.",
-  "uncertaintyNotes": "Scholars disagree on whether the alphabet originated in the Sinai (Serabit el-Khadim) or in Egypt's Nile Valley (Wadi el-Hol), and on the exact relationship between the two inscription groups. This case follows the Darnells' Wadi el-Hol dating and interpretation, which is widely but not universally accepted.[2][3]",
+  "caution": "Dates for the earliest alphabetic writing are debated among specialists and have shifted as new inscriptions are found. Darnell dated the Wadi el-Hol texts to around 1800 BCE, but argued that their letter forms point to an invention earlier in the Middle Kingdom; Goldwasser questions that earlier date.[3][5] Other scholars once placed the birth of the alphabet as late as the fourteenth or early thirteenth century BCE.[6] Firm evidence of active resistance to the alphabet, as opposed to elite indifference, is thin, and this case says so rather than inventing a conflict that isn't documented.",
+  "uncertaintyNotes": "Scholars disagree on whether the alphabet was invented in Sinai, among Canaanite miners at Serabit el-Khadim, or in Egypt, and on how the Sinai and Wadi el-Hol inscriptions relate. Goldwasser argues for Sinai and treats Wadi el-Hol as a copy of the script made elsewhere, while Darnell and his colleagues argue for an origin in Egypt through contact with Egyptian military scribes.[4][5][6] The earlier text said the Darnells published the inscriptions in 1999; they were announced in 1999 and fully published in 2005.[3][4] The earlier text said the Darnells' find showed the alphabet was made by outsiders and not by a literate elite; Darnell in fact argued for contact with Egyptian scribes, and the view that non-scribes invented it is Goldwasser's.[4][5] The date was restated from 'around 1850 BCE' to the late Middle Kingdom, about 1850 to 1750 BCE, with the alphabetic texts placed around 1800 BCE.[3][6] The count of 'about two dozen' signs was changed to 'fewer than three dozen,' following Gardiner's count of thirty-two sign types in the Sinai texts, some probably duplicates.[1] The claim that the older scripts had hundreds of signs and took years of training was replaced with Goldwasser's description of their complexity and of Egyptian literacy rates.[5] The Egyptian word per for 'house' was cut, because no source opened here links it to the alphabetic sign. The claim that Egypt kept using hieroglyphs and hieratic for another two thousand years was cut for lack of a source opened here. The claims that the alphabet displaced cuneiform and most other scripts and became the basis of nearly every alphabet in use today were narrowed to what Gardiner and Goldwasser state.[1][5]",
   "sources": [
     {
-      "citation": "Wikipedia, \"Proto-Sinaitic script\"",
-      "url": "https://en.wikipedia.org/wiki/Proto-Sinaitic_script",
-      "note": "Overview of the script's origins, structure, and relationship to Egyptian hieroglyphs."
+      "citation": "Alan H. Gardiner, \"The Egyptian Origin of the Semitic Alphabet,\" *Journal of Egyptian Archaeology* 3, no. 1 (1916): 1–16. https://doi.org/10.1177/030751331600300101.",
+      "url": "https://archive.org/details/in.gov.ignca.26512",
+      "note": "The founding study of the Sinai inscriptions (read in the Internet Archive scan of JEA vol. 3), supporting the hieroglyphic origin of the signs, the acrophonic principle with the ox ('alf) and house (bet) examples, the count of thirty-two sign types, the twenty-two-sign Phoenician alphabet of about the tenth century BCE, and the descent of the European alphabets through Greek."
     },
     {
-      "citation": "Wikipedia, \"Wadi el-Hol inscriptions\"",
-      "url": "https://en.wikipedia.org/wiki/Wadi_el-Hol_inscriptions",
-      "note": "Details on the 1994-95 discovery, dating, and interpretation of the inscriptions."
+      "citation": "John Coleman Darnell, with Deborah Darnell, *Theban Desert Road Survey in the Egyptian Western Desert*, vol. 1, *Gebel Tjauti Rock Inscriptions 1–45 and Wadi el-Hôl Rock Inscriptions 1–45*, Oriental Institute Publications 119 (Chicago: Oriental Institute, 2002).",
+      "url": "https://doi.org/10.83354/pqnz-8v26",
+      "note": "Primary source. The excavators' own report, stating that the survey began work at Wadi el-Hol in 1994 and describing the site as a halting place with limestone cliffs on the Farshût desert road across the Qena Bend between Thebes and Hou."
     },
     {
-      "citation": "History of Information, \"The Proto-Sinaitic Inscriptions, the Earliest Evidence for Alphabetic Writing\"",
-      "url": "https://www.historyofinformation.com/detail.php?id=3442",
-      "note": "Background on dating and significance of the earliest alphabetic evidence."
+      "citation": "Dorie Baker, \"Finding Sheds New Light on the Alphabet's Origins,\" *Yale Bulletin and Calendar* 28, no. 16 (December 13, 1999–January 17, 2000).",
+      "url": "http://archives.news.yale.edu/v28.n16/story4.html",
+      "note": "Primary source. Contemporary university report of John Darnell's own account of the find: its late Middle Kingdom setting and date of about 1800 BCE, the nearby text naming Bebi, general of the Asiatics, acrophony, his view that Egyptian scribes worked with Semitic servants, his remark that the alphabet had no benefit to the Egyptians, and the earlier date of two or three centuries."
+    },
+    {
+      "citation": "John Coleman Darnell, F. W. Dobbs-Allsopp, Marilyn J. Lundberg, P. Kyle McCarter, Bruce Zuckerman, and Colleen Manassa, \"Two Early Alphabetic Inscriptions from the Wadi el-Ḥôl: New Evidence for the Origin of the Alphabet from the Western Desert of Egypt,\" *Annual of the American Schools of Oriental Research* 59 (2005): 63–124.",
+      "url": "https://nelc.yale.edu/publications/two-early-alphabetic-inscriptions-wadi-el-hol-new-evidence-origin-alphabet-western",
+      "note": "Primary source (the editio princeps), cited only from Yale's publication record, which confirms the full publication, the late Middle Kingdom date, and the authors' argument for an origin in contact between Egyptian military scribes and foreign speakers."
+    },
+    {
+      "citation": "Orly Goldwasser, \"Canaanites Reading Hieroglyphs: Horus Is Hathor? The Invention of the Alphabet in Sinai,\" *Ägypten und Levante* 16 (2006): 121–160. https://doi.org/10.1553/AEundL16s121.",
+      "url": "https://doi.org/10.1553/AEundL16s121",
+      "note": "Peer-reviewed study supporting the Sinai-origin argument, the low literacy of the writers, Egyptian literacy of one to three percent, Bebi as general of the Asiatics, the script as a fringe 'script of the poor' without institutional support, linearization only around the thirteenth to twelfth centuries BCE, adoption by ninth-century states and the Greeks, and her doubts about Darnell's early date."
+    },
+    {
+      "citation": "Felix Höflmayer, Haggai Misgav, Lyndelle Webster, and Katharina Streit, \"Early Alphabetic Writing in the Ancient Near East: The 'Missing Link' from Tel Lachish,\" *Antiquity* 95, no. 381 (2021): 705–719. https://doi.org/10.15184/aqy.2020.157.",
+      "url": "https://doi.org/10.15184/aqy.2020.157",
+      "note": "Peer-reviewed article supporting the late nineteenth or early eighteenth century BCE date of the Wadi el-Hol texts, their showing that early alphabetic writing was used in the Nile Valley as well as Sinai, the common view linking the alphabet to Canaanite miners in Sinai, and Sass's earlier proposal of a fourteenth or thirteenth century date."
     }
   ]
 },
   {
   "id": "umbrella-parasol-to-rain-shield",
   "title": "The Umbrella",
-  "subtitle": "A mark of royal status that had to survive a century of mockery before ordinary men could carry one in the rain.",
+  "subtitle": "A royal sunshade that faced decades of mockery before ordinary men would carry one in the rain.",
   "category": "the-body",
   "theme": "appearance-and-care",
   "scale": "individual-household",
   "reversibility": "easily-reversible",
   "researchStatus": "research-backed-sources-linked",
-  "period": "c. 2nd millennium BCE (parasol) to 1750s-1780s CE (rain umbrella normalized in England)",
-  "periodStartYear": -2000,
+  "period": "c. 2050 BCE (Egyptian royal sunshade) to 1780s CE (rain umbrella common in London)",
+  "periodStartYear": -2050,
   "geography": "Ancient Egypt, Mesopotamia, and China (parasol); later France and England (folding, waterproof umbrella)",
   "primaryLocation": {
     "label": "London, England",
     "latitude": 51.5074,
     "longitude": -0.1278,
-    "role": "Where Jonas Hanway's public umbrella use sparked ridicule and, eventually, imitation"
+    "role": "Where Jonas Hanway carried an umbrella in the streets for nearly thirty years before umbrellas came into general use"
   },
   "relatedLocations": [
     {
@@ -1319,36 +1824,66 @@ export const cases: Case[] = [
       "label": "Paris, France",
       "latitude": 48.8566,
       "longitude": 2.3522,
-      "role": "Site of 17th-century innovations in waxed, foldable rain umbrellas"
+      "role": "Where Jean Marius received a royal privilege for a folding umbrella in 1710"
     }
   ],
   "course": {
-    "predevelopment": "A portable shade, used across ancient Egypt, Mesopotamia, and China to shield rulers and elites from the sun, later reworked in 17th-century France into a folding, waxed device meant to repel rain rather than sunlight.[2][3] Women in London had been carrying rain umbrellas since around 1705, decades before men would.[1]\n\nIt entered 18th-century England, a culture where a gentleman was expected to hail a hackney coach or sedan chair to stay dry, not carry his own shelter.[2][3] Carrying an umbrella was coded as both foreign and unmanly: it was associated with France, itself an insult in that period, and with weakness of character.[2]",
-    "takeOff": "An umbrella promised something simple: staying dry without paying a coachman. That promise was also the threat. Hackney coach drivers, who made money ferrying people short distances in bad weather, stood to lose business if pedestrians could carry their own shelter instead.[2]\n\nJonas Hanway, a London philanthropist, began carrying an umbrella through the city's streets in the 1750s and endured sustained public mockery for roughly three decades, including jeering crowds and aggressive harassment from hackney coachmen who saw him as a threat to their trade.[1][2] Umbrella-carrying men were mocked as effeminate and dismissed as affecting French manners.[2]",
-    "acceleration": "Hanway's decades of public umbrella use, sustained despite jeering and harassment, is the episode most historians point to as the moment umbrella use among English men stopped being a scandal and started becoming ordinary.[1][2]\n\nPublic perception of who was allowed to use an umbrella had to shift before ordinary men would risk carrying one. Hanway's persistence, combined with his standing as a well-known reformer, gradually wore down the ridicule; by the time of his death in 1786, men carrying umbrellas in London were no longer a novelty, and the device was informally nicknamed a 'Hanway' after him.[1][2]",
-    "stabilization": "Hanway and his contemporaries could not have foreseen that a device mocked as unmanly and foreign would become a mundane, gender-neutral household object within a few generations, or that resistance to it had less to do with the object itself than with who was seen carrying it.[1][2]"
+    "predevelopment": "A portable sunshade held over rulers was old long before anyone used it against rain. A relief from the tomb of Queen Neferu in Egypt, made about 2051 to 2030 BCE, shows part of a sunshade.[1] On Assyrian palace reliefs an attendant holds a parasol over the king, and the man who excavated them never found it shown over anyone else.[2] In China, a large collapsible ceremonial parasol was made for Wang Mang's carriage in 21 CE.[3] In Paris in 1710, Jean Marius received a royal privilege for a folding pocket umbrella meant for sun or rain.[4] In London, women were carrying oiled rain umbrellas by the 1710s, decades before most men would.[6][7]\n\nIt entered 18th-century England, a culture where a man caught in the rain was expected to call a coach, not carry his own shelter.[6][9] Carrying an umbrella was coded as both unmanly and foreign. In 1709 a London paper mocked a young man who had borrowed a coffee-house umbrella, offering him the maid's pattens next time.[5] As late as 1778, a footman with an umbrella was hailed in the street as a 'Frenchman.'[9]",
+    "takeOff": "An umbrella promised something simple: staying dry without paying for a coach. In the street, that was taken as a slight on the men who drove coaches and carried chairs. When the footman John Macdonald carried his silk umbrella in London in 1778, people called after him, 'Frenchman, why do not you get a coach?' He named the hackney coachmen and chairmen in particular.[9]\n\nJonas Hanway, a London traveller and philanthropist, carried an umbrella in the streets for close to thirty years. His biographer John Pugh called him the first man to venture it. That claim is still widely repeated, though a 1709 notice had already joked about a young man borrowing one.[8][5] Popular accounts, including an earlier version of this case, say Hanway faced three decades of jeering crowds and hostile coachmen. Pugh mentions none of this, and the first-hand account of such abuse is Macdonald's, about himself.[8][9]",
+    "acceleration": "Pugh wrote that after Hanway had carried one for close to thirty years, he saw umbrellas come into general use.[8] Pugh does not say when Hanway started, or that his example caused the change.[8]\n\nOthers claimed a part in the shift. Macdonald wrote that he kept carrying his umbrella for three months until the jeering stopped, that foreigners and then the English followed his lead, and that by 1790 umbrellas had become 'a great trade in London.'[9] Hanway died on 5 September 1786.[8] By the accounts of both men, a man with an umbrella was no longer a novelty in London by the late 1780s.[8][9]",
+    "stabilization": "Hanway and his contemporaries could not have foreseen that a device mocked as unmanly and foreign would become an ordinary household object for men and women alike. The record suggests the resistance had less to do with the object than with who was seen carrying it: the same oiled umbrella was accepted for a walking maid and mocked on a young man or a footman.[5][7][9]"
   },
   "questionsForPresent": [
-    "How much of the resistance to a new tool is really about the tool, versus about the status or identity of the people seen using it first?[2]",
-    "Does normalizing a stigmatized technology usually require one visible, persistent early adopter, or does it happen more diffusely than any single biography suggests?[1]"
+    "How much of the resistance to a new tool is really about the tool, versus about the status or identity of the people seen using it first?[5][9]",
+    "Does normalizing a stigmatized technology usually require one visible, persistent early adopter, or does it happen more diffusely than any single biography suggests? Pugh credits Hanway, and Macdonald credits himself.[8][9]"
   ],
-  "caution": "Exact original dates for the sun parasol's invention in Egypt, Mesopotamia, and China are approximate and vary by source; this case treats them as a broad ancient backdrop rather than a precise date, consistent with the general uncertainty around dating prehistoric and early ancient technologies.[3] The Hanway umbrella story is well attested but is also a well-worn anecdote repeated across many popular history sources with some embellishment; the core facts here follow Wikipedia and Atlas Obscura's accounts.[1][2]",
-  "uncertaintyNotes": "Sources differ on exactly when Hanway began carrying his umbrella and how long the ridicule lasted; this case follows the commonly cited account of the 1750s through his death in 1786.[1][2] Some retellings claim clergy formally condemned umbrella use; that specific claim is not well supported by the sources checked here, so it has been left out rather than repeated uncritically.",
+  "caution": "Dates for the earliest sunshades in Egypt, Mesopotamia, and China are approximate. This case cites a few dated examples as an ancient backdrop and does not claim to know where or when the parasol first appeared.[1][2][3] The Hanway story rests mainly on one sentence in Pugh's 1788 biography. Later retellings add detail that this sentence does not contain.[8]",
+  "uncertaintyNotes": "Pugh gives no start date for Hanway's umbrella; the 1750s is only an inference from 'near thirty years' and his death in 1786.[8] Macdonald says that in 1778 no umbrellas were worn in London outside great houses, which sits badly with Hanway's long use; each source may overstate its own man's role.[8][9] The earlier claim that women had carried rain umbrellas since about 1705 was replaced with evidence from 1710 and 1716, because no acceptable source for 1705 was found.[6][7] The claim that 17th-century France produced a waxed, folding rain umbrella was narrowed to Marius's 1710 privilege, the earliest dated folding umbrella in the sources checked.[4] The claims that Hanway was harassed by coachmen, that his standing as a reformer wore down the ridicule, and that umbrellas were nicknamed 'Hanways' were cut, because no acceptable source supports them. The claim that coachmen opposed umbrellas to protect their fares was narrowed: Macdonald records their taunts but not their reasons.[9] The Assyrian evidence cited is from later palace reliefs, and earlier Mesopotamian examples were not checked.[2] Some retellings claim clergy formally condemned umbrella use; that claim was not found in any source checked and is left out.",
   "sources": [
     {
-      "citation": "Wikipedia, \"Jonas Hanway\"",
-      "url": "https://en.wikipedia.org/wiki/Jonas_Hanway",
-      "note": "Biographical details including his umbrella use and the hackney coachmen's hostility."
+      "citation": "Metropolitan Museum of Art, \"Relief from the tomb of Queen Neferu: part of a sunshade,\" limestone and paint, Egypt, Middle Kingdom, Dynasty 11, reign of Mentuhotep II, ca. 2051–2030 B.C., Tomb of Neferu (TT 319), accession no. 26.3.353y, Rogers Fund, 1926.",
+      "url": "https://www.metmuseum.org/art/collection/search/590358",
+      "note": "Museum collection record showing that a sunshade appears in relief in an Egyptian queen's tomb of about 2051 to 2030 BCE."
     },
     {
-      "citation": "Atlas Obscura, \"The Public Shaming of England's First Umbrella User\"",
-      "url": "https://www.atlasobscura.com/articles/the-public-shaming-of-englands-first-umbrella-user",
-      "note": "Narrative account of the social resistance Hanway faced."
+      "citation": "Austen Henry Layard, *Nineveh and Its Remains*, vol. 2 (London: John Murray, 1849), 326–327.",
+      "url": "https://archive.org/details/ninevehitsremain02layaiala",
+      "note": "Primary source. The excavator's description of Assyrian palace reliefs, where the parasol is carried over the king as an emblem of royalty and is never shown over any other person."
     },
     {
-      "citation": "History Cooperative, \"The History of the Umbrella: When Was the Umbrella Invented\"",
-      "url": "https://historycooperative.org/when-was-the-umbrella-invented/",
-      "note": "Overview of ancient parasol origins and later European waterproofing innovations."
+      "citation": "Joseph Needham, with Wang Ling, *Science and Civilisation in China*, vol. 4, *Physics and Physical Technology*, pt. 2, *Mechanical Engineering* (Cambridge: Cambridge University Press, 1965), 70–71.",
+      "url": "https://catalog.hathitrust.org/Record/000186089",
+      "note": "Supports that Wang Mang had a large collapsible ceremonial parasol made for a carriage in 21 CE, and the royal symbolism of ceremonial umbrellas in China."
+    },
+    {
+      "citation": "Palais Galliera, musée de la Mode de la Ville de Paris, \"Parapluie système 'Marius',\" after 1715, inv. 1920.1.549, collection record.",
+      "url": "https://palaisgalliera.paris.fr/en/marius-system-umbrella",
+      "note": "Museum collection record stating that Jean Marius received a five-year royal privilege in 1710 for a folding pocket parasol-umbrella."
+    },
+    {
+      "citation": "*The Female Tatler*, no. 68 (London), 9–12 December 1709, advertisement concerning the umbrella of Will's Coffee-House, Cornhill.",
+      "url": "https://archive.org/details/sim_female-tatler_december-9-12-1709_68",
+      "note": "Primary source. A mock notice telling a young gentleman who borrowed the coffee-house umbrella that next time he would be welcome to the maid's pattens."
+    },
+    {
+      "citation": "[Jonathan Swift], \"A Description of a City Shower,\" in *The Tatler*, no. 238 (London), 14–17 October 1710.",
+      "url": "https://archive.org/details/sim_tatler_october-14-october-17-1710_2_238",
+      "note": "Primary source. The poem shows a seamstress walking in the rain under an oiled umbrella while a young lawyer waits as if to call a coach."
+    },
+    {
+      "citation": "John Gay, *Trivia: or, The Art of Walking the Streets of London* (London, 1716), bk. 1.",
+      "url": "https://archive.org/details/bim_eighteenth-century_trivia-or-the-art-of-w_gay-john_1716_0",
+      "note": "Primary source. Describes housewives under 'the umbrella's oily shed' and says Britain uses it in winter only to guard 'the walking maid' from showers."
+    },
+    {
+      "citation": "John Pugh, *Remarkable Occurrences in the Life of Jonas Hanway, Esq.*, 2nd ed. (London, 1788), 212, 219–220.",
+      "url": "https://archive.org/details/remarkableoccure00pugh",
+      "note": "Primary source. Hanway's contemporary biographer states that he was the first man to walk London's streets under an umbrella, that after nearly thirty years he saw them come into general use, and that he died on 5 September 1786."
+    },
+    {
+      "citation": "John Macdonald, *Travels, in Various Parts of Europe, Asia, and Africa, during a Series of Thirty Years and Upwards* (London: printed for the author, 1790), 381–383.",
+      "url": "https://archive.org/details/bim_eighteenth-century_travels-in-various-part_macdonald-john_1790",
+      "note": "Primary source. A footman's memoir of carrying a silk umbrella in London after January 1778, the taunts of 'Frenchman, why do not you get a coach?' from passers-by, coachmen and chairmen, and the umbrella becoming 'a great trade in London.'"
     }
   ]
 },
@@ -1361,9 +1896,9 @@ export const cases: Case[] = [
   "scale": "civilizational-long-horizon",
   "reversibility": "hard-to-reverse",
   "researchStatus": "research-backed-sources-linked",
-  "period": "c. 1700-1600 BCE",
-  "periodStartYear": -1700,
-  "geography": "Gulf Coast Mexico (Olmec heartland), later across Mesoamerica from central Mexico to Nicaragua and north into Arizona",
+  "period": "c. 1600 BCE",
+  "periodStartYear": -1600,
+  "geography": "Gulf Coast Mexico (Olmec heartland), later across Mesoamerica",
   "primaryLocation": {
     "label": "El Manati, Veracruz, Mexico",
     "latitude": 18.15,
@@ -1375,42 +1910,67 @@ export const cases: Case[] = [
       "label": "Chichen Itza, Yucatan, Mexico",
       "latitude": 20.6829,
       "longitude": -88.5686,
-      "role": "Home to the largest known Mesoamerican ballcourt, with carved panels depicting sacrifice"
+      "role": "Site of the Great Ballcourt, with carved panels showing decapitation"
     },
     {
       "label": "Paso de la Amada, Chiapas, Mexico",
       "latitude": 14.95,
       "longitude": -92.2,
-      "role": "Site of the earliest known ballcourt, c. 1400 BCE"
+      "role": "Site of the earliest known ballcourt, c. 1650 BCE"
     }
   ],
   "course": {
-    "predevelopment": "A solid ball made of processed natural rubber, deliberately manufactured rather than simply cut from a tree, by Olmec communities on Mexico's Gulf Coast. The oldest known examples, found at the ritual site of El Manati, date to roughly 1700 to 1600 BCE and weighed as much as several kilograms.[1][2]\n\nIt entered a world of ceremony and politics where the ball was never just sporting equipment. It entered ritual practice almost immediately: the El Manati balls were buried alongside other offerings, suggesting religious significance from the earliest known examples.[1] Over the following centuries the game built around the ball spread across Mesoamerica, eventually played on more than 1,300 known ballcourts from central Mexico to Nicaragua.[1]",
-    "takeOff": "The ball offered a true, controllable bounce that no stone, wood, or leather object could match, letting players develop a fast, skillful contest with rules and inter-city meaning. Later Mesoamerican societies used ballgames to resolve disputes between rival polities without open warfare, and Aztec society formalized play as an elite, largely noble pursuit, while children played more informal versions.[1]\n\nLittle direct evidence of resistance to the ball or the game survives from within Mesoamerican societies; the practice endured across multiple civilizations for roughly 3,000 years. The clearest disruption came from outside: Spanish colonization suppressed the formal ritual ballgame, which survives today only in much diminished, secular forms such as ulama in parts of Sinaloa, Mexico.[1][2]",
-    "acceleration": "Archaeological dating of the El Manati rubber balls to roughly 1700 to 1600 BCE, among the oldest processed rubber objects found anywhere, pushed back scholarly understanding of when Mesoamerican societies began deliberately manufacturing rubber, tying the ballgame's origins directly to Olmec ritual practice rather than treating it as a later development.[1][2]\n\nSocieties had to build permanent stone ballcourts, some sites holding over a dozen, and develop rules, ritual protocols, and, in some periods, a formal link between losing and human sacrifice, a connection documented at sites like El Tajin and Chichen Itza starting in the Classic era.[1][2] Rubber processing itself, mixing latex with juice from morning glory vines to make it bounce rather than remain sticky, was a genuine technical innovation, predating other independently discovered ancient rubber-processing traditions by millennia.[2][3]",
-    "stabilization": "Early Olmec ritual specialists burying rubber balls as offerings around 1600 BCE could not have anticipated that the game built around this object would become one of the most widespread and long-lived institutions in the Americas, uniting societies as different as the Maya and the Aztec under broadly similar rules for roughly three millennia, before European conquest ended its formal, ritual form almost everywhere at once.[1]"
+    "predevelopment": "A solid ball made of processed natural rubber, deliberately manufactured rather than simply cut from a tree, by Olmec communities on Mexico's Gulf Coast. Makers mixed latex from the Castilla elastica tree with juice from the morning glory vine Ipomoea alba, which made the rubber more elastic than raw latex.[1][2] Some of the earliest known examples come from an ancient spring at the ritual site of El Manatí, where 19 balls from 8 to 30 cm across were found. The oldest of them date to about 1600 BCE.[3][4]\n\nIt entered a world of ceremony and politics where the ball was never just sporting equipment. Some of the El Manatí balls were probably offerings, and rubber balls went on being offered at the spring for centuries.[3][4] Over the following centuries the game built around the ball spread across Mesoamerica, where researchers now count more than 2,300 probable ballcourts.[3]",
+    "takeOff": "The ball gave a lively, controllable bounce. The friar Bernardino de Sahagún, writing in the sixteenth century, described Aztec balls of a gum called ulli that were light and bounced like an air-filled ball.[5] Hosler and colleagues argue that this control over the material is what made the Mesoamerican ballgame possible.[1] Archaeologists argue that formal ballcourts reinforced leaders' authority while bringing communities together.[3] Among the Aztecs, Sahagún described lords who played for pastime, kept skilled players, and bet jade, gold, slaves, cloth, fields, and houses on the outcome. Masonry courts were mostly limited to large centers, while games were also played in open fields.[3][5]\n\nThe sources checked here record no resistance to the ball or the game from within Mesoamerican societies, and the practice lasted roughly 3,000 years.[3][5] The clearest disruption came from outside. After the Spanish conquest, Sahagún reported that the ballgame had been given up because it was suspected of idolatrous superstitions.[5] A form called ulama survives today in four small towns in Sinaloa, Mexico, and observers have described it as largely secular.[6]",
+    "acceleration": "Finds at El Manatí, with balls dating to about 1600 BCE, pushed the material record of the ballgame back to that date.[3] Tests on ancient and experimental rubber show that Mesoamericans were making rubber by at least 1600 BCE, and that they changed the mix of latex and morning glory juice to suit balls, sandal soles, or adhesives.[2]\n\nSocieties had to build formal ballcourts and develop rules and ritual protocols. In the Aztec game Sahagún described, players struck the ball with their hips, not their hands, and a player who sent it through one of two stone rings set in the side walls won the game.[5] Ballcourts were also places of ritual killing. One early Olmec monument shows a figure read as a ballplayer standing over a captive.[3] Decapitation scenes tied to the game appear at Chichén Itzá's Great Ballcourt and at El Tajín, and many such images date from the Late Classic and Early Postclassic periods.[7] Rubber processing itself, mixing latex with morning glory juice to make it more elastic, was a real technical achievement. It was in use by at least 1600 BCE, more than 3,000 years before Charles Goodyear's 1844 U.S. patent for rubber treated with sulphur and heat.[1][2][8]",
+    "stabilization": "People leaving rubber balls as offerings at El Manatí around 1600 BCE could not have anticipated that the game built around this object would become one of the most enduring features of ancient Mesoamerica, a central ritual element in all its societies, the Maya and the Aztec among them, for roughly three millennia.[1][3] After the Spanish conquest the formal game was given up, and only local forms such as ulama survive.[5][6]"
   },
   "questionsForPresent": [
-    "When a game or technology becomes embedded in a society's political and religious institutions, does that make it more resilient, or does it make it more vulnerable to being wiped out entirely when the surrounding institutions collapse?[1]",
-    "How much of what we call 'the same game' persisting for three thousand years was actually continuous, versus repeatedly reinvented by different societies that inherited only fragments of the original practice?[1]"
+    "When a game or technology becomes embedded in a society's political and religious institutions, does that make it more resilient, or does it make it more vulnerable to being wiped out entirely when the surrounding institutions collapse?[5][6]",
+    "How much of what we call 'the same game' persisting for three thousand years was actually continuous, versus repeatedly reinvented by different societies that inherited only fragments of the original practice?[3]"
   ],
-  "caution": "Dates for the earliest rubber balls and ballcourts are archaeological estimates with real uncertainty ranges, not precise points; this case follows the commonly cited c. 1700-1600 BCE range for the El Manati finds.[1][2] The association between the ballgame and human sacrifice is real but was not constant across the game's roughly 3,000-year, multi-society history; most matches were not sacrificial events, and this case avoids implying otherwise.[1]",
-  "uncertaintyNotes": "Some popular accounts, including the book excerpt that seeded this research, state flatly that losing captains were sacrificed. The sources checked here are more cautious, noting sacrifice iconography is concentrated in specific sites and periods, notably the Classic era at El Tajin and Chichen Itza, rather than describing a constant rule across all Mesoamerican ballgames.[1][2]",
+  "caution": "Dates for the earliest rubber balls and ballcourts are archaeological estimates with real uncertainty ranges, not precise points. This case follows about 1600 BCE for the oldest El Manatí balls and about 1650 BCE for the earliest known formal court, at Paso de la Amada.[3] Popular accounts often say that the losing players, or their captain, were sacrificed. Archaeologists note that this idea is widely repeated, but one study argues that decapitation rituals held in ballcourts were not directly tied to how a game turned out.[7] Ballgame rituals also varied from place to place, so this case avoids implying that games usually ended in a death.[7]",
+  "uncertaintyNotes": "Some popular accounts, including the book excerpt that seeded this research, state flatly that losing captains were sacrificed; the sources checked here treat that as an unproven general idea.[7] The earlier date of 1700 to 1600 BCE for the El Manatí balls was narrowed to about 1600 BCE, the date given in the sources checked; the excavators' 1999 chapter could not be opened.[2][3] The claim that the balls weighed several kilograms was cut because no source checked gives weights; their diameters are given instead.[3] The count of more than 1,300 ballcourts was corrected to more than 2,300 probable ballcourts.[3] The range \"from central Mexico to Nicaragua\" was cut from the text because no source checked confirms it. The claims that polities used the game to settle disputes without war and that children played informal versions were cut because no accessible source was found. The claim that no stone, wood, or leather object could match the bounce was cut as unsupported. The claim that some sites held over a dozen courts was cut because no acceptable source was opened for it. The statement that the sacrifice link began in the Classic era was revised: an early Olmec monument has been read as an early link, and many decapitation images are Late Classic or Early Postclassic.[3][7] The claim that this rubber processing predated other ancient rubber traditions by millennia was replaced with a comparison to Goodyear's 1844 patent.[8] The statement that Spain suppressed the game was narrowed to Sahagún's report that it was given up as suspect of idolatry.[5] The claims that the Maya and Aztec played under broadly similar rules and that the conquest ended the game almost everywhere at once were cut as unsupported. The Hosler, Tarkanian, and Pérez articles were read only in their abstracts, and they are cited only for what those abstracts state.[1][2][4]",
   "sources": [
     {
-      "citation": "Wikipedia, \"Mesoamerican ballgame\"",
-      "url": "https://en.wikipedia.org/wiki/Mesoamerican_ballgame",
-      "note": "Overview of origins, dates, distribution, ritual significance, and sacrifice evidence."
+      "citation": "Dorothy Hosler, Sandra L. Burkett, and Michael J. Tarkanian, \"Prehistoric Polymers: Rubber Processing in Ancient Mesoamerica,\" *Science* 284, no. 5422 (June 18, 1999): 1988–1991, https://doi.org/10.1126/science.284.5422.1988.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10373117/",
+      "note": "Peer-reviewed article (abstract read) showing that Mesoamericans processed Castilla elastica latex with Ipomoea alba juice to make more elastic rubber, and arguing that this control gave rise to the ballgame, a central ritual element in all ancient Mesoamerican societies."
     },
     {
-      "citation": "World History Encyclopedia, \"The Ball Game of Mesoamerica\"",
-      "url": "https://www.worldhistory.org/article/604/the-ball-game-of-mesoamerica/",
-      "note": "Background on political and social functions of the game."
+      "citation": "Michael J. Tarkanian and Dorothy Hosler, \"America's First Polymer Scientists: Rubber Processing, Use and Transport in Mesoamerica,\" *Latin American Antiquity* 22, no. 4 (2011): 469–486, https://doi.org/10.7183/1045-6635.22.4.469.",
+      "url": "https://doi.org/10.7183/1045-6635.22.4.469",
+      "note": "Peer-reviewed article (abstract read) stating that Mesoamericans made rubber by at least 1600 BC from latex and morning glory juice, with different mixes for balls, sandal soles, and adhesives."
     },
     {
-      "citation": "FIFA Museum, \"Origins: Meso-American ball games\"",
-      "url": "https://www.fifamuseum.com/en/explore/fifamuseumplus/blog/origins-meso-america-ball-games",
-      "note": "Background on rubber processing and the game's spread."
+      "citation": "Jeffrey P. Blomster and Víctor E. Salazar Chávez, \"Origins of the Mesoamerican Ballgame: Earliest Ballcourt from the Highlands Found at Etlatongo, Oaxaca, Mexico,\" *Science Advances* 6, no. 11 (2020): eaay6964, https://doi.org/10.1126/sciadv.aay6964.",
+      "url": "https://doi.org/10.1126/sciadv.aay6964",
+      "note": "Peer-reviewed article (full text read) giving the 19 El Manatí balls (8 to 30 cm, some dated to about 1600 BCE, some likely offerings), more than 2,300 probable ballcourts, the Paso de la Amada court at about 1650 BCE, the Olmec monument linked to sacrifice, the political role of courts, and Aztec courts in large centers and open fields."
+    },
+    {
+      "citation": "Nora A. Pérez et al., \"Unraveling the Olmec Rubber Balls from El Manatí, Mexico: A Technological and Compositional Analysis,\" *Archaeological and Anthropological Sciences* 16 (2024): article 27, https://doi.org/10.1007/s12520-023-01930-1.",
+      "url": "https://doi.org/10.1007/s12520-023-01930-1",
+      "note": "Peer-reviewed article, co-written by the El Manatí excavators (abstract read), describing the balls as Olmec rubber balls found in offerings at El Manatí and made from Castilla elastica rubber."
+    },
+    {
+      "citation": "Bernardino de Sahagún, *Historia general de las cosas de Nueva España*, ed. Carlos María de Bustamante, vol. 2 (Mexico City: Alejandro Valdés, 1829), book 8, chap. 10, pp. 291–292.",
+      "url": "https://archive.org/details/historiagenerald02saha",
+      "note": "Primary source. A sixteenth-century friar's account of Aztec lords playing ball and betting valuables, the light, bouncing ulli balls, the court, hip play and stone rings, and the game being given up after the conquest as suspect of idolatry."
+    },
+    {
+      "citation": "Manuel Aguilar-Moreno, \"Ulama: The Pre-Columbian Ballgame Survives Today,\" *American Indian* 17, no. 2 (Summer 2016), Smithsonian National Museum of the American Indian.",
+      "url": "https://www.americanindianmagazine.org/story/ulama",
+      "note": "Smithsonian museum magazine article by an ulama researcher, stating that ulama is played in four small towns in Sinaloa and that observers have described it as largely secular."
+    },
+    {
+      "citation": "Alejandro Martínez Muriel and Emilie Carreón Blaine, \"El cráneo de Santa Rosa, Chiapas,\" *Arqueología* (INAH), no. 41 (May–August 2009): 79–93.",
+      "url": "https://revistas.inah.gob.mx/index.php/arqueologia/article/view/3546",
+      "note": "Peer-reviewed INAH journal article noting the widespread idea that players, winners or losers, were sacrificed, listing decapitation imagery at Chichén Itzá's Great Ballcourt and El Tajín, dating many such images to the Late Classic and Early Postclassic, and arguing that ballcourt decapitation rituals were not directly tied to a game's outcome."
+    },
+    {
+      "citation": "Charles Goodyear, \"Improvement in India-Rubber Fabrics,\" U.S. Patent 3,633, issued June 15, 1844.",
+      "url": "https://patents.google.com/patent/US3633A/en",
+      "note": "Primary source. Goodyear's 1844 patent for rubber compounded with sulphur and treated with heat, used for the date comparison."
     }
   ]
 },
@@ -1437,42 +1997,67 @@ export const cases: Case[] = [
       "label": "West Africa (region described by Onesimus)",
       "latitude": 6.5,
       "longitude": 1.2,
-      "role": "Origin of the variolation practice Onesimus described to Cotton Mather around 1715-1716"
+      "role": "Origin of the inoculation practice Onesimus described to Cotton Mather by 1716"
     },
     {
       "label": "London, England",
       "latitude": 51.5074,
       "longitude": -0.1278,
-      "role": "Where Boylston presented his inoculation results to the Royal Society in 1724-1725, winning wider recognition"
+      "role": "Where Boylston published his account in 1726 and was elected a Fellow of the Royal Society"
     }
   ],
   "course": {
-    "predevelopment": "Variolation: deliberately exposing a healthy person to material from a smallpox sore to trigger a mild, controlled case that conferred lifelong immunity.[1][2] Cotton Mather, a Boston minister, learned the technique around 1715-1716 from Onesimus, a man he enslaved, who described a practice used in his native region of Africa.[2][3]\n\nIt entered a city with almost no immunity to smallpox and no tradition of deliberately giving anyone a disease to prevent a worse case of it later.[1] When a sailor aboard the ship Seahorse brought smallpox into Boston in April 1721, the resulting epidemic eventually infected about 5,759 people and killed 844, roughly 8 percent of the city's population, by the outbreak's end in early 1722.[1]",
-    "takeOff": "Mather urged Boston's physicians to try inoculation during the outbreak; only Zabdiel Boylston responded. Starting June 26, 1721, Boylston inoculated his own son and two enslaved people in his household, then went on to variolate 247 more Bostonians.[1][3] Among those he inoculated, the death rate was about 2 percent, compared to roughly 14 to 15 percent among people who caught smallpox naturally.[1][2]\n\nOpposition was immediate and violent. The physician William Douglass published pamphlets arguing inoculation would spread the disease rather than prevent it, and public fear escalated into a bomb thrown into the Boston house where Mather's nephew was recovering from inoculation, with a note attached reading in part, 'I will inoculate you with this, with a pox on you.'[1] Boylston himself was assaulted and had to go into hiding for roughly two weeks.[1] Some of the opposition was also explicitly racialized, tied to the technique's African origin and its arrival via an enslaved man.[2]",
-    "acceleration": "Boylston's decision to inoculate 247 Bostonians during the outbreak and track the outcomes, at a documented 2 percent mortality among the inoculated versus roughly 14 to 15 percent for natural infection, turned an act widely denounced as reckless into a body of evidence that gradually persuaded Boston, and then England, that the practice worked.[1][2]\n\nPhysicians and the public had to accept that deliberately giving someone a disease could be safer than waiting to catch it naturally, a genuinely counterintuitive idea in 1721. Boylston's careful record-keeping, comparing mortality among inoculated patients to the general outbreak, became the evidence that eventually won the argument.[1][3] In 1724-1725 Boylston traveled to England and presented his results to the Royal Society, gaining broader medical recognition for the practice.[1]",
-    "stabilization": "Nobody in 1721 Boston understood why inoculation worked, since the concept of a controlled immune response was almost a century away from being explained. Mather and Boylston were also acting on a version of the practice relayed secondhand from an enslaved man whose expertise and origins were treated with suspicion rather than credited as medical knowledge in its own right, even as his information proved correct.[2][3]"
+    "predevelopment": "Variolation meant deliberately giving a healthy person matter from a smallpox sore, to cause a mild case that protected them for life.[1] Cotton Mather, a Boston minister, learned of it from Onesimus, an enslaved man whom members of Mather's church had given him in 1706.[1][2] In a letter dated July 12, 1716, Mather wrote that Onesimus had described the operation, shown him the scar on his arm, and said it was often used among the \"Guramantese\" in Africa. Mather added that he heard this \"many months\" before he read the report of Emanuel Timonius, a physician in Constantinople, which matched it.[1]\n\nSmallpox had last struck Boston 19 years earlier, and inoculation had, in Mather's words, \"never been used in America.\"[1][4] Smallpox came into Boston again in April 1721.[4] On May 8 the town's selectmen recorded that a Black man who had come from Tortuga on His Majesty's Ship Seahorse was sick with it, and they ordered guards at the doors of a house where a sick man lay.[3] By the outbreak's end in early 1722, 5,759 people had caught smallpox the natural way and 844 had died, by an official count Boylston later quoted.[5]",
+    "takeOff": "In June 1721 Mather sent Boston's physicians a summary of two reports printed by the Royal Society, by Timonius and by Jacobus Pylarinus, on inoculation in the Levant.[4][6] Zabdiel Boylston, a physician, decided to try it. On June 26, 1721, he inoculated his son Thomas, about six, and two of the people he called his \"Servants\": Jack, a Black man of 36, and Jackey, a boy of two and a half.[4] By his corrected count he inoculated 247 people in all, and 6 of them died, about 1 in 40.[5] That total includes the first three, though it is sometimes given as 247 in addition to them. Of those who caught smallpox the natural way, Boylston reckoned that one in six or seven died, about 15 percent.[5]\n\nOpposition was immediate and violent. Boylston later wrote of the \"Menaces\" against the practice and of a \"Rage of the People\" so violent that it frightened him.[4][5] Before dawn on November 14, 1721, someone threw a lit grenade into the room in Mather's house where his kinsman, the minister of Roxbury, was staying to be inoculated. The fuse was shaken loose and it did not explode. A note tied to it read: \"Cotton Mather, You Dog, Dam you: I'l inoculate you with this, with a Pox to you.\"[6] A letter dated December 20, 1721, printed in Boston and attributed to the physician William Douglass, accused the inoculators of setting \"the Town all in a Flame\" and said many who caught smallpox from the inoculated had died.[7] Some of the opposition turned on the method's African source. The same letter mocked the Africans who vouched for it, saying \"There is not a Race of Men on Earth more false Lyars,\" and another pamphlet sneered at \"those Judicious people call'd Africans.\"[1][7]",
+    "acceleration": "Boylston kept a record of each patient and set his results beside the official count of natural cases, in a table by age.[4][5] That comparison, 6 deaths among 247 inoculated against 844 among 5,759 natural cases, was his main argument that a mild case given on purpose was safer than waiting to catch the disease.[5]\n\nPhysicians and the public had to accept an idea that seemed backward. The preface to the 1722 printing of the Douglass letter called it the \"infatuation of Self-procuring the Small Pox.\"[7] Boylston went to London, where he published his account in 1726 with a dedication to the Princess of Wales, and on July 7, 1726, he was elected a Fellow of the Royal Society.[4][8] His account is sometimes said to have persuaded England, but inoculation was already in use there by then. His dedication praises the success it had in the royal family.[4]",
+    "stabilization": "Mather and Boylston could show that inoculation worked, but they could not say why. When his son had twitchings, Boylston wrote, the reports of Timonius and Pylarinus gave him no guidance, and he could only wait.[4] Mather kept crediting Onesimus. In The Angel of Bethesda, ready by 1724, he wrote that he was \"first instructed in it, by a Guramantee-Servant of my own,\" and that many other Africans in Boston told the same story.[1] Opponents dismissed that testimony because it came from Africans, even as the results bore it out.[1][5][7]"
   },
   "questionsForPresent": [
-    "When knowledge originates with someone the surrounding society refuses to treat as an authority, how long does it typically take before that knowledge is credited and acted on by people in power?[2][3]",
-    "Does documented outcome data, like Boylston's mortality comparison, usually settle public fear about a new medical practice, or does fear persist even after the numbers are public?[1]"
+    "When knowledge originates with someone the surrounding society refuses to treat as an authority, how long does it typically take before that knowledge is credited and acted on by people in power?[1][7]",
+    "Does documented outcome data, like Boylston's mortality comparison, usually settle public fear about a new medical practice, or does fear persist even after the numbers are public?[5]"
   ],
   "caution": "This case covers a distinct episode from this project's existing case on smallpox inoculation and vaccination in Britain. It is about colonial Boston in 1721, a variolation technique traced to West Africa via an enslaved man, and a specific American controversy. It is a different place, period, and chain of transmission from the later English variolation and Jennerian vaccination story covered in that existing case, and is included here for that reason rather than as a retelling of the same events.",
-  "uncertaintyNotes": "Mortality figures vary slightly between sources; this case uses roughly 2 percent among Boylston's inoculated patients versus roughly 14 to 15 percent among the naturally infected, per Wikipedia's summary of the outbreak, while other accounts cite slightly different raw counts of inoculated patients or deaths.[1] Onesimus's exact place of origin in Africa is not precisely documented in the sources reviewed here, so this case describes it only in general terms.[2]",
+  "uncertaintyNotes": "Boylston's first edition (London, 1726) gives 244 patients of his own and 280 in all; the corrected second edition gives 247 and 286, with 6 deaths in both. This case uses the corrected figures.[4][5] Onesimus's homeland is known only from Mather's terms \"Guramantese\" and \"Guramantee,\" so this case describes it only as Africa.[1] Boylston calls Jack and Jackey \"my Servants\" and Jack \"my Negro Man\"; the sources reviewed do not state their legal status in so many words, so this case does not call them enslaved.[4] The selectmen's record names the ship Seahorse and Tortuga but does not say the man was a sailor or give the ship's arrival date, so both details were dropped.[3] The earlier claim that 844 deaths were about 8 percent of Boston's population was cut, because no source reviewed gives the town's population. The earlier claims that Boylston was assaulted and hid for about two weeks were cut, because no acceptable source reviewed confirms them; Boylston himself mentions only menaces and public rage.[4] The earlier claim that Boylston presented his results to the Royal Society in 1724-1725 was narrowed to his London publication and his election as a Fellow in 1726.[4][8] The earlier claim that Mather learned of inoculation around 1715-1716 was changed, because his own letter shows only that he knew of it by July 1716.[1] The earlier claim that the immune response was explained about a century later was cut as unsourced.",
   "sources": [
     {
-      "citation": "Wikipedia, \"1721 Boston smallpox outbreak\"",
-      "url": "https://en.wikipedia.org/wiki/1721_Boston_smallpox_outbreak",
-      "note": "Overview of the outbreak, Boylston's inoculation campaign, mortality figures, and violent opposition."
+      "citation": "George Lyman Kittredge, \"Some Lost Works of Cotton Mather,\" Proceedings of the Massachusetts Historical Society 45 (1912): 418-479, esp. 422-423, 427, 431, 438. Prints Mather's letter to John Woodward of July 12, 1716, his diary entry of May 26, 1721, and passages from his manuscript The Angel of Bethesda.",
+      "url": "https://archive.org/details/cu31924012510065",
+      "note": "Transcribes Mather's 1716 letter on Onesimus, the scar, the \"Guramantese,\" lifelong protection and the match with Timonius; his 1721 statement that inoculation had never been used in America; his Angel of Bethesda account crediting a \"Guramantee-Servant\"; and opponents' mockery of African testimony."
     },
     {
-      "citation": "History.com, \"How an Enslaved African Man in Boston Helped Save Generations from Smallpox\"",
-      "url": "https://www.history.com/articles/smallpox-vaccine-onesimus-slave-cotton-mather",
-      "note": "Background on Onesimus and the racialized dimension of the controversy."
+      "citation": "Cotton Mather, Diary of Cotton Mather, vol. 1, 1681-1709, Collections of the Massachusetts Historical Society, 7th ser., vol. 7 (Boston: Massachusetts Historical Society, 1911), 579 (entry of December 13, 1706).",
+      "url": "https://archive.org/details/diarycotton01math",
+      "note": "Primary source. Mather records that men of his church bought a young enslaved man for him and that he named him Onesimus."
     },
     {
-      "citation": "Boston.gov, \"On this day in 1721, Dr. Zabdiel Boylston inoculates his son against smallpox\"",
-      "url": "https://www.boston.gov/news/day-1721-dr-zabdiel-boylston-inoculates-his-son-against-smallpox",
-      "note": "Municipal historical account of Boylston's first inoculations."
+      "citation": "Boston Selectmen, minutes of May 8, 1721, in A Report of the Record Commissioners of the City of Boston, Containing the Records of Boston Selectmen, 1716 to 1736 (Records Relating to the Early History of Boston, vol. 13) (Boston: Rockwell and Churchill, 1885), 81-82.",
+      "url": "https://archive.org/details/recordsrelatingt13bost",
+      "note": "Primary source. Records a Black man sick with smallpox who came from Tortuga in His Majesty's Ship Seahorse, and orders a nurse and guards at the house of a sick man."
+    },
+    {
+      "citation": "Zabdiel Boylston, An Historical Account of the Small-Pox Inoculated in New England, upon All Sorts of Persons, Whites, Blacks, and of All Ages and Constitutions (London: S. Chandler, 1726). Wellcome Collection copy, digitized by the Internet Archive.",
+      "url": "https://archive.org/details/b30541608",
+      "note": "Primary source. Boylston's own account: smallpox arriving in April 1721, the last epidemic 19 years before, Mather sending the Timonius and Pylarinus reports to physicians, the June 26, 1721 inoculations of his son, Jack and Jackey, the \"Menaces\" and \"Rage of the People,\" his patient table, his stay in London, and the dedication praising inoculation in the royal family."
+    },
+    {
+      "citation": "Zabdiel Boylston, An Historical Account of the Small-Pox Inoculated in New England, 2nd ed., corrected (London: S. Chandler, 1726; reprinted Boston: S. Gerrish and T. Hancock, 1730). National Library of Medicine copy, digitized by the Internet Archive.",
+      "url": "https://archive.org/details/2544007R.nlm.nih.gov",
+      "note": "Primary source. Gives 247 inoculated by Boylston and 286 in all with 6 deaths, the official count of 5,759 natural cases and 844 deaths in 1721 and early 1722, the one-in-six-or-seven death rate, and the comparison table by age."
+    },
+    {
+      "citation": "Cotton Mather, Diary of Cotton Mather, vol. 2, 1709-1724, Collections of the Massachusetts Historical Society, 7th ser., vol. 8 (Boston: Massachusetts Historical Society, 1912), 624 n. 1, 631-632, 657-658.",
+      "url": "https://archive.org/details/diarycotton02math",
+      "note": "Primary source (with editor's note). The editor's note dates Mather's address to the physicians to June 6, 1721 and names Timonius and Pylarinus; Mather's entry for November 14, 1721 describes the grenade thrown into his house where his kinsman, the minister of Roxbury, was being inoculated, and quotes the note."
+    },
+    {
+      "citation": "[William Douglass], Inoculation of the Small Pox as Practised in Boston, Consider'd in a Letter to A[lexander] S[tuart], M.D. & F.R.S. in London (Boston: J. Franklin, 1722), letter dated December 20, 1721. National Library of Medicine copy, digitized by the Internet Archive.",
+      "url": "https://archive.org/details/2552020R.nlm.nih.gov",
+      "note": "Primary source. The unsigned anti-inoculation letter, attributed to Douglass, with a publisher's preface calling inoculation an \"infatuation\"; the letter charges that it set \"the Town all in a Flame\" and killed people infected by the inoculated, and dismissing African testimony as lies."
+    },
+    {
+      "citation": "Royal Society, \"Zabdiel Boylstone, 1679-1766,\" Fellow record NA6059, Science in the Making, Royal Society archive catalogue.",
+      "url": "https://makingscience.royalsociety.org/people/na6059/zabdiel-boylstone",
+      "note": "Gives Boylston's election as a Fellow of the Royal Society on July 7, 1726."
     }
   ]
 },
@@ -2302,32 +2887,32 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "A positional base-10 number system including a symbol for zero, developed in India and transmitted through Arab mathematicians in North Africa and the Middle East, popularized for European readers by Leonardo of Pisa (Fibonacci) in his 1202 book Liber Abaci.[1][2]\n\nIt entered European commerce and scholarship built around Roman numerals and physical counting devices like the abacus and dust board, tools that made arithmetic slow and required specialized training to use well.[1][2]",
-    "takeOff": "Fibonacci, who had learned the system as a young merchant's son trading in North Africa, argued the new numerals and their calculation methods were faster and more powerful for commerce than Roman numerals and counting boards, and set out worked examples in Liber Abaci to prove it.[2][3]\n\nResistance was concrete, not just cultural inertia: in 1299 the city of Florence banned the use of Hindu-Arabic numerals in official financial records, partly out of concern that the new digits could be altered or forged more easily than Roman numerals, and merchants and scribes kept using Roman numerals and the abacus alongside the new system for generations.[1][3]",
-    "acceleration": "There was no single decree that settled the matter; instead, by the middle of the 16th century, three and a half centuries after Liber Abaci, Hindu-Arabic numerals had simply become dominant in European accounting and commerce, worn in gradually through merchant practice and then locked in by print.[1][3]\n\nMerchants had to learn an entirely new set of symbols and a new way of calculating, abacus schools sprang up in Italian cities to teach the new arithmetic to merchants' children, and it took the standardizing effect of the printing press in the 15th century to fix consistent glyph shapes and spread arithmetic manuals widely.[1][2][3]",
-    "stabilization": "What people at the time could not yet see was that a notation many Europeans treated for two centuries as a foreign merchant's trick would become the base layer under all later European mathematics, science, and eventually computing, not merely a faster way to keep accounts.[1]"
+    "predevelopment": "A positional base-10 number system with a sign for zero, probably first developed in India around the 5th century and carried to Europe across the Mediterranean, was set out for Latin readers by Leonardo of Pisa (Fibonacci) in his Liber Abaci, dated 1202.[1][2]\n\nIt entered a European world of commerce and record-keeping that wrote numbers in Roman numerals and often did its arithmetic on a separate reckoning tool such as the counting board. The new system needed no such tool, but written calculation still took training to learn.[2]",
+    "takeOff": "Fibonacci wrote that his father, a public scribe for Pisan merchants at the customs house of Bugia in North Africa, had him taught the \"nine figures of the Indians\" there as a boy. He later studied the methods used in Egypt, Syria, Greece, Sicily, and Provence on trading journeys. He judged the Indian method better than all the others, and he filled Liber Abaci with worked problems on buying and selling, barter, partnerships, and coinage.[1]\n\nThe best-documented resistance was narrow. In 1299 the statutes of Florence's money-changers' guild, the Arte del Cambio, barred members from writing entries in their account books \"by the abacus\" and told them to write amounts out in letters. The statute gives no reason. The common explanation, that the new digits were easier to alter or forge, does not appear in the text.[3] Italian merchants also kept using Roman numerals and the reckoning table alongside the new numerals, and switched between them as it suited them.[2]",
+    "acceleration": "There was no single decree that settled the matter. Tuscan merchant-bankers took up the new numerals as their exchange business grew, and from the 14th century the digits appeared more and more often in Italian merchants' accounts. In Florence's 1427 tax survey, the Catasto, officials used them as the main notation. North of the Alps the change came later: in Antwerp they spread in accounts from the middle of the 16th century, and in England later still. The whole transition took more than two centuries.[2]\n\nMerchants had to learn a new set of symbols and a new way of calculating. From the late 13th century, abacus schools in Italian cities taught the new arithmetic to children aged about 11 to 13. Florence alone had more than 70 known abacus masters in over 20 schools. After the first printed arithmetic appeared at Treviso in 1478, the printing press made arithmetic manuals cheaper, spread them faster across Europe, and made them more uniform.[2]",
+    "stabilization": "What people at the time could not yet see was that a notation spread by merchants and abacus masters for practical reckoning would do more than speed up accounts. It was the first step toward modern European mathematical symbolism, and the practical knowledge it carried later fed major work in theoretical mathematics.[2]"
   },
   "questionsForPresent": [
-    "How long can a demonstrably more efficient system stay marginal just because it looks foreign or unfamiliar to the people in charge of records and law?[1][3]",
-    "What made merchants trust the new numerals for everyday trade well before institutions like Florence's government were willing to accept them in official documents?[1]"
+    "How long can a more efficient system stay marginal in official records after the people who use it every day have taken it up?[2][3]",
+    "What made merchants trust the new numerals for everyday trade while bodies like Florence's money-changers' guild still required amounts in account books to be written out in letters?[2][3]"
   ],
-  "caution": "This case focuses on the European adoption arc beginning with Fibonacci; the deeper origin of positional notation and zero in India, and its earlier transmission through the Islamic world centuries before Liber Abaci, is real but compressed here rather than treated in full. Popular claims of universal medieval hostility to the new numerals are sometimes overstated; the best-documented resistance is the specific 1299 Florence ban.",
-  "uncertaintyNotes": "Sources differ slightly on when positional notation and zero were first adopted in Islamic mathematics, and on how widely merchants actually used the new numerals in practice before 1500; this case avoids specific adoption percentages that were not clearly supported by the sources reviewed.",
+  "caution": "This case focuses on the European adoption arc beginning with Fibonacci; the earlier origin of positional notation and zero in India, and its transmission through the Islamic world centuries before Liber Abaci, is real but compressed here rather than treated in full.[2] Popular claims that medieval Europe feared zero, or that the Church or other powers banned the new numerals, are false or unsupported. The documented restrictions are narrow ones, such as the 1299 rule of the Florentine money-changers' guild.[3]",
+  "uncertaintyNotes": "Sources differ on when positional notation and zero were first adopted in Islamic mathematics, and on how widely merchants used the new numerals before 1500; this case gives no adoption percentages. The 1299 restriction was earlier described as a ban by the city of Florence on official financial records; it was a rule of the money-changers' guild about its members' account books, and the text now says so.[3] The earlier claim that the guild acted out of fear of forgery was changed, because the statute states no reason and forgery is only a popular explanation.[3] The earlier claim that the new numerals were dominant in European accounting by the mid-16th century was narrowed, because adoption in northern Europe and England was still under way then.[2] The claims that printing fixed consistent glyph shapes and that the dust board was a common European tool were cut, because no source reviewed supports them. The claims that Europeans treated the notation as a foreign merchant's trick for two centuries, and that it became the base of modern computing, were cut for the same reason. Fibonacci's case for the new method is now given in his own terms, as better than the other methods he studied, because his prologue does not compare it with Roman numerals for speed.[1]",
   "sources": [
     {
-      "citation": "Wikipedia, \"Arabic numerals\"",
-      "url": "https://en.wikipedia.org/wiki/Arabic_numerals",
-      "note": "History of transmission from India through the Arab world to Europe, and barriers to European adoption."
+      "citation": "Leonardo Pisano (Fibonacci), Liber abbaci, in Baldassarre Boncompagni, ed., Scritti di Leonardo Pisano, matematico del secolo decimoterzo, vol. 1, Il Liber abbaci di Leonardo Pisano (Rome: Tipografia delle scienze matematiche e fisiche, 1857), 1–2 (incipit, prologue, list of chapters, and opening of chapter 1).",
+      "url": "https://archive.org/details/bub_gb_w86fLKi88pYC",
+      "note": "Primary source. Fibonacci's own text dates the book to 1202, describes his training in the 'nine figures of the Indians' at Bugia, where his father was a scribe for Pisan merchants, his later study in Egypt, Syria, Greece, Sicily, and Provence, his judgment that the Indian method was better, the commercial chapter topics, and the sign 0 'called zephirum in Arabic.'"
     },
     {
-      "citation": "Wikipedia, \"Liber Abaci\"",
-      "url": "https://en.wikipedia.org/wiki/Liber_Abaci",
-      "note": "Details on Fibonacci's 1202 book and its role introducing the numeral system to Europe."
+      "citation": "Raffaele Danna, \"Figuring Out: The Spread of Hindu-Arabic Numerals in the European Tradition of Practical Mathematics (13th–16th Centuries),\" Nuncius 36, no. 1 (2021): 5–48, https://doi.org/10.1163/18253911-bja10004.",
+      "url": "https://www.iris.santannapisa.it/retrieve/0c610bfa-bdda-43f5-930e-fd0176341ae9/Danna_Nuncius_2021.pdf",
+      "note": "Peer-reviewed open-access study supporting the Indian origin and Mediterranean transmission, Liber Abaci's role, merchants' continued use of Roman numerals and the reckoning table, abacus schools, adoption in Italian, Antwerp, and English accounts, the role of printing from the 1478 Treviso arithmetic, the two-century length of the transition, and the link to later European mathematical symbolism."
     },
     {
-      "citation": "Kronecker Wallis, \"Fibonacci's Liber Abaci: How Arabic Numerals Conquered Europe\"",
-      "url": "https://www.kroneckerwallis.com/fibonaccis-liber-abaci-how-arabic-numerals-conquered-europe/",
-      "note": "Narrative account of Fibonacci's background and the slow, contentious European adoption, including the Florence ban."
+      "citation": "C. Philipp E. Nothaft, \"Medieval Europe's Satanic Ciphers: On the Genesis of a Modern Myth,\" British Journal for the History of Mathematics 35, no. 2 (2020): 107–136, https://doi.org/10.1080/26375451.2020.1726050.",
+      "url": "https://ora.ox.ac.uk/objects/uuid:71f4c8ca-2b6a-4393-94dc-8d81096985bc",
+      "note": "Peer-reviewed study (accepted manuscript in Oxford's repository) that quotes article 102 of the 1299 Arte del Cambio statutes, notes that the statute gives no reason and that the forgery explanation is not in the source, and shows that claims of a general medieval ban on or fear of the numerals are false or unsupported."
     }
   ]
 },
@@ -3760,7 +4345,7 @@ export const cases: Case[] = [
   {
   "id": "fourdrinier-machine-continuous-papermaking",
   "title": "The Fourdrinier Machine",
-  "subtitle": "A machine that turned pulp into an endless sheet of paper put handmade papermakers out of work and drew riots at its own mill gates.",
+  "subtitle": "A machine that made paper as one endless sheet threatened the hand papermakers' trade and bankrupted the brothers who paid to develop it.",
   "category": "work-and-materials",
   "theme": "factories-and-machines",
   "scale": "local-institution",
@@ -3784,32 +4369,52 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "A machine that formed paper as a continuous moving sheet on a belt of wire mesh, instead of one sheet at a time pressed by hand in a mold.[1][2] Nicolas-Louis Robert patented the original design in France on January 18, 1799; after his patent rights passed to St. Leger Didot and then to England, brothers Henry and Sealy Fourdrinier financed engineer Bryan Donkin to build an improved working version, installed at Frogmore Mill in 1803.[2][3]\n\nIt entered a papermaking trade built around skilled vatmen who dipped a mold into a vat of pulp and formed each sheet by hand, one at a time, a craft that had defined papermaking for centuries and that fed a large workforce across France and England.[2]",
-    "takeOff": "Its advocates promised a continuous, much faster supply of paper, partly driven by urgent wartime demand for paper to print French revolutionary banknotes.[2]\n\nHandmade-paper workers, correctly anticipating that the machine could cost many of them their jobs, staged riots outside the Two Waters mill, and the windows had to be boarded up to keep protesters from getting in and damaging the machine.[3]",
-    "acceleration": "By the time Henry and Sealy Fourdrinier patented their improved machine in 1806 and 1807, continuous papermaking had proven itself reliable enough that it began spreading to mills across Britain, even as the brothers who backed it lost their fortune.[2][3]\n\nPapermaking shifted from a distributed craft done by skilled hand-workers in small batches to a capital-intensive, mechanized process requiring large mills, dedicated engineers, and continuous supplies of pulp.[1][3] The Fourdrinier brothers themselves went bankrupt in 1810 under the roughly 60,000 pound cost of developing and defending the machine, even as it succeeded technically.[3]",
-    "stabilization": "What people at the time could not yet see was that the machine's technical success was rarely in doubt, but that the economics of patents, royalties, and mill construction could bankrupt even the inventors who financed the winning technology, while the hand papermaking trade it displaced would not recover.[3]"
+    "predevelopment": "A machine that formed paper as a continuous sheet on a moving belt of wire mesh, instead of one sheet at a time made by hand in a mold.[1][2] Nicolas-Louis Robert patented the original design in France on January 18, 1799. His patent rights passed to Saint-Léger Didot, who took Robert's models to his English brother-in-law John Gamble, and Gamble took out an English patent in April 1801.[1][3] Brothers Henry and Sealy Fourdrinier then engaged engineer Bryan Donkin to build an improved working version, which Donkin erected at Frogmore Mill in 1804.[1][5]\n\nIt entered a papermaking trade built around skilled vatmen who dipped a mold into a vat of pulp and formed each sheet by hand, one at a time. This was a long-standing craft, worked by crews of skilled journeymen in both France and England.[2]",
+    "takeOff": "Robert conceived the machine partly to meet an urgent need for banknotes after the French Revolution, at a time of soaring demand for paper.[1][2] Didot later said Robert also wanted a way to make paper without the help of the journeymen papermakers.[2]\n\nHand papermakers saw the threat to their work. In 1830, paperworkers in the Vaucluse in southern France complained that the machine had been invented to ruin the working class, and that many of them could not find a single day's work.[2] In England, the Fourdriniers faced opposition from the established paper manufacturers and many attempts to copy the machine.[7]",
+    "acceleration": "In 1807 the Fourdriniers and John Gamble asked Parliament to extend the term of Gamble's patents of 1801 and 1803, which had passed to the brothers, and an act prolonging them received royal assent that August.[3][4] In 1807 the brothers licensed machines to thirteen firms, and by 1810 eighteen machines had been supplied to mills, even as the brothers who backed it lost their fortune.[5][6]\n\nOver the following decades papermaking moved from vat crews working by hand to mechanized, capital-heavy production, though mill owners still needed skilled workers who understood pulp, finish, and drying.[2] Henry and Sealy Fourdrinier went bankrupt in November 1810.[6] They were said to have spent about 60,000 pounds developing the machine and defending the patent in court, though the 1934 handlist of their business papers calls that figure a gross exaggeration.[1][6][7]",
+    "stabilization": "What people at the time could not yet see was how the economics of patents, royalties, and mill building could ruin the inventors who paid for the winning machine. An error in the patent meant the Fourdriniers received no royalties, and after their bankruptcy their creditors could not agree on who should collect the patent fees until the patent had expired. Bryan Donkin, the engineer, was the only one who gained financial security from the machine.[1][6] Hand papermaking held on in the surviving traditional mills.[2]"
   },
   "questionsForPresent": [
-    "When the people most threatened by a new machine are proven right about losing their jobs, does that change how much weight their protest should have carried beforehand?[3]",
+    "When the people most threatened by a new machine are proven right about losing their jobs, does that change how much weight their protest should have carried beforehand?[2]",
     "Why do the financiers of a winning technology sometimes end up worse off than the technology's eventual adopters?"
   ],
-  "caution": "Sources sometimes conflate Nicolas-Louis Robert's original French prototype with the Fourdrinier brothers' later English machine, which are related but were developed roughly a decade apart with different financial backers; this case treats the riots as connected to the English development and installation phase specifically.[3]",
-  "uncertaintyNotes": "The riot account at Two Waters mill comes from a single detailed source and could not be independently cross-confirmed with a second academic source in this research pass; it is treated here as credible but not fully corroborated.[3]",
+  "caution": "Robert's French prototype of 1798 and 1799 and the machine Donkin developed in England for the Fourdriniers are related but distinct, with different backers. Robert's rights passed through Didot to John Gamble before the Fourdriniers took them up, and Donkin made the machine commercially workable within about a decade of Robert's patent.[1][2][3]",
+  "uncertaintyNotes": "An earlier version described riots outside the Fourdriniers' Two Waters mill, with windows boarded up against protesters; no primary or scholarly source for this could be found, so the riots have been cut and replaced with documented worker complaints.[2] An earlier version dated the Frogmore machine to 1803; the Dictionary of National Biography gives 1804, which this case now uses, and the exact year was not confirmed in a primary source.[5] An earlier version said the Fourdriniers patented their improved machine in 1806 and 1807; the patents confirmed here are Gamble's of 1801 and 1803, extended by Act of Parliament in 1807, so the text now says that.[3][4] The 60,000 pound cost figure comes from the Fourdriniers' side and is disputed in the archival handlist of their papers, so it is reported as a claim.[6][7] An earlier version said the machine was driven by wartime demand for banknotes; the source says only an urgent need for banknotes after the Revolution, so 'wartime' was removed.[1] The claim that the hand trade 'would not recover' was narrowed to what the source shows, that hand papermaking continued in surviving traditional mills.[2]",
   "sources": [
     {
-      "citation": "Robert C. Williams Museum of Papermaking, \"The Advent of the Paper Machine\"",
+      "citation": "Robert C. Williams Museum of Papermaking, \"The Advent of the Paper Machine,\" Georgia Institute of Technology, accessed December 18, 2026.",
       "url": "https://paper.gatech.edu/advent-paper-machine",
-      "note": "Institutional history of Robert's prototype and its development into the Fourdrinier machine."
+      "note": "Institutional history giving Robert's patent date of January 18, 1799, the banknote motive, the transfer to Didot and Gamble's 1801 English patent, the Fourdriniers' hiring of Donkin, their spending of up to 60,000 pounds, their lack of royalties because of a patent error, and Donkin as the only one to gain financially."
     },
     {
-      "citation": "Wikipedia, \"Louis-Nicolas Robert\"",
-      "url": "https://en.wikipedia.org/wiki/Louis-Nicolas_Robert",
-      "note": "Biographical and patent details on the original 1799 machine."
+      "citation": "Leonard N. Rosenband, \"Industriousness and Its Discontents: Wages, Workloads, and the Mechanisation of Papermaking, 1750–1820,\" Continuity and Change 36 (2021): 357–373, esp. 361–362, 369–370.",
+      "url": "https://doi.org/10.1017/S026841602100031X",
+      "note": "Peer-reviewed study describing the vat crew and hand mold, Robert's wire-mesh machine and Didot's account of its anti-journeyman motive, the 1830 Vaucluse workers' complaint, Donkin's commercially viable machine, and the shift to mechanized production that still needed skilled workers."
     },
     {
-      "citation": "motherbedford.com, \"The Paper Machine and Using a Dandy Roll to Create Watermarks\"",
-      "url": "https://www.motherbedford.com/watermarks/Watermark1B8.htm",
-      "note": "Account of the Fourdrinier brothers' financial history and the Two Waters mill riots."
+      "citation": "\"Invention of Paper-Making by Machinery,\" notice by Henry Fourdrinier, Sealy Fourdrinier, and John Gamble of application to Parliament to prolong letters patent, London, March 23, 1807, London Gazette, no. 16014 (March 28, 1807): 396.",
+      "url": "https://www.thegazette.co.uk/London/issue/16014/page/396",
+      "note": "Primary source. Lists Gamble's English patent of about April 20, 1801, his improvement patent of about June 7, 1803, and the Fourdriniers' and Gamble's application to Parliament to extend them."
+    },
+    {
+      "citation": "\"An Act for prolonging the Term of certain Letters Patent assigned to Henry Fourdrinier and Sealy Fourdrinier, for the Invention of making Paper by Means of Machinery,\" in list of acts given royal assent, London Gazette, no. 16056 (August 15, 1807): 1069–1070.",
+      "url": "https://www.thegazette.co.uk/London/issue/16056/page/1070",
+      "note": "Primary source. Records royal assent in August 1807 to the act extending the patents assigned to the Fourdriniers."
+    },
+    {
+      "citation": "George Clement Boase, \"Donkin, Bryan,\" in Dictionary of National Biography, ed. Leslie Stephen, vol. 15 (London: Smith, Elder, 1888).",
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Donkin,_Bryan",
+      "note": "National biography stating that Donkin erected his machine at Frogmore in 1804 and that eighteen machines had been supplied to mills by 1810."
+    },
+    {
+      "citation": "H. G. Pollard, \"The Introduction of Machinery into English Paper Making as Shown in the Fourdrinier-Twogood Papers, 1803–1838\" (1934), in Fourdrinier Papers handlist, John Johnson Collection, Bodleian Libraries, University of Oxford (index 1995).",
+      "url": "https://www.bodleian.ox.ac.uk/sites/default/files/bodreader/documents/media/foudrinier-papers.pdf",
+      "note": "Archival collection record of the Fourdriniers' legal and business papers, stating that the brothers licensed machines to thirteen firms in 1807, went bankrupt on November 8, 1810, that the 60,000 pound cost figure was a gross exaggeration, and that creditors disputed the patent dues until the patent expired."
+    },
+    {
+      "citation": "\"Fourdrinier's Claim,\" House of Commons debate, April 25, 1839, Hansard's Parliamentary Debates, 3rd ser., vol. 47, cols. 512–522.",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1839/apr/25/fourdriniers-claim",
+      "note": "Primary source. Records members' statements that the Fourdriniers were opposed by the paper manufacturers, faced many attempts to pirate the machine and much litigation, and were 60,000 pounds out of pocket."
     }
   ]
 },
@@ -6946,37 +7551,67 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "Alternating current (AC) electric power, developed commercially by Nikola Tesla and financed by George Westinghouse starting in the mid-1880s, offered a way to transmit electricity over long distances at high voltage and then step it down for safe local use, something Thomas Edison's direct-current (DC) system could not do economically.[1][3]\n\nIt entered a young electrical industry that Edison's DC system already dominated, with generating stations built to serve customers within about a mile, the practical limit of DC transmission at usable voltage. Edison had a financial and reputational stake in DC succeeding, and AC's arrival threatened to make his existing infrastructure investment obsolete.[1][2]",
-    "takeOff": "AC's advocates promised electricity delivered efficiently over much greater distances than DC allowed, at lower cost, making city-wide and eventually regional electrification practical in a way DC's short range could not match.[1]\n\nEdison responded with a public campaign to brand AC as lethal. He staged demonstrations electrocuting animals with AC current, pushed the word 'Westinghoused' as a synonym for electrocution, and supported the state of New York's adoption of the AC-powered electric chair partly to reinforce the association between alternating current and death in the public mind.[2][3][4] Westinghouse pushed back publicly, including funding legal efforts against the state's use of AC in executions.",
-    "acceleration": "Westinghouse's winning, underbid contract to light the 1893 World's Columbian Exposition in Chicago with alternating current, displaying hundreds of thousands of AC-powered lamps to millions of visitors, is widely treated as the moment public and industrial opinion swung decisively toward AC, a shift confirmed two years later when the first major AC hydroelectric station opened at Niagara Falls.[1][2][3]\n\nElectrical safety practice had to mature past a smear campaign into actual engineering standards: insulation, circuit breakers, and voltage regulation that made AC systems safe for ordinary residential and commercial use. The industry itself had to consolidate around one standard, which happened when Edison's own company merged with Thomson-Houston in 1892 to form General Electric, a company that went on to build AC systems despite Edison's earlier campaign against them.[1][3]",
-    "stabilization": "Neither side in the 1880s and early 1890s could have fully anticipated how completely AC would come to underwrite an entire century of industrial civilization, from factory motors to the long-distance grids that make modern cities possible. Edison's smear campaign also could not anticipate that pinning AC to the electric chair would leave the technology's early public image permanently entangled with a method of execution, an association historians still discuss today."
+    "predevelopment": "Alternating current (AC) electric power offered a way to send electricity over long distances at high voltage and then step it down for safe local use. George Westinghouse was selling an AC lighting system with transformers by 1887, and in 1888 Nikola Tesla patented and described an AC motor system whose rights he sold to Westinghouse.[1][2][3][4] Its backers argued that high voltage cut the cost of copper wire, something Thomas Edison's low-voltage direct-current (DC) system could not match.[1][4]\n\nIt entered a young electrical industry in which Edison's DC system was already established. Edison had a financial and reputational stake in DC succeeding, and AC's arrival threatened his existing investment.[1][4]",
+    "takeOff": "AC's advocates promised electricity delivered more cheaply over greater distances than DC allowed, which made wider electrification look practical.[1][3]\n\nEdison and his company responded with a public campaign to brand AC as the 'executioner's current.' Edison's associate Harold P. Brown ran electrocution experiments on dogs and a few larger animals at Edison's laboratory, with equipment Edison lent him, and then argued that AC was too deadly for city streets.[1][5] In letters in mid-1889, Edison and his lawyers even weighed naming the new form of execution after Westinghouse.[6] New York adopted the electric chair in 1888. Brown, asked by the state to choose its apparatus, picked an AC dynamo and wrote that he hoped its use would teach the public how dangerous AC was. DC supporters then pointed to the state's choice to argue against AC in public use.[5][7][8] William Kemmler, the first man sentenced under the law, challenged it as cruel and unusual, and the US Supreme Court turned down his petition in May 1890.[1][7]",
+    "acceleration": "Westinghouse won the contract to light the 1893 World's Columbian Exposition in Chicago with alternating current, about 90,000 lamps outside the Electricity Building. The fair's chief of electricity wrote that the 'great flexibility' of AC lighting was 'strikingly illustrated' there, and that comparatively little of the lighting used DC.[9] New utilities increasingly favored cheaper AC in the 1890s. In 1895 the Adams plant at Niagara Falls, a large AC hydroelectric station, made its first delivery of power and showed that long-distance commercial transmission worked.[1][10]\n\nElectrical safety had to move from a public scare to engineering practice. By 1887, fire boards and insurance underwriters were already setting rules for AC wiring, and at the 1893 fair the AC converters sat in fireproof pits outside the buildings, with cutouts on every circuit.[4][9] The industry also consolidated. In 1892 Edison General Electric merged with Thomson-Houston to form General Electric, and Edison left the lighting business. At the 1893 fair, General Electric itself exhibited AC generators for lighting.[1][9]",
+    "stabilization": "Neither side in the 1880s and early 1890s could have fully anticipated how completely AC would come to underwrite an entire century of industrial civilization, from factory motors to the long-distance grids that make modern cities possible.[10] Edison's campaign also could not anticipate that pinning AC to the electric chair would leave the technology's early public image entangled with a method of execution, an episode historians still study.[8]"
   },
   "questionsForPresent": [
     "Edison tried to win a commercial argument by attaching his competitor's technology to a method of death, rather than by winning on cost or safety alone. What would it look like for a similar tactic, associating a rival technology with harm to build public fear, to be deployed today?",
-    "AC eventually won because it was demonstrably more useful at scale, not because the smear campaign against it succeeded or failed on its own terms. How do you tell, while a technology dispute is still unfolding, whether the loudest safety argument being made is really about safety?"
+    "AC eventually won mainly because utilities found it cheaper and more useful at scale.[1] The smear campaign against it did not settle the contest on its own terms. How do you tell, while a technology dispute is still unfolding, whether the loudest safety argument being made is really about safety?"
   ],
-  "caution": "The broad outline of the War of the Currents, Edison's campaign against AC, the animal electrocutions, and the 1893 Chicago exposition as a turning point, is well established across multiple independent histories. The precise extent of Edison's personal involvement in specific incidents, as opposed to that of his associate Harold P. Brown, is debated by historians and is treated cautiously here.",
-  "uncertaintyNotes": "This case relies on popular history and encyclopedia sources rather than primary Edison or Westinghouse company records. The Kemmler electrocution referenced here is treated in full in a separate case in this archive; this case focuses on the commercial and technical contest over AC power itself.",
+  "caution": "The broad outline of the War of the Currents, Edison's campaign against AC, the animal electrocutions, and the 1893 Chicago exposition as a showcase for AC, is supported by the period record and by the Edison Papers.[1][5][9] The precise extent of Edison's personal involvement in specific incidents, as opposed to that of his associate Harold P. Brown and the Edison lighting company, is hard to pin down and is treated cautiously here. Brown wrote that Edison lent him equipment and his laboratory, and the Edison Papers say the Edison lighting interests, not Edison himself, helped obtain the Westinghouse dynamo used in the first execution.[1][5]",
+  "uncertaintyNotes": "The Kemmler electrocution is treated in full in a separate case in this archive; this case focuses on the commercial and technical contest over AC power itself. The earlier text said Tesla developed AC with Westinghouse financing from the mid-1880s; the sources show Westinghouse selling AC lighting by 1887 and buying rights to Tesla's motor after Tesla's 1888 patents, so the wording now says that. The claim that DC stations could serve customers only within about a mile was cut, because no acceptable source checked here states that figure. The claim that Edison's system 'dominated' the industry was narrowed to 'already established.' The text no longer says Edison himself staged the animal demonstrations; the sources show Brown ran them at Edison's laboratory with Edison's equipment. The claim that Edison 'pushed' the word 'Westinghoused' was narrowed; the Edison Papers show only that Edison and his lawyers discussed naming execution after Westinghouse in 1889 letters. The claim that Westinghouse paid for legal efforts against electrical execution was cut; histories say so, but no primary or scholarly source opened here confirms it, so the text now states only the court challenge and its result. The 1893 fair is no longer described as 'widely treated' as the decisive turning point, and 'hundreds of thousands' of lamps and the 'underbid' contract were replaced with the official report's figure of about 90,000 contracted lamps. The list of safety measures (insulation, circuit breakers, voltage regulation) was replaced with practices the sources actually show. Thomas Hughes's 1958 article was checked only through its abstract, and the Edison Papers digital documents (letters by Brown, Westinghouse and Edison's lawyers) could not be opened, so some details rest on the Edison Papers essays rather than the letters themselves.",
   "sources": [
     {
-      "citation": "History.com, \"How Edison, Tesla and Westinghouse Battled to Electrify America\"",
-      "url": "https://www.history.com/articles/what-was-the-war-of-the-currents",
-      "note": "Overview of the commercial rivalry and its resolution."
-    },
-    {
-      "citation": "National Geographic, \"Edison and Tesla's 'Current War' ushered in the electric age\"",
-      "url": "https://www.nationalgeographic.com/history/history-magazine/article/edison-tesla-current-war-ushered-electric-age",
-      "note": "Background on the technical and public dimensions of the dispute."
-    },
-    {
-      "citation": "All About Circuits, \"War of the Currents: How AC Defeated DC in the Race to Electrification\"",
-      "url": "https://www.allaboutcircuits.com/news/war-of-the-currents-how-ac-defeated-dc-race-to-electrification/",
-      "note": "Technical account of AC's advantages and eventual adoption."
-    },
-    {
-      "citation": "Rutgers, Thomas A. Edison Papers, \"The Current Wars\"",
+      "citation": "Thomas A. Edison Papers, \"The Current Wars,\" Essaying Edison, Rutgers, The State University of New Jersey, accessed December 18, 2026.",
       "url": "https://edison.rutgers.edu/life-of-edison/essaying-edison/essay/the-current-wars",
-      "note": "Scholarly essay from the Edison Papers project on the dispute."
+      "note": "Scholarly essay from the Edison Papers project supporting Tesla's sale of motor rights to Westinghouse, Edison's motives and objection to high voltage in streets, the 'executioner's current' campaign, the animal experiments at Edison's Orange laboratory, New York's adoption of electrocution, the role of the Edison lighting interests, cheaper AC's growing favor with 1890s utilities, and the 1892 General Electric merger."
+    },
+    {
+      "citation": "Nikola Tesla, \"Electrical Transmission of Power,\" US Patent 382,280, filed March 9, 1888 (division of application filed October 12, 1887), issued May 1, 1888.",
+      "url": "https://patents.google.com/patent/US382280A/en",
+      "note": "Primary source. Tesla's patent for transmitting power with alternating currents that produce a progressively shifting magnetic field in a motor."
+    },
+    {
+      "citation": "Nikola Tesla, \"A New System of Alternate Current Motors and Transformers,\" Transactions of the American Institute of Electrical Engineers 5, no. 10 (July 1888): 308–327 (read May 16, 1888), https://doi.org/10.1109/T-AIEE.1888.5570379.",
+      "url": "https://archive.org/details/per_transactions-american-institute-of-electrical_1888-07_5_10",
+      "note": "Primary source. Tesla's 1888 paper presenting an AC system of distribution and power transmission that he claimed would establish AC's superiority for transmitting power."
+    },
+    {
+      "citation": "Edison Electric Light Company, A Warning from the Edison Electric Light Co. (New York: The Company, [1887]), 27–31. Microfilm, Columbia University Libraries.",
+      "url": "https://archive.org/details/warningfromediso00edis",
+      "note": "Primary source. The Edison company's pamphlet attacking the Westinghouse AC system with Gaulard and Gibbs converters as deadly, describing AC's aim of saving copper through high voltage, citing Fire Board rules and underwriters' objections, and defending the Edison low-tension system and patents."
+    },
+    {
+      "citation": "Harold P. Brown, \"The New Instrument of Execution,\" North American Review 149, no. 396 (November 1889): 586–593.",
+      "url": "https://archive.org/details/jstor-25101892",
+      "note": "Primary source. Brown's own account that he ran his electrocution experiments in Edison's laboratory with equipment Edison lent, that New York asked him to choose the execution apparatus, that he chose an AC dynamo hoping it would teach the public AC's danger, and that AC should be banished from streets."
+    },
+    {
+      "citation": "Thomas A. Edison Papers, \"Naming Electrocution,\" Document Sampler, Rutgers, The State University of New Jersey, accessed December 18, 2026.",
+      "url": "https://edison.rutgers.edu/research/document-sampler/document-sampler-list/naming-electrocution",
+      "note": "Edison Papers note that in mid-1889 letters Edison and his lawyers swapped names for electrical execution, including the suggestion of 'Westinghouse.'"
+    },
+    {
+      "citation": "In re Kemmler, 136 U.S. 436 (1890), decided May 23, 1890.",
+      "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep136/usrep136436/usrep136436.pdf",
+      "note": "Primary source. US Supreme Court decision holding that New York's 1888 electrical execution law (chapter 489, Laws of 1888) did not violate the Constitution, denying Kemmler's petition."
+    },
+    {
+      "citation": "Thomas P. Hughes, \"Harold P. Brown and the Executioner's Current: An Incident in the AC-DC Controversy,\" Business History Review 32, no. 2 (1958): 143–165.",
+      "url": "https://doi.org/10.2307/3111700",
+      "note": "Peer-reviewed history (checked through its abstract) describing how direct-current advocates attacked Westinghouse's AC system by pointing to its use in state executions."
+    },
+    {
+      "citation": "J. P. Barrett, Electricity at the Columbian Exposition (Chicago: R. R. Donnelley & Sons, 1894), 6–10, 108–111.",
+      "url": "https://archive.org/details/electricityatco00barrgoog",
+      "note": "Primary source. Report by the Exposition's chief of the Department of Electricity on Westinghouse's AC lighting contract for about 90,000 lamps, the dominance of AC lighting at the fair, converters in fireproof pits with cutouts, and General Electric's own AC generators on display."
+    },
+    {
+      "citation": "Ralph J. Christian and James Gardner, \"Adams Power Plant Transformer House,\" National Register of Historic Places Inventory–Nomination Form, US Department of the Interior, National Park Service, September 1978.",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/75001212_text",
+      "note": "Federal landmark record stating that the Adams plant at Niagara Falls, a large AC central station, first delivered power on August 26, 1895, made long-distance commercial transmission a reality, and supplied low-cost power to the industries behind 20th-century American growth."
     }
   ]
 },
@@ -11145,13 +11780,13 @@ export const cases: Case[] = [
   {
   "id": "pager-al-gross-doctors-resistance",
   "title": "The Pager",
-  "subtitle": "A device built to summon a doctor in an emergency was first resisted for the same reason it later became indispensable: it made a person reachable at all times.",
+  "subtitle": "A pocket receiver built to summon doctors drew objections, by its inventor's account, that it would interrupt them, and within two years a paging service for doctors was on sale.",
   "category": "knowledge-and-communication",
   "theme": "signals-sound-and-broadcast",
   "scale": "international-transnational-network",
   "reversibility": "reversible-with-cost",
-  "researchStatus": "research-backed-sources-linked",
-  "period": "1949-1971",
+  "researchStatus": "prototype-verification-in-progress",
+  "period": "1949-1951",
   "periodStartYear": 1949,
   "geography": "Cleveland, Ohio, and Philadelphia and New York City, then spreading into hospitals nationwide and, decades later, mass consumer use",
   "primaryLocation": {
@@ -11175,32 +11810,37 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "A small pocket radio receiver that alerted its wearer with a beep or buzz when someone was trying to reach them, designed and patented by wireless engineer Al Gross in 1949, building on his wartime work developing covert radio systems for the US Office of Strategic Services.[1][2]\n\nIt entered a hospital and medical-practice culture in which doctors were reachable only by fixed telephone. Being 'on call' meant staying near a phone, relying on an answering service, or having a nurse or family member physically track a physician down between house calls, the operating room, or time off.[2][3]",
-    "takeOff": "Gross pitched the pager directly to physicians as a way to be reached anywhere within about 25 miles of a transmitter in a genuine emergency, without needing to stay tethered to a telephone or a fixed location.[3]\n\nWhen Gross demonstrated the device at a 1949 medical convention in Philadelphia, most physicians in attendance reportedly objected less to the emergencies it addressed than to the interruption itself, worrying the beeping might alarm patients or intrude on their private time (golf games were mentioned specifically), and the medical establishment broadly protested the idea.[3]",
-    "acceleration": "Adoption by New York's Jewish Hospital around 1950, paired with the launch of a commercial paging subscription service, gave the device an institutional home and a viable business model. Once hospitals normalized paging as a professional expectation for physicians, the underlying logic of continuous reachability it introduced spread outward into other emergency and business professions over the following decades.[3][1]\n\nHospitals had to build paging into routine operations rather than treat it as a novelty; New York's Jewish Hospital adopted a system around 1950. A commercial subscription paging service, at roughly twelve dollars a month for a seven-ounce receiver reachable within twenty-five miles of a transmitter, had to exist before individual physicians would carry one as a normal part of practice.[3]",
-    "stabilization": "The doctors objecting to interruption in 1949 could not see that being reachable at all times would become a professional expectation rather than an option they could decline, or that the same logic of continuous reachability they resisted would later extend outward from medicine into a wearable habit for the general public, first through consumer pagers and then mobile phones. Gross's own patents expired in 1971, years before pagers became a mass consumer product in the 1980s and 1990s, so he profited relatively little from the technology's later, much larger popularity.[1][3]"
+    "predevelopment": "A small pocket radio receiver with circuitry that responded only to specific signals, so that it alerted only the person meant to be reached. Wireless engineer Al Gross invented and patented this telephone pager in 1949, after wartime work designing portable two-way radio systems for the US Office of Strategic Services.[1]\n\nIt entered a medical practice in which doctors were reached by telephone. A doctor away from his own phone relied on a telephone-answering service to take messages, and had to get to a telephone to learn where he was needed.[2]",
+    "takeOff": "Gross meant the pager for doctors, so they could be reached in an emergency when they were away from a telephone.[1]\n\nWhen Gross set up the pager at a 1949 hospital convention in Philadelphia, the administrators, doctors, and nurses there refused it, by Gross's own later account. The objections he recalled were less about emergencies than about the interruption itself: that it would disturb patients, that nurses would not want to carry it, and that doctors would be disturbed in their game of golf.[1][3][4]",
+    "acceleration": "New York's Jewish Hospital installed Gross's pager system the next year, in 1950, giving the device its first institutional home.[1][3]\n\nPaging also needed a service behind it before individual physicians would carry a receiver as a normal part of practice. By early 1951 a commercial radio paging service in New York City, run by Telanswerphone, broadcast doctors' code numbers on its own assigned frequency. Subscribers carried a six-ounce pocket receiver that worked within about 25 miles and paid about twelve dollars a month.[2]",
+    "stabilization": "The doctors who objected in 1949 were resisting the idea of being reachable away from the telephone. That same reachability later reached the general public through pagers and cell phones. Gross's patents expired long before the public was ready for those devices, so he was too far ahead of his time to profit much from them.[1][4]"
   },
   "questionsForPresent": [
     "The first resistance to the pager wasn't about safety, it was about interruption and the discomfort of being reachable at all times. How should the value of being reachable be weighed against the cost of being interruptible, for a communication technology arriving today?",
     "Al Gross's patents expired before the technology he invented became widely popular, so most of the pager's later commercial value went to companies that came after him. Who tends to capture the value created by an early, resisted version of a technology, versus the version that arrives once resistance has faded?"
   ],
-  "caution": "Al Gross's invention and patenting of the pager in 1949, the 1949 medical convention demonstration, and Jewish Hospital's roughly 1950 adoption are corroborated across multiple encyclopedic and trade sources. Some popular retellings, including the golf-game detail, trace back to a small number of oft-repeated secondary accounts rather than a documented, contemporaneous transcript of the 1949 convention.",
-  "uncertaintyNotes": "The precise attendance, tone, and specific objections raised at the 1949 Philadelphia medical convention are known mainly through later retellings rather than a primary contemporaneous record, so anecdotal detail such as the golf-game objection should be read as illustrative of the general resistance rather than a verified quotation.",
+  "caution": "Gross's 1949 invention of the pager, the 1949 Philadelphia convention, and Jewish Hospital's 1950 adoption rest on an institutional biography, an archival finding aid, and a short BMJ piece, all written decades later. The account of what doctors objected to, including the golf detail, comes from Gross's own later recollection rather than a contemporaneous record of the convention.",
+  "uncertaintyNotes": "The objections raised at the 1949 Philadelphia convention are known from Gross's own later recollection, so the golf detail should be read as his account of the general resistance rather than a verified record. The patent number for Gross's 1949 pager patent could not be found; Google Patents lists other patents by him under the name Irving A. Gross of Cleveland, but none for a pager, so the patent claim rests on the Lemelson-MIT biography. The claim that the pager alerted its wearer with a beep or buzz was cut because no source found describes how Gross's receiver signalled. The claim that nurses or family members tracked physicians down in person was cut for lack of a source. The 25-mile range was removed from Gross's sales pitch because the only source for it describes a different New York paging service. The twelve-dollar subscription service is described in a 1951 magazine article that names Telanswerphone and Reevesound and does not mention Gross, so it is no longer presented as Gross's service. The receiver weight was corrected from seven ounces to six, as the 1951 article states. The claim that Gross's patents expired in 1971 and that pagers became a mass consumer product in the 1980s and 1990s was narrowed, because the source says only that his patents expired long before the public was ready for pagers and cell phones. The sentence saying paging spread from hospitals into other professions was cut for lack of a source. No contemporaneous record was found of the 1949 Philadelphia convention or of which New York Jewish Hospital installed Gross's system in 1950, so both rest on later accounts. The period was narrowed to 1949-1951, the span of the dated events the text now supports.",
   "sources": [
     {
-      "citation": "Wikipedia, \"Al Gross (engineer)\"",
-      "url": "https://en.wikipedia.org/wiki/Al_Gross_(engineer)",
-      "note": "Biographical overview of Gross's wireless inventions, including the pager."
+      "citation": "Lemelson-MIT Program, \"Al Gross,\" Lemelson-MIT resources, Massachusetts Institute of Technology, n.d. (Gross received the Lemelson-MIT Lifetime Achievement Award in 2000).",
+      "url": "https://lemelson.mit.edu/resources/al-gross",
+      "note": "Institutional biography supporting Gross's OSS radio work, his 1949 invention and patenting of the pager as a selectively responding pocket receiver, its intended use by doctors, the 1949 Philadelphia convention and doctors' objections, Jewish Hospital's 1950 adoption, and the expiry of his patents before the public was ready for pagers and cell phones."
     },
     {
-      "citation": "Wikipedia, \"Pager\"",
-      "url": "https://en.wikipedia.org/wiki/Pager",
-      "note": "History of paging technology and its early hospital adoption."
+      "citation": "C. Ennis, \"Pocket Radio Pages Doctor Night and Day,\" Popular Science 158, no. 1 (January 1951): 104.",
+      "url": "https://archive.org/details/bub_gb_ZyEDAAAAMBAJ",
+      "note": "Primary source. Period report on a New York City radio paging service for physicians run by Telanswerphone with equipment by Reevesound, describing it as a supplement to telephone-answering services and giving the six-ounce receiver, 25-mile range, and fee of about $12 a month."
     },
     {
-      "citation": "EBSCO Research Starters, \"Alfred J. Gross\"",
-      "url": "https://www.ebsco.com/research-starters/history/alfred-j-gross",
-      "note": "Overview of Gross's career and the pager's invention and reception."
+      "citation": "Fraser Smith, \"Who Invented That Bleeping Thing?\" BMJ 327, no. 7417 (27 September 2003): 719.",
+      "url": "https://doi.org/10.1136/bmj.327.7417.719",
+      "note": "Supports Gross's recollection of the Philadelphia hospital convention, where administrators, doctors, and nurses refused the pager over disturbing patients, nurses not wanting to carry it, and golf, and Jewish Hospital's installation of the system in 1950."
+    },
+    {
+      "citation": "Special Collections and University Archives, Virginia Tech, \"Al Gross Papers, 1909-2000,\" Ms-2001-011, finding aid, Virginia Tech University Libraries, Blacksburg, Va.",
+      "url": "https://aspace.lib.vt.edu/repositories/2/resources/2145",
+      "note": "Archival collection record whose biographical note supports Gross's 1949 Philadelphia medical conference, the doctors' worry that the pager would interfere with their leisure time or upset patients, and the expiry of his patents long before the world was ready for pagers and cell phones."
     }
   ]
 },
