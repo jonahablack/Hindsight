@@ -195,7 +195,7 @@ export const cases: Case[] = [
   {
   "id": "germ-theory-antisepsis-hospital-practice",
   "title": "Germ theory, antisepsis, and hospital practice",
-  "subtitle": "A theory linking invisible organisms to disease rebuilt what counted as a clean hospital, but only after a warning carrying the same conclusion was rejected for over a decade.",
+  "subtitle": "Semmelweis cut deaths in his Vienna clinic by having doctors wash their hands in 1847, and his colleagues rejected the result. Twenty years later Lister's antiseptic surgery, built on Pasteur's germ theory, spread slowly through hospitals.",
   "category": "the-body",
   "theme": "medicine-and-surgery",
   "scale": "civilizational-long-horizon",

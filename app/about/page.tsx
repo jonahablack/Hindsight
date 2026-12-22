@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "What Hindsight is and how it is built.",
+  description: "What Hindsight is and where its cases come from.",
 };
 
 export default function AboutPage() {
@@ -13,18 +13,18 @@ export default function AboutPage() {
       </h1>
       <div className="mt-7 flex flex-col gap-5 text-lg leading-relaxed text-ink-muted">
         <p>
-          Hindsight is an archive of the sciences, technologies, and medicines
-          that changed how people live, and of how societies took them in.
+          Hindsight collects case histories of new sciences and technologies,
+          such as the granaries built at Dhra&prime; in the Jordan Valley
+          around 9300 BCE and the Drudge Report in 1998. Each case names who took the
+          technology up, who opposed it, and which laws, trades, and habits
+          changed before it became routine.
         </p>
         <p>
-          Each case follows one new thing, such as a vaccine, an instrument,
-          a machine, or a network, from its arrival to its acceptance or
-          rejection: who adopted it, who resisted, and what had to change.
           Most cases began as entries in Kendall Haven&apos;s{" "}
           <i>100 Greatest Science Discoveries of All Time</i> and Jack
-          Challoner&apos;s <i>1001 Inventions That Changed the World</i>; each
-          now cites its own sources. The archive is growing, and for now it
-          leans toward Europe and the United States.
+          Challoner&apos;s <i>1001 Inventions That Changed the World</i>.
+          Each case cites its own sources, primary where possible. Most cases
+          are set in Europe and the United States.
         </p>
       </div>
     </div>

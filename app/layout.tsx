@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     template: "%s · hindsight",
   },
   description:
-    "How societies learned to live with new sciences, technologies, and medicines.",
+    "Case histories of new sciences and technologies: who adopted them, who opposed them, and which laws, trades, and habits changed around them.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

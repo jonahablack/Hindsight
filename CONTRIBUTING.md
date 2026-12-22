@@ -108,15 +108,39 @@ unless you have read the relevant chapter yourself.
 
 ## Writing style
 
-Write case text in plain, careful, historically curious prose: short
-sentences, common words. Avoid em dashes, "not X but Y" constructions,
-and startup or policy-consultancy language. Avoid words like
-"transformative," "game-changing," "revolutionary," "robust,"
-"seamless," "leverage," "harness," "navigate," and "landscape." Prefer
-direct questions over declarations. This applies to every text field in
-a case (each phase of `course`, `caution`, and so on) and to page copy in
-`app/`. It does not apply to the fixed category labels in
-`data/taxonomy.ts`, which are part of the site's data model.
+How to write:
+
+- Lead with the fact. Name who did what, where, and when.
+- Make people and named institutions the subjects of sentences:
+  "Vienna's doctors ignored him," not "the idea met resistance."
+- Prefer a number, date, place, or object to an abstraction. If a
+  sentence could appear in any other case, cut it or make it specific.
+- Say things once. Don't follow a fact with a line about what it means
+  unless that adds information.
+- Use as many list items as there are facts, not three by default.
+- End when the information ends.
+
+Watch for:
+
+- Withholding the point, then revealing it after a colon or dash.
+- "Not X, but Y" when nobody believes X.
+- Tidy parallels and quotable closing lines.
+- Copy describing the archive when it could describe the history.
+- Vague verbs: reshaped, transformed, challenged, emerged, met.
+- Stock abstractions: ways of life, institutions, systems, forces.
+- Startup or consultancy words: "transformative," "revolutionary,"
+  "robust," "seamless," "leverage," "harness," "navigate," "landscape."
+- Em dashes.
+
+When a vague term needs replacing and you're unsure what with, use the
+term established in the relevant scholarly literature (for example
+"guild," "patent pool," "early adopters"), and define it once if a
+general reader would not know it.
+
+This applies to every text field in a case (each phase of `course`,
+`caution`, and so on) and to page copy in `app/`. It does not apply to
+the fixed category labels in `data/taxonomy.ts`, which are part of the
+site's data model.
 
 ## Editing taxonomy labels
 

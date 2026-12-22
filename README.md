@@ -1,11 +1,8 @@
 # Hindsight
 
-How societies learned to live with new sciences, technologies, and
-medicines.
-
-This project tracks the impact of a scientific or technological innovation, to determine what
-happens after a society acquires a new way of seeing, healing,
-communicating, measuring, making, or organizing life, and what choices are made to adapt.
+Case histories of new sciences and technologies: who adopted them, who
+opposed them, and which laws, trades, and habits changed around them. Each
+case is footnoted, with primary sources where possible.
 
 Cases are classified by the part of life a new thing changed: four domains
 (the body; knowledge and communication; work and materials; power and order),

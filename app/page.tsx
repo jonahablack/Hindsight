@@ -6,6 +6,30 @@ import ClassificationTree from "@/components/ClassificationTree";
 
 const featuredCaseId = "germ-theory-antisepsis-hospital-practice";
 
+/** Facts from re-sourced cases; each is stated, with its source, in the case. */
+const examples = [
+  {
+    id: "hindu-arabic-numerals-europe",
+    year: "1299",
+    text: "Florence's money-changers' guild barred its members from writing account-book entries in the new Hindu-Arabic numerals.",
+  },
+  {
+    id: "colonial-boston-smallpox-inoculation-1721",
+    year: "1721",
+    text: "Zabdiel Boylston inoculated 247 Bostonians against smallpox. Six died, about 1 in 40; of those who caught it naturally, 1 in 6 or 7 died.",
+  },
+  {
+    id: "ac-power-war-of-currents",
+    year: "1889",
+    text: "Harold Brown, who had electrocuted dogs in Thomas Edison's laboratory with equipment Edison lent him, argued in print that alternating current was too dangerous for city streets.",
+  },
+  {
+    id: "internet-collapse-editorial-scarcity",
+    year: "1998",
+    text: "The Drudge Report, a website, revealed that Newsweek was holding Michael Isikoff's reporting on Monica Lewinsky.",
+  },
+];
+
 /** The opening sentence of a phase, without its citation markers. */
 function firstSentence(text: string) {
   const plain = text.replace(/\[\d+\]/g, "").split(/\n\n/)[0];
@@ -35,14 +59,23 @@ export default function HomePage() {
             An Archive of Disruptive Innovations
           </h1>
           <p className="mt-7 max-w-2xl text-xl leading-relaxed text-ink-muted">
-            How societies adapted to new sciences and technologies.
+            Case histories of new sciences and technologies: who adopted
+            them, who opposed them, and which laws, trades, and habits
+            changed around them.
           </p>
-          <p className="mt-5 max-w-2xl leading-relaxed text-ink-faint">
-            New inventions and discoveries have repeatedly upset established
-            habits, institutions, beliefs, and authorities. Each case here
-            follows one of them: the conditions it arrived in, who took it up,
-            who resisted, and what changed as a result.
-          </p>
+          <ul className="mt-8 max-w-2xl divide-y divide-border border-y border-border">
+            {examples.map((ex) => (
+              <li key={ex.id}>
+                <Link
+                  href={`/case/${ex.id}`}
+                  className="focus-ring group flex gap-5 rounded-sm py-3 leading-relaxed text-ink-muted"
+                >
+                  <span className="num w-12 shrink-0 pt-px text-sm text-ink-faint">{ex.year}</span>
+                  <span className="group-hover:text-ink">{ex.text}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
 
           <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4">
             <Link

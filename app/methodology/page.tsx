@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import AdoptionCurve from "@/components/AdoptionCurve";
 import { coursePhaseHelp, coursePhaseLabels, coursePhaseOrder } from "@/data/taxonomy";
 
 const references = [
@@ -39,6 +40,29 @@ const references = [
     Construction of an Analytical Framework,&rdquo; <i>Science, Technology,
     &amp; Human Values</i> 31, no. 6 (2006): 639&ndash;667.
   </>,
+  <>
+    U.S. Bureau of the Census,{" "}
+    <a href="https://www2.census.gov/library/publications/1975/compendia/hist_stats_colonial-1970/hist_stats_colonial-1970p2-chS.pdf" target="_blank" rel="noopener noreferrer" className="underline decoration-border-strong underline-offset-2 hover:text-accent">
+      <i>Historical Statistics of the United States, Colonial Times to 1970</i>
+    </a>
+    , Bicentennial ed., pt. 2 (Washington, DC: Government Printing Office,
+    1975), series S 108&ndash;119, p. 827.
+  </>,
+  <>
+    Franklin D. Roosevelt,{" "}
+    <a href="https://www.presidency.ucsb.edu/documents/executive-order-7037-establishing-the-rural-electrification-administration" target="_blank" rel="noopener noreferrer" className="underline decoration-border-strong underline-offset-2 hover:text-accent">
+      &ldquo;Executive Order 7037: Establishing the Rural Electrification Administration,&rdquo;
+    </a>{" "}
+    May 11, 1935, The American Presidency Project, University of California,
+    Santa Barbara.
+  </>,
+  <>
+    IEEE History Center,{" "}
+    <a href="https://ethw.org/Milestones:Pearl_Street_Station,_1882" target="_blank" rel="noopener noreferrer" className="underline decoration-border-strong underline-offset-2 hover:text-accent">
+      &ldquo;Milestones: Pearl Street Station, 1882,&rdquo;
+    </a>{" "}
+    Engineering and Technology History Wiki.
+  </>,
 ];
 
 function Ref({ n }: { n: number }) {
@@ -53,7 +77,7 @@ function Ref({ n }: { n: number }) {
 
 export const metadata: Metadata = {
   title: "Methodology",
-  description: "How cases are chosen, written, and sorted, and the limits of the approach.",
+  description: "How cases are chosen, sourced, written, and sorted.",
 };
 
 export default function MethodologyPage() {
@@ -63,8 +87,7 @@ export default function MethodologyPage() {
         Methodology
       </h1>
       <p className="mt-4 border-b border-border-strong pb-8 text-xl leading-relaxed text-ink-muted">
-        How cases are chosen, written, and sorted, and where the approach
-        falls short.
+        How cases are selected, sourced, narrated, and classified.
       </p>
 
       <div className="mt-10 flex flex-col gap-9">
@@ -73,10 +96,10 @@ export default function MethodologyPage() {
             The question
           </h2>
           <p className="mt-2 leading-relaxed text-ink-muted">
-            Each case follows one science or technology from its arrival in
-            an established society to the point where it became ordinary, or
-            failed to. Together, the cases ask what happens when a society
-            gains a new capability.
+            Each case traces a single science or technology from its first
+            users to the point at which it became routine or was abandoned.
+            It records who adopted it, who opposed it, and which laws, trades,
+            and habits had to change before it was accepted.
           </p>
         </section>
 
@@ -86,13 +109,24 @@ export default function MethodologyPage() {
           </h2>
           <div className="mt-2 space-y-4 leading-relaxed text-ink-muted">
             <p>
-              Each case is told in four phases, taken from research on how
-              societies move from one way of doing things to
-              another.<Ref n={1} /><Ref n={2} /> That research starts where
-              this archive does: a new technology meets habits, institutions,
-              and industries that already work, that resist it, and that must
-              change before it becomes ordinary.
+              Every case is narrated in four phases, adapted from the field of
+              transition studies.
             </p>
+            <aside className="rounded-sm bg-paper-raised px-5 py-4 text-[0.95rem]">
+              <p className="font-semibold text-ink">About transition studies</p>
+              <p className="mt-1">
+                Transition studies took shape in the late 1990s, in Dutch
+                research on energy and environmental policy. Its practitioners,
+                chiefly economists, sociologists, and historians of technology,
+                examine how a society moves from one means of meeting a basic
+                need to another: from sail to steam, from the horse to the
+                automobile, from coal to renewable power. Their central finding
+                is that a superior technology seldom prevails on its merits
+                alone. The regulations, firms, skills, and habits organized
+                around the established technology must change as well, and the
+                adjustment commonly takes decades.<Ref n={1} /><Ref n={2} />
+              </p>
+            </aside>
             <dl className="space-y-3 border-l border-border pl-4">
               {coursePhaseOrder.map((phase) => (
                 <div key={phase}>
@@ -102,35 +136,90 @@ export default function MethodologyPage() {
               ))}
             </dl>
             <p>
-              Rotmans, Kemp, and van Asselt describe the phases as an S-curve:
-              a long period of little visible change, a take-off, a fast middle
-              period in which technical, economic, legal, and cultural changes
-              reinforce one another, and a leveling off.<Ref n={1} /> The curve
-              matches Everett Rogers&apos;s curve of adoption, and the cases
-              borrow his terms, such as early adopters.<Ref n={5} /> Frank
-              Geels developed the approach from historical cases, including the
-              switch from horse-drawn carriages to cars, and showed that such
-              changes can unfold in several distinct ways.<Ref n={3} /><Ref n={4} />
+              The phases follow the rate at which a new technology spreads.
+              During predevelopment it is used by a small number of people,
+              and that number grows slowly, often for many years. At take-off
+              its use begins to climb, and during acceleration it spreads
+              rapidly, because each change makes the next one easier: cheaper
+              production attracts more buyers, a larger market warrants new
+              laws and new forms of training, and these in turn draw still more
+              users. At stabilization growth slows, since most of those who
+              will ever use the technology already do.<Ref n={1} /> Research on
+              how new ideas and products spread through a population has found
+              the same slow beginning, rapid middle, and gradual close. From
+              that research the cases take the term &ldquo;early
+              adopters,&rdquo; meaning the first users outside the small group
+              that developed a technology.<Ref n={5} />
             </p>
             <p>
-              An older sequence, discovery, invention, innovation, diffusion,
-              shaped the archive&apos;s vocabulary. It comes from the
-              anthropologists Clark Wissler, Roland Dixon, and Ralph Linton,
-              who saw discovery, invention, and diffusion as the main ways a
-              culture acquires something new,<Ref n={6} /><Ref n={7} /><Ref n={8} />{" "}
-              and from Joseph Schumpeter, who argued that an invention has no
-              economic effect until someone puts it to use.<Ref n={9} /> The
-              archive uses the four phases instead because the older sequence
-              says little about resistance or about what a society had to
-              change. It has also been criticized for treating innovation as a
-              one-way pipeline from laboratory to market.<Ref n={10} />
+              The electrification of American homes and farms between 1882 and
+              1956 follows this course.
+            </p>
+            <AdoptionCurve
+              markers={[
+                {
+                  year: 1882,
+                  value: 0,
+                  text: <>September 4, 1882: Thomas Edison&apos;s Pearl Street Station in lower Manhattan begins selling electricity to the surrounding blocks.<Ref n={13} /></>,
+                },
+                {
+                  year: 1907,
+                  value: 8.0,
+                  text: <>1907: 8 percent of American homes have electric service, in the first year for which national figures exist.<Ref n={11} /></>,
+                },
+                {
+                  year: 1920,
+                  value: 34.7,
+                  text: <>1920: 34.7 percent of homes have electric service, but only 1.6 percent of farms.<Ref n={11} /></>,
+                },
+                {
+                  year: 1930,
+                  value: 68.2,
+                  text: <>1930&ndash;1935: Through the worst years of the Depression, the share of homes with electricity stays between 66.7 and 68.2 percent.<Ref n={11} /></>,
+                },
+                {
+                  year: 1935,
+                  value: 12.6,
+                  text: <>May 11, 1935: President Franklin Roosevelt establishes the Rural Electrification Administration to run a program of power projects in rural areas, where 12.6 percent of farms then have electricity. By 1950 the figure is 77.7 percent.<Ref n={11} /><Ref n={12} /></>,
+                },
+                {
+                  year: 1956,
+                  value: 98.8,
+                  text: <>1956: 98.8 percent of homes and 95.9 percent of farms have electric service.<Ref n={11} /></>,
+                },
+              ]}
+            />
+            <p className="text-[0.95rem]">
+              The phase boundaries are drawn from the line for all homes. Farms
+              passed through the same phases ten to twenty years later.
             </p>
             <p>
-              The phases organize the evidence. They do not claim that every
-              technology moved through them in order: real cases stall,
-              reverse, and overlap. Aspirin, for example, was in wide use for
-              decades before anyone knew how it worked. Each case ends with
-              open questions, not conclusions.
+              The pattern has been tested against historical transitions, among
+              them the replacement of horse-drawn carriages by automobiles
+              between 1860 and 1930.<Ref n={2} /><Ref n={4} /> These studies
+              show that transitions need not end alike. In some, the new
+              technology displaces the old and the firms that made it fail; in
+              others, the established industry adopts the new technology and
+              survives.<Ref n={3} />
+            </p>
+            <p>
+              Many histories of technology rely instead on an older
+              sequence&mdash;<strong className="font-semibold text-ink">discovery,
+              invention, innovation, and diffusion</strong>&mdash;in which a
+              finding is made, a device is built from it, a business brings the
+              device to market, and its use spreads. The sequence draws on
+              early twentieth-century anthropology, which asked how cultures
+              acquire new things,<Ref n={6} /><Ref n={7} /><Ref n={8} /> and on
+              economics, which distinguished the invention of a product from
+              its commercial introduction.<Ref n={9} /> Hindsight sets it aside
+              because it omits those who opposed a new technology and the laws
+              and occupations that changed around it. Historians have also
+              observed that few technologies passed in a straight line from
+              laboratory to market.<Ref n={10} />
+            </p>
+            <p>
+              The phases serve to arrange the evidence. In practice, cases
+              often stall, reverse, or pass through two phases at once.
             </p>
           </div>
         </section>
@@ -140,13 +229,12 @@ export default function MethodologyPage() {
             Categories
           </h2>
           <p className="mt-2 leading-relaxed text-ink-muted">
-            Cases are sorted by the part of life they changed, not by date
-            or place. The four domains are the body; knowledge and
-            communication; work and materials; and power and order. Each
-            is divided into themes: the telescope and the Polaroid camera
-            both fall under <i>knowledge and communication</i>, in{" "}
-            <i>instruments and images</i>. Era and reach come from each
-            case&apos;s dates and scale.
+            Cases are classified by the part of life they altered, under four
+            domains: the body; knowledge and communication; work and
+            materials; and power and order. Each domain is divided into
+            themes, so that <i>instruments and images</i>, for example, falls
+            under <i>knowledge and communication</i>. Cases may also be
+            filtered by era and by the extent of their spread.
           </p>
         </section>
 
@@ -155,11 +243,10 @@ export default function MethodologyPage() {
             What belongs here
           </h2>
           <p className="mt-2 leading-relaxed text-ink-muted">
-            A case qualifies when a device, a method, an infrastructure, or
-            a body of knowledge entered an established society and forced
-            people to rethink authority, risk, communication, work, or daily
-            routine. Political or biographical episodes qualify only if a
-            specific science or technology is central to them.
+            A case requires a specific technology or scientific finding and
+            documentary evidence of how people responded to it. Political and
+            biographical episodes are included only when a technology stands
+            at their center.
           </p>
         </section>
 
@@ -169,14 +256,14 @@ export default function MethodologyPage() {
           </h2>
           <p className="mt-2 leading-relaxed text-ink-muted">
             Most cases began as entries in two books. The books suggested
-            topics; each case cites its own sources.
+            subjects; neither is cited as a source.
           </p>
           <ul className="mt-3 list-disc space-y-2 pl-5 leading-relaxed text-ink-muted">
             <li>
               Kendall Haven,{" "}
               <i className="text-ink">100 Greatest Science Discoveries of All Time</i>.
-              It covers discoveries about nature, so few entries became cases.
-              See{" "}
+              Because the book concerns discoveries about nature, few of its
+              entries became cases. See{" "}
               <a
                 href="https://github.com/jonahablack/Hindsight/blob/main/data/haven-seed-candidates.json"
                 target="_blank"
@@ -190,8 +277,8 @@ export default function MethodologyPage() {
             <li>
               Jack Challoner, ed.,{" "}
               <i className="text-ink">1001 Inventions That Changed the World</i>.
-              Its entries often mention adoption or resistance; about a
-              quarter became cases. See{" "}
+              Its entries frequently mention adoption or opposition, and about
+              a quarter of them became cases. See{" "}
               <a
                 href="https://github.com/jonahablack/Hindsight/blob/main/data/1001-inventions-seed-candidates.json"
                 target="_blank"
@@ -205,24 +292,13 @@ export default function MethodologyPage() {
           </ul>
         </section>
 
-        <section>
-          <h2 className="font-serif-display text-lg font-semibold text-ink">
-            Why this focus
-          </h2>
-          <p className="mt-2 leading-relaxed text-ink-muted">
-            Science and technology leave the clearest record of a new
-            capability entering an established order: who adopted it, who
-            resisted, and what had to change. Readers can draw their own
-            parallels to the present.
-          </p>
-        </section>
-
         <section id="contribute">
           <h2 className="font-serif-display text-lg font-semibold text-ink">
             Contribute
           </h2>
           <p className="mt-2 leading-relaxed text-ink-muted">
-            To suggest a source, a correction, or a new case, see{" "}
+            Suggestions of sources, corrections, and new cases are welcome;
+            see{" "}
             <a
               href="https://github.com/jonahablack/Hindsight/blob/main/CONTRIBUTING.md"
               target="_blank"
@@ -237,13 +313,13 @@ export default function MethodologyPage() {
 
         <section>
           <h2 className="font-serif-display text-lg font-semibold text-ink">
-            What&apos;s next
+            Further work
           </h2>
           <ul className="mt-2 list-disc space-y-2 pl-5 leading-relaxed text-ink-muted">
-            <li>Replace general secondary sources with primary and scholarly ones.</li>
-            <li>Add cases from outside Europe and the United States, which the current set favors.</li>
-            <li>Show where sources disagree.</li>
-            <li>Let readers submit sources and corrections on the site.</li>
+            <li>Re-source the remaining cases on primary and scholarly sources.</li>
+            <li>Add cases from outside Europe and the United States, which the present collection favors.</li>
+            <li>Indicate where sources disagree.</li>
+            <li>Allow readers to submit sources and corrections through the site.</li>
           </ul>
         </section>
 

@@ -4,7 +4,7 @@ import WorldMap from "@/components/WorldMap";
 
 export const metadata: Metadata = {
   title: "Routes and Networks",
-  description: "Where each case began, spread, and met adoption or resistance.",
+  description: "Where each case began and where it spread.",
 };
 
 export default function MapPage() {
@@ -23,10 +23,9 @@ export default function MapPage() {
       <details className="mt-6 border-t border-border pt-3">
         <summary className="focus-ring w-fit cursor-pointer rounded-sm text-sm text-ink-muted hover:text-ink">About this map</summary>
         <p className="mt-3 max-w-3xl text-sm leading-relaxed text-ink-muted">
-          The map shows roughly where each case began, where it spread, and
-          where it was adopted or resisted. Location rarely explains why a
-          society accepted or resisted something, and some cases involve
-          networks of places that one marker cannot show.
+          Markers are approximate. Each case has one point of origin and a
+          few related places; cases that spread through many towns at once,
+          such as the telegraph, show only the main ones.
         </p>
       </details>
     </div>
