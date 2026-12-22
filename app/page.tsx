@@ -35,17 +35,13 @@ export default function HomePage() {
             An Archive of Disruptive Innovations
           </h1>
           <p className="mt-7 max-w-2xl text-xl leading-relaxed text-ink-muted">
-            Mapping how historical societies adapted to the introduction and
-            spread of new sciences and technologies.
+            How societies adapted to new sciences and technologies.
           </p>
           <p className="mt-5 max-w-2xl leading-relaxed text-ink-faint">
-            Over the course of history, many innovations have disrupted
-            established ways of life, challenging predominant social habits,
-            institutions, ways of thinking, and forms of authority. This
-            project tracks the course of several notable innovations over the
-            course of history including the circumstances that shaped their
-            reception, manners of adaption and resistance, and the aftermath
-            of their implementation.
+            New inventions and discoveries have repeatedly upset established
+            habits, institutions, beliefs, and authorities. Each case here
+            follows one of them: the conditions it arrived in, who took it up,
+            who resisted, and what changed as a result.
           </p>
 
           <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4">
@@ -112,7 +108,7 @@ export default function HomePage() {
               </Link>
             </div>
             <div className="border-l border-border-strong pl-6 lg:pl-10">
-              <p className="label-caps mb-5 text-ink-faint">Its course, in four phases</p>
+              <p className="label-caps mb-5 text-ink-faint">In four phases</p>
               <ol className="flex flex-col gap-5">
                 {coursePhaseOrder.map((phase) => (
                   <li key={phase}>

@@ -25,13 +25,6 @@ export const categoryOrder: CaseCategory[] = [
   "power-and-order",
 ];
 
-export const categoryGuidingQuestion: Record<CaseCategory, string> = {
-  "the-body": "How did a new treatment, substance, or product change trust, risk, and the experience of the body?",
-  "knowledge-and-communication": "What happened when people could record, send, see, measure, or explain something they could not before?",
-  "work-and-materials": "How did new machines, materials, and infrastructure reorganize labor, distance, and daily life?",
-  "power-and-order": "How did a technical system redistribute force, money, authority, and accountability?",
-};
-
 export const themeLabels: Record<CaseTheme, string> = {
   "medicine-and-surgery": "Medicine and surgery",
   "public-health": "Public health and sanitation",
@@ -86,10 +79,10 @@ export const themeOrder = Object.keys(themeDomain) as CaseTheme[];
 export const scaleLabels: Record<Scale, string> = {
   "individual-household": "Individual or household",
   "local-institution": "Local institution",
-  "city-regional-authority": "City or regional authority",
-  "national-government": "National government",
-  "international-transnational-network": "International or transnational network",
-  "civilizational-long-horizon": "Civilizational or long-horizon reach",
+  "city-regional-authority": "City or region",
+  "national-government": "National",
+  "international-transnational-network": "International",
+  "civilizational-long-horizon": "Civilizational",
 };
 
 export const scaleOrder: Scale[] = [
@@ -103,7 +96,7 @@ export const scaleOrder: Scale[] = [
 
 export const reversibilityLabels: Record<Reversibility, string> = {
   "easily-reversible": "Easily reversible",
-  "reversible-with-cost": "Reversible with significant cost",
+  "reversible-with-cost": "Reversible at high cost",
   "hard-to-reverse": "Hard to reverse",
   "effectively-irreversible": "Effectively irreversible",
 };
@@ -116,11 +109,9 @@ export const reversibilityOrder: Reversibility[] = [
 ];
 
 export const researchStatusLabels: Record<ResearchStatus, string> = {
-  "prototype-verification-in-progress":
-    "Prototype: source verification in progress",
-  "research-backed-sources-linked": "Research-backed: sources linked",
-  "interpretive-framing-under-development":
-    "Interpretive framing: under development",
+  "prototype-verification-in-progress": "Draft: sources being checked",
+  "research-backed-sources-linked": "Checked against sources",
+  "interpretive-framing-under-development": "Facts checked, interpretation in progress",
 };
 
 export const researchStatusOrder: ResearchStatus[] = [
@@ -152,8 +143,8 @@ export const coursePhaseLabels: Record<CoursePhase, string> = {
 
 /** What each phase covers in a case, in plain words. */
 export const coursePhaseHelp: Record<CoursePhase, string> = {
-  predevelopment: "What arrived, and the established order it entered: the habits, institutions, and authorities already in place.",
-  takeOff: "Who took it up first and what they promised, and who resisted it, and why.",
-  acceleration: "The turning point, and what had to change around it: rules, training, industries, infrastructure.",
-  stabilization: "The new normal it settled into, and what people at the time could not yet see.",
+  predevelopment: "What arrived, and the habits, institutions, and authorities already in place.",
+  takeOff: "Who adopted it first and why; who resisted and why.",
+  acceleration: "The turning point, and what had to change: rules, training, industries, infrastructure.",
+  stabilization: "What became normal, and what people at the time could not foresee.",
 };

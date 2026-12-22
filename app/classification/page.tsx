@@ -5,7 +5,7 @@ import ClassificationTree from "@/components/ClassificationTree";
 
 export const metadata: Metadata = {
   title: "Classification",
-  description: "Narrow the archive one question at a time, down to a handful of cases.",
+  description: "Narrow the archive one question at a time.",
 };
 
 export default function ClassificationPage() {
@@ -16,10 +16,9 @@ export default function ClassificationPage() {
           Classification
         </h1>
         <p className="mt-4 leading-relaxed text-ink-muted">
-          Narrow the archive one question at a time: which part of life a
-          new thing changed, which area within it, when it arrived, and how
-          far it reached. Each bar is split by how many cases fall on each
-          side, and every branch ends in a short list.
+          Narrow the archive one question at a time: what part of life
+          changed, which area, when, and how widely. Each bar is divided in
+          proportion to its cases, and every branch ends in a short list.
         </p>
       </header>
       <div className="mt-10">

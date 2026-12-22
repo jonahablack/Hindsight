@@ -117,9 +117,8 @@ export default function WorldMap({ cases }: { cases: CaseMapPoint[] }) {
         )}
 
         <p className="text-xs leading-relaxed text-ink-faint">
-          Drag to rotate, scroll to zoom, and select a case to fly to it.
-          Numbered markers open a list of nearby cases.
-          Routes and related places for the selected case are shown by default.
+          Drag to rotate and scroll to zoom. Select a case to fly to it;
+          numbered markers list nearby cases.
         </p>
 
         <div className="border-t border-border-strong pt-3">
@@ -128,7 +127,7 @@ export default function WorldMap({ cases }: { cases: CaseMapPoint[] }) {
           </p>
           {visibleCases.length === 0 && (
             <p className="py-4 text-sm leading-relaxed text-ink-faint">
-              No cases in this time window. Move the slider or choose a wider time window.
+              No cases in this period. Move the slider or widen the window.
             </p>
           )}
           <ul

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "Why this project exists and where it is headed.",
+  description: "What Hindsight is and how it is built.",
 };
 
 export default function AboutPage() {
@@ -13,12 +13,18 @@ export default function AboutPage() {
       </h1>
       <div className="mt-7 flex flex-col gap-5 text-lg leading-relaxed text-ink-muted">
         <p>
-          Hindsight is a historical project about the technologies, scientific practices, and medical advances that changed how people lived.
-          It traces the impact of new inventions, innovations, and ideas as they begin to permeate civilization.
+          Hindsight is an archive of the sciences, technologies, and medicines
+          that changed how people live, and of how societies took them in.
         </p>
         <p>
-          The project focuses on moments when science and technology altered how people communicated, worked, healed, learned, coordinated, and decided what to trust. Its cases range across communication media, scientific instruments, medicine, infrastructure, and digital systems.
-          Currently, we derive our case studies from Kendall Haven&apos;s &ldquo;100 Greatest Discoveries of All Time&rdquo; and Jack Challoner&apos;s &ldquo;1001 Inventions That Changed The World&rdquo;, which we have supplemented with additional information from other sources. We are continuously working to expand the project to include more cases and a wider range of historical contexts.
+          Each case follows one new thing, such as a vaccine, an instrument,
+          a machine, or a network, from its arrival to its acceptance or
+          rejection: who adopted it, who resisted, and what had to change.
+          Most cases began as entries in Kendall Haven&apos;s{" "}
+          <i>100 Greatest Science Discoveries of All Time</i> and Jack
+          Challoner&apos;s <i>1001 Inventions That Changed the World</i>; each
+          now cites its own sources. The archive is growing, and for now it
+          leans toward Europe and the United States.
         </p>
       </div>
     </div>

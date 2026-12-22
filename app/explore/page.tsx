@@ -5,7 +5,7 @@ import ExploreClient from "./ExploreClient";
 
 export const metadata: Metadata = {
   title: "Explore",
-  description: "Browse and compare cases, grouped by category.",
+  description: "Browse, filter, and compare cases.",
 };
 
 export default function ExplorePage() {
@@ -16,9 +16,8 @@ export default function ExplorePage() {
           Explore the cases
         </h1>
         <p className="mt-4 max-w-2xl leading-relaxed text-ink-muted">
-          Cases are grouped by the part of life a new thing changed, not
-          by when or where it happened. Use the filters to narrow by theme,
-          scale, how easy it was to undo, or research status.
+          Cases are grouped by the part of life they changed. Filter by
+          theme, scale, reversibility, or research status.
         </p>
       </header>
       <div className="mt-10">

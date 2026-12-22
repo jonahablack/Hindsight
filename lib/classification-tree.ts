@@ -62,21 +62,21 @@ export const treeLevels: TreeLevel[] = [
   },
   {
     key: "reach",
-    question: "How far did it reach?",
+    question: "How widely did it spread?",
     noun: "Reach",
     groups: [
       {
         id: "local",
-        label: "Household, institution, or city",
+        label: "Local",
         match: (c) =>
           c.scale === "individual-household" ||
           c.scale === "local-institution" ||
           c.scale === "city-regional-authority",
       },
-      { id: "national", label: "A nation", match: (c) => c.scale === "national-government" },
+      { id: "national", label: "National", match: (c) => c.scale === "national-government" },
       {
         id: "global",
-        label: "Across borders or civilizations",
+        label: "International or wider",
         match: (c) =>
           c.scale === "international-transnational-network" ||
           c.scale === "civilizational-long-horizon",

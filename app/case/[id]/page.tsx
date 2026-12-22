@@ -85,7 +85,7 @@ export default async function CaseDetailPage({
             reader meets the case before its catalogue data. */}
         <aside className="order-2 lg:order-1 lg:sticky lg:top-24 lg:self-start">
           <dl className="flex flex-col gap-5 border-l border-border-strong pl-4">
-            <RailItem label="Classification">
+            <RailItem label="Theme">
               <span className="text-ink">{themeLabels[caseItem.theme]}</span>
               <span className="block text-ink-faint">
                 in {categoryLabels[caseItem.category]}
@@ -102,7 +102,7 @@ export default async function CaseDetailPage({
           </dl>
 
           <div className="mt-6 border-l border-border-strong pl-4">
-            <p className="label-caps text-ink-faint">Fact vs. framing</p>
+            <p className="label-caps text-ink-faint">Fact and interpretation</p>
             <p className="mt-1.5 text-xs leading-relaxed text-ink-muted">
               {caseItem.caution}
             </p>

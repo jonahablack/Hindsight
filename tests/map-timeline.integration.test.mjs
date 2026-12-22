@@ -53,7 +53,7 @@ test('timeline controls keep map cases, selection, and list synchronized', async
   await moveYear(1000);
   assert.equal(globe().dataset.cases, '');
   assert.equal(globe().dataset.selection, '');
-  assert.match(document.body.textContent, /No cases in this time window/);
+  assert.match(document.body.textContent, /No cases in this period/);
   await act(async () => slider.dispatchEvent(new dom.window.MouseEvent('mouseup', { bubbles: true })));
   await act(async () => root.unmount());
 });

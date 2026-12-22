@@ -53,7 +53,7 @@ function Ref({ n }: { n: number }) {
 
 export const metadata: Metadata = {
   title: "Methodology",
-  description: "How this project picks, builds, and labels its cases, and what its limits are.",
+  description: "How cases are chosen, written, and sorted, and the limits of the approach.",
 };
 
 export default function MethodologyPage() {
@@ -63,7 +63,8 @@ export default function MethodologyPage() {
         Methodology
       </h1>
       <p className="mt-4 border-b border-border-strong pb-8 text-xl leading-relaxed text-ink-muted">
-        This project traces the recurring patterns in how new technologies unsettle existing norms.
+        How cases are chosen, written, and sorted, and where the approach
+        falls short.
       </p>
 
       <div className="mt-10 flex flex-col gap-9">
@@ -72,10 +73,10 @@ export default function MethodologyPage() {
             The question
           </h2>
           <p className="mt-2 leading-relaxed text-ink-muted">
-            Each case in our archive follows
-            one science or technology, from its arrival in an existing
-            social world through what had to change around it. Through these cases, we aim to give a broad account of
-            what happens after a society acquires a new capability, and how the innovation is received.
+            Each case follows one science or technology from its arrival in
+            an established society to the point where it became ordinary, or
+            failed to. Together, the cases ask what happens when a society
+            gains a new capability.
           </p>
         </section>
 
@@ -85,14 +86,12 @@ export default function MethodologyPage() {
           </h2>
           <div className="mt-2 space-y-4 leading-relaxed text-ink-muted">
             <p>
-              Every case follows one new thing through four phases, taken from
-              research on sociotechnical transitions: how a society moves from
-              one established way of doing things to another.<Ref n={1} /><Ref n={2} />{" "}
-              That research starts from the same question as this archive. A
-              new technology does not arrive in empty space; it meets a
-              &ldquo;regime&rdquo; of habits, institutions, industries, and
-              authorities that already works, that resists, and that has to
-              reorganize before the new thing becomes ordinary.
+              Each case is told in four phases, taken from research on how
+              societies move from one way of doing things to
+              another.<Ref n={1} /><Ref n={2} /> That research starts where
+              this archive does: a new technology meets habits, institutions,
+              and industries that already work, that resist it, and that must
+              change before it becomes ordinary.
             </p>
             <dl className="space-y-3 border-l border-border pl-4">
               {coursePhaseOrder.map((phase) => (
@@ -103,40 +102,35 @@ export default function MethodologyPage() {
               ))}
             </dl>
             <p>
-              Rotmans, Kemp, and van Asselt describe these phases as an
-              S-shaped curve: a long stretch in which the established order
-              hardly moves, a take-off as change begins, an acceleration in
-              which changes in technology, markets, rules, and culture
-              reinforce one another, and a stabilization at a new
-              equilibrium.<Ref n={1} /> The curve echoes Everett
-              Rogers&apos;s S-curve of adoption, whose terms, such as early
-              adopters and the consequences of innovations, the cases also
-              use.<Ref n={5} /> Frank Geels built the approach out of
-              historical cases, including the shift from horse-drawn carriages
-              to automobiles, and later showed that transitions follow
-              several different pathways rather than one.<Ref n={3} /><Ref n={4} />
+              Rotmans, Kemp, and van Asselt describe the phases as an S-curve:
+              a long period of little visible change, a take-off, a fast middle
+              period in which technical, economic, legal, and cultural changes
+              reinforce one another, and a leveling off.<Ref n={1} /> The curve
+              matches Everett Rogers&apos;s curve of adoption, and the cases
+              borrow his terms, such as early adopters.<Ref n={5} /> Frank
+              Geels developed the approach from historical cases, including the
+              switch from horse-drawn carriages to cars, and showed that such
+              changes can unfold in several distinct ways.<Ref n={3} /><Ref n={4} />
             </p>
             <p>
-              An older sequence, discovery, invention, innovation, and
-              diffusion, informs the archive&apos;s vocabulary. It goes back
-              to the anthropologists Clark Wissler, Roland Dixon, and Ralph
-              Linton, who treated discovery, invention, and diffusion as the
-              main ways a culture comes to hold something
-              new,<Ref n={6} /><Ref n={7} /><Ref n={8} /> and to Joseph
-              Schumpeter, who separated invention from innovation: until an
-              invention is carried into practice, it changes nothing in
-              economic life.<Ref n={9} /> The archive uses the transition
-              phases instead because that sequence says little about
-              resistance, or about what an established society had to change.
-              Read as a one-way pipeline from laboratory to society, it has
-              also been widely criticized.<Ref n={10} />
+              An older sequence, discovery, invention, innovation, diffusion,
+              shaped the archive&apos;s vocabulary. It comes from the
+              anthropologists Clark Wissler, Roland Dixon, and Ralph Linton,
+              who saw discovery, invention, and diffusion as the main ways a
+              culture acquires something new,<Ref n={6} /><Ref n={7} /><Ref n={8} />{" "}
+              and from Joseph Schumpeter, who argued that an invention has no
+              economic effect until someone puts it to use.<Ref n={9} /> The
+              archive uses the four phases instead because the older sequence
+              says little about resistance or about what a society had to
+              change. It has also been criticized for treating innovation as a
+              one-way pipeline from laboratory to market.<Ref n={10} />
             </p>
             <p>
-              The phases are a way to organize evidence, not a claim that
-              every technology passed through them in order. Real cases loop
-              back, stall, and overlap, and a technology can spread long before
-              anyone understands why it works, as aspirin did. Each case ends
-              with open questions for the present rather than conclusions.
+              The phases organize the evidence. They do not claim that every
+              technology moved through them in order: real cases stall,
+              reverse, and overlap. Aspirin, for example, was in wide use for
+              decades before anyone knew how it worked. Each case ends with
+              open questions, not conclusions.
             </p>
           </div>
         </section>
@@ -146,16 +140,13 @@ export default function MethodologyPage() {
             Categories
           </h2>
           <p className="mt-2 leading-relaxed text-ink-muted">
-            Cases are classified by the part of life a new thing
-            changed, not by when or where it appeared. There are four
-            domains, chosen to overlap as little as possible: the body;
-            knowledge and communication; work and materials; and power
-            and order. Each domain is split into a handful of themes. A
-            telescope and a Polaroid camera, centuries apart, both sit
-            under <i>knowledge and communication</i>, in{" "}
-            <i>instruments and images</i>. Era and reach are not
-            assigned by hand; they come from each case&apos;s dates and
-            scale.
+            Cases are sorted by the part of life they changed, not by date
+            or place. The four domains are the body; knowledge and
+            communication; work and materials; and power and order. Each
+            is divided into themes: the telescope and the Polaroid camera
+            both fall under <i>knowledge and communication</i>, in{" "}
+            <i>instruments and images</i>. Era and reach come from each
+            case&apos;s dates and scale.
           </p>
         </section>
 
@@ -164,29 +155,27 @@ export default function MethodologyPage() {
             What belongs here
           </h2>
           <p className="mt-2 leading-relaxed text-ink-muted">
-            A case belongs when a claim, a device, an infrastructure, or
-            a system of knowledge entered an established social setting
-            and forced people to revise how they understood authority,
-            risk, communication, work, or ordinary practice. As such, purely
-            political or biographical episodes do not qualify unless a
-            concrete science or technology sits at the center of the
-            story.
+            A case qualifies when a device, a method, an infrastructure, or
+            a body of knowledge entered an established society and forced
+            people to rethink authority, risk, communication, work, or daily
+            routine. Political or biographical episodes qualify only if a
+            specific science or technology is central to them.
           </p>
         </section>
 
         <section>
           <h2 className="font-serif-display text-lg font-semibold text-ink">
-            Two seed lists
+            Where cases come from
           </h2>
           <p className="mt-2 leading-relaxed text-ink-muted">
-            We currently draw cases from the following two works.
+            Most cases began as entries in two books. The books suggested
+            topics; each case cites its own sources.
           </p>
           <ul className="mt-3 list-disc space-y-2 pl-5 leading-relaxed text-ink-muted">
             <li>
-              Kendall Haven&apos;s{" "}
-              <span className="text-ink">100 Greatest Science Discoveries of All Time</span>{" "}
-              covers discoveries in a narrow sense, facts found out about
-              nature. Only a fraction of the list becomes a full case.
+              Kendall Haven,{" "}
+              <i className="text-ink">100 Greatest Science Discoveries of All Time</i>.
+              It covers discoveries about nature, so few entries became cases.
               See{" "}
               <a
                 href="https://github.com/jonahablack/Hindsight/blob/main/data/haven-seed-candidates.json"
@@ -199,11 +188,10 @@ export default function MethodologyPage() {
               .
             </li>
             <li>
-              Jack Challoner&apos;s{" "}
-              <span className="text-ink">1,001 Inventions That Changed the World</span>{" "}
-              covers inventions, and its short chapters often describe
-              adoption or resistance directly. About a quarter of its
-              entries were flagged as worth a closer look. See{" "}
+              Jack Challoner, ed.,{" "}
+              <i className="text-ink">1001 Inventions That Changed the World</i>.
+              Its entries often mention adoption or resistance; about a
+              quarter became cases. See{" "}
               <a
                 href="https://github.com/jonahablack/Hindsight/blob/main/data/1001-inventions-seed-candidates.json"
                 target="_blank"
@@ -222,10 +210,10 @@ export default function MethodologyPage() {
             Why this focus
           </h2>
           <p className="mt-2 leading-relaxed text-ink-muted">
-            The clearest record of a new capability entering an
-            established order, who adopted it, who resisted it, what had
-            to change, comes from science and technology. Readers are
-            free to draw their own connections to what is arriving now.
+            Science and technology leave the clearest record of a new
+            capability entering an established order: who adopted it, who
+            resisted, and what had to change. Readers can draw their own
+            parallels to the present.
           </p>
         </section>
 
@@ -234,8 +222,7 @@ export default function MethodologyPage() {
             Contribute
           </h2>
           <p className="mt-2 leading-relaxed text-ink-muted">
-            If you know a source that should be added, a claim that
-            needs a fix, or a case that belongs here, see{" "}
+            To suggest a source, a correction, or a new case, see{" "}
             <a
               href="https://github.com/jonahablack/Hindsight/blob/main/CONTRIBUTING.md"
               target="_blank"
@@ -253,10 +240,10 @@ export default function MethodologyPage() {
             What&apos;s next
           </h2>
           <ul className="mt-2 list-disc space-y-2 pl-5 leading-relaxed text-ink-muted">
-            <li>Check each case against scholarly sources, and add primary sources where they exist.</li>
-            <li>Add cases from parts of the world this project has not reached yet; the current set leans toward Europe and the United States.</li>
-            <li>Build a clearer way to handle facts that sources disagree on.</li>
-            <li>Open a public way for readers to send in sources and fixes.</li>
+            <li>Replace general secondary sources with primary and scholarly ones.</li>
+            <li>Add cases from outside Europe and the United States, which the current set favors.</li>
+            <li>Show where sources disagree.</li>
+            <li>Let readers submit sources and corrections on the site.</li>
           </ul>
         </section>
 

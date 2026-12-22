@@ -132,7 +132,7 @@ export default function ExploreClient({ cases }: { cases: CaseSummary[] }) {
 
       {filtered.length === 0 ? (
         <p className="border-y border-border py-16 text-center text-sm text-ink-muted">
-          No cases match these filters yet. Try clearing one or two.
+          No cases match. Try removing a filter.
         </p>
       ) : (
         <div className="flex flex-col gap-12">

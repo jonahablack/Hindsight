@@ -54,7 +54,7 @@ export default function CompareView({ cases }: { cases: CaseComparison[] }) {
     <div className="overflow-x-auto">
       <table className="w-full min-w-[640px] table-fixed border-collapse text-sm">
         <caption className="label-caps mb-5 text-left text-ink-faint">
-          Set side by side. No score, no rank.
+          Side by side, unranked.
         </caption>
         <thead>
           <tr>

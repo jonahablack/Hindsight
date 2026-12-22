@@ -18,19 +18,19 @@ export default function Footer() {
             hindsight
           </p>
           <p className="mt-2 text-sm leading-relaxed text-ink-faint">
-            Each case shows its own research status and sources. See the{" "}
+            Every case lists its sources and research status. See{" "}
             <Link
               href="/methodology"
               className="focus-ring rounded-sm text-ink-muted underline decoration-border-strong underline-offset-4 transition-colors hover:text-accent hover:decoration-accent"
             >
-              methodology
+              how cases are built
             </Link>{" "}
-            to learn how cases are built, and{" "}
+            and{" "}
             <Link
               href="/methodology#contribute"
               className="focus-ring rounded-sm text-ink-muted underline decoration-border-strong underline-offset-4 transition-colors hover:text-accent hover:decoration-accent"
             >
-              how to suggest a correction or a source
+              how to suggest a correction
             </Link>
             .
           </p>
