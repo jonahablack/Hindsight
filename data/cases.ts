@@ -4036,7 +4036,7 @@ export const cases: Case[] = [
   {
   "id": "franklin-stove-circulating-fireplace",
   "title": "The Franklin Stove",
-  "subtitle": "Benjamin Franklin designed a warmer, cheaper fireplace and gave the idea away rather than patent it, and his own version barely worked.",
+  "subtitle": "Benjamin Franklin designed an iron fireplace to save firewood and declined to patent it; by 1804 Philadelphians mostly used David Rittenhouse's simpler version.",
   "category": "work-and-materials",
   "theme": "home-and-leisure",
   "scale": "individual-household",
@@ -4053,39 +4053,44 @@ export const cases: Case[] = [
   },
   "relatedLocations": [],
   "course": {
-    "predevelopment": "A cast-iron, freestanding fireplace insert designed by Benjamin Franklin in 1742, known as the Pennsylvania fireplace and later the Franklin stove, meant to push more heat into a room and use less firewood than an open hearth by drawing air through a hollow baffle at the back of the firebox.[1][2]\n\nIt entered colonial American homes heated mainly by open fireplaces, which sent most of their heat straight up the chimney, burned through large amounts of increasingly scarce and costly firewood, and filled rooms with smoke.[1][2]",
-    "takeOff": "Franklin argued the design would warm rooms more evenly, use noticeably less wood, and produce less smoke than an ordinary fireplace, and Pennsylvania's deputy governor George Thomas was impressed enough to offer him a patent.[1][2]\n\nThe resistance here was less a matter of people refusing the stove and more the device itself failing to deliver: Franklin's original design routed smoke through an 'inverted siphon,' a cold flue set into the floor, before it reached the chimney, and because his own pamphlet did not explain that the siphon needed to stay warm to draw properly, many early units produced a poor draft and the stove sold poorly.[1][3]",
-    "acceleration": "The stove's fortunes changed once Rittenhouse's L-shaped flue solved the draft problem that had limited the original 1742 design's success, after which improved circulating stoves spread widely through American homes as a more fuel-efficient alternative to the open hearth.[1]\n\nFranklin declined the governor's patent offer, saying that since people benefit freely from others' inventions they should be glad to give freely in return, so the design entered public use without royalty or licensing.[1][2] The stove's actual performance problem was not fixed until decades later, when the astronomer and inventor David Rittenhouse redesigned the flue with an L-shaped bend that let smoke draw properly, producing the more workable stove that later carried Franklin's name.[1]",
-    "stabilization": "Franklin could not foresee that the version of his invention which became widely popular was not quite the one he built. It took Rittenhouse's later redesign of the flue to make the 'Franklin stove' the reliably functional object most people now picture.[1]"
+    "predevelopment": "In 1742 Benjamin Franklin designed a cast-iron fireplace that sat inside an existing hearth, and gave the model to his friend Robert Grace, who owned an iron furnace and cast the plates.[2] Franklin called it the Pennsylvanian fire-place. Behind the fire, an air-box took in fresh air, warmed it, and released it into the room through holes in the side plates, while the smoke passed over the top of the air-box and down behind it before rising into the chimney.[1]\n\nIn his 1744 pamphlet on the device, Franklin wrote that people in the northern colonies kept fires about seven months a year, that firewood once cut at every man's door now had to be fetched nearly a hundred miles to some towns, and that a common chimney carried the fire's strongest heat straight up and out of the house.[1]",
+    "takeOff": "Franklin wrote the 1744 pamphlet to promote sales of Grace's castings.[2] It claimed the fire-place warmed a whole room evenly, so that people could sit by the window to read, write, or sew; that it burned \"much less wood,\" with users' estimates of the saving ranging from five-sixths to much less; and that it cured most smoky chimneys.[1] Governor George Thomas of Pennsylvania read the pamphlet and offered Franklin a patent for the sole sale of the stoves for a term of years.[2]\n\nThe pamphlet answered objections \"commonly made\" by people who had not used the fire-places: that they were like Dutch stoves, that iron stoves smelled, that stoves were unwholesome, and that warm rooms made people tender and apt to catch cold.[1] Franklin blamed the smell on users who greased stoves and spat on them to test the heat.[1] The historian Sean Patrick Adams writes that the fire-place achieved few of Franklin's goals: it corroded, was difficult to assemble, and was expensive.[4]",
+    "acceleration": "Franklin declined Thomas's patent, writing later that \"as we enjoy great advantages from the inventions of others, we should be glad of an opportunity to serve others by any invention of ours.\"[2] A London ironmonger copied much of the pamphlet, made small changes to the stove that Franklin said hurt its operation, patented it in England, and, Franklin was told, made \"a little fortune\" from it.[2]\n\nIn 1784 David Rittenhouse of Philadelphia produced an improved design that reflected more heat into the room, although it was expensive and difficult to install.[4] Thomas Jefferson described Rittenhouse stoves in 1804 as \"nothing more than the Franklin stove, leaving out the double back and flues formed in that for supplying warm air.\"[3]",
+    "stabilization": "Writing his autobiography in his last years, Franklin said his fire-places were used in very many houses in Pennsylvania and the neighbouring colonies and saved their owners a great deal of wood.[2] By 1804 the open stove \"commonly used in Philadelphia\" was Rittenhouse's version, which dropped the air-box and warm-air flues that set Franklin's design apart; Jefferson asked Benjamin Latrobe to select three for him there and called the Rumford fireplace \"a Rittenhouse stove in brick instead of iron.\"[3] Rittenhouse's designs eventually replaced Franklin's.[4]"
   },
   "questionsForPresent": [
     "Does giving away an invention freely, as Franklin did, change how quickly its flaws get found and fixed by other people, compared to a patented design controlled by one owner?",
-    "When a well-intentioned public invention does not work as promised, how long does it typically take before someone else quietly fixes it, and does the original inventor usually get credit for the fix?"
+    "Rittenhouse's simpler stove replaced Franklin's, yet Jefferson still described it by reference to the Franklin stove. When someone else improves a public invention, whose name stays attached to it?"
   ],
-  "caution": "Accounts differ on how badly the original 1742 design underperformed and how widely it sold before Rittenhouse's fix. Some sources describe it primarily as underwhelming rather than a commercial failure, and exact sales figures for the 1740s version are not well documented.",
-  "uncertaintyNotes": "The well-known Franklin quotation about being glad to serve others 'freely and generously' comes from his own autobiography, written decades after the events it describes, so it reflects Franklin's later self-presentation as much as a contemporaneous record of his motives in 1742.",
+  "caution": "Franklin's own pamphlet reports that users' estimates of the wood saved ranged from five-sixths to much less, so his fuel-saving claims are not measurements.[1] The sources consulted give no sales figures for the 1740s fire-places.",
+  "uncertaintyNotes": "Franklin's account of the patent offer and his reasons for refusing it comes from his autobiography, written decades after 1744, so it reflects his later self-presentation as much as his motives at the time.[2] The claim that Franklin's stove failed because its smoke passed through a cold flue in the floor and lost its draft could not be confirmed in a source that could be opened, and was cut. The claim that Rittenhouse fixed the stove by adding an L-shaped flue could not be confirmed and was cut; Jefferson's 1804 letter says instead that the Rittenhouse stove left out Franklin's double back and warm-air flues.[3] The statement that the improved stove spread widely through American homes was narrowed to what Franklin and Jefferson recorded.",
   "sources": [
     {
-      "citation": "Wikipedia, \"Franklin stove\"",
-      "url": "https://en.wikipedia.org/wiki/Franklin_stove",
-      "note": "Explains the original 1742 design's draft flaw, its poor initial sales, and Rittenhouse's later fix."
+      "citation": "Benjamin Franklin, *An Account of the New-Invented Pennsylvanian Fire-Places* (Philadelphia: B. Franklin, 1744), reprinted in *The Complete Works in Philosophy, Politics, and Morals, of the Late Dr. Benjamin Franklin*, vol. 2 (London: J. Johnson and Longman, Hurst, Rees and Orme, 1806), 225–255.",
+      "url": "https://www.gutenberg.org/ebooks/48137",
+      "note": "Primary source. Franklin's description of the fire-place's air-box and smoke path, the firewood shortage, the claimed advantages including users' estimates of wood saved, and the objections he answered."
     },
     {
-      "citation": "USHistory.org, \"Ben Franklin's inventions: the Franklin stove\"",
-      "url": "https://www.ushistory.org/franklin/science/stove.htm",
-      "note": "Covers Governor George Thomas's patent offer and Franklin's reasons for declining it."
+      "citation": "Benjamin Franklin, *Autobiography of Benjamin Franklin*, ed. Frank Woodworth Pine (New York: Henry Holt, 1916), Project Gutenberg eBook #20203.",
+      "url": "https://www.gutenberg.org/ebooks/20203",
+      "note": "Primary source. Franklin's account of inventing the stove in 1742, giving the model to Robert Grace, Governor Thomas's patent offer and his refusal, the London ironmonger's patent, and the stove's use in many houses."
     },
     {
-      "citation": "The Franklin Institute, \"Benjamin Franklin's Inventions\"",
-      "url": "https://fi.edu/en/science-and-education/benjamin-franklin/inventions",
-      "note": "Institutional overview of Franklin's inventions, including the Pennsylvania fireplace."
+      "citation": "Thomas Jefferson to Benjamin H. Latrobe, November 3, 1804, Thomas Jefferson Papers, Series 1, Manuscript Division, Library of Congress.",
+      "url": "https://www.loc.gov/resource/mtj1.031_0580_0581/",
+      "note": "Primary source. Jefferson describes Rittenhouse stoves as the Franklin stove without the double back and warm-air flues, says they were commonly used in Philadelphia, and calls the Rumford fireplace a Rittenhouse stove in brick."
+    },
+    {
+      "citation": "Sean Patrick Adams, \"Heating (Home),\" *The Encyclopedia of Greater Philadelphia* (Camden, NJ: Rutgers University–Camden, 2016).",
+      "url": "https://philadelphiaencyclopedia.org/essays/heating-home/",
+      "note": "Supports that the Pennsylvanian fire-place achieved few of Franklin's goals, corroded, was hard to assemble and expensive, and that Rittenhouse's 1784 improvements were costly to install and eventually replaced Franklin's stove."
     }
   ]
 },
   {
   "id": "marine-chronometer-longitude",
   "title": "The Marine Chronometer",
-  "subtitle": "A self-taught carpenter built a clock accurate enough to end centuries of ships losing their way at sea, and the men judging the contest still made him wait.",
+  "subtitle": "John Harrison, a carpenter who taught himself clockmaking, built a watch that kept its longitude on a 1761 voyage to Jamaica, and the Board of Longitude made him wait until 1773 for the rest of the reward.",
   "category": "knowledge-and-communication",
   "theme": "measures-and-standards",
   "scale": "international-transnational-network",
@@ -4115,39 +4120,64 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "A portable, highly accurate mechanical clock, culminating in John Harrison's H4 of 1759, able to keep reliable time at sea across months of temperature change, humidity, and a ship's motion, letting navigators calculate longitude by comparing local time to time at a fixed reference point.[1][2]\n\nIt entered ocean navigation in which sailors could measure latitude reasonably well but had no reliable way to determine longitude, leading to serious position errors that caused shipwrecks and deaths; the British government had created a cash prize through the Longitude Act of 1714 to spur a solution.[1][2]",
-    "takeOff": "Harrison, a self-taught clockmaker, believed a sufficiently precise and stable mechanical timekeeper could solve the longitude problem outright, without the complex astronomical observations rival methods demanded. Supported early on by clockmaker George Graham and astronomer Edmond Halley, he began building marine timekeepers in 1730 and, after three earlier versions, produced H4 in 1759.[1][2]\n\nH4's 1761 sea trial to Jamaica lost only about five seconds over 81 days at sea, well within the accuracy needed to win the full prize, but the Board of Longitude, which included Astronomer Royal Nevil Maskelyne, a committed advocate of the competing lunar-distance method, resisted paying out.[1][2][3] Maskelyne argued Harrison's result might have been a fluke and that his watch was too expensive and complex to produce in quantity, and the Board had Harrison's timekeepers confiscated for further study rather than accepting the trial as conclusive.[3]",
-    "acceleration": "Wider acceptance of the marine chronometer came only once other chronometer makers, building on Harrison's designs, could manufacture reasonably priced, reliable timekeepers in enough quantity for the Royal Navy and merchant fleets to equip their ships, turning Harrison's singular achievement into standard navigational equipment over the following decades.[1][2]\n\nHarrison had to build a fifth timekeeper, H5, and eventually appeal directly to King George III, who tested the watch himself and intervened on Harrison's behalf. Only after this, around 1773, did Parliament award Harrison a further payment recognizing his achievement, roughly a decade and a half after H4's successful trial.[1][2]",
-    "stabilization": "The Board could not see past its investment in the lunar-distance method and Maskelyne's own stake in it as Astronomer Royal. It took years, and a direct comparison of accuracy, Harrison's watch was accurate to within about ten miles versus roughly thirty miles for lunar distance, before mechanical timekeeping was accepted as the superior practical solution, even though it had effectively been demonstrated in 1761.[3]"
+    "predevelopment": "In 1714 Parliament passed the Longitude Act, which offered £10,000 for a method of finding longitude at sea to within one degree (sixty geographical miles), £15,000 for two-thirds of a degree, and £20,000 for half a degree, proven on a voyage from Great Britain to a West Indies port chosen by a board of commissioners.[1] The Act's preamble named the safety of voyages, the preservation of ships, and the lives of men as its purpose.[1] Navigators could find latitude from a sun or star sight, but not longitude; in 1741 Commodore George Anson's uncertainty about his longitude while searching for Juan Fernández cost the lives of some seventy or eighty of his men.[2]\n\nJohn Harrison grew up at Barrow upon Humber, where his father worked as a carpenter. Harrison followed the trade and taught himself clockmaking.[2][3]",
+    "takeOff": "In 1728 Harrison took drawings of a marine clock to London. Edmond Halley, the Astronomer Royal, sent him to the clockmaker George Graham, who lent him the money to build it without interest or security.[2][3] Harrison brought this first timekeeper, H1, to London in 1735, and it was tested on a voyage to Lisbon in 1736. In 1737 the commissioners granted him £500 to build a smaller one.[3][6] H2 never went to sea trial, Harrison worked on H3 from 1740 for nineteen years, and in 1759 he completed H4, a large watch.[3][4]\n\nWilliam Harrison, John's son, sailed with H4 aboard HMS Deptford from Spithead on 18 November 1761. When the ship reached Jamaica, H4 was five seconds slow after allowing for its declared rate, an error of about 1¼ minutes of longitude.[2] In August 1762 the commissioners refused to certify that Harrison had met the Act, because the longitude of Jamaica was not known precisely enough and William had rated the watch at Portsmouth from only nine days of observations. Harrison had also refused to explain how H4 worked. The commissioners paid him £2,500 on account and ordered a second trial.[2]",
+    "acceleration": "On the second trial, to Barbados in 1764, H4 erred by 38.4 seconds over seven weeks, about 9.6 miles of longitude at the equator. Nevil Maskelyne, who promoted the rival lunar-distance method, was one of the two astronomers taking the comparison observations, and William Harrison objected to him as an interested party.[2] In February 1765 the commissioners resolved that H4 had kept time well within the Act's closest limit. A 1765 Act of Parliament then made payment conditional: half the reward once Harrison explained H4's principles, and half once other timekeepers of his making performed as well.[2][3] In August 1765 Harrison took H4 apart before a committee of six that included the watchmakers Thomas Mudge and Larcum Kendall. In October he handed H4 to the commissioners and received £7,500, which with the earlier £2,500 made up the first £10,000.[2]\n\nMaskelyne, by then Astronomer Royal, tested H4 at Greenwich from May 1766 to March 1767 and published his conclusion that the watch \"cannot be depended upon to keep the longitude within a degree in a West India voyage of six weeks.\"[5] The commissioners paid Kendall to copy H4 and told Harrison he must build two more timekeepers for trial.[2] John and William Harrison finished a fifth, H5, and in 1772 George III had it tried for ten weeks at his private observatory at Kew, attending the daily comparisons. Its total error was 4½ seconds.[2] The commissioners refused to recognise any trial made outside their terms, so Harrison petitioned the House of Commons with the King's backing, and in 1773 Parliament granted him £8,750.[2][7]",
+    "stabilization": "Kendall's copy of H4, K1, sailed with James Cook on HMS Resolution on his second Pacific voyage, beginning in 1772. At the Cape of Good Hope in October 1772 Cook wrote that \"Mr. Kendall's watch had answered beyond all expectations.\"[2] The lunar-distance method stayed in use alongside the chronometer: from 1767 the commissioners published an annual Nautical Almanac, edited by Maskelyne, with the tables that lunar distances required.[6][8] In 1805 the Board paid the chronometer makers Thomas Earnshaw and John Roger Arnold £3,000 each.[6] Chronometers stayed rare and expensive for decades. Between about 1800 and 1840 demand exceeded supply, and the Royal Navy began issuing them generally to its ships only around 1825, at first one per ship.[2][8]\n\nPopular accounts present Harrison as an underdog thwarted by the astronomers, and Maskelyne as his chief opponent.[8] The commissioners' recorded objections concerned how the trials were checked, whether H4 could be copied by other makers, and whether Harrison would disclose its workings.[2][7]"
   },
   "questionsForPresent": [
-    "When a solution is tested and proven, but the people evaluating it have a stake in a rival approach, how long does the resulting delay typically last, and what finally breaks it?",
-    "Should credit and reward for a breakthrough go to the person who first proved a working solution, even when it takes decades and outside intervention before institutions accept it?"
+    "When the judges of a prize also back a rival method, what testing rules would keep their decisions credible to the inventor?",
+    "Should a reward go to the first working device, or wait until other makers can build copies, as the 1765 Act required of Harrison?"
   ],
-  "caution": "The exact size of the Longitude Prize, the precise reasons the Board withheld it, and how much of the delay reflected genuine scientific caution versus Maskelyne's personal rivalry are points where popular accounts vary in emphasis; some sources frame the Board's caution as more scientifically reasonable than others do.",
-  "uncertaintyNotes": "Figures for H4's accuracy, about five seconds over 81 days, and the comparative accuracy of the lunar-distance method, roughly ten versus thirty miles, come from secondary retellings rather than the original trial reports reviewed directly for this case, and different sources give slightly different numbers for the prize amount and Harrison's final payments.",
+  "caution": "Much of the detail on Harrison's side of the dispute, including George III's remarks, comes from his grandson's 1835 memoir, which Gould relied on and called \"verbose and prejudiced.\"[2] Gould judged that Maskelyne ran the Greenwich trial with a rigour that gave grounds for suspicion, while Royal Museums Greenwich argues that the popular story has unfairly tarnished his reputation.[2][8]",
+  "uncertaintyNotes": "The claim that lunar distances gave longitude to about thirty miles against ten for Harrison's watch was cut, because no acceptable source for it was found. The Jamaica result of five seconds is given as Gould reports it; the Board's own minutes could not be opened. Howse dates the £8,750 grant to 1774, while Baker and Dunn date the end of the Harrison affair to 1773, the date used here.[2][6][7] The statement that the Board confiscated Harrison's timekeepers was replaced: Harrison handed H4 over in 1765 under the terms of that year's Act to receive £7,500.[2]",
   "sources": [
     {
-      "citation": "Royal Museums Greenwich, \"Longitude found - the story of Harrison's timekeepers\"",
+      "citation": "Great Britain, Parliament, \"An Act for Providing a Publick Reward for Such Person or Persons as Shall Discover the Longitude at Sea,\" 12 Anne, st. 2, c. 15 (1714), in A Collection of All Such Statutes (London, 1755), 253–257.",
+      "url": "https://archive.org/details/1714-longitude-act-1755-a-collection-of-all-such-statutes-and-pa",
+      "note": "Primary source. Text of the 1714 Longitude Act, with its preamble, the £10,000/£15,000/£20,000 reward scale, and the West Indies trial voyage."
+    },
+    {
+      "citation": "Rupert T. Gould, The Marine Chronometer: Its History and Development (London: J. D. Potter, 1923), foreword, 3–4, 43, 55–67, 71–72, 131.",
+      "url": "https://archive.org/details/the-marine-chronometer",
+      "note": "Standard history of the chronometer, used for latitude and longitude finding, Anson's losses, Harrison's background and visits to Halley and Graham, the 1761–62 Jamaica and 1764 Barbados trials, the 1765 conditions and handover, the Greenwich trial, H5 at Kew, the £8,750 grant, K1 on Cook's voyage, and naval adoption around 1825."
+    },
+    {
+      "citation": "Royal Museums Greenwich, \"Who Was John Harrison?\" (Longitude found: the story of Harrison's timekeepers).",
       "url": "https://www.rmg.co.uk/stories/time/harrisons-clocks-longitude-problem",
-      "note": "Institutional account of Harrison's timekeepers and the longitude problem."
+      "note": "Museum account of Harrison as a self-taught carpenter, Halley's referral to Graham, H1 to H3, the 1764 Barbados result, and the 1765 reward conditions."
     },
     {
-      "citation": "World History Encyclopedia, \"Harrison's Marine Chronometer\"",
-      "url": "https://www.worldhistory.org/article/2197/harrisons-marine-chronometer/",
-      "note": "Narrative overview of Harrison's development process and the 1761 sea trial."
+      "citation": "Royal Museums Greenwich, \"Marine Timekeeper, H4,\" object ZAA0037, collection record.",
+      "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-79142",
+      "note": "Collection record dating H4's completion to 1759 and describing it as Harrison's longitude watch."
     },
     {
-      "citation": "Explorersweb, \"How We Learned to Measure Longitude at Sea\"",
-      "url": "https://explorersweb.com/longitude-john-harrison/",
-      "note": "Detail on the rivalry with Nevil Maskelyne and the Board of Longitude's resistance to awarding the prize."
+      "citation": "Nevil Maskelyne, An Account of the Going of Mr. John Harrison's Watch, at the Royal Observatory, from May 6th, 1766, to March 4th, 1767 (London: W. Richardson and S. Clark, 1767).",
+      "url": "https://archive.org/details/gpl_1741882",
+      "note": "Primary source. Maskelyne's published report of his Greenwich trial of H4 and his conclusion that it could not be depended on to keep the longitude within a degree on a six-week West India voyage."
+    },
+    {
+      "citation": "Derek Howse, \"Britain's Board of Longitude: The Finances, 1714–1828,\" The Mariner's Mirror 84, no. 4 (1998): 400–417.",
+      "url": "https://doi.org/10.1080/00253359.1998.10656713",
+      "note": "Peer-reviewed audit of the Board's accounts, used for the 1737 grant of £500 to Harrison, the Nautical Almanac at Maskelyne's suggestion, and the 1805 awards to Earnshaw and Arnold."
+    },
+    {
+      "citation": "Alexi Baker and Richard Dunn, \"The Birth of the Board of Longitude,\" in Alexi Baker, Richard Dunn, Rebekah Higgitt, Simon Schaffer, and Sophie Waring, The Board of Longitude: Science, Innovation and Empire (Cambridge: Cambridge University Press, 2025), 89–121.",
+      "url": "https://doi.org/10.1017/9781009602556.005",
+      "note": "Chapter summary dating the resolution of the Harrison affair to 1773 and identifying the dispute's issues as testing, judging of trials, disclosure, replicability, and accusations of self-interest."
+    },
+    {
+      "citation": "Royal Museums Greenwich, \"How Did Astronomers Including Nevil Maskelyne, Fifth Astronomer Royal, Help Solve the Longitude Problem?\"",
+      "url": "https://www.rmg.co.uk/stories/time/longitude-found-nevil-maskelyne-lunar-method",
+      "note": "Museum account noting that Harrison's portrayal as the underdog has tarnished Maskelyne's reputation, the first Nautical Almanac for 1767, and that marine timekeepers stayed rare and expensive for decades."
     }
   ]
 },
   {
   "id": "spinning-jenny-lancashire-cotton",
   "title": "Spinning Jenny",
-  "subtitle": "A hand-cranked frame let one spinner do the work of eight, and the spinners who lost that work came for it with hammers.",
+  "subtitle": "James Hargreaves's hand-cranked frame let one spinner work eight or more spindles at once, and Lancashire spinners who feared for their work smashed it.",
   "category": "work-and-materials",
   "theme": "factories-and-machines",
   "scale": "local-institution",
@@ -4160,50 +4190,50 @@ export const cases: Case[] = [
     "label": "Blackburn, Lancashire, England",
     "latitude": 53.7486,
     "longitude": -2.4796,
-    "role": "Where Hargreaves built and used his early machines, and where spinners destroyed them"
+    "role": "Hargreaves, a weaver of Stanhill near Blackburn, built his first jennies in this district, where his neighbours and, in 1768, a crowd at Brookside destroyed them"
   },
   "relatedLocations": [
     {
       "label": "Nottingham, England",
       "latitude": 52.9548,
       "longitude": -1.1581,
-      "role": "Where Hargreaves fled after his house was attacked, and where he patented an improved jenny in 1770"
+      "role": "Where Hargreaves moved in 1768, built a small spinning mill with Thomas James, and patented the jenny in 1770"
     }
   ],
   "course": {
-    "predevelopment": "A hand-cranked spinning frame built around 1764 by James Hargreaves, a weaver and carpenter in Lancashire, that turned several spindles from a single wheel instead of one.[1] Later versions carried dozens of spindles, letting a single spinner produce many threads at once.[2]\n\nIt entered a cottage textile economy where thread was spun by hand at home, mostly by women and children, and had become a bottleneck after John Kay's flying shuttle sped up weaving in the 1730s, so that weavers could use thread faster than spinners could supply it.[1][2]",
-    "takeOff": "The jenny closed that gap: one worker could do the output of several, and Hargreaves at first used it quietly within his own household to keep up with orders.[1]\n\nAs the machine spread and yarn prices fell, spinners in Blackburn who depended on hand-spinning for income broke into Hargreaves's house around 1768 and destroyed his machines, forcing him to flee to Nottingham.[1][3]",
-    "acceleration": "Hargreaves patented an improved jenny in 1770, but pirated versions were already in wide use by then, and the machine spread through the Lancashire cotton trade regardless of the earlier attack and the patent dispute that followed.[1][3]\n\nSpinning moved out of scattered households and toward larger workshops that could house banks of jennies, changing where and how families earned income from textile work well before steam power entered the picture.[2]",
-    "stabilization": "The jenny was only the first step toward full mechanization; within a generation, water-powered spinning mills would remove hand-spinning as a household trade almost entirely, a change far larger than one machine.[2]"
+    "predevelopment": "James Hargreaves, an illiterate handloom weaver of Stanhill near Blackburn, built a spinning frame around 1764 that turned a row of spindles from a single wheel.[1][2][3] Edward Baines described the first frame as carrying eight spindles, and later jennies carried 24, then 80 or more.[2][3]\n\nLancashire spinners worked one thread at a time on a wheel in their cottages. A weaver's own family could not spin enough weft for his loom, so he walked between neighbouring spinners to collect it.[2] John Kay's flying shuttle, which let one weaver make nearly twice as much cloth and which cotton weavers took up around 1760, raised the demand for yarn further.[2]",
+    "takeOff": "Robert \"Parsley\" Peel, a small farmer and putting-out merchant (a merchant who paid households to spin and weave his cotton), gave Hargreaves lodging at Ramsclough and money while he perfected the machine.[3] Hargreaves and his family first used the jenny to spin weft for his own weaving, and he kept it as secret as he could.[2] Country women bought the early small jennies to spin at home.[3] Spinners' earnings suggest that a woman on a 24-spindle jenny spun two to four times as much yarn as on a wheel, not 24 times as much.[3]\n\nSpinners said the machine would put many of them out of work.[2] When word of it got out, Hargreaves's neighbours broke into his house and destroyed the jenny and much of his furniture.[3] In 1768 he moved to premises at Brookside paid for by Peel. A crowd attacked them and destroyed the jennies, and Hargreaves left Lancashire for Nottingham.[3]",
+    "acceleration": "In Nottingham, Hargreaves made jennies in secret for a Mr. Shipley, then built a small mill at Hockley with the joiner Thomas James, where they spun yarn for the hosiers.[2] His 1770 patent covered a machine that would \"spin, draw, and twist sixteen or more threads at one time.\"[2] Lancashire manufacturers were already using copies. They offered him £3,000 for permission, he held out for £4,000, and his attorney dropped the lawsuits on learning that Hargreaves had sold jennies before leaving Lancashire.[2]\n\nIn the 1770s jenny makers, without patents, replaced the treadle with a hand-turned wheel and added a roller that allowed more spindles. Twenty-four spindles became standard for home use, and a 120-spindle jenny was built by 1780.[3] In 1779 crowds around Blackburn destroyed jennies with more than twenty spindles, along with carding engines and water-powered machines. Peel, whose machinery at Altham was thrown into the river, moved his business to Burton in Staffordshire.[2]",
+    "stabilization": "By 1788, reportedly, 20,070 jennies were spinning cotton in Britain, and workshop jennies of about 80 spindles had displaced cottage jennies by 1790.[3] The jenny spun weft, while Arkwright's water-powered mills, such as those at Cromford, spun the harder warp thread, so manufacturers used both machines.[1][2]"
   },
   "questionsForPresent": [
-    "When a tool multiplies one worker's output, who captures the gain: the worker, the workshop owner, or the buyer of the finished good?[1]",
-    "Does destroying a machine slow a coming change, or does the change arrive on schedule regardless?[3]"
+    "When a jenny tripled a spinner's output, who kept the gain: the woman who bought one for her cottage, the owner of an 80-spindle workshop, or the buyer of cheaper cloth?[3]",
+    "Crowds near Blackburn destroyed jennies in 1768 and 1779, yet about 20,000 were in use by 1788. What, if anything, did the attacks change?[2][3]"
   ],
-  "caution": "The Blackburn attack around 1768 is well documented, but exact spindle counts and the pace of adoption vary across sources. Treat larger spindle-count figures as things the jenny grew into over time rather than its starting design.",
-  "uncertaintyNotes": "Sources differ on whether Hargreaves invented the jenny entirely on his own or adapted ideas already circulating among Lancashire spinners; the 1764 date is an approximate tradition rather than a firmly documented one.",
+  "caution": "Spindle counts for the first jenny differ: the Society of Arts recorded eleven in 1783, Baines gave eight in 1835, and Robert Allen gives twelve.[1][2][3] The 1788 figure of 20,070 jennies is a contemporary estimate that Allen reports as \"reportedly.\"[3]",
+  "uncertaintyNotes": "The invention date is uncertain: the Society of Arts gave \"about the year 1764,\" Arkwright's Case gave 1767, and Baines and Allen attribute the gap to several years of development.[1][2][3] Richard Guest claimed that Thomas Highs of Leigh made the first jenny around 1763 or 1764, on the testimony of two elderly witnesses taken in 1823 and 1827, and Baines rejected the claim.[2] Baines's account of Hargreaves's years in Nottingham rests on recollections he gathered from the son of Hargreaves's partner and from Hargreaves's grandson.[2] The description of Hargreaves as a carpenter was cut because no source checked confirms it. The claim that falling yarn prices provoked the attack on his house was cut; Baines gives spinners' fear of unemployment as the reason. The claim that children did much of the hand-spinning was cut for lack of a source. The claim that water-powered mills ended household hand-spinning within a generation was replaced with the sourced 1788 and 1790 figures. The flying shuttle's take-up by cotton weavers is dated to about 1760 rather than the 1730s, following Baines.",
   "sources": [
     {
-      "citation": "Wikipedia, \"Spinning jenny\"",
-      "url": "https://en.wikipedia.org/wiki/Spinning_jenny",
-      "note": "Overview of the machine's design, spread, and the 1768 attack on Hargreaves's house."
+      "citation": "Society Instituted at London for the Encouragement of Arts, Manufactures, and Commerce, *Transactions of the Society Instituted at London for the Encouragement of Arts, Manufactures, and Commerce*, vol. 1 (London, 1783), 33–34.",
+      "url": "https://archive.org/details/s12id13658520",
+      "note": "Primary source. Records that about 1764 Hargreaves, near Blackburn, made a spinning jenny of eleven threads, that he patented it in 1770, and that water-powered cotton mills at Cromford were spinning thread by 1783."
     },
     {
-      "citation": "Britannica, \"James Hargreaves\"",
-      "url": "https://www.britannica.com/biography/James-Hargreaves",
-      "note": "Biographical and technical detail on Hargreaves and the jenny's development."
+      "citation": "Edward Baines, *History of the Cotton Manufacture in Great Britain* (London: H. Fisher, R. Fisher, and P. Jackson, 1835), 115–117, 154–164.",
+      "url": "https://archive.org/details/historyofcottonm00bainrich",
+      "note": "Supports the weft shortage and Kay's flying shuttle, Hargreaves's eight-spindle design, secrecy and the spinners' attack, the 1770 patent wording (quoted), Arkwright's 1767 date, the Nottingham partnership and failed lawsuits, the 1779 riots, the Highs claim, and the jenny's use for weft alongside the water frame."
     },
     {
-      "citation": "Spartacus Educational, \"James Hargreaves\"",
-      "url": "https://spartacus-educational.com/SChargreaves.htm",
-      "note": "Narrative account of the Blackburn attack and Hargreaves's move to Nottingham."
+      "citation": "Robert C. Allen, \"The Industrial Revolution in Miniature: The Spinning Jenny in Britain, France, and India,\" Department of Economics Discussion Paper 375 (University of Oxford, November 2007), 4–9; published in *Journal of Economic History* 69, no. 4 (2009): 901–927.",
+      "url": "https://ora.ox.ac.uk/objects/uuid:d72e2251-6011-4c06-bf13-e746b3b4b5dc",
+      "note": "Supports Peel's backing, the attacks at Hargreaves's house and at Brookside in 1768, the 1770s improvements and spindle counts, home use by country women, the two- to fourfold productivity gain, the 1788 count of jennies, and the displacement of cottage jennies by workshop jennies by 1790."
     }
   ]
 },
   {
   "id": "pyroscaphe-early-steamboat",
   "title": "Steamboat",
-  "subtitle": "A French marquis sailed the first working steamboat up the Saône in 1783, and France's own scientists still wouldn't call it a success.",
+  "subtitle": "A French marquis ran a steamboat up the Saône at Lyon in 1783, but the Académie des Sciences would not back his request for a monopoly.",
   "category": "work-and-materials",
   "theme": "transport",
   "scale": "local-institution",
@@ -4227,39 +4257,54 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "A steam-powered paddle boat called the Pyroscaphe, built by the Marquis Claude-François-Dorothée de Jouffroy d'Abbans, which used a steam engine to drive paddle wheels through a ratchet mechanism.[1]\n\nIt entered a world of river transport that depended on rowing, sail, or animals towing boats from the bank, and a French scientific culture centered on the Académie des Sciences in Paris, which effectively decided what counted as a verified invention.[1][2]",
-    "takeOff": "On 15 July 1783 the Pyroscaphe ran upstream against the current of the Saône at Lyon at roughly six miles an hour, watched by thousands of spectators and local scientific witnesses, and the boat reportedly made further trips over the following weeks.[1]\n\nThe Académie des Sciences in Paris declined to formally endorse the invention. According to one account it gave as its excuse that the trial had not been made in Paris, and it sent a rival engineer, Périer, to evaluate the project rather than validating it outright.[2][3]",
-    "acceleration": "Robert Fulton's commercially successful steamboat on the Seine and later the Hudson, more than twenty years after the Pyroscaphe, is generally credited with launching regular steam navigation, though Fulton is reported to have acknowledged Jouffroy's earlier claim to the first working steamboat.[1][3]\n\nJouffroy needed capital and permission to test a larger boat on the Seine near Paris to satisfy the Académie, but funding troubles and then the French Revolution interrupted his efforts, and recognition of his priority came only much later.[2][3]",
-    "stabilization": "Neither Jouffroy nor his skeptics in Paris could see that steam navigation would become commercially practical only once other engineers, including Robert Fulton two decades later, paired steam power with more reliable boilers and engines, meaning the underlying idea was sound well before the surrounding technology caught up.[1][3]"
+    "predevelopment": "In 1775 Claude-François-Dorothée, marquis de Jouffroy d'Abbans, laid out a plan for driving boats by steam to a group that included the engineer Périer, d'Auxiron, the chevalier de Follenay, the marquis Ducrest and the abbé d'Arnal. A report of the Académie des Sciences in 1840 dates his first steamboat trial on the Doubs to 1776.[4]\n\nIn July 1781 Joly de Fleury, France's controller general of finances, promised Jouffroy a 15-year exclusive privilege to drive boats up navigable rivers by steam. In January 1782 Jouffroy set up a boatyard in the Vaise suburb of Lyon, guarded by soldiers on the provincial commander's orders.[2] There he built a boat 130 feet long, 14 feet wide and drawing 3 feet, in which the piston of a steam engine turned a shaft carrying a paddle wheel on each side.[1]",
+    "takeOff": "Jouffroy began trials on the Saône in July 1783. To the trial of 15 July he invited Lyon's lieutenant general of police, the city historiographer, and members of the Académie de Lyon, and the notary Baroud drew up a formal record of it.[2] The boat ran upstream against the current at about six miles an hour.[5] Jouffroy later wrote that it ran between Vaise and the Île Barbe for more than fifteen months and that several thousand people saw it.[1]\n\nJouffroy then went to Paris to claim his privilege. The controller general sent the request to the Académie des Sciences, which named the naval officer Borda and Périer the elder, director of the Chaillot steam pumping works, to report on it. According to Jouffroy, the Académie declined to give an opinion because the request was for an exclusive privilege. The controller general Calonne renewed the promise in December 1783 on condition that Jouffroy first build a larger boat at Paris.[1][2]",
+    "acceleration": "Jouffroy was still raising money for the Paris boat when the Revolution began. He emigrated in 1790 and returned to France in 1796.[1] Around 1802 he agreed with the Frèrejean brothers, Lyon merchants who had made the copper work for his first boat, to build another; Jouffroy built a 100-foot hull, but the Frèrejeans never supplied the engine.[1]\n\nAt about the same time the American Robert Fulton built a steamboat in Paris, and Jouffroy claimed priority in the newspapers. Jouffroy wrote that Fulton publicly told another French claimant that neither of them could claim an invention that had been carried out before them.[1] Fulton left for America, and on 17 August 1807 his North River steamboat left New York City and reached Albany, 150 miles up the Hudson, in about 32 hours.[6]",
+    "stabilization": "In 1816 the French government granted a patent of importation to a company that planned to run Fulton's steamboats in France. Jouffroy answered with a pamphlet, Des bateaux à vapeur, in which he claimed the invention, described his Lyon boat, and accused Fulton of copying it.[1] He never obtained his privilege, and he died of cholera at the Invalides, the Paris home for old soldiers.[5]\n\nIn 1840 two Académie des Sciences commissions, reporting on a new paddle system built by his son Achille, credited Claude de Jouffroy with the first working steamboats. The second report cited the 1783 trial at Lyon, where the boat climbed the Saône at more than two leagues an hour, and a tribute to Jouffroy attributed to Fulton.[3][4]"
   },
   "questionsForPresent": [
-    "How much does an invention's recognition depend on where and in front of whom it is demonstrated, apart from whether it actually works?[2]",
-    "When an institution withholds endorsement for procedural reasons, how does that shape who later gets remembered as the inventor?[3]"
+    "How much does an invention's recognition depend on where and in front of whom it is demonstrated, apart from whether it actually works?[1]",
+    "When an institution declines to rule on a claim for procedural reasons, how does that shape who later gets remembered as the inventor?[1][3]"
   ],
-  "caution": "Details of the 1776 trial are thinly documented compared to the well-sourced 1783 Pyroscaphe demonstration; treat the earlier date as a preliminary experiment rather than the confirmed starting point of the project.",
-  "uncertaintyNotes": "Sources differ on the Académie's exact reasoning for withholding endorsement (procedural requirement versus rivalry with the engineer Périer), and the claim that Fulton personally credited Jouffroy traces to a secondary 19th-century compilation rather than a primary statement by Fulton, so it should be read as a reported tradition rather than a settled fact.",
+  "caution": "No record from the 1770s of a 1776 trial was found. Jouffroy himself dated his first trials in Franche-Comté to 1778 in 1801 and to 1779 in 1816, while the Académie des Sciences in 1840 gave 1776 on the Doubs; treat 1776 as the date of a preliminary experiment, not a documented starting point.[1][2][4]",
+  "uncertaintyNotes": "The Académie's response in 1783–1784 is known here only from Jouffroy's own accounts, and later writers who blame Périer's rivalry could not be checked against a record of the Académie's deliberation. Jouffroy's 1801 and 1816 accounts disagree on whether he went to Paris in 1783 or 1784, on whether the boat had one engine cylinder or two, and on the size of the Paris boat required of him. No statement by Fulton crediting Jouffroy was found; the claim rests on Jouffroy's 1816 pamphlet and the Académie's 1840 report. The earlier description of a ratchet drive was cut, because Jouffroy's own description of the Lyon boat has the piston turning the paddle shaft continuously. The claim that thousands watched the 15 July trial was narrowed to Jouffroy's statement that several thousand people saw the boat over fifteen months. The statement that Fulton launched regular steam navigation was cut as interpretation without a source; the case now gives the date and route of his 1807 Hudson trip.",
   "sources": [
     {
-      "citation": "Wikipedia, \"Pyroscaphe\"",
-      "url": "https://en.wikipedia.org/wiki/Pyroscaphe",
-      "note": "Technical description and account of the 1783 demonstration on the Saône."
+      "citation": "Claude-François-Dorothée de Jouffroy d'Abbans, Des bateaux à vapeur (Paris: Le Normant, 1816), reprinted in J.-C. Alfred Prost, Le marquis de Jouffroy d'Abbans, inventeur de l'application de la vapeur à la navigation (Paris: Ernest Leroux, 1889), 290–296.",
+      "url": "https://archive.org/details/lemarquisdejouf00prosgoog",
+      "note": "Primary source. Jouffroy's own account of the Lyon boat's dimensions and paddle drive, its fifteen months on the Saône, the Académie's refusal to rule on an exclusive privilege, the Revolution, the Frèrejean venture, Fulton's Paris boat, and the 1816 importation patent."
     },
     {
-      "citation": "Wikipedia, \"Claude-François-Dorothée, marquis de Jouffroy d'Abbans\"",
-      "url": "https://en.wikipedia.org/wiki/Claude-Fran%C3%A7ois-Doroth%C3%A9e,_marquis_de_Jouffroy_d'Abbans",
-      "note": "Biography covering the Académie des Sciences's refusal to endorse the invention."
+      "citation": "Claude-François-Dorothée de Jouffroy d'Abbans, letter to the editors, Gazette nationale ou le Moniteur universel, 20 fructidor an IX (7 September 1801), reprinted in J.-C. Alfred Prost, Le marquis de Jouffroy d'Abbans, inventeur de l'application de la vapeur à la navigation (Paris: Ernest Leroux, 1889), 288–289.",
+      "url": "https://archive.org/details/lemarquisdejouf00prosgoog",
+      "note": "Primary source. Jouffroy's 1801 priority claim, giving the 1781 promise of a privilege, the Vaise boatyard, the witnesses and notarial record of the 15 July 1783 trial, the Borda–Périer report, and Calonne's December 1783 condition."
     },
     {
-      "citation": "Catholic Encyclopedia (New Advent), \"Claude-François-Dorothée de Jouffroy\"",
-      "url": "https://www.newadvent.org/cathen/08526b.htm",
-      "note": "Older encyclopedia account of the Académie's withheld endorsement and the Fulton connection."
+      "citation": "Armand Séguier, François Arago, Charles Dupin, and Jean-Victor Poncelet, \"Rapport sur des expériences faites avec des aubes articulées, à mouvement alternatif, appliquées à une goélette à vapeur; par M. de Jouffroy,\" Comptes rendus hebdomadaires des séances de l'Académie des sciences 10 (séance du 4 mai 1840): 675–679.",
+      "url": "https://archive.org/details/comptesrendusheb10scie",
+      "note": "Primary source. The Académie commission's 1840 report calling Claude de Jouffroy the first to realize Papin's idea in practice and joining his name to the invention of steam navigation."
+    },
+    {
+      "citation": "Augustin Cauchy, Jean-Victor Poncelet, Henri-Prudence Gambey, and Guillaume Piobert, \"Rapport sur le nouveau système de navigation à vapeur de M. le marquis Achille de Jouffroy,\" Comptes rendus hebdomadaires des séances de l'Académie des sciences 11 (séance du 2 novembre 1840): 687–693.",
+      "url": "https://archive.org/details/comptesrendusheb11acad",
+      "note": "Primary source. The Académie's 1840 account of Jouffroy's 1775 meeting with Périer and others, the 1776 Doubs trial, the Lyon trial at more than two leagues an hour, and the tribute attributed to Fulton."
+    },
+    {
+      "citation": "Science Museum Group, \"Claude-François-Dorothée de Jouffroy, 1751–1832,\" Science Museum Group Collection, people record cp137201.",
+      "url": "https://collection.sciencemuseumgroup.org.uk/people/cp137201",
+      "note": "Museum biography giving the 1783 public trial upstream on the Saône at about six miles an hour and Jouffroy's death from cholera at the Invalides."
+    },
+    {
+      "citation": "William B. Ashworth Jr., \"Robert Fulton,\" Scientist of the Day, Linda Hall Library, 14 November 2022.",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/robert-fulton/",
+      "note": "Research library's account of the North River steamboat's 17 August 1807 trip from New York City to Albany, 150 miles in about 32 hours."
     }
   ]
 },
   {
   "id": "argand-lamp-whale-oil-lighting",
   "title": "Argand Lamp",
-  "subtitle": "A brighter, cleaner oil lamp turned whale oil into a household currency millions of people burned every night.",
+  "subtitle": "Ami Argand's hollow-wick oil lamp, patented in 1784, gave the light of six or eight candles, and in the United States it burned mostly sperm oil until kerosene replaced whale oil in the 1860s.",
   "category": "work-and-materials",
   "theme": "energy-and-power",
   "scale": "international-transnational-network",
@@ -4279,7 +4324,7 @@ export const cases: Case[] = [
       "label": "Birmingham, England",
       "latitude": 52.4862,
       "longitude": -1.8904,
-      "role": "Matthew Boulton's Soho works, which manufactured Argand lamps commercially from 1784"
+      "role": "Matthew Boulton's firm, which made Argand lamps in Sheffield plate after Argand met Boulton in 1784"
     },
     {
       "label": "New Bedford, Massachusetts, United States",
@@ -4289,44 +4334,54 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "A new oil lamp designed by Ami Argand around 1780, with a tubular wick that let air flow through its center as well as around its outside, producing a flame reported to be several times brighter than a candle.[1][2]\n\nIt entered homes, theaters, shops, and streets lit mainly by candles and simple oil lamps that smoked, guttered, and gave weak, uneven light, alongside a growing Atlantic whaling trade already hunting sperm whales for oil used in candles and lubricants.[2][3]",
-    "takeOff": "The lamp burned brighter and steadier while needing less frequent wick-trimming, and after Matthew Boulton began manufacturing it commercially in 1784 it spread quickly through fashionable homes, shops, and eventually lighthouses.[1][2]\n\nEarly Argand lamps were more expensive and mechanically more complex than a simple candle or wick lamp, and their preferred fuel, clear-burning sperm whale oil, was itself costly, so adoption spread first among wealthier households and institutions before reaching wider use.[2]",
-    "acceleration": "Whale oil prices climbed as easily reached whale populations thinned and ships had to sail farther for their catch, and by the 1840s and 1850s cheaper alternatives such as lard oil, and later kerosene, began displacing whale oil as the preferred lamp fuel.[3]\n\nBecause the lamp burned best on clean-burning whale oil, demand for that oil grew sharply, and whaling became one of the largest branches of the American and European maritime economy by the early 19th century, organized around long voyages to supply lamp fuel.[3]",
-    "stabilization": "Buyers lighting their homes with a brighter lamp had no way to see the scale of the fleets being built to supply their fuel, or that sperm whale populations would be pushed toward serious depletion decades before anyone thought to ask whether the supply could run out.[3]"
+    "predevelopment": "Ami Argand, a Swiss chemist, designed an oil lamp with a cylindrical wick open down its center, so that air reached the flame from inside as well as outside, under a tall glass chimney that drew a draft.[3][4] The Victoria and Albert Museum dates his circular wick to 1782.[3] On 15 March 1784 Argand, then living on Great Marlborough Street in Soho, received a fourteen-year English patent for a lamp \"so constructed as to produce neither smoke nor smell, and to give considerably more light than any lamp hitherto known.\"[1]\n\nHouseholds of the period burned candles and round-wick oil lamps, and the round-wick lamps stayed in common use until the middle of the 19th century.[4] Nantucket whalers had killed their first sperm whale in 1712, the start of American deep-water whaling, and most whale oil went to lighting, with some used to lubricate waterwheels and mechanized looms.[5]",
+    "takeOff": "In Paris in November 1784, Thomas Jefferson wrote to Charles Thomson that the new \"Cylinder lamp\" gave light thought equal to six or eight candles while burning a modest amount of olive oil.[2] William Packer, a Birmingham merchant, introduced Argand to Matthew Boulton in 1784, and Boulton's firm made Argand lamps in Sheffield plate. Boulton did not pay for a full patent application, and the partnership ended in a quarrel.[3]\n\nThe lamps and their oil were expensive, and Boulton's buyers included aristocrats such as Lord Stewart, who commissioned a lamp between 1814 and 1823.[3] George Washington owned three Argand lamps, now in the Smithsonian, which may have been used at Mount Vernon in the 1790s.[4] Walter Hough, the Smithsonian's head curator of anthropology, wrote in 1928 that these handmade lamps were costly and \"beyond the means of the many,\" so older lamp types held on until machine production made lamps cheaper.[4]",
+    "acceleration": "By the end of the first quarter of the 19th century, according to Hough, rival lamp designs had lost out to the Argand and its improved versions, among them the English-made astral lamp, sold in sets of three to wealthy American families.[4] Hough called sperm oil \"the mainstay of illumination\" for many years.[4] Of about 900 ships hunting whales worldwide in the late 1840s, more than 700 flew the US flag, and New Bedford's fleet peaked in 1856 at 329 of 593 American whaling vessels.[5]\n\nWith sustained hunting, sperm, right, and other whales grew scarcer, and by 1848 voyages after bowhead whales lasted more than thirty months.[5] Sperm oil became so expensive that Joseph Henry, Secretary of the Smithsonian, tested other oils for the US Lighthouse Board in a lamp with an Argand-style tubular wick and found lard oil and rapeseed oil suitable.[4]",
+    "stabilization": "Argand's burner became the basis of later oil lamps. The French Carcel lamp, which used a clockwork pump to force oil into an Argand burner, had considerable use before 1850, and after 1870 makers of tubular-wick kerosene lamps, through to the Rochester lamp, kept Argand's design.[4]\n\nPetroleum lamp oils became widely available in the 1860s, after the 1859 discovery of oil in Pennsylvania. Kerosene cost much less than whale oil and quickly replaced it for lighting.[5] By then whale populations had already fallen, a decline Hough attributed to \"the unrestrained activity of the whalers.\"[4][5]"
   },
   "questionsForPresent": [
-    "When a small household improvement multiplies demand for a raw material, how long does it take before anyone connects the two and asks about the source?[3]",
-    "Does a technology that quietly depletes a shared resource get corrected by market substitution before or after real damage is done?[3]"
+    "Sperm oil prices rose as whale numbers fell, and the US Lighthouse Board responded by testing lard and rapeseed oil. Which prices today signal that a raw material is running short before its users notice?[4]",
+    "Kerosene replaced whale oil for lighting in the 1860s, after decades of falling whale numbers. Does a cheaper substitute usually arrive before or after a shared resource is depleted?[5]"
   ],
-  "caution": "The lamp did not create the whaling industry on its own; whaling predates Argand by more than a century. It is more accurate to describe the lamp as one of several 19th-century drivers, alongside lubricants and other whale-product uses, that increased demand for whale oil specifically as a lighting fuel.",
-  "uncertaintyNotes": "Sources vary in how directly they credit the Argand lamp itself, as opposed to oil lamps generally, for the scale of the whaling boom. The causal link from brighter lamp to whaling industry is real, but the sources reviewed do not precisely quantify the Argand lamp's specific share of that demand versus other lamp types.",
+  "caution": "Argand's lamp did not start the whaling industry: Nantucket whalers were hunting sperm whales from 1712, seventy years before the lamp, and whale oil also lubricated waterwheels and looms.[5] The lamp itself burned several fuels, including olive oil in Paris and colza oil in Britain, as well as whale oil.[2][3]",
+  "uncertaintyNotes": "Sources date Argand's invention between 1780 and 1784; this case gives the Victoria and Albert Museum's date of 1782 for the circular wick and the March 1784 patent date. The Victoria and Albert Museum describes Argand's English patent as provisional, but the Patent Office's index records a full fourteen-year grant, which this case follows. The claim that the lamp needed less frequent wick-trimming was cut because no acceptable source reviewed confirms it. The claims that the lamp entered theaters and streets and spread early to lighthouses were cut; the case now mentions only Joseph Henry's tests of lighthouse oils in an Argand-style lamp. The claim that sperm oil was the lamp's preferred fuel was narrowed, since the sources show it burning olive oil in Paris and colza oil in Britain. The claim that whaling became one of the largest branches of the maritime economy was replaced with fleet counts. The claim that buyers could not see the scale of the whaling fleets was cut as speculation. No source reviewed measures the Argand lamp's share of demand for whale oil, as distinct from other lamps and from lubricants.",
   "sources": [
     {
-      "citation": "Wikipedia, \"Ami Argand\"",
-      "url": "https://en.wikipedia.org/wiki/Ami_Argand",
-      "note": "Biography and account of the lamp's invention and commercialization."
+      "citation": "Bennet Woodcroft, *Titles of Patents of Invention, Chronologically Arranged, from March 2, 1617 (14 James I.) to October 1, 1852 (16 Victoriae)*, part 1 (London: Queen's Printing Office, 1854), 262, entry no. 1425, grant to Ami Argand, 15 March 1784.",
+      "url": "https://archive.org/details/chronologicalin1617grea_0",
+      "note": "Primary source. The Patent Office's register entry for Argand's English lamp patent of 15 March 1784, with its address, fourteen-year term, and claim of a lamp producing neither smoke nor smell."
     },
     {
-      "citation": "Wikipedia, \"Argand lamp\"",
-      "url": "https://en.wikipedia.org/wiki/Argand_lamp",
-      "note": "Technical description of the lamp and its fuel, including whale oil."
+      "citation": "Thomas Jefferson to Charles Thomson, Paris, 11 November 1784, in *The Papers of Thomas Jefferson*, vol. 7, ed. Julian P. Boyd (Princeton: Princeton University Press, 1953), 518–519; extract transcribed by the Thomas Jefferson Foundation.",
+      "url": "https://tjrs.monticello.org/node/64",
+      "note": "Primary source. Jefferson's description of the new \"Cylinder lamp\" in Paris as giving light equal to six or eight candles on a modest amount of olive oil."
     },
     {
-      "citation": "Yale University, Energy History, \"Harvesting Light: New England Whaling in the Nineteenth Century\"",
+      "citation": "Victoria and Albert Museum, \"Argand Lamp,\" Matthew Boulton & Co., Birmingham, Sheffield plate, 1814–1823, museum no. M.14-1987, collection record and British Galleries label.",
+      "url": "https://collections.vam.ac.uk/item/O78450/argand-lamp-boulton-matthew/",
+      "note": "Museum record for the lamp's cylindrical wick and chimney, the 1782 date of the circular wick, Packer's 1784 introduction of Argand to Boulton, Boulton's Sheffield-plate production and the quarrel, the expense of the lamps and oil, Lord Stewart's commission, and colza fuel (in the companion record M.14A-1987)."
+    },
+    {
+      "citation": "Walter Hough, *Collection of Heating and Lighting Utensils in the United States National Museum*, United States National Museum Bulletin 141 (Washington, DC: Smithsonian Institution, 1928), 71–75.",
+      "url": "https://archive.org/details/bulletinunitedst1411928unit",
+      "note": "Smithsonian curator's account of the tubular wick ventilated through its center, the persistence of round-wick lamps, the cost of Argand lamps, Washington's lamps, the astral lamp, sperm oil's price rise and Joseph Henry's lighthouse-oil tests, and the Carcel and later tubular-wick kerosene lamps."
+    },
+    {
+      "citation": "Bathsheba Demuth, \"Harvesting Light: New England Whaling in the Nineteenth Century,\" *Energy History Online*, Yale University, 2023.",
       "url": "https://energyhistory.yale.edu/harvesting-light-new-england-whaling-in-the-nineteenth-century/",
-      "note": "Academic overview of the whale oil trade and its role in 19th-century lighting."
+      "note": "Historian's overview of American whaling: the first Nantucket sperm whale kill in 1712, whale oil's uses, fleet counts for the 1840s and 1856, scarcer whales and longer voyages, and kerosene's replacement of whale oil in the 1860s."
     }
   ]
 },
   {
   "id": "mysorean-iron-rockets",
   "title": "Iron Rocket",
-  "subtitle": "Tipu Sultan's iron-cased rockets outranged British guns, and the British answer was to copy them rather than out-fight them.",
+  "subtitle": "Hyder Ali and Tipu Sultan's iron-cased war rockets struck British troops in Mysore from 1780, and from 1804 William Congreve built Britain's own rockets in imitation.",
   "category": "power-and-order",
   "theme": "war-and-weapons",
   "scale": "national-government",
   "reversibility": "hard-to-reverse",
-  "researchStatus": "research-backed-sources-linked",
+  "researchStatus": "prototype-verification-in-progress",
   "period": "1780-1799",
   "periodStartYear": 1780,
   "geography": "Kingdom of Mysore, southern India",
@@ -4334,7 +4389,7 @@ export const cases: Case[] = [
     "label": "Srirangapatna, Mysore, India",
     "latitude": 12.4244,
     "longitude": 76.6982,
-    "role": "Capital of the Kingdom of Mysore and center of rocket production under Hyder Ali and Tipu Sultan"
+    "role": "Capital of Hyder Ali's and Tipu Sultan's Mysore, stormed by British troops on 4 May 1799"
   },
   "relatedLocations": [
     {
@@ -4347,43 +4402,48 @@ export const cases: Case[] = [
       "label": "Woolwich, London, England",
       "latitude": 51.4874,
       "longitude": 0.0648,
-      "role": "Royal Arsenal, where William Congreve studied captured Mysorean rockets and developed British rocket artillery"
+      "role": "Royal Laboratory at Woolwich Arsenal, where William Congreve built British war rockets from 1804"
     }
   ],
   "course": {
-    "predevelopment": "War rockets with iron casings instead of the pasteboard or wood used in earlier rockets, developed and expanded by Hyder Ali and his son Tipu Sultan in the Kingdom of Mysore, with ranges reported up to roughly two kilometers.[1][3]\n\nIt entered late 18th-century South Asian and European battlefields where rockets existed but were weaker and shorter-ranged, and where British East India Company infantry and cavalry tactics assumed a reach and accuracy from enemy weapons that Mysore's rockets exceeded.[1][2]",
-    "takeOff": "At the Battle of Pollilur in 1780, Mysorean rocket batteries contributed to one of the worst British defeats in India up to that time, reportedly igniting ammunition and disrupting British infantry formations.[1][2]\n\nBritish commanders had no equivalent weapon and could only respond with existing artillery and infantry tactics, suffering repeated rocket attacks through the Anglo-Mysore Wars before finding a countermeasure.[1][2]",
-    "acceleration": "The fall of Srirangapatna in 1799 and Tipu Sultan's death ended Mysorean resistance and put the rocket technology directly into British hands; Congreve's subsequent program formalized rocket artillery as a recognized weapon class in the British military by the early 1800s.[1][3]\n\nAfter capturing Mysorean rocket cases following Tipu Sultan's defeat and death at Srirangapatna in 1799, the British sent examples to the Royal Arsenal at Woolwich, where William Congreve studied the design and used it to develop his own iron-cased Congreve rocket.[1][3]",
-    "stabilization": "Tipu Sultan could not have foreseen that the technology giving Mysore its battlefield edge would, once captured and studied, be turned into a standard weapon of the empire that conquered his kingdom, becoming part of European arsenals for decades afterward.[1][3]"
+    "predevelopment": "Hyder Ali and his son Tipu Sultan, rulers of Mysore, fielded war rockets made of a hammered soft-iron tube of gunpowder tied with strips of hide to a bamboo pole or a sword blade.[1] European rockets of the time had casings of pasteboard or wood. The iron tube withstood higher pressure, so the powder could be packed more densely for more thrust and range.[1] The range is usually given as about 1,000 yards (900 m), with some accounts claiming up to 1.5 miles; William Congreve put it at no more than 1,000 yards.[1][2]\n\nRockets were in Indian service before Hyder: his father commanded 50 rocketmen for the Nawab of Arcot.[1] Mysore's army kept a regular rocket corps of about 1,200 men under Hyder, which grew to about 5,000 under Tipu.[1]",
+    "takeOff": "On 10 September 1780, at Pollilur, a village between Kanchipuram and Arakonam, Hyder and Tipu defeated a British force under Colonel William Baillie.[1] Historians widely hold that Mysorean rockets set fire to one of Baillie's ammunition tumbrils and that the explosion was a strong cause of the defeat, though one 1943 account blames French cannon for the fire.[1]\n\nMysore used rockets again in the Third and Fourth Anglo-Mysore Wars. On the night of 6 February 1792 rockets hit Lieutenant Colonel Knox's column near Srirangapatna, and on 5 April 1799 rocket and musket fire from a grove near Sultanpet drove back Colonel Wellesley, later Lord Wellington, and his 33rd Regiment.[1] One British observer wrote that the rockets troubled Indian cavalry moving in large bodies but seldom hurt British troops drawn up in long, shallow lines. They were too inaccurate to win a battle for Tipu.[1]",
+    "acceleration": "British troops stormed Srirangapatna on 4 May 1799, and Tipu was shot in the fighting.[1] Several Mysorean rocket cases were collected and sent to Britain for examination.[1]\n\nWilliam Congreve, whose father was Comptroller of the Royal Laboratory at Woolwich, dated his own rocket work to 1804. He knew Indian rockets were used in war but ranged no more than 1,000 yards, and found that the largest rockets he could buy in London reached only 500 to 600 yards.[1][2] With Lord Chatham's permission he built rockets at Woolwich. A first rocket attack on Boulogne in November 1805 was called off when a gale swamped five of the ten launches.[2] In spring 1806 he switched from paper to iron cases and built 32-pound rockets that ranged about 3,000 yards. On 8 October 1806 eighteen boats fired them into Boulogne and set the town on fire, and in 1807 Congreve directed rockets against Copenhagen.[2] The historian of science Simon Werrett describes Congreve's program as an attempt to imitate the rockets used against the British in Mysore.[4]",
+    "stabilization": "A British rocket troop under Captain Bogue fought at Leipzig in October 1813, and the Prince Regent ordered a Rocket Corps formed in the Royal Artillery on 1 January 1814.[2][3] In 1817 Congreve set up a factory to supply rockets to the East India Company in India, and the Company later opened its own rocket factory there.[2]\n\nWerrett argues that Congreve's accounts erased the Indian contribution to his rockets, along with that of the naval officers and artisans who helped make them work.[4] By the mid-nineteenth century improved artillery had largely displaced war rockets.[1]"
   },
   "questionsForPresent": [
-    "When a technological advantage is captured rather than shared, how quickly does the capturing side turn it around and use it against its original owner?[1][3]",
-    "Does military technology transfer mainly through invention, or mainly through capture and reverse engineering after conflict?[3]"
+    "Congreve's 1827 account mentions Indian rockets only as small and short-ranged. How should credit be assigned when a weapon is built by imitating an enemy's?[2][4]",
+    "Mysore's rockets frightened British troops without deciding battles, yet they started a British research program. Does a new weapon matter more for what it does in battle or for what it prompts the other side to build?[1]"
   ],
-  "caution": "Precise figures for rocket range, corps size, and how much rockets alone (versus infantry and cavalry) decided battles like Pollilur vary between popular and academic sources; treat specific numbers as approximate.",
-  "uncertaintyNotes": "Some sources describe Mysorean rockets as the first successful military use of iron-cased rockets specifically, while noting rockets had other military uses elsewhere in less developed form. The claim of Mysorean priority in iron casing is the point of clearest agreement across the sources checked.",
+  "caution": "Accounts give the range of Mysorean rockets as anything from about 1,000 yards to 1.5 miles, and the rockets' part at Pollilur is historians' inference from the explosion of a British ammunition tumbril.[1]",
+  "uncertaintyNotes": "The claim that Mysorean rockets outranged British guns was cut, because no source checked supports it and the range figures found are about 1,000 yards.[1][2] The claim that Congreve studied captured rockets at Woolwich was narrowed: Narasimha reports rocket cases sent to Britain and Werrett describes Congreve's work as imitation, but Congreve's own account says only that he knew of Indian rockets and began with London sky-rockets.[1][2][4] The statement that British commanders eventually found a countermeasure to the rockets was cut as unsourced. Narasimha dates the start of rocket development at Woolwich to 1801, while Congreve dates his own start to 1804.[1][2] Narasimha's paper is a 1985 lecture issued as a National Aeronautical Laboratory project document, not a peer-reviewed article, and its battle accounts quote later histories by Forrest and by von Braun and Ordway.[1] Werrett's article is cited from its published abstract only, because the full text could not be opened.[4]",
   "sources": [
     {
-      "citation": "Wikipedia, \"Mysorean rockets\"",
-      "url": "https://en.wikipedia.org/wiki/Mysorean_rockets",
-      "note": "Technical and military history of the rockets and their influence on Congreve's designs."
+      "citation": "Roddam Narasimha, \"Rockets in Mysore and Britain, 1750–1850 A.D.,\" Project Document DU 8503 (Bangalore: National Aeronautical Laboratory and Indian Institute of Science, May 1985), lecture delivered 2 April 1985 at the Indian Institute of World Culture, Bangalore.",
+      "url": "https://web.archive.org/web/20110727034357/https://www.nal.res.in/pdf/pdfrocket.pdf",
+      "note": "Supports the rockets' iron casing, dimensions and range, the rocket corps' size, Pollilur and the tumbril explosion, the 1792 and 1799 rocket attacks, the fall of Srirangapatna, rocket cases sent to Britain, Congreve's father's post, and the later decline of war rockets."
     },
     {
-      "citation": "The Better India, \"The Story of Tipu Sultan and His Mysorean Rockets, the World's First War Rockets\"",
-      "url": "https://thebetterindia.com/119316/tipu-sultan-mysore-rockets-hyder-ali-first-war-rocket/",
-      "note": "Narrative history of the rockets' development and battlefield use."
+      "citation": "William Congreve, A Treatise on the General Principles, Powers, and Facility of Application of the Congreve Rocket System, as Compared with Artillery (London: Longman, Rees, Orme, Brown, and Green, 1827), 15–19.",
+      "url": "https://archive.org/details/10220954bsb",
+      "note": "Primary source. Congreve's own account of starting rocket work in 1804, the Indian rockets' range, the Boulogne attacks of 1805 and 1806, the 1806 switch to iron cases, Copenhagen in 1807, Leipzig, and the 1817 factory for East India Company rockets."
     },
     {
-      "citation": "Wikipedia, \"Tipu Sultan\"",
-      "url": "https://en.wikipedia.org/wiki/Tipu_Sultan",
-      "note": "Biographical context on Tipu Sultan and the fall of Srirangapatna in 1799."
+      "citation": "William Congreve, The Details of the Rocket System (London: J. Whiting, 1814), introduction; reproduced from the Royal Artillery Institute copy, Smithsonian Libraries.",
+      "url": "https://archive.org/details/detailsrocketsy00Cong",
+      "note": "Primary source. Records the Prince Regent's order forming a Rocket Corps in the Regiment of Artillery on 1 January 1814."
+    },
+    {
+      "citation": "Simon Werrett, \"William Congreve's Rational Rockets,\" Notes and Records of the Royal Society 63, no. 1 (2009): 35–56.",
+      "url": "https://doi.org/10.1098/rsnr.2008.0039",
+      "note": "Abstract supports that Congreve set out to imitate the Indian rockets used against the British in Mysore and that he erased Indian and British contributions from his accounts."
     }
   ]
 },
   {
   "id": "shrapnel-spherical-case-shot",
   "title": "Shrapnel Shell",
-  "subtitle": "A British officer's exploding shell sat unadopted for nearly twenty years before the army that ignored it made it standard issue.",
+  "subtitle": "Henry Shrapnel worked out a bullet-filled shell by 1785 and paid for its development himself until the Board of Ordnance recommended it for service in 1803.",
   "category": "power-and-order",
   "theme": "war-and-weapons",
   "scale": "national-government",
@@ -4396,56 +4456,56 @@ export const cases: Case[] = [
     "label": "Woolwich, London, England",
     "latitude": 51.4874,
     "longitude": 0.0648,
-    "role": "Royal Arsenal, where Henry Shrapnel developed and tested his shell design"
+    "role": "Where Shrapnel was appointed Inspector of Artillery after the 1803 trials of his shell"
   },
   "relatedLocations": [
     {
       "label": "Gibraltar",
       "latitude": 36.1408,
       "longitude": -5.3536,
-      "role": "Site of Shrapnel's first successful demonstration of the shell in 1787"
+      "role": "Shrapnel's posting from 1787 to 1791, where he saw mortar shells that had been fired from 24-pounder guns during the recent siege"
     },
     {
       "label": "Waterloo, Belgium",
       "latitude": 50.7179,
       "longitude": 4.3997,
-      "role": "Site of the 1815 battle where the shell, by then in service, played a notable role"
+      "role": "1815 battle where the British artillery commander, Sir George Wood, credited the shell with the recovery of La Haye Sainte"
     }
   ],
   "course": {
-    "predevelopment": "A hollow artillery shell packed with lead shot and a bursting charge, timed with a fuse to explode in the air above enemy troops and scatter shot over a wide area, developed by Royal Artillery officer Henry Shrapnel starting around 1784.[1][2]\n\nIt entered an artillery system that used solid cannonballs for long-range fire and canister or grapeshot, which sprayed shot immediately on firing, for close-range anti-personnel fire, with nothing that combined long range and a scattering effect at the target.[1]",
-    "takeOff": "Shrapnel's design combined the range of a shell with the anti-personnel spread of canister shot, and he demonstrated it successfully at Gibraltar in 1787, refining the fuse timing and powder charge over the following years largely at his own expense.[1][2]\n\nDespite the promising demonstration, the British Army did not formally adopt the design for many years, and Shrapnel continued developing and lobbying for it largely on his own until it was finally adopted in 1803, roughly two decades after he began the work.[1][2]",
-    "acceleration": "The shell proved itself in combat, notably at the Battle of Surinam in 1804 and later at Waterloo in 1815, and the British government formally adopted the name 'shrapnel' for the munition in 1852, decades after Shrapnel's original invention.[1][2]\n\nOnce adopted, the shell needed reliable fuse manufacturing and gun crews trained to judge distance and set the timed fuse correctly so the shell burst over the target rather than too early or too late, a skill that took real training to get right.[1]",
-    "stabilization": "Early observers could not have known how central timed, fragmenting shells would become to artillery warfare; the basic principle, a container that explodes to scatter projectiles at a set point, would outlive Shrapnel's own name and shape battlefield ordnance for well over a century.[1]"
+    "predevelopment": "Henry Shrapnel, a Royal Artillery lieutenant, returned to England from Newfoundland in 1784 and began experimenting, at his own expense, with hollow spherical projectiles filled with bullets and a bursting charge.[1][2] Unlike other shells, Shrapnel's carried only enough powder to open the case, so the bullets kept travelling along the shell's path, and it needed a reliable time fuze to open at the right point.[1]\n\nAt Gibraltar, where Shrapnel served from 1787 to 1791, he saw mortar shells that had been fired from 24-pounder guns over the Spanish lines during the recent siege, which encouraged his work.[2][3]",
+    "takeOff": "Shrapnel had worked out the principal features of the shell by 1785, but the authorities did not take it up, and he was posted to Gibraltar, then to the West Indies, and in 1793 to Flanders, where he was wounded at the siege of Dunkirk.[1][2] For more than twenty years he spent his spare time and a large part of his private fortune on the shell.[1]\n\nIn 1803 the government paid for extensive trials under Shrapnel's direction, and the Board of Ordnance recommended the shell, which Shrapnel called \"spherical case shot,\" for adoption into the service.[1][2] Shrapnel was appointed Inspector of Artillery at Woolwich and promoted to lieutenant-colonel on 20 July 1804.[1][2]",
+    "acceleration": "British forces fired the shell in the attack on Surinam in 1804 and at Roliça and Vimeiro in Portugal in 1808.[1][2] Wellington wrote that it \"had the best effect in producing the defeat of the enemy at Vimiera,\" and told Sir John Sinclair in 1808 that the invention should be kept secret and its inventor amply rewarded.[1][2] At Waterloo in 1815, Sir George Wood, commanding the British artillery, wrote that without the shell the recovery of La Haye Sainte would have been doubtful.[2] In 1814 the Treasury granted Shrapnel a pension of £1,200 a year.[2]\n\nImperfect fuzes held the shell back in its early years; Shrapnel compiled range tables and designed fuzes himself, and by the Peninsular War the fuze troubles had been \"overcome to a great extent.\"[1][2]",
+    "stabilization": "By the middle of the nineteenth century British shrapnel shells often burst prematurely or failed to burst. Captain Boxer, Superintendent of the Royal Laboratories, traced the prematures to the bullets igniting the bursting charge, separated the charge first with a canvas bag (1849) and a tin cylinder, and in May 1852 proposed a wrought-iron diaphragm; trials in 1852 and 1853 were successful, and the diaphragm shell was approved in September 1864.[1] On 2 June 1852 the Ordnance Select Committee approved a request from Shrapnel's family that spherical case shot be officially called \"shrapnel shells,\" noting that other nations already used his name.[1] In 1864 Boxer designed a shrapnel shell for rifled guns.[1]"
   },
   "questionsForPresent": [
-    "Why did a demonstrably effective weapon sit for nearly twenty years before formal adoption: institutional caution, or simple bureaucratic inertia?[1][2]",
-    "How much of an inventor's eventual credit depends on outliving the institutions that were slow to recognize the work?[1]"
+    "Why did the Board of Ordnance take until 1803 to recommend a shell whose principal features Shrapnel had worked out by 1785?[1][2]",
+    "Shrapnel spent several thousand pounds of his own money, and the Board of Ordnance told him it had \"no funds at their disposal for the reward of merit\"; how should a state pay officers whose inventions it adopts?[2]"
   ],
-  "caution": "Sources agree on the roughly twenty-year gap between Shrapnel's initial work and the 1803 adoption, but they do not point to a single clear institutional cause for the delay; funding, army conservatism, and peacetime priorities are all plausible factors mentioned across different accounts.",
-  "uncertaintyNotes": "The exact year Shrapnel began his experiments is usually given as 1784, though some accounts place his first serious trials slightly later in the decade; the 1787 Gibraltar demonstration date is more consistently reported.",
+  "caution": "Neither the Dictionary of National Biography nor Marshall's 1920 history records the Board of Ordnance's reasons for the gap between 1785 and 1803; Marshall says only that the shell's value \"was not recognized by the authorities.\"[1][2]",
+  "uncertaintyNotes": "The Dictionary of National Biography and Marshall date Shrapnel's return to England and first experiments to 1784; the Oxford DNB gives 1785. The claim that Shrapnel demonstrated the shell at Gibraltar in 1787 was cut because no acceptable source for it could be opened; the case now says only that he served there from 1787 to 1791. The Dictionary of National Biography dates the Board of Ordnance's recommendation to 1803, while Marshall places the Board's definite adoption after the 1803 trials, in an unspecified following year. The comparison with canister and grapeshot ranges was cut because the sources opened do not cover it. The claim about gun crews' training in fuze setting was narrowed to what the sources say about fuze reliability. The closing claim that the shell's principle shaped ordnance for over a century was cut as unsourced interpretation. Woolwich's role was changed from where Shrapnel developed the shell to where he became Inspector of Artillery, since no source places the development there.",
   "sources": [
     {
-      "citation": "Wikipedia, \"Shrapnel shell\"",
-      "url": "https://en.wikipedia.org/wiki/Shrapnel_shell",
-      "note": "History of the shell's development, adoption in 1803, and later combat use."
+      "citation": "A. Marshall, \"The Invention and Development of the Shrapnel Shell,\" *Field Artillery Journal* 10, no. 1 (January–February 1920): 12–18, reprinted from *Journal of the Royal Artillery*, January 1920.",
+      "url": "https://archive.org/details/sim_field-artillery_january-february-1920_10_1",
+      "note": "Supports the 1784 start and private funding, the 1785 principal features, the 1803 government trials, combat use at Surinam, Roliça and Vimeiro, Wellington's 1808 letter to Sinclair, fuze problems, Boxer's diaphragm (1849–1864), and quotes the Ordnance Select Committee's 2 June 1852 approval of the name \"shrapnel.\""
     },
     {
-      "citation": "Britannica, \"Henry Shrapnel\"",
-      "url": "https://www.britannica.com/biography/Henry-Shrapnel",
-      "note": "Biographical overview of Shrapnel and the shell's invention and naming."
+      "citation": "Robert Hamilton Vetch, \"Shrapnel, Henry,\" in *Dictionary of National Biography*, ed. Sidney Lee, vol. 52 (London: Smith, Elder, 1897), 163–165.",
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Shrapnel,_Henry",
+      "note": "Supports Shrapnel's postings (Newfoundland, Gibraltar 1787–91, West Indies, Flanders), the 1803 Board of Ordnance recommendation, promotion dates, use at Surinam (1804), Vimiera and Waterloo, his range tables and fuzes, the 1814 pension, and the Board's reply about funds for the reward of merit."
     },
     {
-      "citation": "Emerging Civil War, \"Henry Shrapnel – 'The Modern Archimedes'\"",
-      "url": "https://emergingcivilwar.com/2015/09/09/henry-shrapnel-the-modern-archimedes/",
-      "note": "Narrative account of Shrapnel's long campaign to get the shell adopted."
+      "citation": "John Sweetman, \"Shrapnel, Henry (1761–1842), army officer and inventor of the Shrapnel shell,\" *Oxford Dictionary of National Biography* (Oxford University Press, 2004; updated 2022).",
+      "url": "https://doi.org/10.1093/ref:odnb/25473",
+      "note": "Publicly visible extract supports the shell's design and that at Gibraltar Shrapnel saw mortar shells fired from 24-pounder guns over Spanish positions, which encouraged his work; it dates his return to England to 1785."
     }
   ]
 },
   {
   "id": "meikle-threshing-machine-swing-riots",
   "title": "Threshing Machine",
-  "subtitle": "A Scottish engineer's machine did in hours what took farm laborers a whole winter, and the laborers who lost that work rose up and smashed it.",
+  "subtitle": "Andrew Meikle's drum threshing machine took over the flail work that English farm labourers relied on in winter, and in 1830 labourers across southern England broke the machines.",
   "category": "work-and-materials",
   "theme": "farming-and-food-supply",
   "scale": "local-institution",
@@ -4469,39 +4529,49 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "A mechanical threshing machine, developed by Scottish engineer Andrew Meikle around 1786, that used a rotating drum to beat grain from its husks far faster than hand-flailing.[1][3]\n\nIt entered a farm labor system where threshing grain by hand with flails was slow, physically hard winter work that gave laborers paid employment during the months between harvest and spring planting, when other farm work was scarce.[1][2]",
-    "takeOff": "The machine sped up threshing dramatically and cut labor costs for farmers, spreading as one of the notable advances of the British Agricultural Revolution and removing much of the physical drudgery from the task.[1][3]\n\nBy 1830, agricultural laborers across southern and eastern England, squeezed by low wages, high taxes, and lost winter work, rose up in what became known as the Swing Riots, smashing threshing machines and sending threatening letters signed 'Captain Swing' to farmers who used them.[2][3]",
-    "acceleration": "The severity of the government's response, mass trials, executions, and transportation, marked the point where organized machine-breaking as a form of protest was crushed, even as the underlying grievances about rural poverty and unemployment continued.[2]\n\nAuthorities responded with harsh prosecutions: roughly nineteen rioters were executed and around 450 transported to Australia, while some farmers temporarily withdrew or hid their machines under threat rather than the government addressing the underlying wage and unemployment problems.[2]",
-    "stabilization": "Neither the rioters nor most farmers could see that mechanized threshing was one piece of a much longer agricultural mechanization that would keep reducing the number of farm laborers needed on the land over the following century, a trend the riots could slow locally but not reverse.[2][3]"
+    "predevelopment": "Andrew Meikle, a millwright at Houston Mill near Dunbar in East Lothian, built a drum threshing machine in which fixed beaters on a fast-turning drum knocked the grain out of the ears instead of rubbing it out.[2] He built the first working machines around 1786 and took out an English patent, No. 1645, in 1788.[2] George Buchan-Hepburn's 1794 report to the Board of Agriculture lists earlier attempts: water-driven flails built by Michael Menzies, a machine by Mr Moir of Leckie in Stirlingshire that threshed only oats well, and a Northumberland drum machine that rubbed the grain out and bruised it.[1] Meikle is sometimes said to have improved on a design by a farmer named Leckie, but Leckie was Moir's estate; Hepburn records that the rival claim to Meikle's beating principle came from Francis Kinloch of Gilmerton, who had worked with Meikle on an earlier model.[1]\n\nOn English farms, hired labourers threshed grain by hand with flails swung overhead, mostly in winter, and threshing earned them up to half of their winter income.[3]",
+    "takeOff": "Meikle built machines driven by wind, water, or four horses, priced at £60 to £120 in 1794.[1] Mr Rennie of Phantassie, an East Lothian farmer who had used one of Meikle's horse machines for six years, told Hepburn that it threshed, shook, and winnowed a boll of grain more cheaply than the flail, and Hepburn predicted the machine would soon be fitted on every corn farm of 100 acres or more.[1] In England, early machines were expensive and unreliable and spread slowly until about 1810, when prices fell; a horse-driven machine raised output per worker about fivefold and a water-driven one about tenfold.[3]\n\nFrom August 1830, starting in Kent, farm labourers across southern and eastern England broke threshing machines, set fires, and demanded higher wages and more generous poor relief, in more than 3,000 incidents across 45 counties.[3][4] In the second half of 1830 alone, rioters attacked 514 threshing machines.[3] Some farmers and overseers of the poor received threatening letters signed by a fictional 'Swing'.[4]",
+    "acceleration": "On 22 November 1830, Earl Grey told the House of Lords that his new government would suppress 'outrages' in the agricultural districts 'with severity and vigour'.[5] Between 18 December 1830 and 14 January 1831, Special Commissions for Berkshire, Buckinghamshire, Dorset, Hampshire, and Wiltshire tried 992 cases; they sentenced 227 people to death, of whom 5 were hanged, transported 359 to New South Wales or Van Diemen's Land, and jailed 254.[4] Rioters in other counties were tried at the ordinary courts of Quarter Sessions and Assize.[4]\n\nIn Bruno Caprettini and Hans-Joachim Voth's parish data, riots broke out in 26.1 percent of parishes with threshing machines and 13.6 percent of those without.[3] Riots were less frequent near manufacturing towns, where labourers could find other work, and more frequent where enclosure had taken away common land.[3]",
+    "stabilization": "Eric Hobsbawm and George Rudé's 1969 study held that the punishments ended the protests; Carl Griffin's study of Home Office papers and local newspapers shows that protests continued in some districts through 1833, including the destruction of a threshing machine at Hougham near Dover in August 1833, though by autumn 1833 they were fewer and isolated.[4] Caprettini and Voth conclude that mechanical threshing largely eliminated the winter earnings of agricultural labourers, the largest occupational group in most English counties.[3]"
   },
   "questionsForPresent": [
-    "When a machine removes seasonal work laborers depended on, is destroying the machine a demand to stop the technology, or a demand to address the wages underneath it?[2]",
-    "Does harsh punishment of protest against a labor-displacing technology settle the underlying economic grievance, or only suppress its expression?[2]"
+    "The Swing rioters broke threshing machines and also demanded higher wages and poor relief. Were they opposing the machine, or the loss of winter income it caused?[3][4]",
+    "The Special Commissions of 1830 and 1831 hanged and transported rioters, yet protests continued in parts of Kent and Hampshire into 1833. What did the punishments settle?[4]"
   ],
-  "caution": "The connection between threshing machines and the Swing Riots is well established, but the riots targeted several kinds of farm machinery and grievances beyond threshing, including wages, tithes, and poor relief. Treat the threshing machine as the most prominent single target among several causes, rather than the sole one.",
-  "uncertaintyNotes": "Sources differ slightly on whether Meikle invented the drum thresher independently or built on an earlier design by a Scottish farmer, and figures for riot participants executed or transported vary a little between sources (commonly cited as around nineteen executed and 450 to 500 transported).",
+  "caution": "Threshing machines were the best-known target of the Swing protests, but in east Sussex, Surrey, and north-west Kent labourers broke few or no machines and protested mainly for higher wages and more generous poor relief, and in Horsham an anti-tithe meeting in November 1830 ended in a fight in the church.[4] Caprettini and Voth also list enclosure, the poor harvest and bad weather of 1830, and Irish immigration among the causes.[3]",
+  "uncertaintyNotes": "The Dictionary of National Biography dates Meikle's drum principle to about 1784 and his first successful machine to 1786; Caprettini and Voth give 1786.[2][3] Hepburn declined to decide whether Meikle or Francis Kinloch first conceived the beating principle.[1] The commonly quoted national totals of 19 hanged and about 450 to 500 transported could not be checked in an opened source, so the text gives only the Special Commission figures; Caprettini and Voth cite 252 death sentences from Hobsbawm and Rudé.[3][4] The claims that high taxes drove the riots, that farmers hid or withdrew their machines, and that mechanisation kept cutting farm labour over the following century were cut for lack of a source.",
   "sources": [
     {
-      "citation": "Wikipedia, \"Threshing machine\"",
-      "url": "https://en.wikipedia.org/wiki/Threshing_machine",
-      "note": "History and mechanics of Meikle's drum thresher and its spread."
+      "citation": "George Buchan-Hepburn, *General View of the Agriculture and Rural Economy of East Lothian, with Observations on the Means of Their Improvement* (Edinburgh: John Moir, for the Board of Agriculture, 1794), 147–150.",
+      "url": "https://archive.org/details/b28762939",
+      "note": "Primary source. Hepburn's account, given on Meikle's own information, of earlier threshing machines (Menzies, Moir of Leckie, the Northumberland machine), the Kinloch–Meikle priority dispute, Meikle's wind, water, and horse machines and their prices, and Rennie of Phantassie's cost comparison with the flail."
     },
     {
-      "citation": "Wikipedia, \"Swing Riots\"",
-      "url": "https://en.wikipedia.org/wiki/Swing_Riots",
-      "note": "Account of the 1830 uprisings, machine-breaking, and the government's punitive response."
+      "citation": "Richard Bissell Prosser, \"Meikle, Andrew,\" in *Dictionary of National Biography*, ed. Sidney Lee, vol. 37 (London: Smith, Elder, 1894).",
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Meikle,_Andrew",
+      "note": "Meikle's work as a millwright at Houston Mill, the fixed-beater drum principle (about 1784), the first machines of 1786, and English patent No. 1645 of 1788."
     },
     {
-      "citation": "Wikipedia, \"Andrew Meikle\"",
-      "url": "https://en.wikipedia.org/wiki/Andrew_Meikle",
-      "note": "Biography of Meikle and the development of the threshing machine."
+      "citation": "Bruno Caprettini and Hans-Joachim Voth, \"Rage against the Machines: Labor-Saving Technology and Unrest in Industrializing England,\" *American Economic Review: Insights* 2, no. 3 (2020): 305–320.",
+      "url": "https://doi.org/10.1257/aeri.20190385",
+      "note": "Flail threshing as up to half of labourers' winter income, slow spread before 1810, productivity gains, the 1830 outbreak in Kent, 3,000 incidents in 45 counties, 514 machines attacked, causes, and parish-level riot rates."
+    },
+    {
+      "citation": "Carl J. Griffin, \"Swing, Swing Redivivus, or Something After Swing? On the Death Throes of a Protest Movement, December 1830–December 1833,\" *International Review of Social History* 54, no. 3 (2009): 459–497.",
+      "url": "https://doi.org/10.1017/S0020859009990344",
+      "note": "Forms and aims of Swing protest, 'Swing' letters, regional absence of machine-breaking, the Horsham anti-tithe meeting, the Special Commission sentences, and protests continuing to 1833."
+    },
+    {
+      "citation": "Earl Grey, \"Ministerial Declarations,\" House of Lords, 22 November 1830, *Hansard's Parliamentary Debates*, 3rd ser., vol. 1, cols. 608–609.",
+      "url": "https://api.parliament.uk/historic-hansard/lords/1830/nov/22/ministerial-declarations",
+      "note": "Primary source. The new prime minister's statement that the government would suppress outrages in the agricultural districts with severity and vigour."
     }
   ]
 },
   {
   "id": "guillotine-equal-execution-france",
   "title": "Guillotine",
-  "subtitle": "A doctor's proposal for a merciful, equal death for every class became the enduring symbol of revolutionary terror.",
+  "subtitle": "A deputy's 1789 demand that every condemned person die the same way, whatever their rank, led to the beheading machine France adopted in 1792.",
   "category": "power-and-order",
   "theme": "law-and-administration",
   "scale": "national-government",
@@ -4521,43 +4591,93 @@ export const cases: Case[] = [
       "label": "Strasbourg, France",
       "latitude": 48.5734,
       "longitude": 7.7521,
-      "role": "Where the first guillotine machine was built under Antoine Louis's direction"
+      "role": "Where, in November 1793, an agent of the executive council reported that the guillotine stood permanently during Saint-Just and Le Bas's mission"
     }
   ],
   "course": {
-    "predevelopment": "A mechanical decapitation device with a weighted, angled blade that dropped between two posts, proposed as a standardized method of execution and first used on 25 April 1792 on a highwayman named Nicolas Jacques Pelletier.[1][2]\n\nIt entered a French justice system in which the method of execution depended on social class: nobles were typically beheaded by sword, a comparatively quick death, while commoners faced hanging, breaking on the wheel, or burning, methods that were slower and widely seen as more degrading.[1][3]",
-    "takeOff": "Physician and National Assembly deputy Joseph-Ignace Guillotin argued in December 1789 that the law should treat every citizen alike in punishment, proposing a single, swift, mechanical method of execution for all classes as a humane reform rather than a cruelty.[1][3]\n\nGuillotin himself opposed capital punishment in general and, according to accounts, was distressed that a device he had only proposed the principle for, actually designed by physician Antoine Louis and built by a Strasbourg craftsman, became permanently attached to his name.[1][3]",
-    "acceleration": "Use of the machine surged during the Reign of Terror of 1793 to 1794, when the National Convention used it for mass political executions, permanently attaching the device to the image of revolutionary violence rather than to the equal, humane justice Guillotin had originally argued for.[1][3]\n\nThe National Assembly wrote equal treatment in capital punishment into the 1791 penal code, commissioned an actual working machine built in Strasbourg, and had public executioner Charles-Henri Sanson test it on corpses at Bicêtre Hospital before its first public use in April 1792.[1][2]",
-    "stabilization": "Guillotin could not have foreseen that a reform meant to make execution more humane and equal would become, within a year or two, the central symbol and mass instrument of the Reign of Terror.[1][3]"
+    "predevelopment": "French executioners beheaded with a sword, and if the executioner was inexperienced or the blade blunt, the head often did not come off cleanly.[10] The alternative the Assembly weighed against beheading was the gallows; in 1791 Louis-Michel Le Pelletier de Saint-Fargeau, reporting for the Assembly's penal-code committee, called hanging the longest death and therefore the cruelest.[4]\n\nBeheading machines already existed in Britain. Edinburgh's authorities had one built in 1564, the \"Maiden,\" modeled on a gibbet at Halifax in Yorkshire, and used it until 1710 on more than a hundred people of every social class.[11]",
+    "takeOff": "On 9 October 1789 Joseph-Ignace Guillotin, a Paris physician and deputy, put a draft penal reform before the National Assembly. It required that \"the same crimes be punished by the same kind of punishment, whatever the rank and status of the guilty,\" that every death sentence be carried out the same way, by cutting off the head, and that an execution bring no disgrace or confiscation on the condemned person's family.[1] Presenting it again on 1 December, he told the deputies that \"the law must be equal, when it punishes as when it protects,\" and the Assembly adopted the first article unanimously that day.[2][3] Guillotin opposed the death penalty and hoped a quick, uniform method would be a step toward abolishing it.[10]\n\nWhen the Assembly debated beheading on 3 June 1791, François Chabroud argued that it took great skill, could cause horrible suffering, and that the gallows was preferable. Tuaut de La Bouverie said that \"a terrible spectacle is needed to restrain the people,\" and Lachèze objected to accustoming the people to the sight of blood.[4]",
+    "acceleration": "The Assembly adopted Article 3 of the penal code on 3 June 1791: \"Every person condemned to death shall have his head cut off.\"[5] The historian Guillaume Débat calls the guillotine inseparable from the penal code of 1791, which kept death as the highest punishment.[12]\n\nThe Legislative Assembly asked Antoine Louis, permanent secretary of the Academy of Surgery, how to behead reliably. His opinion of 7 March 1792 said that a sure cut required \"invariable mechanical means\" instead of an executioner's hand, described the English device, in which the condemned lay face down between two posts while a heavy convex blade dropped from a crossbar on a release, and proposed testing it on corpses and a live sheep.[6] On 20 March 1792 the Assembly decreed that Article 3 be carried out by Louis's method and authorized the executive to pay for machines \"uniform throughout the kingdom.\"[6] Guillotin is often named as the machine's inventor, but Louis wrote the specification the Assembly adopted.[6][10] The first execution with the machine took place in Paris on 25 April 1792.[13]\n\nIn October 1793 Parein, newly named a brigadier general of the Revolutionary Army, told the Paris Jacobin Club that his colleague Boulanger had asked for a guillotine and that he wanted a second one.[8] On 9 November 1793 an agent of the executive council in Strasbourg, where the representatives Saint-Just and Le Bas were purging the city and the army, wrote that \"the guillotine is permanent; that is what makes them comply,\" and Bertrand Barère read the letter to the National Convention.[9]",
+    "stabilization": "By June 1792 the minister of war called it \"the new machine adopted for decapitation\" and asked the Assembly whether armies in the field had to use it, since carrying it to the camps would be slow and expensive; the Assembly sent the question to its military and legislative committees.[7]\n\nGuillotin had hoped the machine would lead toward abolition. It made executions larger public spectacles, and it took his name although Louis had designed it.[10]"
   },
   "questionsForPresent": [
-    "Can a reform designed to make a harsh practice more equal and humane still end up amplifying the harm it was meant to reduce, once scaled up under political pressure?[1][3]",
-    "How much control does a reformer have over what a proposal becomes once an institution with its own momentum adopts it?[1][3]"
+    "Guillotin hoped a quick, uniform execution would lead toward abolition, yet the machine drew larger crowds. When does making a punishment less painful make it easier to keep?[10]",
+    "The Assembly voted for equal punishment in December 1789 but waited until March 1792 for a surgeon to specify how to carry it out. Who decides how an equality written into law is put into practice?[3][6]"
   ],
-  "caution": "The popular idea that Guillotin invented the machine himself is a common misconception; he proposed the principle of equal, mechanical execution, while the device was designed by Antoine Louis and built by a craftsman commonly named as Tobias Schmidt in some sources.",
-  "uncertaintyNotes": "The craftsman's name is inconsistently reported across sources, and exact casualty figures for the Reign of Terror executions vary; treat 'thousands' as the commonly cited order of magnitude rather than a precise count.",
+  "caution": "Guillotin did not design or build the machine. He proposed in 1789 that every death sentence be carried out by beheading; Antoine Louis wrote the specification the Assembly adopted in March 1792, and the machine still took Guillotin's name.[1][6][10]",
+  "uncertaintyNotes": "The name of the man executed on 25 April 1792, usually given as Nicolas-Jacques Pelletier, could not be confirmed in an acceptable source and was removed. The trial of the machine on corpses at Bicêtre Hospital by the executioner Charles-Henri Sanson could not be confirmed in an acceptable source and was removed. The builder of the first machine, often named as the harpsichord maker Tobias Schmidt, could not be confirmed in an acceptable source and is not named, and the earlier statement that it was built in Strasbourg was removed. Guillotin's reported distress at having his name attached to the machine was removed for lack of an acceptable source. Louis's 1792 opinion specified a convex blade; when the angled blade came into use was not confirmed, so the case does not describe the blade's final shape. The earlier statement that nobles were beheaded while commoners were hanged, broken on the wheel, or burned was narrowed to what the sources show. Figures for executions during the Terror were removed because Donald Greer's 1935 count could not be opened.",
   "sources": [
     {
-      "citation": "Wikipedia, \"Joseph-Ignace Guillotin\"",
-      "url": "https://en.wikipedia.org/wiki/Joseph-Ignace_Guillotin",
-      "note": "Biography covering Guillotin's 1789 proposal and his discomfort with the device's later use."
+      "citation": "Joseph-Ignace Guillotin, \"Motion de M. Guillotin sur les suppliciés,\" Assemblée nationale, séance du 9 octobre 1789, in *Archives parlementaires de 1787 à 1860*, 1st ser., vol. 9 (Paris: Paul Dupont, 1877), 393.",
+      "url": "https://www.persee.fr/doc/arcpa_0000-0000_1877_num_9_1_5151_t1_0393_0000_5",
+      "note": "Primary source. Guillotin's draft articles 29 to 34: the same punishment whatever the rank of the guilty, beheading for every death sentence, and no disgrace or confiscation for the family."
     },
     {
-      "citation": "Wikipedia, \"Nicolas Jacques Pelletier\"",
-      "url": "https://en.wikipedia.org/wiki/Nicolas_Jacques_Pelletier",
-      "note": "Account of the first guillotine execution in April 1792 and the machine's construction under Antoine Louis."
+      "citation": "\"Discussion de la motion de M. Guillotin sur les suppliciés,\" Assemblée nationale, séance du 1er décembre 1789, in *Archives parlementaires de 1787 à 1860*, 1st ser., vol. 10 (Paris: Paul Dupont, 1878), 346.",
+      "url": "https://www.persee.fr/doc/arcpa_0000-0000_1878_num_10_1_3938_t1_0346_0000_7",
+      "note": "Primary source. Guillotin's 1 December 1789 speech, including \"la loi doit être égale, quand elle punit comme quand elle protège.\""
     },
     {
-      "citation": "History.com, \"The Guillotine's First Cut\"",
-      "url": "https://www.history.com/articles/the-guillotines-first-cut",
-      "note": "Narrative history of the guillotine's origins and its role in the Reign of Terror."
+      "citation": "\"Adoption de l'article 1er du projet sur les suppliciés,\" Assemblée nationale, séance du 1er décembre 1789, in *Archives parlementaires de 1787 à 1860*, 1st ser., vol. 10 (Paris: Paul Dupont, 1878), 346.",
+      "url": "https://www.persee.fr/doc/arcpa_0000-0000_1878_num_10_1_3938_t1_0346_0000_8",
+      "note": "Primary source. Records the unanimous adoption of the article that offences of the same kind be punished alike whatever the rank and status of the guilty."
+    },
+    {
+      "citation": "\"Discussion de l'article 3 du décret sur le Code pénal,\" Assemblée nationale, séance du 3 juin 1791, in *Archives parlementaires de 1787 à 1860*, 1st ser., vol. 26 (Paris: Paul Dupont, 1887), 720–721.",
+      "url": "https://www.persee.fr/doc/arcpa_0000-0000_1887_num_26_1_11164_t7_0720_0000_4",
+      "note": "Primary source. The debate on beheading: Le Pelletier de Saint-Fargeau on hanging as the longest and cruelest death, and the objections of Chabroud, Tuaut de La Bouverie, and Lachèze."
+    },
+    {
+      "citation": "Assemblée nationale constituante, séance du 3 juin 1791 (matin), transcript published by the Assemblée nationale for the 35th anniversary of the abolition of the death penalty (Paris: Assemblée nationale, 2016).",
+      "url": "https://www2.assemblee-nationale.fr/14/evenements/2016/35eme-anniversaire-de-l-abolition-de-la-peine-de-mort/debats/seance-du-3-juin-1791-matin",
+      "note": "Primary source. Records the adoption of Article 3, \"Tout condamné à mort aura la tête tranchée.\""
+    },
+    {
+      "citation": "Assemblée nationale législative, séance du mardi soir 20 mars 1792, decree on Article 3 of the penal code, with Antoine Louis, \"Consultation,\" dated Paris, 7 March 1792, *Gazette nationale ou le Moniteur universel*, no. 82, 22 March 1792; reprinted in *Réimpression de l'ancien Moniteur*, vol. 11 (Paris: H. Plon, 1858), 688–689.",
+      "url": "https://archive.org/details/rimpressiondel11pariuoft",
+      "note": "Primary source. Louis's opinion calling for invariable mechanical means and describing the English machine, and the decree adopting his method with machines uniform throughout the kingdom."
+    },
+    {
+      "citation": "Assemblée nationale législative, séance du samedi 9 juin 1792, letter of the minister of war on executions in the army, *Gazette nationale ou le Moniteur universel*, no. 162, 10 June 1792; reprinted in *Réimpression de l'ancien Moniteur*, vol. 12 (Paris: H. Plon, 1858), 642–644.",
+      "url": "https://archive.org/details/rimpressiondel12pariuoft",
+      "note": "Primary source. The war minister's question about using \"the new machine adopted for decapitation\" in army camps and its referral to committees."
+    },
+    {
+      "citation": "Société des amis de la liberté et de l'égalité séant aux Jacobins de Paris, speech of Parein, *Gazette nationale ou le Moniteur universel*, 22 vendémiaire an II (13 October 1793); reprinted in *Réimpression de l'ancien Moniteur*, vol. 18 (Paris: H. Plon, 1858), 97.",
+      "url": "https://archive.org/details/rimpressiondel18pariuoft",
+      "note": "Primary source. Parein, brigadier general of the Revolutionary Army, asks the Jacobins for a second guillotine after Boulanger had asked for one."
+    },
+    {
+      "citation": "Convention nationale, séance du 25 brumaire an II (15 November 1793), Barère reading an \"Extrait d'une lettre de Strasbourg\" dated 19 brumaire an II, *Gazette nationale ou le Moniteur universel*; reprinted in *Réimpression de l'ancien Moniteur*, vol. 18 (Paris: H. Plon, 1858), 438.",
+      "url": "https://archive.org/details/rimpressiondel18pariuoft",
+      "note": "Primary source. An agent of the executive council in Strasbourg reports Saint-Just and Le Bas's measures and that \"la guillotine est permanente.\""
+    },
+    {
+      "citation": "Science Museum Group, \"Two Guillotine blades and plinth,\" French, 1790–1794, object no. A79526, Science Museum Group Collection.",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co154978/two-guillotine-blades-and-plinth",
+      "note": "Curatorial record stating that sword beheadings could fail, that Guillotin opposed the death penalty and hoped the machine would lead toward abolition, that Antoine Louis designed it, and that it made executions greater public spectacles."
+    },
+    {
+      "citation": "Jean-René Suratteau, \"La guillotine invention anglaise,\" *Annales historiques de la Révolution française*, no. 280 (1990): 271.",
+      "url": "https://doi.org/10.3406/ahrf.1990.1327",
+      "note": "Supports the Edinburgh Maiden of 1564, its Halifax model, its use until 1710 on more than a hundred people of all classes, and Louis's reference to the English machine."
+    },
+    {
+      "citation": "Guillaume Débat, \"La guillotine à Toulouse et en Haute-Garonne : autour de l'échafaud révolutionnaire (1792–1799),\" *Annales du Midi* 129, no. 300 (2017): 491–511.",
+      "url": "https://doi.org/10.3406/anami.2017.8898",
+      "note": "Supports that the guillotine is bound to the 1791 penal code, which kept the death penalty as the supreme punishment."
+    },
+    {
+      "citation": "Roy Rosenzweig Center for History and New Media and American Social History Project, \"First use of the guillotine,\" 25 April 1792, timeline entry, *Liberty, Equality, Fraternity: Exploring the French Revolution* (George Mason University and City University of New York).",
+      "url": "https://revolution.chnm.org/d/790",
+      "note": "Dates the first use of the guillotine to 25 April 1792."
     }
   ]
 },
   {
   "id": "metric-system-decimal-measurement",
   "title": "Metric System",
-  "subtitle": "France replaced hundreds of local units with one decimal system tied to the size of the Earth, and much of the world still hasn't fully followed.",
+  "subtitle": "France replaced its local weights and measures with a decimal system based on the size of the Earth; Britain and the United States still use older units alongside it.",
   "category": "knowledge-and-communication",
   "theme": "measures-and-standards",
   "scale": "international-transnational-network",
@@ -4577,43 +4697,83 @@ export const cases: Case[] = [
       "label": "London, England",
       "latitude": 51.5072,
       "longitude": -0.1276,
-      "role": "Center of British resistance to metric adoption, which retained imperial units"
+      "role": "Seat of the British government, which stayed out of the 1875 Metre Convention until 1884 and kept imperial units in common use"
     }
   ],
   "course": {
-    "predevelopment": "A decimal system of weights and measures, with the meter defined as one ten-millionth of the distance from the North Pole to the equator and the kilogram defined as the mass of one cubic decimeter of water, designed by a French Academy of Sciences commission that included Lagrange, Laplace, Monge, and Condorcet.[1][2]\n\nIt entered a France that used hundreds of different local, often inconsistent units of length, weight, and volume, many varying by region or trade, which complicated commerce, taxation, and science and left room for dispute and fraud.[1][2]",
-    "takeOff": "The metric system offered one logical, decimal system usable everywhere, tied to a fixed, universal measurement of the Earth itself rather than to a king's foot or a regional custom, in keeping with the French Revolution's push to replace inherited privilege with uniform rules.[1][2]\n\nAdoption within France itself was slow at first, resisted by merchants and ordinary people used to traditional units, and internationally, countries including Great Britain, the Netherlands, and Portugal declined to adopt it, with Britain reportedly viewing adoption of the French system as a kind of political concession.[3]",
-    "acceleration": "The 1875 Metre Convention, signed by seventeen nations, formalized international cooperation on metric standards and created the International Bureau of Weights and Measures, the point at which the system moved from a French national project to a genuinely international standard.[3]\n\nFrance had to pass laws making the system mandatory, with the Metre and Kilogram of the Archives declared the legal standards by 1799, retrain a public used to older units, and eventually build international structures, notably the 1875 Metre Convention, to keep the standard uniform across countries.[1][2][3]",
-    "stabilization": "The commission that fixed the meter to a measurement of the Earth's meridian could not know their physical prototype would eventually be superseded by definitions based on fixed physical constants, or that the argument over metric versus imperial units would still be unresolved in countries like the United States, and partly Britain, more than two centuries later.[2][3]"
+    "predevelopment": "In March 1791 a commission of the French Academy of Sciences, made up of Jean-Charles de Borda, Joseph-Louis Lagrange, Pierre-Simon Laplace, Gaspard Monge, and Condorcet, proposed a quarter of the Earth's meridian as the base of a new system of measures, and the National Assembly adopted it on 26 March 1791.[1] The law of 18 Germinal Year III (7 April 1795) named the units: the metre, one ten-millionth of the meridian arc from the North Pole to the equator; the litre, the volume of a cube one-tenth of a metre on each side; and the gram, the weight of a cube of pure water one-hundredth of a metre on each side, at the temperature of melting ice.[2]\n\nBefore the Revolution, French lordships and towns kept their own weights and measures, and measures with the same name differed from place to place. Guillaume Bigourdan, an astronomer at the Paris Observatory who wrote the system's history in 1901, traced this variety to feudal lords who set units to suit their own interests, and noted that Talleyrand's 1790 proposal to the Assembly described the burden it placed on honest trade.[3]",
+    "takeOff": "Condorcet's covering letter to the Assembly said the Academy had excluded anything that might suggest a French interest, so that if only its principles survived, no one could tell which nation had ordered the work. The Assembly's decree chose a unit containing nothing \"particular to the situation of any people on the globe.\"[1] Bigourdan wrote that the old units were seen as a relic of feudalism, which the revolutionaries were then abolishing.[3]\n\nThe 1795 law postponed the date on which a decree of 1 August 1793 had made the new measures compulsory, and only invited citizens to use them in their accounts and trade.[2] In March 1812 Napoleon's interior minister told the prefects that the new measures had still not entered everyday commerce. He blamed division by ten, which ordinary buyers found hard to understand and could not carry out with physical measures.[4]",
+    "acceleration": "France made the system binding in steps. The law of 19 Frimaire Year VIII (10 December 1799) made the platinum metre and kilogram deposited with the legislature in June 1799 the definitive standards.[3] A decree of 12 February 1812 kept those units but let retailers use \"usual\" measures derived from them, such as a toise of two metres divided into six feet, an aune of 1.2 metres for cloth, and a livre of 500 grams. The legal metric units stayed compulsory in schools, public administration, wholesale trade, and public works.[4][5] The law of 4 July 1837 repealed the 1812 decree and banned all other weights and measures from 1 January 1840, under penalty of the Penal Code.[3] By 1867 France had 371 verification offices equipped with standard metres, kilograms, and litres.[3]\n\nIn 1869 France's minister of commerce counted twelve foreign states that had made the metric system official, including Belgium, the Netherlands, Italy, Spain, Portugal, Greece, Mexico, Chile, and Brazil.[3] On 20 May 1875 seventeen states signed the Metre Convention in Paris, which created the International Bureau of Weights and Measures (BIPM).[6] Britain was not among the signatories and joined on 17 September 1884.[6][7]",
+    "stabilization": "The metre and kilogram were later cut loose from the Earth and from physical objects. In 2018 the General Conference on Weights and Measures abolished the definition of the kilogram based on the international prototype and the metre definition in force since 1983. From 20 May 2019 the kilogram was defined by a fixed value of the Planck constant and the metre by a fixed value of the speed of light.[8]\n\nIn 1975 the United States Congress declared the metric system the preferred system of weights and measures for American trade and commerce.[9] In May 1965 Douglas Jay, President of the Board of Trade, told the House of Commons that the British government hoped most of the country's industry would switch to metric units within ten years.[10] British law still permits the pint for draught beer and cider and for milk sold in returnable containers.[11]"
   },
   "questionsForPresent": [
-    "Why do some standardization efforts spread globally within a generation while others, like measurement units, remain split for centuries?[3]",
-    "Is resistance to adopting a more logical standard usually about the standard's merits, or about who gets to set it?[3]"
+    "France took 49 years, from the 1791 decree to the 1840 ban, to make its own shopkeepers use the metre. What would a comparable timetable mean for a standard imposed today?[1][3]",
+    "Napoleon's interior minister blamed decimal division, not attachment to old names, for French resistance. When people resist a new standard, how can officials tell which features of it they object to?[4]"
   ],
-  "caution": "The claim that Britain refused metric units mainly for political reasons, an unwillingness to concede ground to France, is repeated across sources but is a simplification; the practical cost of converting an entire economy's tools, contracts, and habits was also a real factor, and Britain did eventually adopt metric units for many official and scientific purposes over the 20th century while retaining imperial units in common use.",
-  "uncertaintyNotes": "Exact dates for full French legal adoption vary by source (a law of 1795, a mandatory decree of 1799, and gradual enforcement through the early 19th century after a temporary partial reversal under Napoleon are all cited); treat 1791 to 1799 as the core formation period and note that enforcement took decades longer.",
+  "caution": "The 1812 circular gives the government's own explanation for popular resistance, written to justify the decree it accompanied; it does not record what shopkeepers or buyers said.[4] Bigourdan wrote in 1901 to celebrate the system's centenary as one of France's most useful creations, and his account of the old measures as a feudal relic reflects that view.[3]",
+  "uncertaintyNotes": "No source found supports the claim that Britain refused metric units chiefly to avoid a political concession to France, so it was cut. The claim that the Netherlands and Portugal declined the system was cut, because both had made it official by 1869.[3] The sources used give no count of pre-metric French units, so the figure of hundreds was cut. The 1812 decree is described as a partial concession for retail trade, because it left the legal units in force everywhere else.[4][5] French adoption came in stages, in 1791, 1795, 1799, and 1837, with the ban on other measures taking effect on 1 January 1840.[1][2][3]",
   "sources": [
     {
-      "citation": "Britannica, \"Metric system\"",
-      "url": "https://www.britannica.com/science/metric-system-measurement",
-      "note": "Overview of the system's origins, definitions, and scientific commission."
+      "citation": "\"Discussion concernant le projet de décret relatif à l'établissement d'une unité de mesure, lors de la séance du 26 mars 1791,\" including Condorcet's letter for the Académie des sciences and the decree adopted, in *Archives parlementaires de 1787 à 1860*, 1st ser., vol. 24 (Paris: Paul Dupont, 1886), 379.",
+      "url": "https://www.persee.fr/doc/arcpa_0000-0000_1886_num_24_1_13089_t1_0379_0000_11",
+      "note": "Primary source. Shows the commission members (Lagrange, Borda, Laplace, Monge, Condorcet), Condorcet's statement that the Academy excluded any French interest, and the Assembly's decree of 26 March 1791 adopting the quarter meridian as the base unit."
     },
     {
-      "citation": "US Metric Association, \"Origin of the Metric System\"",
-      "url": "https://usma.org/origin-of-the-metric-system",
-      "note": "History of the 1791 commission and the adoption process in France."
+      "citation": "\"Loi relative aux poids et mesures, du 18 germinal an 3 [7 April 1795],\" in *Recueil des lois, instructions, tables et tableaux relatifs aux nouveaux poids et mesures, et au calcul décimal, publiés par ordre du gouvernement* (Paris: Rondonneau, an VI [1797–98]), Conservatoire national des arts et métiers, MET 351 Res.",
+      "url": "https://cnum.cnam.fr/redir?MET351RES",
+      "note": "Primary source. Text of the 1795 law: postponement of compulsory use set by the decree of 1 August 1793, voluntary use invited, and definitions of the metre, litre, and gram."
     },
     {
-      "citation": "Wikipedia, \"Metrication\"",
-      "url": "https://en.wikipedia.org/wiki/Metrication",
-      "note": "Account of international spread, British resistance, and the 1875 Metre Convention."
+      "citation": "Guillaume Bigourdan, *Le système métrique des poids et mesures: son établissement et sa propagation graduelle* (Paris: Gauthier-Villars, 1901), v, 2–3, 13, 176–177, 223, 265–267.",
+      "url": "https://archive.org/details/lesystmemtri00bigo",
+      "note": "History by a Paris Observatory astronomer that reproduces the laws of 19 Frimaire Year VIII (pp. 176–177) and 4 July 1837 (p. 223) and the minister of commerce's 1869 report (pp. 265–267); also supports the feudal origin of the old measures, Talleyrand's 1790 proposal, and the 1901 list of countries (p. v)."
+    },
+    {
+      "citation": "\"Décret concernant l'uniformité des poids et mesures, du 12 février 1812,\" and Montalivet, minister of the interior, circular to the prefects, 28 March 1812, *Journal des mines* 31 (1812): 453–455.",
+      "url": "https://www.annales.org/archives/annales/1812-1/235-245.pdf",
+      "note": "Primary source. The 1812 decree keeping the units of the 1799 law and requiring the legal system in schools and administration, and the minister's explanation that decimal division hindered everyday use."
+    },
+    {
+      "citation": "\"Extrait de l'arrêté du Ministre de l'intérieur, du 28 mars 1812, sur les poids et mesures usuels,\" in *Recueil d'instructions sur les poids et mesures* (Paris: Anthelme Boucher, 1827), 128–133, Conservatoire national des arts et métiers, MET 384 Res.",
+      "url": "https://cnum.cnam.fr/redir?MET384RES",
+      "note": "Primary source. Defines the permitted toise, pied, aune, boisseau, and livre and restricts them to retail, keeping legal units for public works and wholesale trade."
+    },
+    {
+      "citation": "Bureau International des Poids et Mesures, \"The Metre Convention.\"",
+      "url": "https://www.bipm.org/en/metre-convention",
+      "note": "Signing on 20 May 1875, the 17 initial signatories (without the United Kingdom), and the creation of the BIPM."
+    },
+    {
+      "citation": "Bureau International des Poids et Mesures, \"United Kingdom of Great Britain and Northern Ireland,\" Member States.",
+      "url": "https://www.bipm.org/en/countries/gb",
+      "note": "The United Kingdom became a member state on 17 September 1884."
+    },
+    {
+      "citation": "General Conference on Weights and Measures, 26th meeting, Resolution 1, \"On the revision of the International System of Units (SI),\" 16 November 2018.",
+      "url": "https://www.bipm.org/en/committees/cg/cgpm/26-2018/resolution-1",
+      "note": "Primary source. Abrogates the prototype-based kilogram and the metre definition in force since 1983, and defines both through fixed constants from 20 May 2019."
+    },
+    {
+      "citation": "15 U.S.C. § 205b, from Metric Conversion Act of 1975, Pub. L. 94-168, § 3, 89 Stat. 1007, as amended by Pub. L. 100-418, § 5164(b) (1988).",
+      "url": "https://www.law.cornell.edu/uscode/text/15/205b",
+      "note": "Primary source. Designates the metric system as the preferred system of weights and measures for United States trade and commerce."
+    },
+    {
+      "citation": "Douglas Jay, written answer on weights and measures (metric system), House of Commons, *Hansard*, 24 May 1965, vol. 713, cols. 32–33W.",
+      "url": "https://api.parliament.uk/historic-hansard/written-answers/1965/may/24/weights-and-measures-metric-system",
+      "note": "Primary source. The government's hope that most British industry would adopt metric units within ten years."
+    },
+    {
+      "citation": "Weights and Measures Act 1985 (c. 72), s. 8, as revised on legislation.gov.uk.",
+      "url": "https://www.legislation.gov.uk/ukpga/1985/72/section/8",
+      "note": "Primary source. Permits the pint only for draught beer or cider and milk in returnable containers."
     }
   ]
 },
   {
   "id": "larrey-flying-ambulance-battlefield-triage",
   "title": "The Flying Ambulance",
-  "subtitle": "A battlefield surgeon built a fast carriage and a rule of triage, and for the first time care depended on the wound, not the rank.",
+  "subtitle": "In 1792 French army surgeon Dominique Jean Larrey built a fast sprung carriage to carry the wounded off the field during battle, and by 1806 he had written the rule that the worst wounded be treated first, whatever their rank.",
   "category": "the-body",
   "theme": "medicine-and-surgery",
   "scale": "national-government",
@@ -4630,39 +4790,49 @@ export const cases: Case[] = [
   },
   "relatedLocations": [
     {
-      "label": "Metz, France",
-      "latitude": 49.1193,
-      "longitude": 6.1757,
-      "role": "Where Larrey organized the first flying ambulance corps for the Army of the Rhine"
+      "label": "Oberursel, Germany",
+      "latitude": 50.2028,
+      "longitude": 8.5769,
+      "role": "Where Larrey first used the flying ambulance, with General Houchard's advance guard in the winter of 1792–93"
     }
   ],
   "course": {
-    "predevelopment": "A light, sprung, horse-drawn carriage built to reach wounded soldiers on the battlefield itself, carried by a trained corps rather than left to slow supply wagons.[1] Dominique Jean Larrey, a French military surgeon, called it the ambulance volante, the flying ambulance, and paired it with a rule: treat the worst wounds first, regardless of the soldier's rank or which side he fought for.[2]\n\nIt entered an army medical system where field hospitals sat miles behind the front line and wounded men were often left where they fell for a day or more, or carried by whichever wagon happened to be free.[1] Rank and connections, not the severity of a wound, usually decided who got seen first.",
-    "takeOff": "Speed and evenness: a wounded man could be reached within minutes instead of days, and his place in the queue for treatment would depend on how badly he was hurt, not on his commission.[2]\n\nThe obstacle was less protest than institutional inertia and resources. Larrey had to build and staff the light carriages himself, train a dedicated corps, and get commanders to accept that surgeons and their vehicles belonged close to the fighting rather than safely behind it.[1] Armies conditioned to treat officers first also had to accept a triage rule that ignored rank.",
-    "acceleration": "Napoleon's campaigns gave Larrey the scale and authority to build out full ambulance corps across the Grande Armee, and later accounts, including from Napoleon himself, credited the system with saving thousands of soldiers who would otherwise have bled out awaiting transport.[1][2]\n\nField medicine had to become mobile and organized in advance of battle rather than improvised afterward. Larrey trained dedicated ambulance corps, positioned them to follow the army, and extended the same triage principle to enemy wounded, a break from treating medical care as a privilege of one's own side.[2][3]",
-    "stabilization": "What people at the time could not yet see was that triage, built as a battlefield expedient, would become the organizing principle of civilian emergency medicine, disaster response, and hospital triage more than a century later, long after the original flying ambulances themselves were gone.[3]"
+    "predevelopment": "The flying ambulance (ambulance volante) was a light, sprung, horse-drawn carriage that followed an army's advance guard, as the flying artillery did, so that surgeons could dress wounded soldiers on the field and carry them off during the battle.[1] Dominique Jean Larrey, a surgeon with General Custine's Army of the Rhine, designed it in late 1792. By 1797 each division of flying ambulance in Italy had 12 light carriages on springs, two-wheeled for flat country and four-wheeled for mountains, each with a sliding floor carrying a horsehair mattress, and a staff of 113 men, 15 of them surgeons or surgeon's mates.[1]\n\nFrench military regulations then required the army's ambulances, its mobile field hospitals, to stay one league (about 4 km) behind the troops. The wounded lay on the field until the fighting ended and were then gathered at one spot. The ambulances, held up by the baggage wagons between them and the army, took 24 to 36 hours to reach them, and most of the wounded died waiting.[1]",
+    "takeOff": "Larrey began planning a faster carriage after the French captured Speyer on 29 September 1792, where many of the wounded died before the ambulances arrived. Later that year, after the French had to leave their wounded to the Prussians near Limburg, he proposed an ambulance that would follow the advance guard. General Custine and the army's commissary-general accepted the plan and authorized him to build the carriage.[1]\n\nLarrey first tried carrying the wounded on horses fitted with panniers and gave it up as inadequate. He took the first carriage to General Houchard's advance guard in the snow on the mountains near Oberursel, where the surgeons dressed 30 wounded on the field and carried them off during the retreat. He used it again in fighting at Kastel, across the Rhine from Mainz, on 6 January 1793.[1] After the battle of 22 July 1793, General Beauharnais's report to the National Convention praised \"the surgeon-major Larrey, with his companions of the flying ambulance.\"[1]",
+    "acceleration": "In 1797 Napoleon Bonaparte, commanding the Army of Italy, had Larrey set up flying ambulances like those of the Army of the Rhine. Larrey organized three divisions, at Udine, Padua, and Milan, with 340 men in all.[1][2] In 1805, at Strasbourg, he organized a division of flying ambulance for the Imperial Guard.[1] In his will of 15 April 1821, Napoleon left Larrey 100,000 francs and called him \"the most virtuous man I have known.\"[3]\n\nLarrey wrote down the triage rule in his account of the 1806 campaign against Prussia: \"Those who are dangerously wounded should receive the first attention, without regard to rank or distinction.\" The slightly wounded, \"especially the officers, who generally have the means of transportation,\" could make their own way to the hospitals behind the lines.[2] At the battle of Eylau the following winter, he dressed the Imperial Guard's wounded \"according to a rule which I established,\" worst wounded first, in cold so severe that instruments fell from his assistants' hands.[2] His ambulances also collected enemy wounded, and he treated enemy soldiers.[4]",
+    "stabilization": "From the early 1900s, emergency departments in the United States, Britain, and Europe used triage to decide the order in which patients were seen, later through named scales such as the Manchester Triage System (1997) and the Canadian and Australian triage scales (1998). At major incidents, the \"triage sieve\" sorts casualties into immediate, urgent, and non-urgent groups, and is used in Britain, the Netherlands, Sweden, India, Australia, and NATO forces.[5]"
   },
   "questionsForPresent": [
-    "When a system sorts people by need instead of status, who ends up writing the rule for what counts as 'need'?[3]",
-    "How long does it usually take for a wartime improvisation to become a permanent civilian institution?"
+    "Larrey let slightly wounded officers make their own way to the rear because they had transport.[2] When a system ranks people by need, who decides what counts as need, and what do people with their own means do instead?",
+    "Larrey's rule began as a battlefield practice in 1806 and became standard in civilian emergency departments in the twentieth century.[2][5] How long does a wartime practice usually take to become a civilian one?"
   ],
-  "caution": "This case describes an early wave of battlefield triage practice, not the invention of ambulances as a general term; horse ambulance corps existed in limited earlier forms, but Larrey's systemization and pairing with a stated triage principle is what sources credit as foundational.[1][2][3]",
-  "uncertaintyNotes": "Sources place Larrey's idea for the flying ambulance at the 1792 siege of Speyer but its formal implementation with the Army of the Rhine in 1793; the book's draft date of 1792 reflects the conception rather than the first fielded unit.[1][2]",
+  "caution": "Larrey did not invent the ambulance. In his day the word meant an army's mobile field hospital, which already existed; his change was a light carriage and staff that worked on the battlefield while the fighting went on.[1] The rule of treating the worst wounded first appears in his accounts of 1806 and 1807, not of 1792.[2]",
+  "uncertaintyNotes": "Larrey's memoir places the idea at Speyer in September 1792 and the first carriage with Houchard's advance guard in the winter of 1792–93, but elsewhere he dates the flying ambulances of the Army of the Rhine to 1793.[1] The memoir does not say where the first carriage was built; it places its first uses near Oberursel and at Kastel, opposite Mainz, so Metz was removed as the place of organization.[1] The claim that rank and connections usually decided who was treated first before Larrey was cut because no acceptable source was found for it. The claim that commanders resisted placing surgeons near the fighting was cut, because Larrey's memoir says Custine and the commissary-general accepted his proposal.[1] The claim that Napoleon credited the system with saving thousands of soldiers was cut for lack of a source. The claim that horse ambulance corps existed in earlier forms was cut for lack of a source. The statement that Larrey's ambulances collected and treated enemy wounded rests on a 2024 review article and was not found in the English translation of his memoirs.[4]",
   "sources": [
     {
-      "citation": "Wikipedia, \"Dominique Jean Larrey\"",
-      "url": "https://en.wikipedia.org/wiki/Dominique_Jean_Larrey",
-      "note": "Overview of Larrey's career, the flying ambulance, and triage principle."
+      "citation": "Dominique Jean Larrey, *Memoirs of Military Surgery, and Campaigns of the French Armies*, trans. Richard Willmott Hall, vol. 1 (Baltimore: Joseph Cushing, 1814), 22–33, 61, 78–81, 404. Translation of *Mémoires de chirurgie militaire et campagnes* (Paris: J. Smith, 1812). National Library of Medicine copy, digitized at the Internet Archive.",
+      "url": "https://archive.org/details/2561003RX1.nlm.nih.gov",
+      "note": "Primary source. Larrey's own account of the Speyer and Limburg losses, the ambulance regulations, building and first use of the flying ambulance in 1792–93, Beauharnais's report to the Convention, the 1797 Italian divisions and their carriages, and the 1805 Imperial Guard division."
     },
     {
-      "citation": "Hektoen International, \"Baron Dominique-Jean Larrey: Founder of military surgery and trauma care\"",
-      "url": "https://hekint.org/2017/01/22/baron-dominique-jean-larrey-founder-of-military-surgery-and-trauma-care/",
-      "note": "Narrative account of the flying ambulance's origin and adoption."
+      "citation": "Dominique Jean Larrey, *Memoirs of Military Surgery, and Campaigns of the French Armies*, trans. Richard Willmott Hall, vol. 2 (Baltimore: Joseph Cushing, 1814), 107, 122–123, 141–142. National Library of Medicine copy, digitized at the Internet Archive.",
+      "url": "https://archive.org/details/2561003RX2.nlm.nih.gov",
+      "note": "Primary source. Larrey's statement that Bonaparte ordered the Italian ambulance divisions, and his statement and use of the rule of treating the most dangerously wounded first without regard to rank, after Jena (1806) and at Eylau."
     },
     {
-      "citation": "PMC (National Library of Medicine), \"Dominique-Jean Larrey (1766-1842): The Founder of the Modern Triage System\"",
-      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11246613/",
-      "note": "Academic review connecting Larrey's practice to modern triage."
+      "citation": "Napoleon I, \"Last Will and Testament,\" 15 April 1821, section II, item 15, in \"Napoleon's Last Will and Testament,\" introduction by Chantal Prévot (Paris: Fondation Napoléon, 2021).",
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/napoleons-last-will-and-testament/",
+      "note": "Primary source. Napoleon's bequest of 100,000 francs to Larrey, \"the most virtuous man I have known.\""
+    },
+    {
+      "citation": "Michael D. Turner and Mitesh H. Shah, \"Dominique-Jean Larrey (1766–1842): The Founder of the Modern Triage System,\" *Cureus* 16, no. 6 (2024): e62375.",
+      "url": "https://doi.org/10.7759/cureus.62375",
+      "note": "Peer-reviewed review stating that Larrey's ambulances collected enemy wounded and that he treated enemy soldiers."
+    },
+    {
+      "citation": "Iain Robertson-Steel, \"Evolution of Triage Systems,\" *Emergency Medicine Journal* 23, no. 2 (2006): 154–155.",
+      "url": "https://doi.org/10.1136/emj.2005.030270",
+      "note": "Peer-reviewed article on the spread of triage to civilian emergency departments from the early 1900s, the Manchester, Canadian, and Australian triage scales, and the major-incident triage sieve."
     }
   ]
 },
@@ -4689,43 +4859,68 @@ export const cases: Case[] = [
       "label": "New Haven, Connecticut",
       "latitude": 41.3083,
       "longitude": -72.9279,
-      "role": "Whitney's later manufacturing base and site of patent litigation"
+      "role": "Where Whitney built his patent model and made gins for Miller & Whitney from 1793"
     }
   ],
   "course": {
-    "predevelopment": "A hand-cranked machine that used a toothed cylinder to pull cotton fiber through a mesh too fine for the seeds to pass, letting one worker clean far more short-staple cotton in a day than had been possible by hand.[1]\n\nIt entered a Southern agricultural economy where short-staple cotton was abundant but nearly unmarketable, because separating its sticky seeds from the fiber by hand was so slow that growing it at scale made no economic sense.[1][2]",
-    "takeOff": "Its first advocates promised that a tedious bottleneck in cotton processing could be solved by a simple machine, opening a crop that grew well across much of the South to large-scale cultivation and export.[1]\n\nThe resistance Whitney met was less against the machine itself than over who would profit from it. His 1794 patent was widely and openly infringed across the South, and he spent years afterward in costly litigation trying, mostly without success, to collect royalties.[1][3]",
-    "acceleration": "By the early 1800s, cotton gins were operating across the South regardless of Whitney's patent rights, and cotton had become the region's central export commodity, tying the institution of slavery ever more tightly to the national and international economy.[2]\n\nCotton farming shifted from a marginal crop to the dominant cash crop of the Deep South, and land, credit, and labor systems reorganized around it. Cotton exports rose from under 150,000 pounds before the gin to more than 18 million pounds by 1800.[2]",
-    "stabilization": "What people at the time could not yet see was that a machine reducing labor at one stage of cotton production would sharply increase demand for enslaved labor at every other stage, planting, tending, and picking, reversing a slight prior decline in the domestic slave trade and helping drive the expansion of slavery into new territories over the following decades.[2][3]"
+    "predevelopment": "Eli Whitney's gin pulled cotton fiber off the seed with a wooden cylinder set with rows of bent iron teeth, which turned through thin iron slats spaced too narrowly for the seeds to follow; the stripped seeds dropped below.[1] Whitney, a Yale graduate, arrived in Georgia in the fall of 1792, made a small model at Mulberry Grove, the Greene family's plantation near Savannah, and finished a larger hand-turned machine there in April 1793.[1][4] In November 1793 he told Thomas Jefferson that one worker cleaned 50 pounds of green-seed cotton a day on it.[1]\n\nPlanters grew two kinds of cotton. Sea-island cotton, grown on the coast, had black seeds and a long staple and was easy to clean; upland cotton had sticky green seeds and a short staple and was so hard to clean that it was scarcely worth growing.[2] Whitney said he had never met anyone who claimed to clean a pound of it by hand in a day.[3] Phineas Miller later wrote that in 1792 upland planters had picked two or three million pounds of seed cotton but could prepare only a small part of it for market.[4]",
+    "takeOff": "Phineas Miller, who managed the Greene estate, paid for Whitney's experiments in return for half the profits.[5] Whitney petitioned Secretary of State Jefferson for a patent on June 20, 1793, and George Washington signed it on March 14, 1794.[1] Two weeks earlier Miller had advertised in the *Georgia Gazette* that he would gin any quantity of green-seed cotton, keeping one pound of clean cotton for every five pounds of seed cotton delivered.[1] By 1796 the partners had 30 gins at eight places in Georgia.[1]\n\nPlanters across Georgia built copies of the gin and paid the partners nothing.[7] Miller and Whitney filed 24 infringement suits in the federal court at Savannah between 1795 and 1805.[1] They lost the first in 1797; Miller blamed trial by \"a common Jury\" and \"the imperfection of the Patent law.\"[6] A loophole in the 1793 Patent Act kept them from winning any suit until 1800, and a federal circuit court under Judge Johnson of South Carolina upheld Whitney's claim only after 13 of the patent's 14 years had run.[7][2][1]",
+    "acceleration": "In December 1801 South Carolina's legislature voted $50,000 to buy the right to use the gin throughout the state; Whitney wrote that its use there was \"amazingly extensive.\"[8] Every cotton-planting state except Georgia eventually paid Whitney for the right.[2]\n\nUnited States cotton exports, counting all kinds, were 138,328 pounds in 1792, 487,600 in 1793, 6,276,300 in 1795, and 17,789,803 in 1800.[2] In 1807 the country exported more than 55 million pounds of upland cotton worth more than $11.5 million, and Timothy Pitkin, writing in 1816, called cotton the great staple of South Carolina and Georgia.[2]",
+    "stabilization": "Whitney wrote to his father in 1793 that the gin made the labor of cleaning cotton \"fifty times less, without throwing any class of People out of business.\"[5] Upland cotton paid planters so well that they wanted more land and more enslaved workers.[7] Southerners imported 80,000 Africans between 1790 and the 1808 federal ban on the African slave trade.[7] The number of slave states rose from six in 1790 to 15 in 1860, when about one Southerner in three was enslaved, and by 1850 the United States grew three-quarters of the world's cotton.[7]"
   },
   "questionsForPresent": [
-    "When an efficiency gain at one stage of a supply chain shifts pressure onto an earlier, less visible stage, how long does it take society to notice where the real cost landed?[2]",
-    "Who benefits when an invention's economic effects diverge sharply from what its inventor intended or predicted?"
+    "Whitney expected his gin to cut the work of cleaning cotton without putting anyone out of work, and planters' demand for enslaved field labor grew instead. When a machine speeds up one step of production, who looks at what happens to the workers at the steps it leaves alone?[5][7]",
+    "Georgia planters used copies of the gin for years while Whitney's suits failed. When an invention spreads faster than its patent can be enforced, who keeps the money it makes?[1][2]"
   ],
-  "caution": "Accounts vary slightly on exact export figures and the precise mechanism connecting the gin to slavery's expansion; this write-up follows the consensus explanation given by the Eli Whitney Museum and DPLA sources rather than a single disputed statistic.[1][2]",
-  "uncertaintyNotes": "Some popular accounts state Whitney invented the gin in 1793 and others date the working machine to that year with the patent following in March 1794; this case uses 1793 for invention and notes the 1794 patent date separately.[1]",
+  "caution": "Pitkin's export table counts cotton of all kinds, so its figures for the 1790s include sea-island cotton, which did not need Whitney's gin.[2] Miller's estimate of two or three million pounds of unginned cotton in 1792 comes from a letter arguing his firm's payment dispute with South Carolina.[4]",
+  "uncertaintyNotes": "No acceptable source was found for a decline in the domestic slave trade before the gin, so that claim was cut. The claim that the gin raised demand for enslaved labor at the planting and picking stages is narrowed to the National Archives' statement that cotton's profits raised planters' demand for land and enslaved labor.[7] Pitkin dates Whitney's arrival in Georgia to 1795, but Whitney's letters and Miller's 1803 letter place it in the fall of 1792, which this case follows.[2][4] The National Archives says the partners won no suit until 1800, while Pitkin says the decisive ruling came only after 13 years of the patent had run; both are given.[7][2]",
   "sources": [
     {
-      "citation": "HISTORY.com, \"Eli Whitney patents the cotton gin\"",
-      "url": "https://www.history.com/this-day-in-history/march-14/eli-whitney-cotton-gin-patent",
-      "note": "Summary of the invention, patent date, and its use."
+      "citation": "F. L. Lewton, \"Historical Notes on the Cotton Gin,\" in *Annual Report of the Board of Regents of the Smithsonian Institution, 1937* (Washington, DC: Government Printing Office, 1938), 549–563.",
+      "url": "https://archive.org/details/in.ernet.dli.2015.57498",
+      "note": "Smithsonian textiles curator's documentary study quoting Whitney's letters, the Patent Office description of the gin, and the 1794 Georgia Gazette advertisement; supports the gin's mechanism, the April 1793 machine at Mulberry Grove, the 50-pounds-a-day figure, the patent dates, Miller's 30 gins, and the 24 suits at Savannah."
     },
     {
-      "citation": "Digital Public Library of America, \"Cotton Gin and the Expansion of Slavery\"",
-      "url": "https://dp.la/primary-source-sets/cotton-gin-and-the-expansion-of-slavery",
-      "note": "Primary source set on the gin's economic effects and link to slavery's growth."
+      "citation": "Timothy Pitkin, *A Statistical View of the Commerce of the United States of America* (Hartford: Charles Hosmer, 1816), 110–112.",
+      "url": "https://archive.org/details/statisticalviewo00pitkuoft",
+      "note": "Primary source. Contemporary statistical account giving cotton export quantities from 1791, the difference between sea-island and upland cotton, South Carolina's $50,000 payment, and the late court ruling in Whitney's favor in Georgia."
     },
     {
-      "citation": "Eli Whitney Museum & Workshop, \"The Cotton Gin and Its Legacies\"",
-      "url": "https://www.eliwhitney.org/cotton-gin-and-its-legacies",
-      "note": "Institutional account of the invention, patent disputes, and legacy."
+      "citation": "Matthew Brown Hammond, ed., \"Correspondence of Eli Whitney Relative to the Invention of the Cotton Gin,\" *American Historical Review* 3, no. 1 (October 1897): 91 (editor's introduction).",
+      "url": "https://archive.org/details/jstor-1832812",
+      "note": "Hammond's introduction reports Whitney's statement that no one could clean a pound of green-seed cotton by hand in a day."
+    },
+    {
+      "citation": "Phineas Miller to Paul Hamilton, Comptroller of South Carolina, January 19, 1803, in Matthew Brown Hammond, ed., \"Correspondence of Eli Whitney Relative to the Invention of the Cotton Gin,\" *American Historical Review* 3, no. 1 (October 1897): 114–121.",
+      "url": "https://archive.org/details/jstor-1832812",
+      "note": "Primary source. Miller's letter dates Whitney's arrival in Georgia to the fall of 1792 and estimates the unginned upland crop of that year at two or three million pounds."
+    },
+    {
+      "citation": "Eli Whitney to Eli Whitney Sr., September 11, 1793, in Matthew Brown Hammond, ed., \"Correspondence of Eli Whitney Relative to the Invention of the Cotton Gin,\" *American Historical Review* 3, no. 1 (October 1897): 99–101.",
+      "url": "https://archive.org/details/jstor-1832812",
+      "note": "Primary source. Whitney describes Miller's offer to fund the machine for half the profits and claims it makes the labor fifty times less without throwing anyone out of work."
+    },
+    {
+      "citation": "Phineas Miller to Eli Whitney, May 11, 1797, in Matthew Brown Hammond, ed., \"Correspondence of Eli Whitney Relative to the Invention of the Cotton Gin,\" *American Historical Review* 3, no. 1 (October 1897): 105–107.",
+      "url": "https://archive.org/details/jstor-1832812",
+      "note": "Primary source. Miller reports the loss of the partners' first patent suit and blames the jury and the patent law."
+    },
+    {
+      "citation": "Joan Brodsky Schur, \"Eli Whitney's Patent for the Cotton Gin,\" National Archives and Records Administration, Educator Resources.",
+      "url": "https://www.archives.gov/education/lessons/cotton-gin-patent",
+      "note": "National Archives account supporting the copying of the gin in Georgia, the 1793 Patent Act loophole, and figures on slave imports, slave states, enslaved population, and cotton's share of world supply."
+    },
+    {
+      "citation": "Eli Whitney to Josiah Stebbins, December 20, 1801, in Matthew Brown Hammond, ed., \"Correspondence of Eli Whitney Relative to the Invention of the Cotton Gin,\" *American Historical Review* 3, no. 1 (October 1897): 113.",
+      "url": "https://archive.org/details/jstor-1832812",
+      "note": "Primary source. Whitney reports South Carolina's vote of $50,000 for the patent right and the extensive use of the gin there."
     }
   ]
 },
   {
   "id": "newbold-cast-iron-plow-farmer-resistance",
   "title": "The Cast Iron Plow",
-  "subtitle": "Farmers refused a plow that could have eased their work because they believed the iron itself would poison their fields.",
+  "subtitle": "New Jersey farmers would not buy Charles Newbold's one-piece cast-iron plow of 1797; northern farmers switched to cast iron in the 1820s, after Jethro Wood's plows with replaceable castings.",
   "category": "work-and-materials",
   "theme": "farming-and-food-supply",
   "scale": "individual-household",
@@ -4738,50 +4933,55 @@ export const cases: Case[] = [
     "label": "Burlington County, New Jersey",
     "latitude": 40.0834,
     "longitude": -74.6952,
-    "role": "Where blacksmith Charles Newbold developed and patented his cast iron plow"
+    "role": "Home of Charles Newbold, who patented a one-piece cast-iron plow in 1797"
   },
   "relatedLocations": [],
   "course": {
-    "predevelopment": "A plow cast as a single piece of iron, replacing the wooden plows, often faced with strips of iron or worn bare, that most American farmers still used at the end of the eighteenth century.[1] Charles Newbold patented his design on June 26, 1797, the first plow patent issued in the United States.[2]\n\nIt entered a farming culture built around wooden moldboard plows that each blacksmith or farmer shaped and repaired by hand, and around a widespread folk belief that iron in contact with soil was somehow harmful to it.[2][3]",
-    "takeOff": "Its advocates promised a plow that would not need constant repair or replacement of a wooden moldboard, since the whole tool was cast from durable iron in one piece.[1]\n\nMany farmers refused to buy it. They believed the cast iron would poison the soil and encourage weeds to grow, a belief strong enough that Newbold could not build a market for his invention despite spending roughly $30,000 trying to promote it.[2][3]",
-    "acceleration": "David Peacock's 1807 patent for a three-piece iron plow, letting farmers replace only the worn part, and later Jethro Wood's further-improved cast iron plow in the 1810s, gradually won over farmers as iron plows proved themselves in use rather than through argument.[2][3]\n\nThe belief that iron harmed soil had to fade through direct observation and successive improved designs before farmers would adopt iron plows widely. Because Newbold's one-piece design also had a practical flaw, the whole plow bottom had to be discarded when the point wore down, later inventors redesigned the plow into replaceable parts.[3]",
-    "stabilization": "What people at the time could not yet see was that the resistance was really about an unproven folk theory of soil chemistry rather than about the plow's performance, a theory later agricultural science would show had no basis, while the real design problems, brittleness and non-replaceable parts, were fixable engineering questions.[3]"
+    "predevelopment": "Before 1797, American plows had wooden moldboards protected by iron plates, and some had cast-iron shares.[1] Charles Newbold of Burlington County, New Jersey, received a United States patent for a plow on June 26, 1797, the earliest plow patent in the Patent Office's list of patents issued from 1790 to 1847.[2] His plow had the moldboard, share, and landside in one iron casting.[1]\n\nFarmers around Newbold's village of Recklesstown used plows that individual makers built from curved sticks, each to its own design.[3] Benjamin Jones cast Newbold's plow at the Hanover Furnace in Browns Mills, New Jersey.[3]",
+    "takeOff": "Newbold's plow replaced the carved wooden moldboard with iron and came from a single casting.[1] Newbold used it successfully several times, but when a farmer plowed an orchard with it, the point broke.[3]\n\nFarmers did not buy it. The usual explanation is that they believed the iron would poison the soil and make weeds grow.[3] Percy Bidwell and John Falconer, historians of northern American agriculture, report that objection only as something farmers \"are said to have\" made, and judged that the plow's cost mattered more, along with the fact that a dull or broken share meant replacing the whole plow.[1] Newbold lost about $30,000 on the venture.[3]",
+    "acceleration": "David Peacock of Burlington, New Jersey, patented a plow on April 1, 1807, and cast it in three pieces.[2][4] The Patent Office granted 124 plow patents between 1800 and 1830.[1] Jethro Wood of Scipio, New York, received plow patents on July 1, 1814, and September 1, 1819.[2] Wood joined several castings with lugs and locking pieces, so a farmer could replace the parts that wore fastest without leaving the field.[1][4]\n\nUntil about 1820, northern farmers kept their wooden \"bull plows\"; within the following decade they changed to cast iron.[1] At the Massachusetts Society for Promoting Agriculture's first plowing match in 1817, no cast-iron moldboard plow was present, and at its 1830 match every plow entered was cast iron.[1] In Ohio, cast-iron plows arrived around 1825 and had displaced wooden ones by 1840.[1]",
+    "stabilization": "By 1830 the standard entry at agricultural society plowing matches was one plowman and one yoke of oxen, where early matches had used double teams with a driver and a holder.[1] On western soils, cast-iron moldboards would not scour, meaning sticky soil clung to them, and around 1835 inventors turned to steel moldboards, which took a high polish.[1]"
   },
   "questionsForPresent": [
-    "How long does an unfounded fear about a new technology's physical effects typically persist after the technology itself has become reliable?[3]",
-    "When adoption stalls because of a belief rather than a real defect, what actually changes people's minds: evidence, imitation of neighbors, or a redesigned product?"
+    "When a story of irrational resistance to a new tool is repeated, how often does it crowd out plainer explanations such as price and repair cost?[1]",
+    "How much did Jethro Wood's replaceable castings, rather than any change in farmers' beliefs, decide when iron plows spread?[1]"
   ],
-  "caution": "Sources agree on the soil-poisoning fear as the primary explanation for resistance, but few give a rigorous accounting of how widespread the belief actually was versus practical complaints about the plow's brittleness and non-replaceable design.[2][3]",
-  "uncertaintyNotes": "Some sources emphasize the soil-poisoning belief and others emphasize Newbold's one-piece design flaw and high price as the reason for poor sales; this case presents both as likely reinforcing each other rather than picking one single cause.[2][3]",
+  "caution": "The soil-poisoning objection appears in later accounts as hearsay; none of the sources consulted for this case quotes a farmer of the 1790s making it.[1][3]",
+  "uncertaintyNotes": "Popular accounts treat the belief that iron poisoned soil as widespread and as the main cause of Newbold's failure; Bidwell and Falconer report it only as something farmers \"are said to have\" believed, so the belief is now presented that way.[1] The claim that Peacock's three-piece plow let farmers replace only the worn part was narrowed, because the sources confirm the three pieces but credit Jethro Wood's plow as the first whose worn parts could be renewed in the field.[1][4] The $30,000 figure comes from a 1975 National Register nomination that gives no source for it.[3] Newbold's trade as a blacksmith is not stated in any source consulted and was dropped from the location note.",
   "sources": [
     {
-      "citation": "Wikipedia, \"Charles Newbold\"",
-      "url": "https://en.wikipedia.org/wiki/Charles_Newbold",
-      "note": "Biographical summary and patent details."
+      "citation": "Percy Wells Bidwell and John I. Falconer, *History of Agriculture in the Northern United States, 1620–1860* (Washington, DC: Carnegie Institution of Washington, 1925), 208–210.",
+      "url": "https://archive.org/details/historyofagricul00bidw/page/208",
+      "note": "Supports the earlier wood-and-iron plows, the one-piece design, the hearsay soil-poisoning objection and the authors' view that cost and non-replaceable shares mattered more, the 124 patents of 1800–1830, Wood's interlocking castings, the 1820s switch, the Massachusetts and Ohio evidence, and the 1830s scouring problem."
     },
     {
-      "citation": "Grateful American Foundation, \"Why won't farmers buy Charles Newbold cast-iron plow?\"",
-      "url": "https://gratefulamericanfoundation.org/cast-iron-plow/",
-      "note": "Account of the soil-poisoning belief and Newbold's failed promotion."
+      "citation": "United States Patent Office, *List of Patents for Inventions and Designs, Issued by the United States, from 1790 to 1847* (Washington, DC: J. & G. S. Gideon, 1847), 16.",
+      "url": "https://archive.org/details/listpatentsfori00burkgoog/page/n98",
+      "note": "Primary source. Lists the plough patents of Charles Newbold (New Jersey, June 26, 1797, the first plough entry), David Peacock (Burlington, NJ, April 1, 1807), and Jethro Wood (Scipio, NY, July 1, 1814, and Poplar Ridge, NY, September 1, 1819)."
     },
     {
-      "citation": "Today in Science History, \"Cast Iron Plow: Charles Newbold, David Peacock, Jethro Wood\"",
-      "url": "https://todayinsci.com/Events/Plow/Plow_CastIron.htm",
-      "note": "Overview of successive plow improvements and design fixes."
+      "citation": "Dr. and Mrs. John Winters Jr., Chesterfield Bicentennial Committee, \"National Register of Historic Places Inventory–Nomination Form: Recklesstown,\" National Park Service, entered August 19, 1975.",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/75001125_text",
+      "note": "Supports local stick-built plows, the casting at Hanover Furnace, the broken point, the farmers' reported fear that iron would poison the soil and cause weeds, and Newbold's loss of about $30,000."
+    },
+    {
+      "citation": "Frank Gilbert, *Jethro Wood, Inventor of the Modern Plow* (Chicago: Rhodes & McClure, 1882), quoting Edward H. Knight, *Knight's American Mechanical Dictionary*.",
+      "url": "https://www.gutenberg.org/ebooks/40888",
+      "note": "Supports that Peacock's 1807 plow was cast in three pieces and that Wood's was the first plow whose most-worn parts could be renewed in the field."
     }
   ]
 },
   {
   "id": "trevithick-high-pressure-steam-engine",
   "title": "The High-Pressure Steam Engine",
-  "subtitle": "By running steam at pressures James Watt refused to touch, Richard Trevithick built engines small enough to move themselves.",
+  "subtitle": "Richard Trevithick ran steam at several atmospheres without a condenser, and built engines small enough to carry by cart and, by 1801, to move themselves.",
   "category": "work-and-materials",
   "theme": "energy-and-power",
   "scale": "city-regional-authority",
   "reversibility": "hard-to-reverse",
   "researchStatus": "research-backed-sources-linked",
-  "period": "1799-1800",
-  "periodStartYear": 1799,
+  "period": "1796-1804",
+  "periodStartYear": 1796,
   "geography": "Cornwall, England",
   "primaryLocation": {
     "label": "Camborne, Cornwall, England",
@@ -4798,32 +4998,32 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "A steam engine design that dispensed with James Watt's separate condenser and instead ran steam at pressures well above atmospheric, making the engine itself much smaller, lighter, and cheaper to build.[1][2] Cornish miners nicknamed it the 'puffer' for the noise of its exhaust, in contrast to Watt's quieter condensing engines.[2]\n\nIt entered an industry, Cornish tin and copper mining, that badly needed compact, affordable pumping and hauling power but was locked out of the dominant low-pressure design by James Watt's patent, which Boulton and Watt defended aggressively through the 1790s.[1][2]",
-    "takeOff": "Cheaper, smaller engines that mine owners without deep pockets could afford and that did not require paying royalties to Boulton and Watt.[2]\n\nFor years, Trevithick and allied engineers lost legal battles trying to build competing engines while Watt's condenser patent was still in force; every attempt to work around it through the 1790s failed in court.[2] High pressure steam was also widely regarded within the engineering establishment as dangerous.[1]",
-    "acceleration": "With Watt's patent expiring in 1800, Trevithick built a working double-acting high-pressure engine for Cook's Kitchen mine, and demand for the compact 'puffer' engines spread quickly across Cornwall and South Wales.[2]\n\nTrevithick had to wait for Watt's patent to expire in 1800 before high-pressure engines could be built and sold openly.[1] Once free to build, he redesigned the engine around a boiler strong enough to safely contain higher pressure, a real engineering and safety problem rather than a legal one.",
-    "stabilization": "What people at the time could not yet see was that an engine small and light enough to be judged merely 'economical' for mine pumping would, within a few years, be light enough to also carry itself and a load along rails, opening a route to locomotion that Watt's bulkier condensing engines could never have provided.[1][2]"
+    "predevelopment": "In 1796 Richard Trevithick, engineer to mines around Camborne, built model engines that worked steam at several atmospheres and let it escape instead of condensing it, so they needed no air pump, condenser, or supply of cold water.[1] Davies Gilbert recalled telling Trevithick that the engine would lose one atmosphere of pressure, offset by the friction of the air pump it no longer needed.[1] Cornish miners called the engines 'puffers'; a Cook's Kitchen carpenter remembered one that 'you could hear... for miles.'[1]\n\nCornish tin and copper mines owed Boulton and Watt a share of the fuel their condensing engines saved, under James Watt's 1769 patent, which ran until 1800.[1][2] In 1796 Watt wrote to Matthew Boulton that the Cornish 'seem to have been going on as if the patent was their own,' and the firm took its claims to court.[1]",
+    "takeOff": "Trevithick's account book, begun in 1797, shows him supplying machinery to about twenty mines, among them Ding Dong, Dolcoath, Wheal Seal-hole, and Cook's Kitchen, and records high-pressure portable engines.[1] In 1796 the shareholders of Wheal Treasury, managed by Trevithick's father, voted not to pay Boulton and Watt's claims until the patent was proved valid, and paid Trevithick and Edward Bull for rival engines.[1]\n\nAround 1797 Boulton and Watt posted an injunction for patent infringement at Ding Dong mine near Penzance, where Trevithick had built an engine; Trevithick, Bull, and William West rebuilt it as an open-top cylinder to avoid paying.[1] Watt had abandoned a high-pressure engine for his 1784 steam-carriage design, citing 'the danger of bursting the boiler.'[1] George Selgin and John Turner argue that this belief that high-pressure engines were too risky, held widely among engineers, delayed them more than the patent did.[2]",
+    "acceleration": "The judges ruled for Boulton and Watt in their suits against Jonathan Hornblower and John Maberly in January 1799, when the patent had less than a year to run.[1] Trevithick's high-pressure puffers were already working by 1798, so the common account that Watt's patent kept high-pressure engines off the market until 1800 overstates its effect; Selgin and Turner argue that the patent pushed Trevithick to revive high-pressure steam as a way around it.[1][2]\n\nIn 1800 Trevithick sent a portable engine by cart to Wheal Hope, sent another to London with Arthur Woolf as its fireman, and received 350 guineas from Mr. Millett for a steam whim, a winding engine to replace horse whims in raising ore.[1] He set the cylinder into a cast-iron cylindrical boiler with an internal wrought-iron fire tube, and sent the exhaust steam up the chimney.[1] Cook's Kitchen mine had his steam whims at work by 1800 or 1801.[1]",
+    "stabilization": "By 1804 or 1805 several of Trevithick's whims, some condensing and some puffers, raised ore at Dolcoath and neighbouring mines, and one Cook's Kitchen whim of 1800 or 1801 was still at work in 1869 on 25 pounds of steam.[1] Boulton and Watt kept arguing that high-pressure engines endangered the public and sought an Act of Parliament to stop their construction.[1]\n\nThe same light, condenser-free engine let Trevithick build a road carriage that carried passengers up the hill out of Camborne on Christmas Eve 1801.[1] On 21 February 1804 his locomotive at the Penydarren ironworks in South Wales hauled 10 tons of iron, five wagons, and seventy men more than nine miles in four hours and five minutes.[3] Francis Trevithick, his son, wrote that without discarding the vacuum 'there could have been no locomotion.'[1]"
   },
   "questionsForPresent": [
-    "How much does a dominant patent holder's caution about safety reflect real risk, and how much does it protect an existing design from smaller, cheaper competitors?[1][2]",
-    "When a legal barrier finally lifts, how much pent-up innovation tends to arrive all at once versus how much was actually blocked the whole time?"
+    "How much does a dominant patent holder's warning about safety reflect real risk, and how much does it protect an existing design from smaller, cheaper competitors?[1][2]",
+    "When a patent expires, how much of what follows was blocked by the patent, and how much was already being built around it?[2]"
   ],
-  "caution": "Historical framing of Trevithick as a lone rival to Watt somewhat simplifies a period where several engineers, including Edward Bull, separately contested Watt's patent; Trevithick's individual contribution was the high-pressure design that became commercially dominant after 1800.[2]",
-  "uncertaintyNotes": "Sources agree Watt's patent expired in 1800 and that Trevithick built a working high-pressure engine that year, but exact dates for his earliest experiments in the 1790s vary somewhat between accounts.[1][2]",
+  "caution": "Trevithick did not contest Watt's patent alone: Edward Bull built rival engines with him, and the suits decided in 1799 were against Jonathan Hornblower and John Maberly.[1] Much of Francis Trevithick's account rests on miners' recollections collected in the 1850s and 1860s, which give dates such as '1800 or 1801.'[1]",
+  "uncertaintyNotes": "Francis Trevithick dates the first models to 1796 and the first working puffers to 1798; his witnesses date individual engines only approximately.[1] The claim that high-pressure engines spread quickly across South Wales by 1800 was cut, since no source checked supports it; the South Wales evidence is the 1804 Penydarren locomotive.[3] The statement that Trevithick 'lost legal battles' through the 1790s was narrowed: the court cases were Boulton and Watt's suits against Hornblower and Maberly, and Trevithick's own clash was the Ding Dong injunction.[1] The claim that high-pressure engines could only be built after 1800 was corrected, because Trevithick's puffers worked from 1798.[1][2]",
   "sources": [
     {
-      "citation": "EBSCO Research Starters, \"Patenting of the High-Pressure Steam Engine\"",
-      "url": "https://www.ebsco.com/research-starters/history/patenting-high-pressure-steam-engine",
-      "note": "Overview of the patent context and Trevithick's design."
+      "citation": "Francis Trevithick, *Life of Richard Trevithick, with an Account of His Inventions*, vol. 1 (London: E. & F. N. Spon, 1872), 39–40, 60–64, 88–97, 106–108, 123–124, 156, 165.",
+      "url": "https://archive.org/details/liferichardtrev03trevgoog",
+      "note": "Primary source: memoir by Trevithick's son printing his account books, Watt's 1796 letter, mine records, Davies Gilbert's 1830 letter, and miners' statements, supporting the 1796 models, 1798 puffers, Ding Dong injunction, Wheal Treasury resolution, 1799 judgment, 1800 engines, Cook's Kitchen whims, boiler design, Watt's fear of bursting, and the 1801 Camborne carriage."
     },
     {
-      "citation": "Wikipedia, \"Richard Trevithick\"",
-      "url": "https://en.wikipedia.org/wiki/Richard_Trevithick",
-      "note": "Biography detailing the patent disputes and engine development."
+      "citation": "George Selgin and John L. Turner, \"Strong Steam, Weak Patents, or the Myth of Watt's Innovation-Blocking Monopoly, Exploded,\" *Journal of Law and Economics* 54, no. 4 (2011): 841–861.",
+      "url": "https://doi.org/10.1086/658495",
+      "note": "Peer-reviewed article (cited from its abstract) arguing against the popular claim that Watt's patent blocked high-pressure steam until it expired in 1800, attributing the delay to the belief that high-pressure engines were too risky and crediting the patent with spurring Trevithick to invent around it."
     },
     {
-      "citation": "Creatures of Thought (technicshistory.com), \"High Pressure, Part 2: The First Steam Railway\"",
-      "url": "https://technicshistory.com/2022/10/29/high-pressure-part-2-the-first-steam-railway/",
-      "note": "Detailed technical and historical narrative of Trevithick's engines."
+      "citation": "Richard Trevithick to Davies Giddy, Penydarren, 22 February 1804, printed in Francis Trevithick, *Life of Richard Trevithick*, vol. 1 (London: E. & F. N. Spon, 1872), 161.",
+      "url": "https://archive.org/details/liferichardtrev03trevgoog",
+      "note": "Primary source: Trevithick's own report that the Penydarren locomotive carried 10 tons of iron, five wagons, and seventy men over nine miles in four hours and five minutes."
     }
   ]
 },
@@ -4923,46 +5123,61 @@ export const cases: Case[] = [
   },
   "relatedLocations": [
     {
-      "label": "Massachusetts General Hospital, Boston",
-      "latitude": 42.3634,
-      "longitude": -71.069,
-      "role": "Site of Wells's failed public demonstration of nitrous oxide anesthesia, January 1845"
+      "label": "Washington Street, Boston",
+      "latitude": 42.3555,
+      "longitude": -71.0605,
+      "role": "Probable site of Wells's failed demonstration of nitrous oxide, a public hall on Washington Street, around the end of January 1845"
     }
   ],
   "course": {
-    "predevelopment": "The use of nitrous oxide, 'laughing gas,' as a dental anesthetic, tested by dentist Horace Wells first on himself, when a colleague pulled one of his own wisdom teeth while he was under the gas and he felt, in his own account, not even the prick of a pin.[1][2]\n\nIt entered a traveling entertainment circuit where nitrous oxide was already known and administered at public 'laughing gas' shows for its intoxicating effects, and a dental practice where tooth extraction was routinely done fully conscious and in significant pain.[2][3]",
-    "takeOff": "Its first advocates promised that dentistry, one of the most dreaded routine medical experiences of the era, could be made painless using a substance already familiar as entertainment.[1][3]\n\nWells arranged to demonstrate the technique publicly at Massachusetts General Hospital in January 1845. The patient, given too little gas, groaned during the extraction, and the watching students and doctors drove Wells from the lecture hall shouting 'Humbug' and 'Swindler,' even though the patient later said he had not actually felt pain.[2][3]",
-    "acceleration": "Wells died in 1848, before the wider medical profession formally credited him; later societies and the American Dental Association eventually recognized him as the discoverer of anesthesia's dental application, and nitrous oxide became a standard part of dental practice.[1][2]\n\nDosing had to be worked out through trial and error before nitrous oxide could be trusted for real procedures, and the medical establishment's confidence in the method had to be separately rebuilt after Wells's public failure discredited him personally.[2][3]",
-    "stabilization": "What people at the time could not yet see was that Wells's demonstration failed on a dosing error, not because the underlying idea was wrong, and that within two years the related use of ether as a surgical anesthetic would be publicly celebrated at the very same Boston hospital that had driven Wells out, while Wells himself would not live to see nitrous oxide's vindication.[2][3]"
+    "predevelopment": "At the showman Gardner Quincy Colton's laughing-gas exhibition in Hartford, Connecticut, on the evening of 10 December 1844, a young man named Cooley ran into the wooden benches on stage, bruised his legs badly, and said he felt no pain until the gas wore off. The Hartford dentist Horace Wells, sitting next to him, asked Colton why a tooth could not be pulled painlessly under the gas.[2] The next morning Colton gave Wells the gas in his dental office and Wells's colleague John M. Riggs pulled one of Wells's upper molars.[2][3] Wells, in Colton's recollection, said on waking, 'I didn't feel it so much as the prick of a pin!'[2] Wells then pulled teeth for twelve or fifteen other patients under the gas.[3]\n\nIn 1800 the English chemist Humphry Davy, who had breathed nitrous oxide himself, wrote that because the gas 'appears capable of destroying physical pain, it may probably be used with advantage during surgical operations.'[1] By the 1840s nitrous oxide was best known in America from public exhibitions such as Colton's, where volunteers inhaled it for its 'amusing effects.'[2]",
+    "takeOff": "Wells explained his results with a theory: a person 'wrought up to a certain degree of nervous excitement' would feel no pain, as a soldier wounded in combat or a drunk man in a fight did not. He used nitrous oxide because he considered it more harmless than anything else.[3] Riggs kept using the gas in Hartford while Wells took it to Boston.[3]\n\nAround the end of January 1845, Wells described his results in Boston to the surgeon John C. Warren, the chemist Charles T. Jackson, and his former pupil William Morton, a Boston dentist. By Wells's account, Jackson and Morton did not believe surgery could be painless. Warren invited Wells to address his medical class.[3][4] Wells then pulled a tooth before an audience of students, probably in a public hall on Washington Street. The demonstration is often placed in the surgical amphitheater of Massachusetts General Hospital, now called the Ether Dome, but no primary evidence puts it there.[3][4] Wells wrote that the gas bag was removed too soon, the patient said he felt some pain, and 'the whole was denounced as an imposition.'[3] Colton later recalled that the patient, a boy, screamed but said he did not know when the tooth came out, and that the students hissed and called the discovery 'a humbug.'[2]",
+    "acceleration": "After Boston, Wells fell ill and gave up his practice for months.[3] In September 1846 Morton, on Jackson's advice, used sulphuric ether instead of nitrous oxide. After a surgeon operated on a patient under ether at Massachusetts General Hospital, newspapers named Jackson and Morton as the discoverers.[2][3] In March 1847 Wells published sworn statements from Hartford patients and physicians, from Riggs, and from Boston medical students to prove that he had used the gas in 1844.[3] On 24 January 1848, held in a New York jail on a charge of throwing sulphuric acid on women's clothing in Broadway, he cut his femoral artery with a razor after inhaling chloroform.[5][2]\n\nFrom 1848 to 1863, in Colton's recollection, dentists dismissed nitrous oxide with 'that was tried by Wells and proved a failure.' In June 1863 the New Haven dentist J. H. Smith agreed to try it if Colton gave the gas, and in three weeks and two days the two pulled a little over 3,000 teeth. Colton then founded the Colton Dental Association in New York, an office that pulled teeth only under nitrous oxide.[2]",
+    "stabilization": "By 1886 Colton said he had given nitrous oxide to more than 150,000 patients without a death.[2] In August 1894 the American Dental Association voted to celebrate the fiftieth anniversary of 'the discovery of anesthesia by Horace Wells,' and on 11 December 1894 dentists meeting in Philadelphia resolved that 'it was from the discovery by Horace Wells, of Hartford' that 'the direct benefits to humanity were achieved.'[6] Wells himself had blamed the Boston failure on the gas bag being removed too soon.[3]"
   },
   "questionsForPresent": [
-    "When a real discovery is presented badly and fails in public, how much does that failure set back the discovery itself versus just the discoverer's reputation?[2][3]",
-    "How does a field later distinguish between a demonstration that failed because the idea was wrong and one that failed because the execution was wrong?"
+    "Colton recalled that for fifteen years after Wells's Boston demonstration dentists dismissed nitrous oxide as tried and failed. How much does a public failure set back a technique, as against the reputation of the person who showed it?",
+    "How does a field tell a demonstration that failed because the idea was wrong from one that failed because the dose or the execution was wrong?"
   ],
-  "caution": "This case covers Horace Wells's dental use of nitrous oxide in 1844-1845, a distinct episode from the better-known 1846 public demonstration of ether as a surgical anesthetic by William Morton at the same Massachusetts General Hospital; the two are often confused or conflated in casual accounts, and this project treats them separately.[2][3]",
-  "uncertaintyNotes": "Accounts differ slightly on whether the failure at the January 1845 demonstration was purely a dosing error or partly a difference between dental pain thresholds and hospital surgical settings; most sources attribute it primarily to insufficient gas.[2][3]",
+  "caution": "This case covers Wells's dental use of nitrous oxide from 1844, not Morton's 1846 operations with ether at Massachusetts General Hospital.[3] The dates 10 and 11 December 1844 and the 'prick of a pin' quotation come from Colton's account, published in 1886, more than forty years after the events.[2]",
+  "uncertaintyNotes": "Wells and Riggs, in statements of March 1847, put the first experiment in November or the fall of 1844 and the Boston trip in December 1844; Colton gives 10 and 11 December 1844, and Haridas, from 21 statements and 5 newspaper notices, dates the Boston demonstration to around the end of January 1845 without fixing the exact day or hall.[2][3][4] Wells wrote that the Boston patient said he felt some pain, while Colton recalled the boy saying he did not know when the tooth was drawn, and a witness, Daniel T. Curtis, swore he saw no sign of pain.[2][3] The earlier claim that dental extractions were routinely done fully conscious and in great pain was cut because no source opened for this case states it. The claim that the American Dental Association recognized Wells in 1864 and other societies later was replaced by the documented 1894 American Dental Association celebration. The claim that dosing had to be worked out by trial and error before the gas could be trusted was cut as unsourced.",
   "sources": [
     {
-      "citation": "Britannica, \"Horace Wells\"",
-      "url": "https://www.britannica.com/biography/Horace-Wells",
-      "note": "Biographical summary of Wells's discovery and the failed public demonstration."
+      "citation": "Humphry Davy, *Researches, Chemical and Philosophical; Chiefly Concerning Nitrous Oxide, or Dephlogisticated Nitrous Air, and Its Respiration* (London: J. Johnson, 1800), 556.",
+      "url": "https://archive.org/details/researcheschemic00davy",
+      "note": "Primary source. Davy's 1800 suggestion that nitrous oxide might be used during surgical operations because it appeared capable of destroying physical pain."
     },
     {
-      "citation": "Wikipedia, \"Horace Wells\"",
-      "url": "https://en.wikipedia.org/wiki/Horace_Wells",
-      "note": "Detailed account of the 1844 self-experiment and 1845 demonstration."
+      "citation": "G. Q. Colton, *Anaesthesia: Who Made and Developed This Great Discovery? A Statement* (New York: A. G. Sherwood & Co., 1886), 7–10.",
+      "url": "https://archive.org/details/39002011123370.med.yale.edu",
+      "note": "Primary source. Colton's recollection of the 10 December 1844 Hartford exhibition, Cooley's injury, the 11 December extraction by Riggs and Wells's 'prick of a pin' remark, the Boston demonstration's hissing and cries of 'humbug,' Wells's death on 24 January 1848, the June 1863 New Haven revival, the Colton Dental Association, and his 150,000 patients."
     },
     {
-      "citation": "Connecticut History (a CTHumanities project), \"Horace Wells Discovers Pain-free Dentistry\"",
-      "url": "https://connecticuthistory.org/horace-wells-discovers-pain-free-dentistry/",
-      "note": "Regional historical account of Wells's discovery and legacy."
+      "citation": "Horace Wells, *A History of the Discovery of the Application of Nitrous Oxide Gas, Ether, and Other Vapors, to Surgical Operations* (Hartford: J. Gaylord Wells, 1847), 5–8, 15–21.",
+      "url": "https://archive.org/details/66950830R.nlm.nih.gov",
+      "note": "Primary source. Wells's own account of his self-experiment, his theory, the Boston lecture and failed extraction, his illness, and Morton's turn to ether at Massachusetts General Hospital, with sworn statements by Riggs, Curtis (the hall on Washington Street), and Warren's students."
+    },
+    {
+      "citation": "R. P. Haridas, \"Horace Wells' Demonstration of Nitrous Oxide in Boston,\" *Anesthesiology* 119, no. 5 (2013): 1014–1022.",
+      "url": "https://doi.org/10.1097/ALN.0b013e3182a771ea",
+      "note": "Abstract consulted: Wells first used nitrous oxide in December 1844, his Boston demonstration probably took place around the end of January 1845 in a public hall on Washington Street, and no primary evidence places it in the Ether Dome at Massachusetts General Hospital."
+    },
+    {
+      "citation": "*Death of Dr. Horace Wells* ([Hartford, Conn.?], 1848), reprinting reports from the *New York Herald* and the *New York Journal of Commerce*, 25 January 1848, 1–2.",
+      "url": "https://archive.org/details/0313210.nlm.nih.gov",
+      "note": "Primary source. Wells's arrest in New York for throwing vitriol on women's clothing on Broadway and his suicide in his cell with a razor to the femoral artery after inhaling chloroform."
+    },
+    {
+      "citation": "*Discovery of Anesthesia by Dr. Horace Wells: Memorial Services at the Fiftieth Anniversary* (Philadelphia: Patterson & White, 1900), 3–5 and Report of the Proceedings at Association Hall, 11 December 1894.",
+      "url": "https://archive.org/details/discoveryofanest00well",
+      "note": "Primary source. The American Dental Association's August 1894 vote to celebrate Wells's discovery and the resolution adopted at the Philadelphia celebration on 11 December 1894."
     }
   ]
 },
   {
   "id": "jacquard-loom-punched-card-programming",
   "title": "The Jacquard Loom's Punched Cards",
-  "subtitle": "A weaver's pattern, once memorized by hand, became a stack of punched cards that any loom could read.",
+  "subtitle": "Joseph Marie Jacquard's loom attachment replaced the drawboy who pulled a silk loom's pattern cords, and by 1805 it read the pattern from a chain of punched cards.",
   "category": "work-and-materials",
   "theme": "factories-and-machines",
   "scale": "city-regional-authority",
@@ -4979,46 +5194,76 @@ export const cases: Case[] = [
   },
   "relatedLocations": [
     {
-      "label": "London, England",
-      "latitude": 51.5074,
-      "longitude": -0.1278,
-      "role": "Where Jacquard built a loom for the Society of Arts and received a gold medal in 1804"
+      "label": "Paris, France",
+      "latitude": 48.8566,
+      "longitude": 2.3522,
+      "role": "Where Jacquard worked at the Conservatoire des Arts et Métiers from 1803 and where the Société d'encouragement pour l'industrie nationale judged his net loom in 1804"
     }
   ],
   "course": {
-    "predevelopment": "A loom attachment that used chained cards punched with holes to control which warp threads were raised for each pass of the shuttle, letting complex patterns be woven automatically instead of requiring a skilled weaver, often assisted by a child 'drawboy,' to manage the threads by hand.[1][2] Joseph Marie Jacquard demonstrated the device in 1801 and received a French patent that year.[2][3]\n\nIt entered the Lyon silk industry, where weaving intricate patterned fabric was slow, skilled, labor-intensive work, typically requiring a weaver plus an assistant to lift the correct warp threads by hand for every single pass of the shuttle.[1][2]",
-    "takeOff": "Its first advocates promised that an unskilled worker could weave complex patterns simply by feeding in the correct cards, cutting the labor and skill needed per pattern and letting patterns be stored, copied, and reused.[1]\n\nSilk weavers fiercely opposed the loom, correctly anticipating that automating pattern-setting would reduce demand for their specialized skill and threaten their livelihoods.[2][3] Early machines also suffered technical problems with the punched card mechanism itself, which slowed sales regardless of worker opposition.[3]",
-    "acceleration": "Once Breton's fix resolved the card mechanism's reliability problems after 1815, Jacquard looms spread quickly; by 1812 an early wave had already reached 11,000 looms in France, and adoption accelerated further afterward.[3]\n\nThe card mechanism had to be made reliable, a fix credited to Jean Antoine Breton after 1815, before the loom could be adopted at scale.[3] Weavers' work shifted from operating the pattern by memory and manual skill to designing, punching, and chaining the cards themselves, a different kind of skilled labor rather than none at all.[2]",
-    "stabilization": "What people at the time could not yet see was that storing a pattern as a fixed sequence of punched holes, readable and rerunnable by a machine, was a general idea that would outlive weaving entirely and reappear a century later as the way early computers stored data and instructions.[1]"
+    "predevelopment": "On a drawloom, the loom used for figured silk in Lyon, a second worker called the drawboy pulled the cords that raised the warp threads for each pass of the shuttle.[5][6] On 23 December 1801 Joseph Marie Jacquard of Lyon received a ten-year French patent, no. 245, for \"a machine intended to replace the drawboy in the making of brocaded and figured fabrics.\"[1] In the specification he listed the drawloom's costs: the bundles of cords took up workshop space, preparing the drawboy's work cluttered the loom, and the weaver could not work without a drawboy.[1]\n\nJacquard won a bronze medal at the Paris industrial exposition of September 1801.[7] The Computer History Museum, among others, dates the punched-card loom to 1801, but the machine in the 1801 patent picked up the cords with hooks worked by the loom's treadles.[1][8] Jacquard began using chains of punched pasteboard cards after January 1803, when Napoleon had him placed at the Conservatoire des Arts et Métiers in Paris and asked to rebuild a loom that Jacques Vaucanson had designed in 1745.[7]",
+    "takeOff": "In early 1804 the Société d'encouragement pour l'industrie nationale in Paris paid Jacquard 150 francs to travel from Lyon and demonstrate a model loom for making fishing nets that he had entered in its competition, and its commissioners recommended that he receive the 1,000-franc prize.[3] Napoleon and Josephine saw Jacquard's looms in Lyon on 13 April 1805, and an imperial decree of 15 April granted him 50 francs for each loom he delivered into use.[7] With the card mechanism, unskilled workers could weave patterns that had needed a master weaver and an assistant, in a fraction of the time.[6]\n\nLyon's silk weavers, the canuts, feared the loom would put many of them out of work, and Jacquard had to flee their anger.[5][7][9] He delivered 41 looms in Lyon in 1806 and 57 in 1811.[7]",
+    "acceleration": "On 28 February 1815 Breton, a Lyon mechanic, received a five-year improvement patent for the Jacquard mechanism. He gave the pattern cards and the ground-weave cards separate cylinders, so a weaver no longer had to insert blank cards into the pattern chain to weave plain ground, and he replaced the levers, pulleys, and counterweights that earlier Jacquard mechanisms used to move the card cylinder.[2] Builders went on improving the mechanism through the 19th century.[5] By the 1820s Jacquard looms were in use in Lancashire, and in December 1836 the Manchester Guardian reported 7,000 to 8,000 of them in Britain.[6]\n\nSetting a pattern became work done away from the loom. A designer painted the pattern onto squared paper, and a card maker punched it row by row into cards, one hole for each unpainted square.[6] Charles Babbage described the same division in 1864: manufacturers employed \"skilled artists\" to design patterns, and another worker punched the cards on a machine.[4]",
+    "stabilization": "In 1837 Charles Babbage described plans to feed programs and data into his Analytical Engine on punched cards.[8] In his 1864 memoir he wrote that anyone who understood the Jacquard loom could follow how the Engine worked, and called the analogy \"nearly perfect.\"[4] Herman Hollerith's punched-card tabulators processed the 1890 United States census, and IBM's 80-column card, introduced in 1928, became a standard medium for storing data.[8]"
   },
   "questionsForPresent": [
-    "When a machine removes the need for memorized skill, what new skill, like designing the cards themselves, typically takes its place?[2]",
-    "How often does the format invented to solve one narrow problem, here encoding a weaving pattern, turn out to generalize to something its inventor never imagined?[1]"
+    "When the Jacquard mechanism removed the drawboy, pattern work moved to designers and card punchers. When a machine removes one worker's task, what new work takes its place?[4][6]",
+    "A format made to encode a weaving pattern later carried Babbage's programs and Hollerith's census data. How often does a format invented for one narrow problem end up serving purposes its inventor never imagined?[8]"
   ],
-  "caution": "Some sources describe 1801 as Jacquard's demonstration and patent year while others emphasize the further-developed loom he built in London in 1804, for which he received a gold medal; this case treats 1801 as the original invention and 1804 as an early public validation abroad, following the Computer History Museum's framing.[2][3]",
-  "uncertaintyNotes": "Figures on how many weavers were actually displaced, versus retrained into card-punching or other related roles, are not precisely quantified in the sources found here.[3]",
+  "caution": "Accounts disagree on dates. The patent Jacquard received on 23 December 1801 describes a machine without cards, and the Science and Industry Museum gives 1804 as the patent date of the card-reading loom; this case treats 1801 as the first patent and 1803 to 1805 as the years in which Jacquard adopted punched cards.[1][6][7] J. A. N. Lee's Computer Pioneers says Jacquard travelled to England in 1803 to build a net loom for the London Society of Arts and received its gold medal, but the Bulletin of the Société d'encouragement records the net-loom competition and prize as that Paris society's.[3][9]",
+  "uncertaintyNotes": "A figure of 11,000 Jacquard looms in France by 1812 was cut because no primary or scholarly source consulted confirmed it, and Allégret's count of 41 looms delivered in Lyon in 1806 and 57 in 1811 points to slower early adoption.[7] The claim that Breton's 1815 patent fixed the card mechanism's reliability and caused sales to rise was narrowed to what his patent describes.[2] Breton's first name does not appear in his patent. No source consulted counts how many drawboys and weavers lost work or moved into designing and card punching.[6]",
   "sources": [
     {
-      "citation": "Computer History Museum, The Storage Engine, \"1801: Punched cards control Jacquard loom\"",
-      "url": "https://www.computerhistory.org/storageengine/punched-cards-control-jacquard-loom/",
-      "note": "Concise account of the invention and its later significance for data storage."
+      "citation": "Joseph Marie Jacquard, \"Brevet d'invention de dix ans, pour une machine destinée à suppléer le tireur de lacs, dans la fabrication des étoffes brochées et façonnées,\" French patent no. 245, 23 December 1801, in Description des machines et procédés spécifiés dans les brevets d'invention, de perfectionnement et d'importation, dont la durée est expirée, vol. 4 (Paris: Madame Huzard, 1820), 62–72.",
+      "url": "https://archive.org/details/descriptiondesm00metigoog",
+      "note": "Primary source. Jacquard's 1801 patent: its date, number, title, his list of the drawloom's drawbacks, and a mechanism of hooks, detents, and treadles with no punched cards."
     },
     {
-      "citation": "Wikipedia, \"Joseph Marie Jacquard\"",
-      "url": "https://en.wikipedia.org/wiki/Joseph_Marie_Jacquard",
-      "note": "Biographical detail on the loom's development and weaver opposition."
+      "citation": "Breton, \"Brevet de perfectionnement de cinq ans, pour un perfectionnement fait au mécanisme dit à la Jacquard, destiné à remplacer le tireur de lacs, dans la fabrication des étoffes façonnées,\" French patent, 28 February 1815, in Description des machines et procédés spécifiés dans les brevets d'invention, de perfectionnement et d'importation, dont la durée est expirée, vol. 8 (Paris: Madame Huzard, 1824), 134–139.",
+      "url": "https://archive.org/details/descriptiondesm01chrigoog",
+      "note": "Primary source. Breton's 1815 improvement patent, describing separate cylinders for pattern and ground cards and the removal of levers and counterweights."
     },
     {
-      "citation": "Science and Industry Museum, \"Programming patterns: the story of the Jacquard loom\"",
+      "citation": "Société d'encouragement pour l'industrie nationale, \"Rapport des commissaires nommés par le conseil d'administration de la Société d'encouragement, pour l'examen des machines à fabriquer les filets pour la pêche,\" Bulletin de la Société d'encouragement pour l'industrie nationale 2, no. 20 (Ventôse an XII [February–March 1804]): 157–158.",
+      "url": "https://cnum.cnam.fr/PDF/cnum_BSPI.2.pdf",
+      "note": "Primary source. The Paris society paid Jacquard 150 francs to come from Lyon to demonstrate his net-loom model and its commissioners recommended its 1,000-franc prize for him."
+    },
+    {
+      "citation": "Charles Babbage, Passages from the Life of a Philosopher (London: Longman, Green, Longman, Roberts, & Green, 1864), 116–117.",
+      "url": "https://archive.org/details/passagesfromlife00babb",
+      "note": "Primary source. Babbage on the division between pattern designers and card punchers and on the analogy between the Jacquard loom and the Analytical Engine."
+    },
+    {
+      "citation": "Musée des arts et métiers (Cnam), \"Jacquard mechanical loom, Joseph Marie Jacquard,\" collection record, Google Arts & Culture.",
+      "url": "https://artsandculture.google.com/asset/jacquard-mechanical-loom-joseph-marie-jacquard/zwEV3xwu7A1p6Q?hl=en",
+      "note": "Museum record giving the 23 December 1801 patent, the mechanism's aim of doing away with the drawboy, silk workers' fear of losing their jobs, and later improvements."
+    },
+    {
+      "citation": "Science and Industry Museum (Science Museum Group), \"Programming patterns: the story of the Jacquard loom,\" Manchester.",
       "url": "https://www.scienceandindustrymuseum.org.uk/objects-and-stories/jacquard-loom",
-      "note": "Museum account of the loom's mechanism, adoption timeline, and Breton's fix."
+      "note": "Museum account of the drawboy, unskilled operation, the designer and card maker, spread to Lancashire by the 1820s, and the Manchester Guardian's 1836 count of 7,000 to 8,000 looms."
+    },
+    {
+      "citation": "Marc Allégret, \"Jacquard, Joseph Marie (1752–1834), mécanicien-tisserand,\" Revue du Souvenir Napoléonien, no. 433 (February–March 2001): 78, reproduced by the Fondation Napoléon.",
+      "url": "https://www.napoleon.org/histoire-des-2-empires/biographies/jacquard-joseph-marie-1752-1834-mecanicien-tisserand/",
+      "note": "Biography giving the 1801 bronze medal, the 1803 Conservatoire posting and Vaucanson loom, the use of punched pasteboard, the April 1805 visit and decree, the canuts' hostility, and the 1806 and 1811 loom deliveries."
+    },
+    {
+      "citation": "Computer History Museum, \"1801: Punched cards control Jacquard loom,\" The Storage Engine.",
+      "url": "https://www.computerhistory.org/storageengine/punched-cards-control-jacquard-loom/",
+      "note": "Museum timeline dating the punched-card loom to 1801 and recording Babbage's 1837 card plans, Hollerith's 1890 census tabulator, and IBM's 1928 80-column card."
+    },
+    {
+      "citation": "J. A. N. Lee, \"Joseph-Marie Jacquard,\" in Computer Pioneers (Los Alamitos, CA: IEEE Computer Society Press, 1995).",
+      "url": "https://history.computer.org/pioneers/jacquard.html",
+      "note": "Biographical entry reporting that Jacquard fled weavers' anger, and repeating the account of a net loom built in England for the London Society of Arts."
     }
   ]
 },
   {
   "id": "trevithick-penydarren-steam-locomotive",
   "title": "Trevithick's Penydarren Locomotive",
-  "subtitle": "The first steam engine to haul a load along rails won a bet, broke the rails it ran on, and was quietly repurposed as a stationary hammer.",
+  "subtitle": "Richard Trevithick's engine hauled 10 tons of iron along the Penydarren tramroad in 1804, cracked the cast-iron plates it ran on, and ended up working as a stationary engine at the ironworks.",
   "category": "work-and-materials",
   "theme": "transport",
   "scale": "city-regional-authority",
@@ -5042,39 +5287,54 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "A steam locomotive built by Richard Trevithick using his high-pressure engine design, run on the tramroad of the Penydarren ironworks.[1][2] On 21 February 1804 it hauled ten tons of iron, five wagons, and about seventy men nearly ten miles to Abercynon, winning ironmaster Samuel Homfray a 500-guinea wager against a rival.[2]\n\nIt entered a tramroad system built for horses to pull wagons of iron along cast iron rails between the ironworks and the canal, the standard way of moving heavy goods short distances in industrial South Wales at the time.[1][2]",
-    "takeOff": "Its first advocates promised that a single engine, rather than teams of horses, could pull a heavy load of iron and passengers along the existing tramroad, demonstrated publicly through the wager and completed successfully on the first attempt.[2]\n\nThe resistance here was mostly physical rather than social: the locomotive proved too heavy for the cast iron rails it ran on, which cracked and broke under its weight, making regular use impractical.[1][2]",
-    "acceleration": "The successful run and wager win on 21 February 1804 proved the concept publicly, even though the specific engine failed as a practical tool due to the rails, making it the acknowledged first railway journey by steam locomotive rather than the start of a working rail service.[2]\n\nRails would eventually need to be redesigned in stronger materials and shapes before steam locomotives could run reliably and often, a problem not solved at Penydarren itself. The Penydarren engine itself was taken off the rails and converted into a stationary engine driving a forge hammer at the ironworks.[1]",
-    "stabilization": "What people at the time could not yet see was that the basic principle Trevithick had proven, a self-propelled high-pressure engine hauling a load on rails, would take more than two decades of further rail and engine development before it became commercially practical, and that credit for 'the railways' would later attach more to George Stephenson, who built on this earlier foundation, than to Trevithick himself.[1][2]"
+    "predevelopment": "Richard Trevithick, a Cornish engineer, built high-pressure steam engines in competition with Boulton and Watt's low-pressure engines, and had run steam carriages on the road at Camborne in 1801 and in London in 1803.[1] In October 1803 he began building a tramroad locomotive at Samuel Homfray's Penydarren ironworks in Merthyr Tydfil.[1]\n\nThe Penydarren, Dowlais and Plymouth ironworks had built a tramroad from Penydarren to the Glamorganshire Canal at Abercynon in 1802, after a dispute over canal tariffs with Richard Crawshay of Cyfarthfa, the canal company's largest shareholder.[3] Horses pulled the iron wagons along its cast-iron plates.[4][5]",
+    "takeOff": "Trevithick lit the engine's fire on Saturday 11 February 1804 and put it on the tramroad two days later.[2] On 20 February he wrote to Davies Giddy, who had advised him from the beginning, that it was \"much more manageable than horses\" and that a bet of 500 guineas would be decided that week.[2] On 21 February it pulled five wagons carrying 10 tons of iron and seventy men more than nine miles to the canal in four hours and five minutes, stopping while the crew cut down trees and moved rocks.[2] The man who had bet against it rode along, and Trevithick wrote that he \"is satisfied that he has lost the bet.\"[2] Later accounts name the loser as Richard Crawshay and the stake as 1,000 guineas, but in July 1804 Homfray named him as Mr. Hill and the stake as 500 guineas, and wrote that Hill still had not paid because the engine had not brought the empty wagons back as fast as horses did.[1][4]\n\nBoulton and Watt pressed for a bill in Parliament to stop high-pressure engines, arguing that they endangered the public; Trevithick wrote that Homfray went to London to block it, and the government sent engineers from Woolwich and the Admiralty to test the boilers.[2] The 5-ton engine also cracked the cast-iron tram plates.[2][5]",
+    "acceleration": "Trevithick took 10 tons down the tramroad at least twice more by July 1804, while Homfray's letters turned to high-pressure engines rolling iron at Penydarren, winding coal for Lord Dudley, and working for a glover in Worcester.[4] Rees Jones, who fitted the engine, said in 1858 that it often broke the tram plates and the hooks between wagons, that it never ran as a locomotive after its journey down the Basin Road, and that it then worked for several years as a stationary engine.[6] Trevithick had planned a stationary use from the start, writing on 20 February that \"this engine is to work a hammer.\"[2] The tramroad went back to horse-drawn wagons.[5]\n\nIn 1837 Trevithick's son Francis ran locomotives on the same tramways and still had to send platelayers to replace broken plates.[1] In 1850 Henry Crawshay labelled a surviving boiler plate as part of the engine and wrote that it had been made into a planishing-hammer engine at Penydarren.[1]",
+    "stabilization": "In 1812 the owner of Wylam Colliery in Northumberland asked Trevithick for a locomotive; he declined, and William Hedley built engines there that regularly drew eight loaded coal wagons on plate rails by the grip of their wheels alone.[1] In 1836 Hedley wrote to Dr. Lardner, who had called George Stephenson \"the father of the locomotive engine\" in a lecture, to object.[1] About ten years later Prime Minister Robert Peel gave Stephenson the same title in a toast at the opening of the Trent Valley Railway; Francis Trevithick, who was present, wrote that he rose to claim it for his father and that Thomas Brassey stopped him.[1]"
   },
   "questionsForPresent": [
-    "When a demonstration proves a concept but the concept still fails practically for an unrelated reason, like the rails here, how does history later decide whether to credit that demonstration as 'the first' of something?[1][2]",
-    "How many decades typically separate a proof of concept from a version of the same idea that is actually practical to use every day?"
+    "Homfray's opponent refused to pay because the engine did not return as fast as horses; who sets the terms of a demonstration, and does a test against the old method measure what matters?[4]",
+    "Lardner and Peel credited Stephenson, who built locomotives that ran regularly, over Trevithick, who first ran one on rails; when should credit go to the first demonstration and when to the first working service?[1]"
   ],
-  "caution": "Some general accounts label Trevithick's earlier 1801 and 1803 steam road carriages as 'the first locomotive,' while the Penydarren engine of 1804 is specifically the first to run on rails; this case follows the Museum Wales framing of the 1804 Penydarren run as the first railway journey by steam locomotive.[1][2]",
-  "uncertaintyNotes": "Sources agree on the February 1804 date and the roughly nine to ten mile distance but give slightly different figures for the load and passenger count; this case follows Museum Wales's figures.[1][2]",
+  "caution": "Trevithick's steam carriages ran on roads at Camborne in 1801 and in London in 1803, and some accounts call these the first locomotives; the Penydarren engine of 1804 is the first recorded steam locomotive to run on rails.[1][3]",
+  "uncertaintyNotes": "Rees Jones's 1858 recollection says the engine ran off the road on its journey down the Basin Road and was brought back by horses, while Trevithick's letter of 22 February 1804 says a broken axle bolt let the water out four miles into the return trip; the case follows Trevithick's letter for the 21 February run. Trevithick wrote before the run that the engine was meant to work a hammer, so its stationary use was planned, not a fallback. No source opened for this case dates when steam haulage on rails became commercially practical, so the case does not give a date.",
   "sources": [
     {
-      "citation": "Amgueddfa Cymru, National Museum Wales, \"Richard Trevithick's steam locomotive\"",
-      "url": "https://museum.wales/blog/1012/Richard-Trevithickrsquos-steam-locomotive/",
-      "note": "Museum account of the Penydarren locomotive, the wager, and its fate."
+      "citation": "Francis Trevithick, *Life of Richard Trevithick, with an Account of His Inventions*, vol. 1 (London: E. & F. N. Spon, 1872), 106–107, 157–179, 202–203.",
+      "url": "https://archive.org/details/liferichardtrev03trevgoog",
+      "note": "Biography by Trevithick's son, with documents he collected: the 1801 Camborne and 1803 London steam carriages, the October 1803 start at Penydarren, John Ellis's account naming Crawshay and a 1,000-guinea bet, Henry Crawshay's 1850 boiler-plate note, his own 1837 work on the same tramways, and William Hedley's 1836 letter and Peel's toast to Stephenson as 'father of the locomotive engine.'"
     },
     {
-      "citation": "Wikipedia, \"Richard Trevithick\"",
-      "url": "https://en.wikipedia.org/wiki/Richard_Trevithick",
-      "note": "Biographical detail on the Penydarren run and later recognition."
+      "citation": "Richard Trevithick to Davies Giddy, letters of 16, 20 and 22 February 1804, printed in Francis Trevithick, *Life of Richard Trevithick*, vol. 1 (London: E. & F. N. Spon, 1872), 159–162.",
+      "url": "https://archive.org/details/liferichardtrev03trevgoog",
+      "note": "Primary source. Trevithick's own reports of the first trials, the 500-guinea bet, the 21 February run (10 tons, five wagons, seventy men, above nine miles, four hours five minutes), the 5-ton weight, the plan for the engine to work a hammer, and Boulton and Watt's push for a bill against high-pressure engines."
     },
     {
-      "citation": "steamlocomotives.org, \"Penydarren, Trevithick's 1804 First Steam Railway Locomotive\"",
-      "url": "https://www.steamlocomotives.org/locomotives/penydarren",
-      "note": "Technical detail on the locomotive's design and rail-breaking problem."
+      "citation": "Glamorgan-Gwent Archaeological Trust, \"019 Penydarren Tramroad Corridor,\" *Merthyr Tydfil Historic Landscape Characterisation* (Glamorgan-Gwent Archaeological Trust for Cadw), archived by Heneb.",
+      "url": "https://heneb.org.uk/archive/ggat/cadw/historic_landscape/Merthyr_Tydfil/English/Merthyr_019.htm",
+      "note": "Heritage record that the Penydarren tramroad to Abercynon was built in 1802 by the Penydarren, Dowlais and Plymouth ironworks after a tariff dispute with Richard Crawshay over the Glamorganshire Canal, and that the 1804 run is the first recorded steam locomotive run on rails."
+    },
+    {
+      "citation": "Samuel Homfray to Davies Giddy, 10 July 1804, printed in Francis Trevithick, *Life of Richard Trevithick*, vol. 1 (London: E. & F. N. Spon, 1872), 170.",
+      "url": "https://archive.org/details/liferichardtrev03trevgoog",
+      "note": "Primary source. Homfray reports that Trevithick took 10 tons down the tramroad twice more, that Mr. Hill had not yet allowed the 500 guineas because the engine did not bring the empty trams back in the time horses took, and that the high-pressure engine was at work on the rolling mill."
+    },
+    {
+      "citation": "Institution of Mechanical Engineers Archive, \"Trevithick rail section,\" cast iron, archive reference IME/13/7/19.",
+      "url": "https://archives.imeche.org/collection/trevithick-rail-section",
+      "note": "Collection record stating that the rails broke under the roughly 5-tonne engine and that the tramroad returned to horse-drawn wagons."
+    },
+    {
+      "citation": "Rees Jones, statement dated Dowlais, 9 September 1858, *Mining Journal*, 2 October 1858, printed in Francis Trevithick, *Life of Richard Trevithick*, vol. 1 (London: E. & F. N. Spon, 1872), 177–178.",
+      "url": "https://archive.org/details/liferichardtrev03trevgoog",
+      "note": "Primary source (recollection 54 years later). The fitter who assembled the engine says it often broke tram plates and wagon hooks, never ran as a locomotive after its journey down the Basin Road, and then worked for several years as a stationary engine."
     }
   ]
 },
   {
   "id": "municipal-water-filtration-paisley",
   "title": "Municipal water filtration",
-  "subtitle": "A Scottish mill town began filtering drinking water for taste and clarity decades before anyone knew filtration also removed the germs that caused disease.",
+  "subtitle": "A Paisley bleacher began selling sand-filtered river water to the town in 1804, decades before anyone knew that sand filters also removed the bacteria that caused cholera.",
   "category": "the-body",
   "theme": "public-health",
   "scale": "city-regional-authority",
@@ -5087,49 +5347,59 @@ export const cases: Case[] = [
     "label": "Paisley, Scotland",
     "latitude": 55.8462,
     "longitude": -4.4247,
-    "role": "Site of the first citywide slow sand filtration system, built in 1804"
+    "role": "Where bleacher John Gibb built a filter in 1804 and carted the filtered water to households across the town"
   },
   "relatedLocations": [
     {
       "label": "Greenock, Scotland",
       "latitude": 55.9497,
       "longitude": -4.7654,
-      "role": "Where Thom's later water supply and filtration system was built, and still partly operates today"
+      "role": "Where Robert Thom's self-cleaning sand filters went into service in 1827 as part of the Shaws Water scheme"
     },
     {
       "label": "London, England",
       "latitude": 51.5074,
       "longitude": -0.1278,
-      "role": "Where the Chelsea Waterworks Company installed a slow sand filter in the late 1820s, and where John Snow's 1854 investigation later linked contaminated water to cholera"
+      "role": "Where James Simpson's sand filter for the Chelsea Waterworks Company entered service in 1829, where the Metropolis Water Act 1852 required the water companies to filter domestic supply, and where John Snow traced the 1854 Broad Street cholera outbreak to a pump"
     }
   ],
   "course": {
-    "predevelopment": "A citywide system for passing drinking water through beds of sand before it reached households, built by engineer Robert Thom and John Gibb in Paisley, Scotland, in 1804.[1] It is described as the first facility anywhere to filter water for an entire town rather than a single household or building.[3]\n\nIt entered towns where households drew water directly from rivers, wells, or shallow reservoirs, judged mainly by whether it looked and tasted clean.[3] No one yet had a working theory connecting dirty water to disease; filtration was sold and understood as a matter of clarity and taste, not health.[3]",
-    "takeOff": "Thom's slow sand filter promised clear, good-tasting water delivered to an entire town rather than fetched household by household, using a passive process that needed no chemicals or machinery.[1] The technique impressed enough that Thom went on to design a similar water supply for Greenock, still partly in use today.[1]\n\nBecause the benefits were framed around appearance and taste rather than health, adoption elsewhere was slow.[3] Decades later, even after cholera outbreaks pushed some cities toward filtration, officials in other places still doubted that water carried disease at all; as late as 1873 the president of New York's health board argued that flowing rivers purified themselves naturally.[3]",
-    "acceleration": "Cholera epidemics in Britain from the 1840s onward, and the growing, though still contested, recognition that contaminated water spread disease, turned filtration from a matter of taste into a matter of public health. That shift culminated in Britain's 1852 law requiring filtration of London's drinking water and, over subsequent decades, in similar requirements across other cities.[1][3]\n\nTowns had to build and pay for permanent civic infrastructure, reservoirs, filter beds, and pipe networks, and hand responsibility for water quality to engineers and municipal authorities instead of leaving it to individual households and their own wells.[1] In Britain this shift eventually became law: municipal water filtration was made obligatory nationwide in 1852.[1]",
-    "stabilization": "Nobody in 1804 knew that Thom's sand beds were also removing the microorganisms that caused waterborne disease. Slow sand filtration works partly through a biological layer that forms on the sand's surface, and it took most of a century, and John Snow's 1854 investigation of a London cholera outbreak tied to a contaminated pump, before anyone understood that filtering for clarity had also been filtering out the cause of epidemics.[2][3]"
+    "predevelopment": "In 1803 John Gibb, who owned a bleachery on the River Cart just above Paisley, ordered a steam engine from Boulton & Watt, and his filter was probably working by midsummer 1804.[2] The Cart carried waste from printfields, lime works, and copperas and alum works, which made its water unfit for bleaching, so Gibb filtered it through a trench of chipped freestone and then through concentric rings of gravel and sand into a central basin.[1] Robert Boog, minister of Paisley Abbey, wrote that filtering water was \"not uncommon\" but had perhaps nowhere been done so thoroughly.[1] James Peacock had patented a graded-sand filter in England in 1791.[2]\n\nPaisley then had more than 20,000 inhabitants, who, Sir John Sinclair wrote in introducing Boog's letter, had suffered from \"the unwholesomeness of their water.\"[1] Nobody had tested Gibb's water chemically; Boog judged it \"to the eye and the taste\" perfectly pure, and noted that boiled river water left a thick sediment while the filtered water left none.[1]",
+    "takeOff": "Gibb sold his surplus to the town: two carts, each carrying a cask of about 480 gallons, went through Paisley seven times a day, and two pails of water cost a halfpenny, later three farthings.[1] Boog wrote that \"all who value health\" would pay the price, and that the scheme showed no town near a river need lack good water.[1] In Glasgow, the Glasgow Water Works Company began piping filtered Clyde water to customers in 1807 and the rival Cranston Hill Water Works Company in 1808, but their filters clogged and failed one after another.[2]\n\nRobert Thom, a cotton-mill owner at Rothesay, attributed the Glasgow failures to sediment lodging between the grains of sand and designed a filter cleaned by reversing the flow of water.[2] His filters went into service at Greenock in late 1827, and James Simpson's sand filter for the Chelsea Waterworks Company in London began operating on 14 January 1829.[2] Thom built larger filters for a piped supply to Paisley, first delivered on 13 July 1838.[2] In 1843 B. G. Sloper, probably an agent for a rival patented filter, told the Commissioners for Inquiring into the State of Large Towns that reverse flow removed less than a tenth of the dirt from Thom's filters.[2]",
+    "acceleration": "The Metropolis Water Act received royal assent on 1 July 1852.[3] It required every water company to \"effectually filter\" all water supplied within London for domestic use from 31 December 1855, barred the companies from taking domestic water from the Thames below Teddington Lock from August 1855 (August 1856 for the Chelsea company), and allowed the Board of Trade to appoint inspectors to report on new sources of supply.[3] The Act applied only to London.[3]\n\nIn 1855 John Snow argued that cholera spread through water contaminated with sewage, and wrote that the Thames water London's companies were beginning to draw from above Teddington would probably be safe to drink \"owing to filtration, and especially to its detention in large reservoirs.\"[5] London began regular chemical examinations of its water supplies in 1858.[4]",
+    "stabilization": "Simpson's design, cleaned by scraping off the top layer of sand, became the standard slow sand filter in Britain and abroad; Thom's reverse-flow design was copied in only a few places, most of them in Scotland.[2] When these filters were built, nobody knew that pathogenic bacteria existed, and engineers treated the sand bed as a mechanical strainer for mud and suspended solids.[4] Slow sand filters work partly through a film of bacteria that grows on the sand grains, which is why engineers later called them \"biological\" filters.[4]\n\nIn September 1854 Snow traced more than 500 cholera deaths near Broad Street, Soho, to the water of a single street pump.[5] London extended its water examinations to bacteriological tests in 1885, and in 1892 cholera killed more than 7,500 people in Hamburg, which drank settled but unfiltered Elbe water, while neighbouring Altona, which filtered all of its supply from the same river, escaped almost entirely.[4]"
   },
   "questionsForPresent": [
-    "Thom's filter worked for decades before anyone could explain the mechanism that made it work. What technologies in use today might be doing something beneficial, or harmful, that current understanding cannot yet detect or explain?[2]",
-    "Responsibility for water safety shifted from individual households to municipal engineers and government. When a similar shift in responsibility happens for a new technology, who ends up accountable if something goes wrong, and how long does it take institutions to catch up?[1]"
+    "Slow sand filters removed disease-causing bacteria for decades before anyone knew the bacteria existed.[4] What technologies in use today might be doing something beneficial, or harmful, that current measurements cannot yet detect?",
+    "The Metropolis Water Act 1852 made private water companies legally responsible for filtering London's water and gave the Board of Trade power to inspect their new sources.[3] When a new technology moves responsibility for safety from households to companies or government, who is held accountable when it fails?"
   ],
-  "caution": "The claim that Paisley's 1804 filter was the first citywide water filtration system is repeated across multiple sources but is difficult to verify against a wider international record; other towns may have built comparable small-scale systems earlier. This case is related to, but distinct from, this project's existing case on germ theory and hospital antisepsis: filtration in Paisley preceded germ theory by decades and was not undertaken to fight disease.",
-  "uncertaintyNotes": "Sources describe Thom's motivation as primarily aesthetic, taste and clarity, rather than medical, and credit both Robert Thom and John Gibb with parts of the filter's design; the exact division of credit between them is not fully resolved here.",
+  "caution": "M. N. Baker called Gibb's filter the first known filter to supply an entire town anywhere in the world, but Gibb delivered the water by cart rather than through pipes, and Boog himself wrote in 1807 that filtering water was \"not uncommon.\"[1][2] Earlier or comparable installations elsewhere may be unrecorded.",
+  "uncertaintyNotes": "The 1804 filter was designed and built by John Gibb; Robert Thom's Paisley filters date from 1838, and the claim that Thom built Paisley's first filter has been corrected. The Metropolis Water Act 1852 applied only to London, so the claim that filtration became obligatory across Britain in 1852 has been corrected. The motive is narrowed: Gibb filtered for his bleachery, and Boog's 1807 account presents the town supply as a matter of health as well as taste and clarity. The claims that Greenock's system is still partly in use and that a New York health official denied waterborne disease in 1873 were cut because no acceptable source for them was found. How long Gibb carted water to the town is not recorded.",
   "sources": [
     {
-      "citation": "Wikipedia, \"Robert Thom (engineer)\"",
-      "url": "https://en.wikipedia.org/wiki/Robert_Thom_(engineer)",
-      "note": "Overview of Thom's water engineering career and the Paisley filtration system."
+      "citation": "Robert Boog, letter describing the Paisley water supply, in Sir John Sinclair, *The Code of Health and Longevity; or, a Concise View of the Principles Calculated for the Preservation of Health, and the Attainment of Long Life*, vol. 1 (Edinburgh: A. Constable & Co., 1807), 204–205.",
+      "url": "https://wellcomecollection.org/works/pptyaqe7",
+      "note": "Primary source. A Paisley minister's contemporary description of Gibb's filter, its construction, the carted delivery and prices, and how the water was judged."
     },
     {
-      "citation": "University of Strathclyde, \"Robert Thom: Inventor of water filtration system\"",
-      "url": "https://www.strath.ac.uk/alumni/alumnusalumnaoftheyearaward/alumniinhistory/robertthom/",
-      "note": "Detail on the 1804 Paisley filter, its mechanism, and its legacy including Britain's 1852 filtration law."
+      "citation": "M. N. Baker, *The Quest for Pure Water: The History of Water Purification from the Earliest Records to the Twentieth Century* (New York: American Water Works Association, 1948), chap. 5, \"British Contributions to Filtration,\" 64–98.",
+      "url": "https://www.waterworkshistory.us/bio/Baker/1948British.pdf",
+      "note": "Gibb's 1804 filter and the Boulton & Watt correspondence, the Glasgow companies' filters, Thom's Greenock (1827) and Paisley (1838) filters, Simpson's Chelsea filter of 1829, Peacock's 1791 patent, and Sloper's 1843 testimony."
     },
     {
-      "citation": "Wikipedia, \"History of municipal treatment of drinking water\"",
-      "url": "https://en.wikipedia.org/wiki/History_of_municipal_treatment_of_drinking_water",
-      "note": "Broader context on early filtration, its aesthetic motivation, and the later link to germ theory and John Snow's cholera work."
+      "citation": "*An Act to make better Provision respecting the Supply of Water to the Metropolis* (Metropolis Water Act), 15 & 16 Vict. c. 84 (1852), ss. 1–5.",
+      "url": "https://www.legislation.gov.uk/ukpga/Vict/15-16/84/contents",
+      "note": "Primary source. The statute's filtration requirement from 31 December 1855, the Teddington Lock limit, and Board of Trade inspection, all applying to the Metropolis."
+    },
+    {
+      "citation": "L. Huisman and W. E. Wood, *Slow Sand Filtration* (Geneva: World Health Organization, 1974), chap. 2, \"Filtration of Water Supplies,\" 15–18.",
+      "url": "https://web.archive.org/web/20160304040411/http://www.who.int/water_sanitation_health/publications/ssf2.pdf",
+      "note": "Early understanding of the slow sand filter as a mechanical strainer, the biological film on the sand, London's water examinations from 1858 and 1885, and the 1892 Hamburg and Altona comparison."
+    },
+    {
+      "citation": "John Snow, *On the Mode of Communication of Cholera*, 2nd ed. (London: John Churchill, 1855), 38–55, and \"Measures Required for the Prevention of Cholera.\"",
+      "url": "https://archive.org/details/b28985266",
+      "note": "Primary source. Snow's account of the 1854 Broad Street outbreak and his comments on filtration and London's new supplies from above Teddington."
     }
   ]
 },
@@ -5141,7 +5411,7 @@ export const cases: Case[] = [
   "theme": "farming-and-food-supply",
   "scale": "international-transnational-network",
   "reversibility": "effectively-irreversible",
-  "researchStatus": "research-backed-sources-linked",
+  "researchStatus": "prototype-verification-in-progress",
   "period": "c. 1795-1810",
   "periodStartYear": 1795,
   "geography": "France, then England and beyond",
@@ -5156,48 +5426,73 @@ export const cases: Case[] = [
       "label": "London, England",
       "latitude": 51.5074,
       "longitude": -0.1278,
-      "role": "Where Peter Durand patented a tin-can version of Appert's method in 1810, later supplied to the Royal Navy"
+      "role": "Where Peter Durand patented a method of preserving food in 1810 and the firm of Donkin, Hall and Gamble later made tinned food"
     }
   ],
   "course": {
-    "predevelopment": "A method of preserving food by cooking it inside a sealed glass jar, developed over roughly 14 years of experimentation by French confectioner Nicolas Appert and presented to the French government in 1809.[1][2]\n\nIt entered a world where fresh food spoiled within days and armies, sailors, and city populations depended on salting, drying, or smoking, methods that changed food's taste and nutritional value and still left it vulnerable to spoilage over long voyages or campaigns.[2]",
-    "takeOff": "The French government offered a 12,000-franc prize for a cheap, reliable way to preserve food for Napoleon's army, and Appert's jars won it in 1810 after his method proved food could last for months, even years, without spoiling.[1][2] He published the first book ever devoted to food preservation the same year.[1]\n\nAppert could not explain why his method worked and mistakenly believed the boiling simply drove out the air that caused spoilage, an explanation that would not be corrected until Louis Pasteur's research on microorganisms roughly fifty years later.[2][3] Without a scientific mechanism, the method spread as a practical craft rather than an accepted science.[2]",
-    "acceleration": "Once Peter Durand's tin-can version reached the Royal Navy in the 1810s, canning shifted from a French confectioner's prize-winning trick to a standard tool of military and naval provisioning, and from there spread into civilian food supply over the following decades.[3]\n\nWithin a year, English inventor Peter Durand patented a version using tin-coated iron canisters instead of glass, and by 1813 a London factory built on his patent was supplying canned food to the Royal Navy.[3] Food production had to add a whole new industrial step, sealing and heat-processing, and military and naval logistics began planning around food that could travel for months.[3]",
-    "stabilization": "Neither Appert nor his early imitators understood that heat was killing microorganisms and that the seal was keeping new ones out. That mechanism stayed unknown until Pasteur's work on microbial spoilage decades later gave canning a scientific explanation for something it had already been doing successfully for half a century.[2][3]"
+    "predevelopment": "Nicolas Appert had worked in the shops of confectioners, distillers, and grocers and in the cellars of Champagne before he began experimenting with food preservation in 1795.[2][3] His method was to seal food in glass bottles or jars, cork them, and heat them in a bath of boiling water.[2]\n\nIn the winter of 1806–1807 Appert sent preserved food to France's Atlantic naval ports.[3] At Brest the Council of Health reported on provisions that had lain three months in the roads and on others sent to sea for four months and ten days, which had not changed.[2]",
+    "takeOff": "Appert submitted his process to the Bureau consultatif des Arts et Manufactures, whose members, including the chemist Joseph Louis Gay-Lussac, certified that it matched the experiments Appert had carried out before them.[2] On 30 January 1810 the Minister of the Interior, Montalivet, granted Appert 12,000 francs. The only condition was that Appert print a description of the process at his own expense and deliver 200 copies.[2][3] According to Appert's biographer Jean-Paul Barbier, Montalivet had offered him the choice between a patent and this award.[3] Appert's book, *L'Art de conserver, pendant plusieurs années, toutes les substances animales et végétales*, appeared in Paris the same year.[1]\n\nAppert wrote that fire changed the composition of food and slowed its decay, and that keeping air out of the vessel was \"a precaution of the utmost importance to the success of the operation.\"[2]",
+    "acceleration": "In 1810 Peter Durand took out British patent 3372 for \"a Method of preserving Animal Food, Vegetable Food, and other perishable Articles.\"[4][5] Letters to Sir Joseph Banks and the diary of Sir Charles Blagden place the Frenchman Philippe de Girard in London in early 1811, showing preserved food, and the historian Norman Cowell argues from them that Girard joined the tin can to Appert's process and that Durand acted as his British agent.[4]\n\nDurand sold the patent to Bryan Donkin and John Hall of London, who developed tinplated iron containers and set up a canning factory.[5] A tin made by Bryan Donkin and Company in London in 1812 survives in the Science Museum Group collection.[6] By 1814 the patent was being worked by the firm of Donkin, Hall, and Gamble.[4] In 1823 the firm made tins, one believed to have held roast veal, for William Parry's 1824 Arctic expedition in search of the North West Passage.[7]",
+    "stabilization": "For nearly fifty years nobody could say for certain why heating food in a sealed container preserved it. Louis Pasteur then showed that microorganisms such as bacteria cause food spoilage and that heat kills them.[8]"
   },
   "questionsForPresent": [
-    "Appert's method worked reliably for fifty years before anyone could explain why. How should institutions decide when to adopt a technology that clearly works but whose mechanism is not yet understood?[2]",
-    "Canning began as a solution to a specific problem, feeding Napoleon's army, and ended up reshaping how everyone eats. What technologies developed for a narrow purpose today might end up changing daily life in ways their inventors did not anticipate?"
+    "Appert's method worked for nearly fifty years before Pasteur's work on microorganisms explained it. How should governments decide whether to adopt a technology that works when nobody yet knows why?[8]",
+    "France's Minister of the Interior valued Appert's process for sea voyages, and by 1823 a London firm was tinning food for an Arctic expedition.[2][7] Which technologies built today for naval, military, or expedition use are likely to reach ordinary kitchens?"
   ],
-  "caution": "The broad sequence, Appert's prize-winning method, Durand's tin-can patent, and Royal Navy adoption, is well documented across multiple sources. The precise account of why the 1810 patent credited an unnamed 'foreigner' rather than Appert directly is murkier and involves a disputed identification of a second French contributor, which this case does not resolve.",
-  "uncertaintyNotes": "Sources agree Appert worked for years before his 1809 presentation but give varying start dates for his experiments, roughly the mid-to-late 1790s. This case uses that range rather than a single precise year.",
+  "caution": "Who first put Appert's process into tin cans is disputed. Peter Durand held the 1810 British patent, but Norman Cowell argues from letters to Sir Joseph Banks and Sir Charles Blagden's diary that Philippe de Girard developed the tin-can version and used Durand as his agent.[4][5] The year Donkin, Hall, and Gamble began supplying the Royal Navy could not be confirmed in an accessible source, so this case dates only the firm's 1823 tins for Parry's Arctic expedition.",
+  "uncertaintyNotes": "The claim that Appert won a prize competition set for Napoleon's army was removed; the minister's letter printed in Appert's book grants the 12,000 francs as a reward on condition that he publish the method. The claim that Appert believed boiling only drove out air was replaced with his own stated explanation, which credits both heat and the exclusion of air. The claim that Appert's was the first book on food preservation was cut for lack of a source. The claim that a London factory was supplying the Royal Navy by 1813 was narrowed to the dated Donkin tins of 1812 and 1823. A paragraph on salting, drying, and smoking before canning, and one on canning's effect on military logistics, were cut for lack of a source.",
   "sources": [
     {
-      "citation": "Wikipedia, \"Nicolas Appert\"",
-      "url": "https://en.wikipedia.org/wiki/Nicolas_Appert",
-      "note": "Biography and account of his method, the French prize, and his 1810 publication."
+      "citation": "Nicolas Appert, *L'Art de conserver, pendant plusieurs années, toutes les substances animales et végétales: ouvrage soumis au Bureau consultatif des Arts et Manufactures, revêtu de son approbation, et publié sur l'invitation de S. Exc. le Ministre de l'Intérieur* (Paris: Patris et Cie, 1810), xxxii, 116 pp. Digitized copy from University of Leeds Library, Wellcome Collection.",
+      "url": "https://wellcomecollection.org/works/n4qmmn5u",
+      "note": "Primary source. Appert's 1810 book, published in Paris at the minister's invitation after the Bureau's approval."
     },
     {
-      "citation": "Smithsonian Magazine, \"The Father of Canning Knew His Process Worked, But Not Why It Worked\"",
-      "url": "https://www.smithsonianmag.com/smart-news/father-canning-knew-his-process-worked-not-why-it-worked-180961960/",
-      "note": "On Appert's mistaken explanation for his own method and Pasteur's later correction."
+      "citation": "Nicolas Appert, *The Art of Preserving All Kinds of Animal and Vegetable Substances for Several Years*, translated from the French, 2nd ed. (London: Black, Parry, and Kingsbury, 1812). Project Gutenberg ebook 52551, transcribed from Internet Archive scans.",
+      "url": "https://www.gutenberg.org/ebooks/52551",
+      "note": "Primary source. Appert's background, his four-step process, his statements on fire and the exclusion of air, the Bureau's certificate signed by Gay-Lussac and others, the Brest trials, and Montalivet's letter of 30 January 1810 granting 12,000 francs on condition of publication."
     },
     {
-      "citation": "Wikipedia, \"Canning\"",
-      "url": "https://en.wikipedia.org/wiki/Canning",
-      "note": "Overview of canning's history including Peter Durand's tin-can patent and Royal Navy adoption."
+      "citation": "Jean-Paul Barbier, \"Appert et l'invention de la conserve,\" *Revue du Souvenir Napoléonien*, hors-série 2 (December 2009), extracted from Barbier, *Nicolas Appert, inventeur et humaniste* (Paris: Royer, 1994).",
+      "url": "https://www.napoleon.org/histoire-des-2-empires/articles/appert-et-linvention-de-la-conserve/",
+      "note": "Appert's 1795 start, the 1806–1807 trials at the Atlantic ports, Montalivet's offer of a patent or an award, and the 12,000-franc award conditional on publication."
+    },
+    {
+      "citation": "Norman D. Cowell, \"More Light on the Dawn of Canning,\" *Food Technology* 61, no. 5 (May 2007), Institute of Food Technologists.",
+      "url": "https://www.ift.org/news-and-publications/food-technology-magazine/issues/2007/may/features/more-light-on-the-dawn-of-canning",
+      "note": "Durand's British patent 3372 of 1810, the Banks letters and Blagden diary placing Philippe de Girard in London in 1811, Cowell's argument that Durand was Girard's agent, and Donkin, Hall, and Gamble working the patent by 1814."
+    },
+    {
+      "citation": "Ruth Levitt, \"Tin Cans and Patents,\" *Prologue* 45, nos. 3/4 (Fall/Winter 2013), U.S. National Archives and Records Administration.",
+      "url": "https://www.archives.gov/publications/prologue/2013/fall-winter/tin-cans-and-patents",
+      "note": "The wording of Durand's 1810 patent, and Durand's sale of it to Bryan Donkin and John Hall, who developed tinplated containers and set up a canning factory."
+    },
+    {
+      "citation": "Science Museum Group, \"Tin can used for the early preservation of food, Bryan Donkin and Co., London, England, 1812,\" object no. 2008-29, Bryan Donkin Archive Trust.",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8097425/tin-can-used-for-the-early-preservation-of-food",
+      "note": "A surviving tin made by Bryan Donkin and Company in London in 1812."
+    },
+    {
+      "citation": "Science Museum Group, \"'World's oldest tin', empty roast veal tin, 1823,\" collection object record.",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8640547/worlds-oldest-tin-empty-roast-veal-tin-1823",
+      "note": "A tin made by Donkin, Hall and Gamble in 1823, believed to have held roast veal, for William Parry's 1824 Arctic expedition."
+    },
+    {
+      "citation": "Anne Trafton, \"Canned, Good,\" *MIT News*, Massachusetts Institute of Technology, January 12, 2011.",
+      "url": "https://news.mit.edu/2011/timeline-canning-0112",
+      "note": "For nearly fifty years no one was sure why heat-and-seal preservation worked, until Pasteur showed that microorganisms cause spoilage and are killed by heat."
     }
   ]
 },
   {
   "id": "miners-safety-lamp-davy",
   "title": "The miner's safety lamp",
-  "subtitle": "A wire-gauze lamp let coal miners carry an open flame through explosive gas, and safety became an argument for digging deeper rather than digging less.",
+  "subtitle": "In late 1815 Humphry Davy and George Stephenson each built a lamp that burned in firedamp without igniting it, and coal owners used it to work deeper seams.",
   "category": "work-and-materials",
   "theme": "energy-and-power",
   "scale": "international-transnational-network",
   "reversibility": "hard-to-reverse",
-  "researchStatus": "research-backed-sources-linked",
+  "researchStatus": "prototype-verification-in-progress",
   "period": "1815-1816",
   "periodStartYear": 1815,
   "geography": "North East England, spreading to coalfields across Britain and beyond",
@@ -5216,39 +5511,64 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "A lamp enclosing its flame in a cylinder of fine wire gauze, designed by chemist Humphry Davy so that a candle-strength light could burn in coal mines without igniting the explosive firedamp gas that collected underground.[1]\n\nIt entered coal mines lit by open flame candles and lamps, where pockets of methane-laden firedamp gas caused explosions that killed miners regularly, especially as mines pushed into deeper and gassier seams.[1][2]",
-    "takeOff": "Davy's gauze design let the flame burn visibly bluer and brighter near firedamp, warning miners of danger, while the metal gauze absorbed enough heat to keep the flame from igniting the gas outside it.[1] Tested underground at Hebburn Colliery in January 1816, it went into production almost immediately.[1]\n\nAt almost the same time, self-taught engineer George Stephenson independently built a similar lamp at Killingworth Colliery, and the two men became locked in a bitter, public dispute over who deserved credit and the invention's reward money, a dispute that split scientific and working-class opinion along class lines.[1][3]",
-    "acceleration": "Successful underground tests in January 1816 and rapid production turned the lamp from a laboratory prototype into standard mining equipment within months, even as the priority dispute with Stephenson continued to shape how the invention was remembered.[1][3]\n\nMine operators had to adopt a new standard piece of underground equipment and train miners in its use and limitations, since a damaged or badly handled lamp could still ignite gas.[2] Because the lamp made gassy seams survivable to work in, mines began pushing into deeper and more dangerous ground than before, changing what counted as minable coal.[1][2]",
-    "stabilization": "The lamp reduced fatalities per ton of coal mined, but by making deeper and gassier seams workable, it also enabled mining to expand into ground that would previously have been abandoned as too dangerous, so overall risk to the workforce did not fall as much as the improved safety of any single lamp might suggest.[1][2]"
+    "predevelopment": "Before 1815, coal miners worked by the light of candles and other naked flames, which could ignite firedamp, a mixture of methane and air.[1] On 25 May 1812 a firedamp explosion at Felling Colliery, six miles from Killingworth, killed 92 miners.[2] In August 1815 the Reverend Robert Gray, Rector of Bishopwearmouth and a member of the Sunderland Society for the Prevention of Accidents in Coal Mines, asked the chemist Humphry Davy to find a safe light for the mines.[2][3]\n\nDavy inspected collieries near Newcastle, then experimented in the basement laboratory of the Royal Institution in London from October to December 1815.[3][4] He found that a firedamp explosion would not pass through narrow metal tubes or fine wire gauze, and reported this to the Royal Society on 9 November 1815.[3] George Stephenson and the chemist Smithson Tennant reached the narrow-tube finding independently.[4]",
+    "takeOff": "Davy's lamp enclosed the flame in a cylinder of wire gauze. In firedamp the cylinder filled with flame, but the burning stayed inside the gauze, which let light out and absorbed heat.[4][5] On 9 January 1816 the Reverend John Hodgson and others tested Davy's lamps at Hebburn Colliery, and the test succeeded.[6] Davy described the lamp to the Royal Society on 11 January, and it went into production soon after.[4][5] John Buddle, who tested the lamps at Wallsend Colliery, urged Davy to patent it, and Davy declined.[7]\n\nGeorge Stephenson, enginewright at Killingworth Colliery, carried his own lamp, which admitted air through narrow tubes, into a gas blower in the mine on 21 October 1815, and tried improved versions there on 4 and 30 November.[8] His supporters claimed priority for him, and from 1816 both camps argued the case in letters to the Newcastle newspapers.[2] The historian Frank James calls it a dispute between \"knight and worker, chemist and engineer\"; Andrew Lacey shows that Stephenson's advocates matched Davy's in the press.[2]",
+    "acceleration": "Davy published his experiments and the gauze lamp in the Royal Society's Philosophical Transactions for 1816.[3][5] Stephenson published his own account in London in 1817, with dated trials at Killingworth, where his lamp was then in use.[8] On 11 October 1817 the north-eastern coal owners, led by John Lambton, presented Davy with a service of plate worth £2,500, and Stephenson's supporters raised a smaller sum for him.[2][6]\n\nOn 1 November 1817 a committee of Stephenson's advocates met again to restate his claim.[2] In 1835 a House of Commons Select Committee on Accidents in Mines credited Davy with originality and cleared Stephenson of plagiarism.[7]",
+    "stabilization": "Deaths per million tons of coal mined fell after 1815 and kept declining gradually, except in 1844, when an explosion at Haswell Colliery, County Durham, killed 95 men and boys.[6] Over the same years the lamp let owners work deeper coal seams, and collieries raised more coal.[4][6]"
   },
   "questionsForPresent": [
-    "The safety lamp cut fatalities per ton of coal but also enabled mining to push into deeper, gassier ground that had previously been avoided. When a safety technology makes a dangerous activity more survivable, how should anyone weigh the resulting expansion of that activity against the safety gain itself?[1][2]",
-    "Davy and Stephenson developed similar lamps independently at nearly the same time, and the dispute over credit split along lines of class and institutional standing. When multiple people converge on a similar solution to an urgent problem, what determines whose version becomes the credited standard?[1][3]"
+    "Davy's lamp cut deaths per million tons of coal and also let owners work deeper seams. When a safety device makes a dangerous job more survivable, how should the gain in safety be weighed against the growth of the dangerous work it allows?[4][6]",
+    "Davy and Stephenson had working lamps within weeks of each other in late 1815, and Davy, the knighted chemist, received the larger reward. When several people solve an urgent problem at the same time, what decides whose version gets the credit?[2][8]"
   ],
-  "caution": "The core narrative, Davy's design, its January 1816 test, and rapid adoption, is well documented in institutional sources. The Davy-Stephenson priority dispute is genuinely contested history and different sources assign credit differently; this case does not take a side.",
-  "uncertaintyNotes": "Figures describing the exact reduction in mining fatalities after the lamp's introduction vary by source and are not independently verified here.",
+  "caution": "Davy's design, the gauze principle and the January 1816 Hebburn test are documented in Davy's own papers and in Royal Institution records.[3][5][6] Credit for the lamp was disputed from late 1815: Stephenson's dated Killingworth trials come from his own 1817 account, which Davy's supporters contested at the time.[2][8]",
+  "uncertaintyNotes": "A claim that the lamp left overall risk to miners largely unchanged was cut, because no source opened here supports it, and the Royal Institution and Frank James both report falling deaths per million tons.[4][6] A sentence on training miners and on the danger of damaged lamps was cut for lack of a source. A claim that the lamp became standard mining equipment within months was cut for the same reason. The 1835 Select Committee report itself was not opened; its finding is cited through Thomas.[7] The sum raised for Stephenson is given as 600 guineas by James and £1,000 by Thomas, so the case says only that it was smaller than Davy's.[6][7]",
   "sources": [
     {
-      "citation": "Royal Institution, \"Humphry Davy's miners' safety lamp\"",
-      "url": "https://www.rigb.org/explore-science/explore/collection/humphry-davys-miners-safety-lamp",
-      "note": "Institutional account of the lamp's design, testing, and mechanism."
-    },
-    {
-      "citation": "Royal Society, \"Sir Humphry Davy and the coal miners of the world\" (Phil. Trans. A, 2015)",
-      "url": "https://royalsocietypublishing.org/rsta/article/373/2039/20140288/114819/Sir-Humphry-Davy-and-the-coal-miners-of-the-world",
-      "note": "Scholarly commentary on Davy's 1816 paper and the lamp's impact on mining."
-    },
-    {
-      "citation": "Science Museum Group Collection, \"Davy Lamps\"",
+      "citation": "Science Museum Group Collection, \"Davy Lamps,\" object no. 1857-208, made 1815, London.",
       "url": "https://collection.sciencemuseumgroup.org.uk/objects/co509748/davy-lamps",
-      "note": "Museum record with background on the lamp's development and adoption."
+      "note": "Museum record stating that miners used candles and naked flames before safety lamps, that firedamp is methane mixed with air, and that these are the first safety lamps used in a coal mine."
+    },
+    {
+      "citation": "Andrew Lacey, \"Rethinking the Distribution of Cultural Capital in the 'Safety Lamp Controversy': Davy vs Stephenson in Letters to the Newcastle Press, 1816-17,\" Journal of Literature and Science 9, no. 2 (2016): 1–18.",
+      "url": "https://doi.org/10.12929/jls.09.2.01",
+      "note": "Peer-reviewed article supporting the Felling explosion of 1812, Gray's request of August 1815, the dispute in the Newcastle press, Frank James's 'knight and worker' description, the £2,500 plate, and the November 1817 Stephenson committee."
+    },
+    {
+      "citation": "Humphry Davy, \"On the Fire-Damp of Coal Mines, and on Methods of Lighting the Mines So as to Prevent Its Explosion,\" Philosophical Transactions of the Royal Society of London 106 (1816): 1–22. Read 9 November 1815.",
+      "url": "https://doi.org/10.1098/rstl.1816.0001",
+      "note": "Primary source. Davy's account of Gray's invitation, his visit to collieries near Newcastle, and his finding that explosions do not pass through narrow tubes or fine wire gauze."
+    },
+    {
+      "citation": "Royal Institution, \"Humphry Davy's miners' safety lamp,\" Royal Institution Collection.",
+      "url": "https://www.rigb.org/explore-science/explore/collection/humphry-davys-miners-safety-lamp",
+      "note": "Collection record supporting the October–December 1815 work at the Royal Institution, the gauze mechanism, independent discovery of the narrow-tube principle, production after the Hebburn test, falling fatalities per million tons, and access to deeper seams."
+    },
+    {
+      "citation": "Humphry Davy, \"An Account of an Invention for Giving Light in Explosive Mixtures of Fire-Damp in Coal Mines, by Consuming the Fire-Damp,\" Philosophical Transactions of the Royal Society of London 106 (1816): 23–24. Read 11 January 1816.",
+      "url": "https://doi.org/10.1098/rstl.1816.0003",
+      "note": "Primary source. Davy's description of the wire-gauze cylinder lamp, which fills with flame in firedamp while combustion stays inside the gauze."
+    },
+    {
+      "citation": "Frank A. J. L. James, \"Safety Underground: Mining and the Miners' Lamp,\" lecture transcript, Gresham College, London, 1 June 2015.",
+      "url": "https://www.gresham.ac.uk/node/12980",
+      "note": "Lecture by the Royal Institution's historian of science supporting the 9 January 1816 Hebburn test, the 1817 plate led by Lambton, access to deeper seams, falling deaths per million tons, the 1844 Haswell explosion, and the 600-guinea figure for Stephenson."
+    },
+    {
+      "citation": "John Meurig Thomas, \"Sir Humphry Davy and the Coal Miners of the World: A Commentary on Davy (1816) 'An Account of an Invention for Giving Light in Explosive Mixtures of Fire-Damp in Coal Mines',\" Philosophical Transactions of the Royal Society A 373, no. 2039 (2015): 20140288.",
+      "url": "https://doi.org/10.1098/rsta.2014.0288",
+      "note": "Peer-reviewed commentary supporting Buddle's trials and Davy's refusal to patent, the £1,000 raised for Stephenson, and the 1835 Select Committee's finding."
+    },
+    {
+      "citation": "George Stephenson, A Description of the Safety Lamp Invented by George Stephenson, and Now in Use at Killingworth Colliery (London: Baldwin, Cradock and Joy, 1817).",
+      "url": "https://archive.org/details/b29302766",
+      "note": "Primary source. Stephenson's dated account of trials of his tube lamp at Killingworth on 21 October, 4 November and 30 November 1815."
     }
   ]
 },
   {
   "id": "stethoscope-mediated-listening",
   "title": "The stethoscope and mediated listening",
-  "subtitle": "A rolled paper tube let a Paris doctor hear a heartbeat without touching his patient, and remade what listening to the body meant.",
+  "subtitle": "In 1816 the Paris physician René Laennec rolled paper into a tube to hear a patient's heart, and in 1819 he published a guide to the chest sounds it carried.",
   "category": "the-body",
   "theme": "medicine-and-surgery",
   "scale": "civilizational-long-horizon",
@@ -5261,43 +5581,54 @@ export const cases: Case[] = [
     "label": "Paris, France",
     "latitude": 48.8566,
     "longitude": 2.3522,
-    "role": "Necker-Enfants Malades Hospital, where Laennec invented the stethoscope in 1816"
+    "role": "Necker Hospital, where Laennec began his stethoscope observations in 1816"
   },
   "relatedLocations": [],
   "course": {
-    "predevelopment": "A cylindrical instrument, first a rolled paper tube and then a wooden cylinder, that let a doctor listen to sounds inside a patient's chest by placing one end against the body and the other against the ear.[1][2]\n\nIt entered a medical practice where physicians diagnosed chest and heart conditions mainly by direct questioning, visual inspection, and occasionally pressing an ear straight against a patient's chest, a method made awkward or impossible with some patients and considered indelicate with others.[2]",
-    "takeOff": "In 1816, René Laennec, treating a patient whose weight and modesty made direct ear-to-chest listening impractical, rolled paper into a tube and discovered that it carried heart sounds more clearly than his own ear could.[2][3] He went on to test cylinders of different materials before settling on boxwood, and published a detailed account of what he could hear through it.[3]\n\nThe instrument asked doctors to trust a new, mediated form of listening over direct physical examination, and to learn an entirely new vocabulary of internal sounds that had no agreed meaning yet.[2] Some physicians were slow to adopt an instrument that put physical distance between doctor and patient rather than closing it.[3]",
-    "acceleration": "Laennec's 1819 publication describing what different chest sounds indicated about disease, based on comparing what he heard in living patients to what he found on autopsy, gave the instrument a systematic clinical foundation rather than leaving it as one doctor's improvised trick.[2][3]\n\nDoctors had to learn to interpret a new range of internal body sounds systematically, and Laennec built much of that vocabulary himself through years of comparing what he heard while a patient was alive to what he found on autopsy after death.[2][3] Medical training eventually made stethoscope use and interpretation a standard, teachable skill rather than an individual doctor's private technique.[2]",
-    "stabilization": "Laennec could not know how far the basic idea, listening to internal sounds through an instrument, would extend. The stethoscope became the direct ancestor of a whole category of diagnostic listening tools, and its introduction of physical distance between doctor and patient anticipated a pattern that would recur with later diagnostic technologies.[2]"
+    "predevelopment": "Before 1816, Paris physicians examined the chest by percussion, the tapping method Leopold Auenbrugger had described and Jean-Nicolas Corvisart revived in a French translation in 1808, and by laying a hand over the heart.[1][2] Laennec wrote that fat and fluid in the tissues often made the heartbeat too faint to feel.[1]\n\nSome physicians pressed an ear directly to the chest over the heart. Laennec found the practice described in no book, wrote that the doctors he saw using it had learned it by tradition, and traced it possibly to a passage of Hippocrates.[1] He judged it awkward for doctor and patient, nearly impracticable in hospitals because of disgust, and scarcely proposable with most women.[1]",
+    "takeOff": "In 1816 Laennec was consulted about a young woman with symptoms of heart disease. Her plumpness made palpation and percussion uninformative, and her age and sex ruled out putting his ear to her chest.[1] Recalling that a pin scratched at one end of a wooden beam can be heard at the other, he rolled a quire of paper into a tight cylinder, placed one end over her heart, and heard the heartbeat more clearly than he ever had with his bare ear.[1] He began a series of observations at the Necker Hospital at once.[1] He tried glass, metal, and an air-filled tube of goldbeater's skin, found that paper, wood, and cane carried sound best, and settled on a wooden cylinder about a foot long, bored through the centre. In his 1819 book he proposed the name stéthoscope.[1]\n\nIn 1821 John Forbes, Laennec's English translator, reported that the Edinburgh professor Dr. Duncan junior and James Clark, who had first described the method to English readers, were the only colleagues he knew who had given it a fair trial.[3] Forbes doubted it would ever come into general use: it took time, troubled patient and physician, and he found something ludicrous in a grave physician listening through a long tube.[3] Duncan wrote to Forbes that the method had at first excited much scepticism and some ridicule, which the accuracy of its diagnoses soon removed.[3]",
+    "acceleration": "Laennec's De l'auscultation médiate (Paris, 1819) matched the sounds he heard in living patients with what he found at autopsy, and named signs still in use, among them râles, egophony, and pectoriloquy.[2][4] For several years he gave each buyer of the book a stethoscope he had made himself.[4]\n\nReviewers between 1816 and 1826 mostly welcomed the stethoscope with enthusiasm as a diagnostic instrument and called the book the most important work on diseases of the chest yet published.[5] Physicians from across Europe came to Paris to learn the method, and as many as 50 doctors waited for Laennec at the Charité Hospital.[2] Forbes's English translation appeared in London in 1821, and Laennec published a revised second edition in 1826, the year he died at 45.[2][3]",
+    "stabilization": "The historian Stanley Reiser attributed the book's success to signs that proved accurate, a technique that was not hard to learn, and an instrument that spared doctor and patient close bodily contact.[4] Forbes had predicted in 1821 that the method would be taken up quickly only in hospitals and the army and navy, and never generally.[3] The other common bedside instruments came decades later: Abraham Verghese and colleagues date the age of the instrument from Hermann von Helmholtz's ophthalmoscope of 1850, followed by the reflex hammer, thermometer, and sphygmomanometer.[4]"
   },
   "questionsForPresent": [
-    "The stethoscope put a physical instrument between doctor and patient at the same moment it made diagnosis more precise. When a new diagnostic tool increases accuracy while also adding distance between a professional and the person they are treating, how should that tradeoff be weighed?[2]",
-    "Laennec had to build an entire vocabulary of new sounds and their meanings before the instrument became clinically useful to anyone but him. What happens during the period when a new source of information exists but the shared expertise needed to interpret it does not yet?[3]"
+    "Laennec's tube let him examine a young woman he could not otherwise have examined, and Reiser credits part of its success to removing ear-to-chest contact. When a new instrument changes how close a professional must come to a client, who should judge whether that is a gain?[1][4]",
+    "Laennec sold his book with a stethoscope because the catalogue of sounds and the instrument were of little use apart. What happens during the period when a new source of information exists but few people are trained to read it?[4]",
+    "Forbes expected English physicians to reject the stethoscope as slow, troublesome, and faintly ridiculous. Which objections to a new diagnostic tool fall away with practice, and which do not?[3]"
   ],
-  "caution": "The core story of Laennec's 1816 improvisation and its development into a clinical tool is well documented and widely repeated across medical history sources. Some details of the originating clinical encounter, including the exact nature of the patient's condition, vary slightly between accounts.",
-  "uncertaintyNotes": "This case relies on secondary historical and encyclopedia sources rather than Laennec's original 1819 publication, which was not directly consulted.",
+  "caution": "The 1816 consultation is known from Laennec's own account in his 1819 book. Some modern accounts add that children signalling with a pin and a wooden beam in the Louvre courtyard gave him the idea; Laennec's book says only that he recalled a well-known fact of acoustics.[1][2]",
+  "uncertaintyNotes": "The claim that Laennec settled on boxwood was cut: his 1819 book describes a wooden cylinder without naming the wood. The claim that some physicians were slow to adopt the instrument because it put distance between doctor and patient was replaced: Forbes records early doubt and ridicule in Britain, while Reiser, as summarised by Verghese and colleagues, argues the instrument made close examination acceptable rather than more distant. The claim that the stethoscope anticipated a later pattern of distancing technologies was cut for lack of a source. The claim that medical training made stethoscope use a standard skill was narrowed to what the sources show: students and physicians coming to Paris to learn it. P. J. Bishop's 1981 survey of reviews was consulted only through its abstract.",
   "sources": [
     {
-      "citation": "Wikipedia, \"Stethoscope\"",
-      "url": "https://en.wikipedia.org/wiki/Stethoscope",
-      "note": "Overview of the instrument's invention and development."
+      "citation": "R. T. H. Laennec, De l'auscultation médiate, ou Traité du diagnostic des maladies des poumons et du coeur, fondé principalement sur ce nouveau moyen d'exploration, vol. 1 (Paris: J.-A. Brosson et J.-S. Chaudé, 1819), 4–12.",
+      "url": "https://archive.org/details/delauscultationm01laen",
+      "note": "Primary source. Laennec's account of percussion, palpation, and immediate auscultation before 1816, the 1816 consultation and paper cylinder, his observations at the Necker Hospital, the materials he tested, the wooden cylinder, and his proposal of the name stéthoscope."
     },
     {
-      "citation": "Britannica, \"René Laennec\"",
-      "url": "https://www.britannica.com/biography/Rene-Laennec",
-      "note": "Biographical account of Laennec's career and invention."
+      "citation": "Ariel Roguin, \"Rene Theophile Hyacinthe Laënnec (1781–1826): The Man Behind the Stethoscope,\" Clinical Medicine & Research 4, no. 3 (2006): 230–235.",
+      "url": "https://doi.org/10.3121/cmr.4.3.230",
+      "note": "Corvisart's 1808 revival of Auenbrugger's percussion, the autopsy basis of the 1819 book, physicians coming to Paris and Laennec's Charité audience, Forbes's 1821 translation, the 1826 second edition, Laennec's death at 45, and the Louvre-courtyard story."
     },
     {
-      "citation": "EBSCO Research Starters, \"Laennec Invents the Stethoscope\"",
-      "url": "https://www.ebsco.com/research-starters/history/laennec-invents-stethoscope",
-      "note": "Narrative account of the 1816 invention and its clinical development."
+      "citation": "R. T. H. Laennec, A Treatise on the Diseases of the Chest, trans. John Forbes (London: T. and G. Underwood, 1821), translator's preface, xviii–xxi.",
+      "url": "https://archive.org/details/b24919147",
+      "note": "Primary source. Forbes's 1821 doubts that the stethoscope would come into general use, his report that only Duncan and Clark had given it a fair trial, and Duncan's account of early scepticism and ridicule."
+    },
+    {
+      "citation": "Abraham Verghese, Blake Charlton, Brooke Cotter, and John Kugler, \"A History of Physical Examination Texts and the Conception of Bedside Diagnosis,\" Transactions of the American Clinical and Climatological Association 122 (2011): 290–311.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3116347/",
+      "note": "Laennec's terms râles, egophony, and pectoriloquy, his gift of a stethoscope to buyers of the book, Reiser's explanation of the book's success, and the dating of the age of the instrument to Helmholtz's 1850 ophthalmoscope."
+    },
+    {
+      "citation": "P. J. Bishop, \"Reception of the Stethoscope and Laënnec's Book,\" Thorax 36, no. 7 (1981): 487–492.",
+      "url": "https://doi.org/10.1136/thx.36.7.487",
+      "note": "Abstract only: contemporary reviews from 1816 to 1826 mostly welcomed the stethoscope and judged the book the most important work on chest disease yet published."
     }
   ]
 },
   {
   "id": "blood-transfusion-childbirth-hemorrhage",
   "title": "Blood transfusion for obstetric hemorrhage",
-  "subtitle": "A London obstetrician began transfusing human blood into dying patients, turning a desperate last resort into the beginning of transfusion medicine.",
+  "subtitle": "James Blundell of Guy's Hospital, London, began transfusing human blood by syringe into dying patients in 1818, most of them women bleeding after childbirth.",
   "category": "the-body",
   "theme": "medicine-and-surgery",
   "scale": "local-institution",
@@ -5314,39 +5645,69 @@ export const cases: Case[] = [
   },
   "relatedLocations": [],
   "course": {
-    "predevelopment": "Direct transfusion of human blood from a healthy donor into a patient, pioneered by London obstetrician James Blundell, who performed the first documented human-to-human transfusion on September 26, 1818.[1][2]\n\nIt entered a medical world where severe blood loss, especially from childbirth hemorrhage, was almost always fatal, and where earlier experiments transfusing animal blood into humans had been banned in some countries after patients died.[1][2]",
-    "takeOff": "Blundell had shown in animal experiments that transfusion could revive a dying subject, and he proposed it specifically as a treatment for the postpartum hemorrhage that killed many women after childbirth.[1] His first fully successful case came in August 1825, when he transfused blood from a husband into his wife, who was dying of postpartum bleeding, and she survived.[1][2]\n\nThe results were grim at first. Blundell's initial six recorded cases, summarized in 1823, all ended in the patient's death, and transfusion carried serious risks including fever, pain, and shock that were not yet understood to stem from incompatible blood types.[1][2] The practice remained rare and was performed only as a last resort in cases where the patient was already dying.[1]",
-    "acceleration": "Blundell's August 1825 case, the first clearly successful transfusion for postpartum hemorrhage, and his subsequent series of ten more transfusions between 1825 and 1830, about half successful, established transfusion as a genuine, repeatable clinical option rather than a one-off experiment.[1][2]\n\nDoctors had to develop apparatus for transferring blood quickly from donor to patient before it clotted, and had to accept a treatment where roughly half of recorded cases still failed.[1][2] It took nearly a century, until Karl Landsteiner's 1901 discovery of blood groups, before doctors understood why some transfusions succeeded and others caused fatal reactions.[2]",
-    "stabilization": "Blundell and his contemporaries had no way to know that blood came in incompatible types, so failures and successes looked essentially random to them, tied to luck or the individual patient's constitution rather than to a biological property of the blood itself.[2] That gap would not close until the twentieth century.[2]"
+    "predevelopment": "Some months before February 1818, James Blundell, lecturer on physiology at Guy's Hospital in London, was called to a woman bleeding from the uterus after childbirth; she died within two hours, and he concluded that blood injected by syringe might have saved her.[1] In experiments read to the Medical and Chirurgical Society on 3 February 1818, he bled dogs until they collapsed and revived them with blood from other dogs injected by syringe; a dog given human blood died.[1]\n\nIn Paris in the 1660s, Jean Denys had transfused animal blood into five people. After one of them, a man named Mauroy, died, a Paris court ruled in 1668 that no transfusion be performed on a human without the approval of the Paris Faculty of Medicine.[4]",
+    "takeOff": "On 26 September 1818 at Guy's Hospital, Blundell and the surgeon Henry Cline injected 12 to 14 ounces of blood, given by several men present, into Brazier, a patient aged between thirty and forty who was dying of a hardened growth at the outlet of his stomach that made him vomit most of his food.[2] He improved for about a day and died about 56 hours after the operation.[2] In his 1824 book Researches Physiological and Pathological, Blundell listed six attempts on human patients: Brazier, two women bleeding after delivery (one of whom had already stopped breathing), a young man who had bled from a burst artery, a woman dying of puerperal fever, and a man with rabies who in the end received no injection. None survived.[3]\n\nOn 8 August 1825 Charles Waller, surgeon to the City of London and Southwark Midwifery Institution, called Blundell to a 21-year-old woman bleeding after delivery; they injected about four ounces of her husband's blood by syringe, and she recovered.[4] Later that year Waller's colleague Edward Doubleday transfused fourteen ounces into a woman who had bled heavily from an adherent placenta, and she also recovered.[4] Waller and Doubleday, both obstetricians, referred such cases to Blundell and published them.[4][8]",
+    "acceleration": "Blundell built new instruments for the operation: the impellor, a cup and pump screwed to a chair, which he described in 1824, and the gravitator, made by Maw of Aldermanbury, which he published in The Lancet in June 1829 to pass blood from donor to patient in a steady stream with little exposure to air and cold.[3][6][7] In the same article he wrote that transfusion had inflamed the patient's arm on one or two occasions and should be confined to patients with no hope of surviving otherwise.[6] In December 1828 Blundell transfused about eight ounces of blood from Mr. Davies, one of the attending practitioners, over three hours into a 25-year-old woman at Walworth who had collapsed from hemorrhage after delivery; The Lancet reported her doing well eleven days later.[5]\n\nThe physicians Harold Jones and Gulden Mackmull, reviewing the published reports in 1928, counted ten transfusions performed by Blundell, of which five succeeded; two of the failures were in patients who had already stopped breathing.[7] Blood clotting inside the apparatus was the main practical difficulty, as John Braxton Hicks reported in 1869 after using Blundell's instruments.[7]",
+    "stabilization": "Blundell and his contemporaries had no explanation for the serious reactions some patients suffered, and they often blamed the instruments; nothing was then known of agglutination, the clumping of red blood cells when incompatible blood is mixed.[7] Karl Landsteiner identified the ABO blood groups in 1901, which explained the cause of many transfusion reactions.[9]"
   },
   "questionsForPresent": [
-    "For nearly a century, transfusion outcomes looked essentially random because nobody understood blood typing. When an intervention works often enough to justify continued use but fails unpredictably, how should practitioners and patients weigh that uncertainty against the alternative of doing nothing?[1][2]",
-    "Blundell developed transfusion specifically as a treatment for a problem, childbirth hemorrhage, that disproportionately threatened women. How does the specific population a risky new intervention is first tested on shape how, and how fast, it later gets refined?[1]"
+    "For about eighty years after Blundell, doctors could not predict which transfusions would cause reactions. When a treatment saves some patients and harms others for reasons no one yet understands, how should doctors and patients decide when to use it?[7][9]",
+    "Most of Blundell's patients were women bleeding after childbirth, referred by obstetricians at a London midwifery charity. How does the group of patients on whom a risky treatment is first tried affect how it is later studied and improved?[3][4]"
   ],
-  "caution": "The date and outcome of Blundell's first transfusion in 1818, and his first clearly successful obstetric case in 1825, are well documented and consistent across sources. Some sources differ slightly on the exact count and success rate of his subsequent transfusions between 1825 and 1830.",
-  "uncertaintyNotes": "This case does not have direct access to Blundell's original case reports and relies on secondary historical summaries for the specific mortality figures cited.",
+  "caution": "Brazier's transfusion of 26 September 1818 and the recovery of Waller's patient in August 1825 are documented in the operators' own reports.[2][4] Counts of Blundell's transfusions differ: Jones and Mackmull count ten, and note that S. Wilks and G. T. Bettany's 1892 history of Guy's Hospital counted eleven by including the rabies patient.[7] Waller's account does not say whether he or Blundell worked the syringe in the August 1825 case.[4]",
+  "uncertaintyNotes": "Blundell's first successful obstetric transfusion in August 1825 is now described as a joint operation on Waller's patient, as Waller's 1825 account shows, rather than as Blundell's own case. The statement that Blundell's first six cases, summarized in 1823, all died was corrected to his 1824 book, which lists six attempts, one of which involved no injection. The statement that Blundell performed ten further transfusions between 1825 and 1830, about half successful, was corrected to Jones and Mackmull's count of ten transfusions in total, five successful. The statement that animal-blood transfusion was banned in some countries was narrowed to the 1668 Paris ruling that required approval by the Paris Faculty of Medicine. The statement that outcomes looked random and were attributed to luck or the patient's constitution was cut; the sources show only that reactions were often blamed on the instruments. Waller's and Doubleday's 1825 papers in the London Medical and Physical Journal could not be opened, so the 1825 cases rest on Waller's pamphlet of the same year.",
   "sources": [
     {
-      "citation": "Wikipedia, \"James Blundell (physician)\"",
-      "url": "https://en.wikipedia.org/wiki/James_Blundell_(physician)",
-      "note": "Biographical overview of Blundell's transfusion experiments and clinical career."
+      "citation": "James Blundell, \"Experiments on the Transfusion of Blood by the Syringe,\" Medico-Chirurgical Transactions 9 (1818): 56–92.",
+      "url": "https://archive.org/details/medicochirurgica09roya",
+      "note": "Primary source. Blundell's paper, read 3 February 1818, describing the woman dead of uterine hemorrhage who prompted his work, the revival of bled dogs by syringe transfusion, and the death of a dog given human blood."
     },
     {
-      "citation": "Historia Medica, \"First Documented Human-to-Human Blood Transfusion, 1818\"",
-      "url": "https://historiamedica.org/timeline/first-successful-blood-transfusion/",
-      "note": "Timeline detail on Blundell's 1818 and 1825 transfusions."
+      "citation": "James Blundell, \"Some Account of a Case of Obstinate Vomiting, in Which an Attempt Was Made to Prolong Life by the Injection of Blood into the Veins,\" Medico-Chirurgical Transactions 10 (1819): 296–311.",
+      "url": "https://archive.org/details/medicochirurgica10roya",
+      "note": "Primary source. Blundell's report of the September 1818 transfusion of 12 to 14 ounces of blood into Brazier at Guy's Hospital, assisted by Henry Cline, and Brazier's death about 56 hours later."
     },
     {
-      "citation": "AABB, \"Transfusion Medicine History\"",
-      "url": "https://www.aabb.org/blood-biotherapies/blood/transfusion-medicine/transfusion-medicine-resources/transfusion-medicine-history",
-      "note": "Institutional history of transfusion medicine including Landsteiner's later blood group discovery."
+      "citation": "James Blundell, Researches Physiological and Pathological, Instituted Principally with a View to the Improvement of Medical and Surgical Practice (London: E. Cox and Son, 1824), 136–141.",
+      "url": "https://archive.org/details/b29344980",
+      "note": "Primary source. Blundell's account of six attempted injections into human veins, none successful, and his use of the syringe and impellor."
+    },
+    {
+      "citation": "Charles Waller, Observations on the Transfusion of Blood: With an Account of Two Cases of Uterine Hemorrhage, in Which That Operation Has Been Recently Performed with Success (London: W. Jackson, 1825). Wellcome Collection.",
+      "url": "https://wellcomecollection.org/works/fk4r842y",
+      "note": "Primary source. Waller's account of the 8 August 1825 transfusion of his patient with her husband's blood, Doubleday's fourteen-ounce transfusion, and the 1668 Paris ruling on Denys's transfusions."
+    },
+    {
+      "citation": "\"Successful Case of Transfusion,\" The Lancet 1, no. 279 (3 January 1829): 431–432.",
+      "url": "https://archive.org/details/sim_the-lancet_1829-01-03_1_279",
+      "note": "Primary source. Report of Blundell's December 1828 transfusion of about eight ounces of Mr. Davies's blood into a woman at Walworth after postpartum hemorrhage, and her recovery."
+    },
+    {
+      "citation": "James Blundell, \"Observations on Transfusion of Blood, with a Description of His Gravitator,\" The Lancet 2, no. 302 (13 June 1829): 321–325.",
+      "url": "https://archive.org/details/sim_the-lancet_1829-06-13_2_302",
+      "note": "Primary source. Blundell's description of the gravitator and his advice to confine transfusion to otherwise hopeless cases because it had inflamed the arm on one or two occasions."
+    },
+    {
+      "citation": "Harold W. Jones and Gulden Mackmull, \"The Influence of James Blundell on the Development of Blood Transfusion,\" Annals of Medical History 10, no. 3 (1928): 242–248.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7940050/",
+      "note": "Review of Blundell's published cases counting ten transfusions with five successes, describing the impellor, clotting in the apparatus, and reactions blamed on the instruments."
+    },
+    {
+      "citation": "S. Dzik, \"James Blundell, Obstetrical Hemorrhage, and the Origins of Transfusion Medicine,\" Transfusion Medicine Reviews 32, no. 4 (2018): 205–212.",
+      "url": "https://doi.org/10.1016/j.tmrv.2018.08.003",
+      "note": "Supports that fellow obstetricians Charles Waller and Edward Doubleday supported transfusion and referred cases to Blundell."
+    },
+    {
+      "citation": "N. H. Mohd Noor and M. J. Siti Asmaa, \"Karl Landsteiner (1868–1943): A Versatile Blood Scientist,\" Cureus 16 (2024): e68903.",
+      "url": "https://doi.org/10.7759/cureus.68903",
+      "note": "Supports Landsteiner's identification of the ABO blood groups in 1901 and that it explained the cause of transfusion reactions."
     }
   ]
 },
   {
   "id": "truss-bridge-railroad-expansion",
   "title": "The lattice truss bridge",
-  "subtitle": "A patented wooden lattice let towns and railroads span rivers quickly with unskilled labor and cheap materials, and turned bridge-building into a royalty business.",
+  "subtitle": "Ithiel Town's 1820 patent truss of crossed planks and wooden pins let towns and railroads bridge rivers with sawmill lumber, and earned Town a dollar a foot in royalties.",
   "category": "work-and-materials",
   "theme": "building-and-infrastructure",
   "scale": "city-regional-authority",
@@ -5359,50 +5720,60 @@ export const cases: Case[] = [
     "label": "New Haven, Connecticut",
     "latitude": 41.3083,
     "longitude": -72.9279,
-    "role": "Where architect Ithiel Town patented his lattice truss bridge design in 1820"
+    "role": "Where Ithiel Town built Center Church (1814) and published his 1821 pamphlet describing the lattice truss"
   },
   "relatedLocations": [],
   "course": {
-    "predevelopment": "A wooden bridge design patented by architect Ithiel Town on January 28, 1820, using a lattice of diagonal wooden planks pinned together to form a repeating pattern of triangles between horizontal top and bottom beams.[1][2]\n\nIt entered river crossings served by ferries, fords, or bridges built from older, more complex truss and arch designs that generally required skilled carpenters and heavier timber.[1][3]",
-    "takeOff": "Town's lattice design could be built quickly, from ordinary sawed lumber, by relatively unskilled local labor, using wooden pins instead of complex joinery.[1][2] It could span long distances cheaply on simple piers, and its strength and low cost made it the design of choice for covered bridges across the eastern United States.[1][2]\n\nBecause Town charged royalties, reportedly one to two dollars per foot, for use of his patented design, bridge builders who wanted to use it had to pay him directly, which shaped how widely and how fast it spread compared to unpatented alternatives.[2] The design also competed with earlier truss patents, including Theodore Burr's arch-truss design, which Town had used in his own earlier bridges before developing the lattice alternative.[1]",
-    "acceleration": "Railroads' rapid expansion in the 1830s and 1840s gave the lattice truss its biggest test and its biggest market, as the design proved it could be adapted to rail loads simply by adding more planks and pins, cementing its place as the standard bridge type of the pre-Civil War era.[1][2]\n\nRailroads adopted the lattice truss for early rail bridges simply by doubling the planks and pins to carry the added weight of trains, letting a design built for wagon traffic absorb one of the era's biggest new engineering demands without a fundamentally new design.[1][2] Bridge-building shifted from a craft requiring specialized skill toward something closer to a repeatable, patent-licensed system.[1]",
-    "stabilization": "The lattice truss's simplicity, its main advantage, also meant it relied entirely on wood, a flammable and decaying material, at exactly the moment railroads were about to demand heavier and heavier loads. Within a few decades after the Civil War, iron and steel truss designs would replace it for major spans, a shift the design's own success at enabling early railroad expansion helped set in motion.[1][2]"
+    "predevelopment": "Ithiel Town, the architect of Center Church in New Haven (1814), received a U.S. patent for a \"Truss Bridge\" on January 28, 1820, while living in Fayetteville, North Carolina.[1][4] The patent drawing shows two series of flat planks crossed at about 45 degrees between top and bottom chords, forming a web of diamonds, and the crossings were fastened with oak pins called treenails.[1][3][4]\n\nBefore the patent, Town and Isaac Damon built Burr-arch truss bridges over the Connecticut River at Springfield (1816), Northampton (1817), and Hartford (1818).[4] Theodore Burr's design, the first patented truss that builders widely adopted, needed large timbers, mortise-and-tenon joints cut by skilled craftsmen, and heavy abutments to resist the thrust of the arch.[3][4] By 1820 local governments, rather than private corporations, were beginning to pay for roads and bridges, which the historian Lola Bennett links to the search for simpler and cheaper designs.[3]",
+    "takeOff": "Town wrote that his lattice used only planks that common sawmills could cut, needed no long timbers and no ironwork, and put no sideways thrust on piers, so plain vertical supports were enough.[2] Eli Whitney examined Town's model in New Haven and wrote that it was lighter for its strength than any wooden bridge he had seen and could be covered cheaply.[2] By 1831 Town listed lattice bridges at Nashua, Northampton, Springfield, Providence, Cohoes Falls, Trenton, across the Susquehanna, between Washington and Alexandria, and at Cheraw and Camden in South Carolina, along with many small bridges built by towns and counties, including canal bridges.[2]\n\nTown's lattice is often said to have been buildable by unskilled workers. It replaced custom joinery with standard planks, but laying out the truss and its camber still took a skilled builder, and the only well-documented lattices built by untrained labor were bridges that Quebec designed for settlers between 1890 and 1955.[5]\n\nTown charged a dollar per running foot of bridge, and double that if he caught someone building one without paying.[3][4] He sold the rights and supplied his own drawings and directions, and in 1831 warned that contractors he had authorized to build could not grant rights to anyone else.[2] He supervised only a few bridges himself.[3] Burr, by contrast, reportedly collected few royalties from his arch-truss patent.[3]",
+    "acceleration": "Railroads used the lattice early. By 1831 the State of Pennsylvania had built a 1,400-foot Town lattice bridge, on stone piers up to 60 feet high, on the railroad near Lancaster.[2] In 1835 Town patented a double-lattice truss, with two webs and extra chords to stiffen it against warping, and called it \"an entirely different bridge.\"[4] The double lattice became the usual form for railroad bridges, and the Boston and Maine, the Philadelphia and Reading, and the New York and Harlem railroads built it.[4]\n\nEngineers found faults as loads grew. Lewis Prevost, a Massachusetts civil engineer, reported that lattice trusses settled as the treenails crushed and the planks split at their ends.[4] Herman Haupt, in The General Theory of Bridge Construction (1851), wrote that the double lattice probably had \"less absolute strength with a given quantity of material than any other in common use.\"[4]",
+    "stabilization": "Iron gave railroads stiffer bridges that resisted fire, rot, and insects and carried heavier loads, but failures such as the 1876 collapse of an iron bridge at Ashtabula, Ohio, which killed 83 people, slowed its adoption.[3] Builders alternated between wood and iron through most of the nineteenth century, and after the Civil War covered wooden bridges stayed cheaper except on very long spans.[3]\n\nThe Boston and Maine Railroad kept building Town lattice bridges until about 1900; J. P. Snow's double-lattice Contoocook bridge in New Hampshire dates from 1889.[4] Wooden lattice trusses built after 1820 came to be called Town lattices whether or not they followed his patent.[4]"
   },
   "questionsForPresent": [
-    "Town's patent royalties shaped how and where his bridge design spread, favoring builders who could pay over those who could not. How do licensing costs on a new technology today determine who adopts it first and who gets left using older, riskier alternatives?[2]",
-    "The lattice truss's cheapness and simplicity, the source of its success, also became a limitation once railroads needed heavier and more permanent bridges. What widely adopted technologies today might be popular for reasons that will eventually become the reason they are replaced?[1][2]"
+    "Town charged a dollar per foot of bridge and doubled the fee for builders caught using his design without paying. How do licensing fees on a new technology today decide who builds with it and who copies it?[3][4]",
+    "Haupt judged the double lattice the weakest common truss for its weight in 1851, yet the Boston and Maine kept building it until about 1900. What keeps a technology in use after engineers have documented its faults?[4]"
   ],
-  "caution": "The patent date of January 28, 1820, and the design's mechanical description are consistently documented. Figures describing Town's exact royalty rate and total earnings vary somewhat between popular history sources and are not independently verified here.",
-  "uncertaintyNotes": "This case relies on state and regional historical society sources rather than primary patent records or engineering archives.",
+  "caution": "The 1820 patent survives on Google Patents only as a drawing marked \"No Printed Specification Available\"; the patent's wording is taken from the quotation in the HAER volume.[1][4] The royalty rate comes from the HAER volume, which cites the patent rather than any royalty contract, and no reliable figure for Town's total earnings was found.[3]",
+  "uncertaintyNotes": "The earlier claim that Town patented the design in New Haven was corrected: he lived in Fayetteville, North Carolina, when the patent was granted. The royalty, earlier given as one to two dollars per foot, is now a dollar per foot, doubled for builders caught not paying. The claim that the lattice could be built by relatively unskilled labor was corrected. The claim that railroads adapted the truss simply by doubling planks and pins was replaced with Town's separate 1835 double-lattice patent, which also added chords. The claims that royalties slowed the design's spread compared with unpatented designs, that it was the standard bridge type before the Civil War, that bridge-building became a patent-licensed system, and that the lattice's success set its replacement by iron in motion were cut because no acceptable source supports them. The claim that iron and steel replaced the lattice within a few decades after the Civil War was narrowed to what the HAER volume documents. Town's 1835 patent was not opened directly; its description comes from the HAER volume.",
   "sources": [
     {
-      "citation": "Connecticut History, \"Town Patents the Lattice Truss Bridge\"",
-      "url": "https://connecticuthistory.org/town-patents-the-lattice-truss-bridge-today-in-history/",
-      "note": "Account of the 1820 patent and the design's development and impact."
+      "citation": "Ithiel Town, \"Truss Bridge,\" U.S. Patent X3,169, issued January 28, 1820 (restored drawing).",
+      "url": "https://patents.google.com/patent/USX3169/en",
+      "note": "Primary source. The patent drawing, labeled \"I. Town, Truss Bridge, Patented Jan. 28, 1820,\" showing the crossed-plank lattice between chords."
     },
     {
-      "citation": "Wikipedia, \"Ithiel Town\"",
-      "url": "https://en.wikipedia.org/wiki/Ithiel_Town",
-      "note": "Biography covering Town's architectural and bridge-engineering career."
+      "citation": "Ithiel Town, Some Account and Description of Ithiel Town's Improvement in the Construction and Practical Execution of Bridges, Aqueducts and Rail Road Bridges (New York, 1831). Internet Archive scan of a copy digitized by Google.",
+      "url": "https://archive.org/details/someaccountandd00towngoog",
+      "note": "Primary source. Town's own list of lattice bridges built by 1831, including the Pennsylvania railroad bridge near Lancaster, his claims for sawmill planks, no ironwork, and no thrust on piers, his terms for rights and directions, and Eli Whitney's letter on the model."
     },
     {
-      "citation": "Historic Structures, \"The Town Lattice Covered Bridge\"",
-      "url": "https://www.historic-structures.com/info/bridges/town-lattice-truss/",
-      "note": "Technical and historical detail on the lattice truss design and its railroad adaptation."
+      "citation": "Lola Bennett, \"History of Covered Bridges in the United States,\" in Covered Bridges and the Birth of American Engineering, ed. Justine Christianson and Christopher H. Marston (Washington, DC: Historic American Engineering Record, National Park Service, 2015), 49–75.",
+      "url": "https://npgallery.nps.gov/GetAsset/15712cd0-bb98-47a9-b609-a0af027c0d5d/original",
+      "note": "Burr-arch drawbacks and royalties, local-government funding, Town's dollar-per-foot royalty and few supervised bridges, treenails, and the wood-versus-iron transition (pp. 56–57, 63–64)."
+    },
+    {
+      "citation": "Dario Gasparini, Rachel Sangree, and Matthew Reckard, \"The Development of the American Truss,\" ed. David A. Simmons, in Covered Bridges and the Birth of American Engineering, ed. Justine Christianson and Christopher H. Marston (Washington, DC: Historic American Engineering Record, National Park Service, 2015), 117–157.",
+      "url": "https://npgallery.nps.gov/GetAsset/15712cd0-bb98-47a9-b609-a0af027c0d5d/original",
+      "note": "Town's Burr-arch work with Damon, his 1820 and 1835 patents, the double lattice on railroads, criticism by Prevost and Haupt, doubled royalties for infringers, and the Boston and Maine's later lattices (pp. 123–127)."
+    },
+    {
+      "citation": "Joseph D. Conwill, \"Builders and Practices,\" in Covered Bridges and the Birth of American Engineering, ed. Justine Christianson and Christopher H. Marston (Washington, DC: Historic American Engineering Record, National Park Service, 2015), 159–183.",
+      "url": "https://npgallery.nps.gov/GetAsset/15712cd0-bb98-47a9-b609-a0af027c0d5d/original",
+      "note": "That laying out a Town lattice still required a skilled builder, and that the only documented untrained-labor lattices were Quebec's 1890–1955 settler bridges (pp. 164–165)."
     }
   ]
 },
   {
   "id": "braille-touch-reading-system",
   "title": "Braille and reading by touch",
-  "subtitle": "A blind teenager cut a sighted army code down to six dots and gave blind readers a system built for their own hands, not for someone else's eyes.",
+  "subtitle": "Louis Braille, a pupil at the Royal Institute for Blind Youth in Paris, reduced Charles Barbier's twelve-dot night writing to a six-dot code for words and music, published in 1829.",
   "category": "knowledge-and-communication",
   "theme": "writing-print-and-post",
   "scale": "international-transnational-network",
   "reversibility": "effectively-irreversible",
   "researchStatus": "research-backed-sources-linked",
-  "period": "1824-1829",
-  "periodStartYear": 1824,
+  "period": "1825-1829",
+  "periodStartYear": 1825,
   "geography": "Paris, France, later adopted worldwide",
   "primaryLocation": {
     "label": "Paris, France",
@@ -5412,44 +5783,49 @@ export const cases: Case[] = [
   },
   "relatedLocations": [],
   "course": {
-    "predevelopment": "A six-dot tactile writing system, developed by Louis Braille beginning in 1824 when he was fifteen years old, letting blind readers read and write by touch rather than by adapted print.[1][2]\n\nIt entered a school, the Royal Institute for Blind Youth in Paris, that taught reading mainly through large embossed Latin letters, a method that was slow to read, difficult to write by hand, and adapted from a system built for sighted people rather than designed for touch.[2][3]",
-    "takeOff": "Braille based his system on a twelve-dot night writing code, originally devised by French army officer Charles Barbier for soldiers to read messages in the dark, and cut it down to a six-dot cell that a single fingertip could feel without moving.[2][3] He presented it to his headmaster in the fall of 1824 and refined it over the following years.[2]\n\nFor decades after Braille's 1829 publication and its more complete 1837 version, French educational authorities did not officially adopt the system, and some administrators favored embossed Roman letters that sighted teachers and visitors could also read.[2][3] Braille himself died in 1852 without seeing his system formally adopted in France.[3]",
-    "acceleration": "France officially adopted braille as the teaching method for blind students in 1854, two years after Braille's death, and the system spread over the following decades to become the near-universal standard for tactile reading and writing worldwide, later adapted to dozens of languages and to musical notation, which Braille himself had also encoded.[1][2]\n\nSchools for the blind had to retrain teachers, most of them sighted, to teach and evaluate a code they could not read at a glance, and had to build new tools for embossing and printing braille text.[2] Acceptance also meant giving up the assumption that materials for blind readers needed to remain legible to sighted people as well.[3]",
-    "stabilization": "Sighted educators evaluating the system tended to judge it by how well it let blind people participate in a print culture built for sighted readers, rather than by how well it let blind readers read and write independently on their own terms, which was Braille's actual design goal and the main reason it eventually succeeded.[2][3]"
+    "predevelopment": "When Louis Braille, blind since early childhood, studied at the Royal Institute for Blind Youth in Paris, its pupils read books embossed with the shapes of ordinary printed letters.[2][4] Type the Institute cast in 1817 differed little from that of its founder, Valentin Haüy, and the raised letters suited the fingers poorly.[2] The method gave pupils no way to write: dictations and compositions were set in movable type, slowly, and then broken up.[2]\n\nIn 1821 Charles Barbier, a former artillery officer, brought his \"night writing\" to the Institute, and Pignier, who ran the school, let him try it on the pupils.[2] Barbier had first devised dot codes for soldiers and diplomats, including a way for an officer to send dispatches in the dark without ink.[2][4]",
+    "takeOff": "Barbier's signs used up to twelve dots and recorded sounds rather than spelling, so pupils could not use them for spelling dictations or arithmetic.[2] Braille, working early in the morning and during holidays, had the essentials of a six-dot code by 1825, when he was sixteen.[2] Pupils transcribed parts of a grammar into it in 1827, and in 1829 the Institute's press printed Braille's 32-page *Procédé pour écrire les paroles, la musique et le plain-chant au moyen de points*, which set out signs for words, music and plainsong and credited Barbier's method with giving him the idea.[1][2] The book itself was printed in raised ordinary letters, the type the school then taught.[2]\n\nPignier allowed braille for written exercises in class from 1830. In 1837 the Institute printed a second edition of the *Procédé* with the Lord's Prayer in six languages and sent it to schools for the blind in Philadelphia, Glasgow, Edinburgh, Brussels, Madrid, Copenhagen and elsewhere.[2]",
+    "acceleration": "In 1840 Pignier was forced into retirement after accusations over his history teaching, and his deputy Dufau took over. Dufau dropped braille for literary texts and tried to introduce raised italic letters copied from those used in Edinburgh and Philadelphia; the Institute kept braille for music.[2] Blind pupils and teachers went on writing braille for their own use. The Institute resumed printing braille-only texts from 1847 and gave prizes for braille writing to boys in 1849 and to girls in 1850.[2] Dufau praised the system in the 1850 edition of his book on the blind, and at the prize-giving of 17 August 1852 he mourned Braille, who had died on 6 January.[2][4] Braille is often said to have died before his school accepted his system, with pupils using it only in secret; his biographer Pierre Henri found it taught and rewarded in class from 1849, and doubted the secrecy because writing braille was noisy and needed special equipment.[2]\n\n1854 is the date usually given for braille's official adoption in France. That year the Institute printed a Portuguese reading primer in braille with newly cut type, paid for by Emperor Pedro II of Brazil.[2]",
+    "stabilization": "By 1883 most schools for the blind in England had adopted the French system.[2] At the Universal Congress for the Improvement of the Lot of the Blind and Deaf-Mutes in Paris in September 1878, delegates from ten European countries compared rival systems. Edmund Johnson of London argued that braille set the blind apart from the sighted and that raised Roman letters should come first; the congress voted by a large majority to spread unmodified French braille until a better method was found.[2][3] German teachers adopted it at their Berlin congress in 1879, while schools in the United States used competing codes for decades longer.[2] In 1950 UNESCO took up the work of making the braille alphabet universal.[4]"
   },
   "questionsForPresent": [
-    "Braille succeeded because it was designed around what a fingertip could feel, not around what a sighted observer could read at a glance. When a tool is built for the people who will actually use it rather than for outside observers evaluating it, how does that change its design, and how does that tradeoff usually get judged by the people in charge of adopting it?[2][3]",
-    "It took roughly three decades and Braille's death before his own system was officially adopted in the school where he invented it. What does the gap between an invention proving useful to the people who need it and being formally endorsed by the institutions that oversee them usually depend on?[3]"
+    "Raised Roman letters let sighted teachers read the same page as their pupils, and as late as 1878 Edmund Johnson argued that braille separated the blind from the sighted. When a tool's users and the people who supervise them want different things from it, whose judgment usually decides whether it is adopted?[2][3]",
+    "Under Dufau in the 1840s the Paris Institute printed literary texts in raised letters while its pupils and blind teachers kept writing braille for themselves, and by 1849 the school was awarding braille prizes. How much does everyday use by the intended users shape an official decision about a tool?[2]"
   ],
-  "caution": "The 1824 development date, the connection to Charles Barbier's night writing, and the 1829 and 1837 publications are consistently documented. Some popular sources overstate how quickly or completely France adopted the system; official adoption came only in 1854, after Braille's death, and this case follows that more cautious timeline.",
-  "uncertaintyNotes": "Exact details of Braille's private, informal use of the system by fellow students in the years before 1829 are less precisely documented and this case describes that period in general terms.",
+  "caution": "Pierre Henri reports 1854 as the date usually given for braille's official adoption in France, but he treats the braille writing prizes of 1849 and 1850 as evidence that the Institute already recognized the system.[2] The military purpose of Barbier's night writing rests on the titles and aims of his early pamphlets; Henri suggests, with a \"perhaps,\" that Barbier drew on his experience as an officer.[2]",
+  "uncertaintyNotes": "The earlier text dated the start of Braille's work to 1824, at fifteen; Henri, relying on Pignier's testimony, dates the system's essentials to 1825, at sixteen, and this case uses that date.[2] The earlier statement that French authorities did not adopt the system for decades and that Braille died without seeing it adopted was replaced with Henri's account of its use at the Institute from 1827, a partial suspension from 1840, and braille prizes from 1849.[2] The earlier claim that a six-dot cell could be felt by a fingertip without moving was cut because no source checked supports it. The earlier claim that schools retrained mostly sighted teachers and built new embossing tools was cut because no source checked supports it. The earlier closing paragraph about how sighted educators judged the system was replaced with the 1878 congress debate, which the sources document.[2][3] The claim that braille was later adapted to dozens of languages was cut; the case now cites the 1837 six-language edition and the 1878 and 1950 decisions instead.[2][3][4]",
   "sources": [
     {
-      "citation": "Wikipedia, \"Braille\"",
-      "url": "https://en.wikipedia.org/wiki/Braille",
-      "note": "Overview of the system's development, structure, and adoption history."
+      "citation": "Louis Braille, *Procédé pour écrire les paroles, la musique et le plain-chant au moyen de points, à l'usage des aveugles et disposé pour eux* (Paris: Institution Royale des Jeunes Aveugles, 1829). Facsimile, American Printing House for the Blind, M. C. Migel Library.",
+      "url": "https://archive.org/details/procdpourcrirele00loui",
+      "note": "Primary source. Braille's first published description of his dot code for words, music and plainsong, issued by the Institute in 1829 under his name as répétiteur, whose preface credits Barbier's method as the starting point."
     },
     {
-      "citation": "Britannica, \"Braille (writing system)\"",
-      "url": "https://www.britannica.com/topic/Braille-writing-system",
-      "note": "Encyclopedia entry on the history and structure of braille."
+      "citation": "Pierre Henri, *La vie et l'œuvre de Louis Braille, inventeur de l'alphabet des aveugles (1809–1852)* (Paris: Presses Universitaires de France, 1952), 21–22, 36–40, 45–50, 64–81, 111.",
+      "url": "https://archive.org/details/lavieetloeuvrede00pier",
+      "note": "Scholarly biography covering the Institute's embossed-letter books, Barbier's night writing and its 1821 trial at the Institute, the dating of Braille's system to 1825, its use and partial suspension at the Institute from 1827 to 1854, the 1837 edition, spread abroad, the 1878 congress, and Braille's death in January 1852."
     },
     {
-      "citation": "National Geographic, \"How Louis Braille revolutionized a writing system, despite efforts to stop him\"",
-      "url": "https://www.nationalgeographic.com/history/article/louis-braille-writing-system-creator",
-      "note": "Narrative account of Braille's biography, invention, and the resistance he faced."
+      "citation": "*Congrès universel pour l'amélioration du sort des aveugles et des sourds-muets, tenu à Paris du 23 au 30 septembre 1878: Comptes rendus sténographiques* (Paris: Imprimerie Nationale, 1879), 147–153.",
+      "url": "https://archive.org/details/congrsuniverse00impr",
+      "note": "Primary source. Proceedings recording Commission H's proposal to adopt unmodified braille and the congress's vote by a large majority to generalize its use until a better method was found."
+    },
+    {
+      "citation": "Javier Jiménez, Jesús Olea, Jesús Torres, Inmaculada Alonso, Dirk Harder, and Konstanze Fischer, \"Biography of Louis Braille and Invention of the Braille Alphabet,\" *Survey of Ophthalmology* 54, no. 1 (2009): 142–149.",
+      "url": "https://doi.org/10.1016/j.survophthal.2008.10.006",
+      "note": "Peer-reviewed article (abstract consulted) giving Braille's dates (1809–1852), Barbier's code as a touch language designed for military and secret use, and UNESCO's 1950 work making the braille alphabet universal."
     }
   ]
 },
   {
   "id": "omnibus-public-transport",
   "title": "The omnibus and public transport for everyone",
-  "subtitle": "A bathhouse owner's shuttle service in Nantes revealed that city dwellers wanted the ride itself, and public transport was born from a business he did not intend to start.",
+  "subtitle": "Stanislas Baudry started a carriage line in Nantes in 1826 to bring customers to his bathhouse, and in 1828 won a licence to run 100 omnibuses in Paris.",
   "category": "work-and-materials",
   "theme": "transport",
   "scale": "city-regional-authority",
   "reversibility": "hard-to-reverse",
-  "researchStatus": "research-backed-sources-linked",
+  "researchStatus": "prototype-verification-in-progress",
   "period": "1826-1828",
   "periodStartYear": 1826,
   "geography": "Nantes, France, then Paris and beyond",
@@ -5468,32 +5844,32 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "A horse-drawn carriage service running a fixed route on a regular schedule, open to any paying passenger, launched by retired officer Stanislas Baudry in Nantes on August 10, 1826.[1][3]\n\nIt entered a city where hired transport meant private hackney carriages, affordable mainly to the wealthy, or stagecoaches running between towns rather than through city streets on a repeatable local route.[3]",
-    "takeOff": "Baudry had built public baths on the edge of Nantes, heated by waste heat from his flour mill, and started the carriage line to bring customers to them.[1][3] He quickly discovered that most riders had no interest in the baths at all; they simply wanted to travel along the route, boarding and leaving at points in between.[1][3]\n\nThe service became associated with a hat shop bearing the motto 'Omnes Omnibus,' from which riders are said to have coined the nickname 'omnibus,' but historians dispute some details of that origin story, including whether a hatter of that name actually existed on the street.[3] Regardless of the name's exact origin, Baudry had to abandon his original business plan, the baths, once ridership made clear the carriage service itself was the real demand.[1][3]",
-    "acceleration": "The 1828 launch of the Entreprise Générale des Omnibus in Paris turned a single Nantes shuttle line into the first large-scale urban public transit system, cheaper than hiring a private hackney carriage and immediately popular, though competition from rival companies followed quickly.[1]\n\nBaudry redesigned his service around transport itself rather than around the baths, and in 1828 expanded to Paris, where he founded the Entreprise Générale des Omnibus and opened routes connecting major points across the city, such as the Bastille and the Madeleine.[1]",
-    "stabilization": "Baudry could not have designed a citywide public transit system from the start, because the demand for it only became visible after he had already built something else and watched how people actually used it. The city itself was already organized around commuting patterns and daily movement that no operator had yet tried to serve directly.[1][3]"
+    "predevelopment": "In 1662 Louis XIV granted the duc de Roannez and the marquis de Sourches and de Crénan a privilege to run carriages in Paris that left at set hours on fixed routes, each passenger paying only for a seat, at five sous. The scheme is credited to Blaise Pascal. The bourgeoisie used them, soldiers, pages, lackeys and labourers were barred, and the carriages disappeared after about fifteen years.[2][3] By the 1820s, according to Daniel Ramée's 1856 history of carriages, most Parisians crossed the city on foot.[2]\n\nIn Nantes, Stanislas Baudry, a colonel on half-pay, had owned the city's first steam flour mill since 1818. He moved it to the Richebourg district and used condensed steam from its boilers to heat a bathhouse.[1] Baudry is often credited with founding public transport, but the writer Maxime Du Camp described his omnibus as a revival of Pascal's old invention.[3]",
+    "takeOff": "To bring Nantes residents to the baths, Baudry started his own carriage company, the Dames Blanches, named after Boieldieu's opera La Dame blanche and the white horses that pulled the coaches. Two suspended carriages, each seating 16, entered service on 10 August 1826. They ran from the baths on rue Richebourg to the Pirmil bridge, with a stand on the Place du Port-au-Vin, and a ride cost 15 centimes.[1]\n\nRivals followed. On 30 June 1827 Edme Fouquet applied to run a four-wheeled vehicle called the \"Omnibus\" over the Loire bridges.[1] In Paris, Prefect of Police Delavau turned down Baudry's request to run carriages, and Baudry opened a service in Bordeaux on 25 October 1827.[3]",
+    "acceleration": "On 30 January 1828 Delavau's successor, Prefect of Police Debelleyme, authorised Baudry and his partners Boitard and Saint-Céran to run carriages in Paris, and they founded the Entreprise générale des omnibus.[3] The company offered 100 omnibuses. They left from fixed stations on routes set by the authorities, seated 14, and charged 25 centimes, the same five sous as the 1662 carriages.[3] Anyone who could pay was admitted, and Ramée wrote that this is why the vehicles took the Latin name omnibus, \"for all.\"[2]\n\nCrowds filled the omnibuses, but costs outran fares. The company dropped one of the three horses, built longer coaches with two more seats, and raised the fare to 30 centimes in 1828.[2][3] Other operators soon won licences for other routes, among them Fouquet, who followed Baudry from Nantes.[1][2] Paris cab and hired-coach drivers resented the omnibuses, though Ramée noted that the new vehicles carried passengers the drivers had never served.[2]",
+    "stabilization": "Competition left Baudry in debt, and he killed himself near the Canal Saint-Martin in Paris on 13 March 1830.[1] Rival Paris companies, with names such as the Favorites, the Béarnaises and the Hirondelles, ran until 1855, when the city administration merged them; a decree of 22 February 1855 gave the merged company a monopoly on public transport within Paris. In 1866 its 664 omnibuses carried more than 107 million passengers.[3]\n\nIn Nantes, drivers from rival firms raced each other and caused accidents, and Mayor Ferdinand Favre pushed the operators to merge. They formed the Compagnie Générale des Omnibus on 2 June 1857, with 78 horses and 21 coaches.[1]"
   },
   "questionsForPresent": [
-    "Baudry discovered the real demand for his service only by watching how customers actually used something he had built for a different purpose. How often does a genuinely new use for a technology only become visible after it has already been deployed for something else?[1][3]",
-    "The omnibus was cheaper than a private hackney carriage and explicitly marketed as being for everyone. What determines whether a new form of access, once opened to a wider public, actually changes who can participate in city life, versus simply changing the price at the margins?[3]"
+    "Baudry started the Nantes line to bring customers to his bathhouse; two years later he was running 100 omnibuses in Paris. When a side service outgrows the business it was built for, who is first to notice?[1][3]",
+    "The 1662 Paris carriages barred soldiers, lackeys and labourers; the 1828 omnibuses took anyone with 25 centimes. Which services today are open to all in principle but priced or routed so that some groups rarely use them?[2][3]"
   ],
-  "caution": "The core sequence, Baudry's baths, the 1826 Nantes line, and the 1828 Paris expansion, is well documented, including in French-language sources. The 'Omnes Omnibus' hat-shop origin story for the name is popular but explicitly disputed by some historians, and this case notes that uncertainty rather than presenting the story as settled fact.",
-  "uncertaintyNotes": "Most detailed sourcing for this case is in French; English-language secondary sources and encyclopedic summaries were used to cross-check the core facts, but nuances of the original French primary record were not independently verified.",
+  "caution": "The Nantes start date of 10 August 1826, the Paris authorisation of 30 January 1828 and Baudry's death in 1830 come from a 2004 local-history article and two nineteenth-century printed histories; the original licences and company papers were not consulted. Accounts of the name disagree: Ramée (1856) explains omnibus as Latin for \"for all,\" while Rumin records that Baudry's Nantes rival Edme Fouquet used the name for a vehicle in June 1827.[1][2]",
+  "uncertaintyNotes": "The claim that most Nantes riders ignored the baths and rode only to travel, and that Baudry then gave up the baths, was cut because no acceptable source that states it could be opened. The story that the name came from a Nantes hatter's sign reading \"Omnes Omnibus\" was cut for the same reason. The claim that hackney carriages were affordable mainly to the wealthy was narrowed to Ramée's statement that most Parisians crossed the city on foot. The Bastille and Madeleine route example was cut because the sources opened do not name the first Paris routes. Ramée dates Baudry's rejected Paris application to 1826, while Du Camp gives no year and places it under Prefect Delavau. Du Camp's and Ramée's books are nineteenth-century histories, not records of the people involved; the 1826 Nantes authorisation and the 1828 Paris authorisation themselves could not be opened.",
   "sources": [
     {
-      "citation": "Parisian Fields, \"The invention of the omnibus\"",
-      "url": "https://parisianfields.com/2014/05/11/the-invention-of-the-omnibus/",
-      "note": "Narrative account of Baudry's baths, the Nantes line, and the Paris expansion."
+      "citation": "Marcel Rumin, \"Les omnibus nantais,\" Les Annales de Nantes et du Pays Nantais, no. 294 (4th quarter 2004): 1–2 (Société académique de Nantes et de Loire-Atlantique; PDF published by the Archives municipales de Nantes, archived copy).",
+      "url": "http://web.archive.org/web/20220108025626/http://www.archives.nantes.fr/PAGES/HISTOIRE_QUARTIERS/fichiers_pdf/annales_nantes/294.pdf",
+      "note": "Supports Baudry's steam mill and steam-heated baths at Richebourg, the Dames Blanches line of 10 August 1826 (two 16-seat carriages, route, 15-centime fare), Fouquet's 30 June 1827 \"Omnibus\" application and later Paris company, Baudry's death on 13 March 1830, and the 1857 Nantes merger."
     },
     {
-      "citation": "The MHEU, \"Omnes omnibus\"",
-      "url": "https://www.mheu.org/en/transportation/london/omnes-omnibus.htm",
-      "note": "Account of the disputed origin of the name 'omnibus.'"
+      "citation": "Daniel Ramée, La locomotion: histoire des chars, carrosses, omnibus et voitures de tous genres (Paris: Amyot, 1856), 161–164.",
+      "url": "https://archive.org/details/lalocomotionhist00ram",
+      "note": "Nineteenth-century history supporting the exclusions of the 17th-century carriages, Parisians crossing the city on foot before 1828, the 25-centime fare raised to 30 centimes in 1828, the 'for all' explanation of the name, other operators' licences, and the cab drivers' resentment."
     },
     {
-      "citation": "Wikipedia, \"Horsebus\"",
-      "url": "https://en.wikipedia.org/wiki/Horsebus",
-      "note": "Overview of horse-drawn omnibus history including Baudry's Nantes and Paris services."
+      "citation": "Maxime Du Camp, Paris, ses organes, ses fonctions et sa vie dans la seconde moitié du XIXe siècle, 6th ed., vol. 1 (Paris: Hachette, 1879), 198–202, ch. \"Les voitures publiques\".",
+      "url": "https://archive.org/details/parissesorganess01ducauoft",
+      "note": "Quotes the 7 February 1662 privilege and supports the 1662 carriages, Delavau's refusal and the Bordeaux service of 25 October 1827, Debelleyme's authorisation of 30 January 1828, the 100 omnibuses with 14 seats at five sous, the cost cuts, the 1855 merger and monopoly decree, and the 1866 passenger figures."
     }
   ]
 },
