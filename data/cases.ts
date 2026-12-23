@@ -225,47 +225,47 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "The idea that disease could be carried to patients on doctors' hands, and stopped by cleaning them, came first from Ignaz Semmelweis's 1847 hand-washing results in Vienna.[1] Louis Pasteur's experiments then traced the life that grew in boiled organic liquids to germs carried in the air.[2] Joseph Lister built on Pasteur's work to turn the idea into surgical practice with his antiseptic method.[3]\n\nIt entered a hospital where the high death rate in one maternity clinic was blamed on many causes, such as epidemic influences, the women's fear, and rough examinations by male students. Students came to examine women in labour after working on corpses in the autopsy room, and no rule yet required them to disinfect their hands.[1]",
-    "takeOff": "Semmelweis had students and doctors wash their hands in a chlorine solution from mid-May 1847. In his clinic, maternal deaths had been 11.4 percent in 1846 and 18.3 percent in April 1847. In 1848, with washing all year, they were 1.27 percent.[1] Twenty years later, Lister argued that antiseptic treatment of wounds could prevent the infections, such as pyaemia and hospital gangrene, that had made his wards at the Glasgow Royal Infirmary among the unhealthiest in its surgical division.[3]\n\nMany of Semmelweis's colleagues rejected his findings. The dispute was still open in 1861, when he wrote open letters accusing two leading obstetrics professors of spreading errors about childbed fever.[4][5] His finding also implied that doctors' own examinations had been killing patients. In his 1861 book he wrote that only God knew how many women had gone to an early grave because of him.[1] He was dismissed from his post in Vienna, and he died in 1865 before his work won wide recognition. Pasteur's later research and standing helped bring that recognition.[5]",
-    "acceleration": "Lister based his method on Pasteur's finding that germs in the air caused putrefaction. He reported that pyaemia, hospital gangrene, and erysipelas had not occurred in his wards in the nine months after he fully adopted it.[3] Pasteur's scientific standing helped the idea win acceptance among doctors.[5] The spread was slow and contested. Many surgeons were never persuaded, and others used only parts of the method.[6]\n\nLister set out strict protocols, codified routine steps such as hand washing and wound cleaning, and treated constant care in practice as a surgeon's duty.[5][6] His students carried his methods to other hospitals, and by the early 1880s textbooks gave step-by-step instructions. Over the same years the antiseptic system was adapted to the new bacteriology and to aseptic practice.[6]",
-    "stabilization": "Semmelweis could show that his method worked. His explanation was that decaying organic matter from corpses, carried on examiners' hands, caused the disease.[1] Many colleagues were not persuaded, and the argument continued into the 1860s.[4][5] Pasteur's germ research, and his scientific prestige, later helped make the same kind of evidence persuasive to a wider medical establishment.[5]"
+    "predevelopment": "In 1847 Ignaz Semmelweis, an assistant in the First Obstetric Clinic of Vienna General Hospital, cut deaths from childbed fever by having examiners wash their hands in chlorine.[1] In a lecture to the Société chimique de Paris on 19 May 1861, Louis Pasteur reported that every organism growing in boiled infusions came from germs suspended in the air.[2] In 1867 Joseph Lister, professor of surgery at Glasgow, cited Pasteur's work as the basis of his antiseptic treatment of wounds.[3]\n\nVienna General Hospital's commissions and doctors blamed the First Clinic's deaths on epidemic influences, the women's fear, and rough examinations by male students. Professors, assistants, and students at the clinic came to examine women in labour after handling corpses, and Semmelweis noted that washing with ordinary soap left the hands smelling of the dead.[1]",
+    "takeOff": "Semmelweis ordered every student to wash his hands in chlorine solution before examining a patient from about mid-May 1847. In the First Clinic, 459 of 4,010 women (11.4 percent) had died in 1846, and 18.27 percent died in April 1847. In 1848, with washing all year, 45 of 3,556 died (1.27 percent).[1] Twenty years later, Lister wrote that before antiseptic treatment his two wards at the Glasgow Royal Infirmary had been among the unhealthiest in its surgical division, with frequent pyaemia and hospital gangrene.[3]\n\nMany of Semmelweis's colleagues questioned his findings for years.[5] In 1861 he published open letters to Eduard von Siebold, professor of obstetrics at Göttingen, and Friedrich Scanzoni, professor of obstetrics at Würzburg, accusing them of spreading errors about childbed fever.[4] His finding also meant that doctors' own examinations had been killing patients. In his 1861 book he wrote that only God knew how many women had gone to an early grave because of him.[1] He was dismissed from his hospital post in Vienna, and he died in 1865 before his work won wide recognition. Pasteur's identification of the streptococcus as a cause of childbed fever in 1879 helped bring that recognition.[5]",
+    "acceleration": "Lister based his method on Pasteur's finding that putrefaction depended on living organisms in the air. He reported that no case of pyaemia, hospital gangrene, or erysipelas had occurred in his wards in the nine months after he fully adopted it.[3] Pasteur's standing among scientists helped the germ explanation win acceptance among doctors.[5] Antiseptic methods spread slowly, and Lister's contemporaries contested every part of his system. Many surgeons were never persuaded, and others adopted only parts of it.[6]\n\nLister set out strict protocols, codified routine steps such as hand washing and wound cleaning, and treated constant vigilance in practice as a surgeon's duty.[5][6] His students carried his methods to other hospitals. William MacCormac published the first reference book on antiseptic surgery in 1880, and Lister's former dresser William Watson Cheyne published a manual of the method in 1882. Surgeons later adapted the antiseptic system to the new bacteriology and to aseptic practice.[6]",
+    "stabilization": "Semmelweis attributed childbed fever to decaying organic matter from corpses, carried on examiners' hands, and he could show that chlorine washing reduced deaths.[1] His colleagues were still disputing the finding in 1861.[4][5] Pasteur's germ research and scientific prestige later helped persuade doctors of the same kind of evidence.[5]"
   },
   "questionsForPresent": [
     "Semmelweis had strong evidence and no accepted mechanism. How should an institution weigh a result it cannot yet explain against one it can explain but has not yet strongly confirmed?",
-    "Part of the resistance to Semmelweis came from what accepting his finding implied about the reviewers' own past conduct. Where might a similar dynamic shape how an institution evaluates evidence about its own tools or practices today?"
+    "Semmelweis's finding meant that doctors' own examinations had killed patients. Where might the same implication shape how a hospital or profession judges evidence about its own tools or practices today?"
   ],
-  "caution": "Semmelweis's mortality data and the broad sequence connecting his work to Pasteur's and Lister's are well documented and a standard case in the history of medicine. The precise mix of motives behind his colleagues' rejection is debated by historians and is not settled here.",
-  "uncertaintyNotes": "The case now rests on Semmelweis's 1861 book and open letters, Pasteur's 1861 lecture, Lister's 1867 paper, and two peer-reviewed historical articles. The earlier claim that Semmelweis first suggested living organisms as the cause was corrected: he blamed decaying organic matter, and Pasteur's work supplied the link to germs. The earlier claim that Semmelweis could not explain his result was corrected for the same reason. The mortality figures were made exact from Semmelweis's own tables (11.4 percent in 1846, 18.3 percent in April 1847, 1.27 percent in 1848), and the clinic is no longer called his ward, since he was an assistant there. The claim that the hospital had no theory of contagion and no discomfort about doctors' hands was narrowed to the causes Semmelweis says were blamed at the time. The claim that colleagues rejected him because his finding implicated their own hands was narrowed: the sources show the implication and Semmelweis's own admission, but not that it caused the rejection. The claim that antisepsis became accepted hospital practice within a few decades was narrowed, because recent scholarship stresses that its spread was slow and partial. The claim that hospital design adjusted around infection control was cut, as no source checked here supports it. Semmelweis's original hospital records and private correspondence were not consulted.",
+  "caution": "Semmelweis's mortality figures come from his own published tables, and the line from his work to Pasteur's and Lister's is a standard case in the history of medicine. Historians disagree about why his colleagues rejected him, and this case does not settle it.",
+  "uncertaintyNotes": "The case rests on Semmelweis's 1861 book and open letters, Pasteur's 1861 lecture, Lister's 1867 paper, and two peer-reviewed historical articles. The earlier claim that Semmelweis first suggested living organisms as the cause was corrected: he blamed decaying organic matter, and Pasteur's work supplied the link to germs. The earlier claim that Semmelweis could not explain his result was corrected for the same reason. The mortality figures were made exact from Semmelweis's own tables (11.4 percent in 1846, 18.3 percent in April 1847, 1.27 percent in 1848), and the clinic is no longer called his ward, since he was an assistant there. The claim that the hospital had no theory of contagion and no discomfort about doctors' hands was narrowed to the causes Semmelweis says were blamed at the time. The claim that colleagues rejected him because his finding implicated their own hands was narrowed: the sources show the implication and Semmelweis's own admission, but not that it caused the rejection. The claim that antisepsis became accepted hospital practice within a few decades was narrowed, because recent scholarship stresses that its spread was slow and partial. The claim that hospital design adjusted around infection control was cut, as no source checked here supports it. Semmelweis's original hospital records and private correspondence were not consulted. On re-checking, the statement that no rule yet required examiners to disinfect their hands was replaced with Semmelweis's own observation that ordinary soap washing left cadaveric matter on the hands.",
   "sources": [
     {
-      "citation": "Ignaz Philipp Semmelweis, *Die Aetiologie, der Begriff und die Prophylaxis des Kindbettfiebers* (Pest: C. A. Hartleben's Verlags-Expedition, 1861), 5–7, 33–35, 50, 54–57, 65–66. Digitised from the Wellcome Collection copy.",
+      "citation": "Ignaz Philipp Semmelweis, *Die Aetiologie, der Begriff und die Prophylaxis des Kindbettfiebers* (Pest: C. A. Hartleben's Verlags-Expedition, 1861), 5–7, 33–36, 50, 54–57, 65–66, 170. Digitised from the Wellcome Collection copy.",
       "url": "https://archive.org/details/b33953740",
-      "note": "Primary source. Semmelweis's own account of the causes blamed for the clinic's deaths, his cadaveric-matter explanation, the start of chlorine washing in May 1847, the mortality tables (18.27 percent in April 1847, 11.4 percent in 1846, 1.27 percent in 1848), and his admission that women died because of him."
+      "note": "Primary source. Semmelweis's account of his assistant post, the causes blamed for the First Clinic's deaths, cadaveric matter surviving soap washing, his decaying-matter explanation, chlorine washing from mid-May 1847, the mortality figures (459 of 4,010 in 1846, 18.27 percent in April 1847, 45 of 3,556 in 1848), and his admission that women died because of him."
     },
     {
-      "citation": "Louis Pasteur, *Sur les corpuscules organisés qui existent dans l'atmosphère: examen de la doctrine des générations spontanées. Leçon professée à la Société chimique de Paris le 19 mai 1861* (Paris: Ch. Lahure et Cie, 1861), 35–36.",
+      "citation": "Louis Pasteur, *Sur les corpuscules organisés qui existent dans l'atmosphère: examen de la doctrine des générations spontanées. Leçon professée à la Société chimique de Paris le 19 mai 1861* (Paris: Ch. Lahure et Cie, 1861), 35.",
       "url": "https://archive.org/details/b30478248",
-      "note": "Primary source. Pasteur's statement that all the organisms developing in boiled infusions come from germs suspended in the air."
+      "note": "Primary source. Pasteur's statement, in his lecture of 19 May 1861, that all the organisms developing in boiled infusions come from germs suspended in the air."
     },
     {
-      "citation": "Joseph Lister, \"On the Antiseptic Principle in the Practice of Surgery,\" *The Lancet* 90, no. 2299 (September 21, 1867): 353–356.",
-      "url": "https://doi.org/10.1016/S0140-6736(02)51827-4",
-      "note": "Primary source. Lister's credit to Pasteur's work on airborne organisms and putrefaction, the earlier unhealthiness of his Glasgow Royal Infirmary wards, and the absence of pyaemia, hospital gangrene, and erysipelas in the nine months after full adoption of the antiseptic treatment."
+      "citation": "Joseph Lister, \"On the Antiseptic Principle in the Practice of Surgery,\" *The Lancet* 90, no. 2299 (September 21, 1867): 353–356, doi:10.1016/S0140-6736(02)51827-4.",
+      "url": "https://archive.org/details/sim_the-lancet_1867-09-21_2299",
+      "note": "Primary source. Lister's credit to Pasteur's finding that the atmosphere's septic property depended on minute living organisms, the earlier unhealthiness of his two Glasgow Royal Infirmary wards, and the absence of pyaemia, hospital gangrene, and erysipelas in the nine months after full adoption of antiseptic treatment."
     },
     {
       "citation": "Ignaz Philipp Semmelweis, *Zwei offene Briefe an Hofrath Dr. Eduard Casp. Jac. v. Siebold und an Hofrath Dr. F. W. Scanzoni* (Pest: Gustav Emich, 1861).",
       "url": "https://archive.org/details/b33674164",
-      "note": "Primary source. Semmelweis's 1861 open letters accusing the obstetrics professors Siebold (Göttingen) and Scanzoni (Würzburg) of spreading errors about puerperal fever, showing the dispute was still open fourteen years after 1847."
+      "note": "Primary source. Semmelweis's 1861 open letters accusing the obstetrics professors Siebold (Göttingen) and Scanzoni (Würzburg) of spreading errors about puerperal fever."
     },
     {
       "citation": "Theocharis Lepenos, Despina Sanoudou, Athanase Protogerou, Konstantinos Laios, Georgios Androutsos, and Marianna Karamanou, \"Louis Pasteur (1822–1895), Ignaz Semmelweis (1818–1865), Joseph Lister (1827–1912) and the Link Between Their Works Toward the Development of Antisepsis: A Narrative Review,\" *Cureus* 16, no. 6 (2024): e62543.",
       "url": "https://doi.org/10.7759/cureus.62543",
-      "note": "Peer-reviewed review supporting the criticism Semmelweis faced for years, his dismissal from Vienna, his death in 1865 before wide recognition, Pasteur's role in his belated recognition and in winning acceptance, and Lister's codified routine of hand washing and wound cleaning."
+      "note": "Peer-reviewed review supporting the years of criticism Semmelweis faced, his dismissal from his Vienna hospital, his death in 1865 before wide recognition, Pasteur's 1879 streptococcus finding as the path to that recognition, Pasteur's standing in winning acceptance, and Lister's codified routine of hand washing and wound cleaning."
     },
     {
       "citation": "Michael Worboys, \"Joseph Lister and the Performance of Antiseptic Surgery,\" *Notes and Records of the Royal Society* 67, no. 3 (2013): 199–209.",
       "url": "https://doi.org/10.1098/rsnr.2013.0028",
-      "note": "Peer-reviewed history showing that the spread of antiseptic methods was slow and contested, that Lister set strict protocols and made vigilance a surgeon's duty, that his students carried his methods, that textbooks appeared in 1880 and 1882, and that the system was later adapted to bacteriology and asepsis."
+      "note": "Peer-reviewed history showing that antiseptic methods spread neither easily nor rapidly, that Lister's contemporaries contested every part of the antiseptic system, that many surgeons were never persuaded and others adopted parts of it, that Lister set strict protocols and made vigilance a surgeon's duty, that his students carried his methods, that MacCormac (1880) and Cheyne (1882) published the first books on the method, and that the system was later adapted to bacteriology and asepsis."
     }
   ]
 },
@@ -3129,7 +3129,7 @@ export const cases: Case[] = [
   {
   "id": "hindu-arabic-numerals-europe",
   "title": "Hindu-Arabic Numerals",
-  "subtitle": "A number system built on nothing but symbols and a zero took three centuries to talk Europe out of Roman numerals.",
+  "subtitle": "Fibonacci set out the Indian numerals and zero for Latin readers in 1202; Italian merchants took them up from the 14th century, and northern European accounts only in the 16th.",
   "category": "knowledge-and-communication",
   "theme": "measures-and-standards",
   "scale": "civilizational-long-horizon",
@@ -3142,49 +3142,49 @@ export const cases: Case[] = [
     "label": "Pisa, Italy",
     "latitude": 43.7228,
     "longitude": 10.4017,
-    "role": "Home of Leonardo of Pisa (Fibonacci), who wrote Liber Abaci (1202), introducing Hindu-Arabic numerals to European readers."
+    "role": "Home of Leonardo of Pisa (Fibonacci), who completed Liber Abaci in Pisa in 1202 and set out Hindu-Arabic numerals in it for Latin readers."
   },
   "relatedLocations": [
     {
       "label": "Béjaïa, Algeria",
       "latitude": 36.75,
       "longitude": 5.0736,
-      "role": "North African trading port where Fibonacci, as a young merchant's son, first learned the Hindu-Arabic numeral system."
+      "role": "North African port where Fibonacci's father served as public scribe for Pisan merchants at the customs house and had his son taught the \"nine figures of the Indians.\""
     },
     {
       "label": "Florence, Italy",
       "latitude": 43.7696,
       "longitude": 11.2558,
-      "role": "City that banned the use of Hindu-Arabic numerals in official financial records in 1299."
+      "role": "City whose money-changers' guild, the Arte del Cambio, barred members in 1299 from writing amounts in their account books \"by the abacus.\""
     }
   ],
   "course": {
-    "predevelopment": "A positional base-10 number system with a sign for zero, probably first developed in India around the 5th century and carried to Europe across the Mediterranean, was set out for Latin readers by Leonardo of Pisa (Fibonacci) in his Liber Abaci, dated 1202.[1][2]\n\nIt entered a European world of commerce and record-keeping that wrote numbers in Roman numerals and often did its arithmetic on a separate reckoning tool such as the counting board. The new system needed no such tool, but written calculation still took training to learn.[2]",
-    "takeOff": "Fibonacci wrote that his father, a public scribe for Pisan merchants at the customs house of Bugia in North Africa, had him taught the \"nine figures of the Indians\" there as a boy. He later studied the methods used in Egypt, Syria, Greece, Sicily, and Provence on trading journeys. He judged the Indian method better than all the others, and he filled Liber Abaci with worked problems on buying and selling, barter, partnerships, and coinage.[1]\n\nThe best-documented resistance was narrow. In 1299 the statutes of Florence's money-changers' guild, the Arte del Cambio, barred members from writing entries in their account books \"by the abacus\" and told them to write amounts out in letters. The statute gives no reason. The common explanation, that the new digits were easier to alter or forge, does not appear in the text.[3] Italian merchants also kept using Roman numerals and the reckoning table alongside the new numerals, and switched between them as it suited them.[2]",
-    "acceleration": "There was no single decree that settled the matter. Tuscan merchant-bankers took up the new numerals as their exchange business grew, and from the 14th century the digits appeared more and more often in Italian merchants' accounts. In Florence's 1427 tax survey, the Catasto, officials used them as the main notation. North of the Alps the change came later: in Antwerp they spread in accounts from the middle of the 16th century, and in England later still. The whole transition took more than two centuries.[2]\n\nMerchants had to learn a new set of symbols and a new way of calculating. From the late 13th century, abacus schools in Italian cities taught the new arithmetic to children aged about 11 to 13. Florence alone had more than 70 known abacus masters in over 20 schools. After the first printed arithmetic appeared at Treviso in 1478, the printing press made arithmetic manuals cheaper, spread them faster across Europe, and made them more uniform.[2]",
-    "stabilization": "What people at the time could not yet see was that a notation spread by merchants and abacus masters for practical reckoning would do more than speed up accounts. It was the first step toward modern European mathematical symbolism, and the practical knowledge it carried later fed major work in theoretical mathematics.[2]"
+    "predevelopment": "Hindu-Arabic numerals were probably first developed in 5th-century India and reached Europe across the Mediterranean. Leonardo of Pisa (Fibonacci) set out the nine figures and the sign 0, \"called zephirum in Arabic,\" for Latin readers in his Liber Abaci, dated 1202.[1][2]\n\nEuropean merchants wrote numbers in Roman numerals and often did their arithmetic on a separate reckoning tool such as the reckoning table, or counting board. Written calculation with the new numerals needed no such tool, but it took training to learn.[2]",
+    "takeOff": "Fibonacci wrote that his father, a public scribe for Pisan merchants at the customs house of Bugia in North Africa, had him taught the \"nine figures of the Indians\" there as a boy. On later trading journeys he studied the methods used in Egypt, Syria, Greece, Sicily, and Provence, and judged the Indian method better than all of them. He filled Liber Abaci with worked problems on buying and selling, barter, partnerships, and coinage.[1]\n\nIn 1299 the statutes of Florence's money-changers' guild, the Arte del Cambio, barred members from writing entries in their account books \"by the abacus\" and told them to write amounts out in letters. The statute gives no reason. The explanation often repeated, that the new digits were easier to alter or forge, does not appear in the text.[3] Italian merchants also kept using Roman numerals and the reckoning table alongside the new numerals, and probably switched between them as it suited them.[2]",
+    "acceleration": "Tuscan merchant-bankers took up the new numerals in the early 14th century, when the bill of exchange made them calculate exchange rates, multiplications, and divisions, and from then on the digits appeared more and more often in Italian merchants' accounts. In Florence's 1427 tax survey, the Catasto, the officials who compiled each household's summary report used them as the main notation. North of the Alps the change came later. In Antwerp the digits spread in private and public accounts from the middle of the 16th century, and in England they entered private accounts between the 1590s and the mid-17th century, with public accounts slower still. The transition, which began in the late 13th century, took more than two centuries.[2]\n\nFrom the late 13th century, abacus schools in Italian cities taught written arithmetic with the new numerals to children usually aged 11 to 13. Florence had more than 70 known abacus masters in over 20 schools. After the first printed practical arithmetic appeared at Treviso in 1478, printing lowered the cost of arithmetic manuals, spread them faster across Europe, and made them more standard.[2]",
+    "stabilization": "The notation that merchants and abacus masters spread for reckoning, including the symbols for fractions still in use, was the first step toward modern European mathematical symbolism. In 16th-century Italy, people trained in abacus mathematics combined it with the mathematics of the universities, and the first steps toward modern algebraic notation came from the practical-arithmetic tradition.[2]"
   },
   "questionsForPresent": [
     "How long can a more efficient system stay marginal in official records after the people who use it every day have taken it up?[2][3]",
     "What made merchants trust the new numerals for everyday trade while bodies like Florence's money-changers' guild still required amounts in account books to be written out in letters?[2][3]"
   ],
-  "caution": "This case focuses on the European adoption arc beginning with Fibonacci; the earlier origin of positional notation and zero in India, and its transmission through the Islamic world centuries before Liber Abaci, is real but compressed here rather than treated in full.[2] Popular claims that medieval Europe feared zero, or that the Church or other powers banned the new numerals, are false or unsupported. The documented restrictions are narrow ones, such as the 1299 rule of the Florentine money-changers' guild.[3]",
-  "uncertaintyNotes": "Sources differ on when positional notation and zero were first adopted in Islamic mathematics, and on how widely merchants used the new numerals before 1500; this case gives no adoption percentages. The 1299 restriction was earlier described as a ban by the city of Florence on official financial records; it was a rule of the money-changers' guild about its members' account books, and the text now says so.[3] The earlier claim that the guild acted out of fear of forgery was changed, because the statute states no reason and forgery is only a popular explanation.[3] The earlier claim that the new numerals were dominant in European accounting by the mid-16th century was narrowed, because adoption in northern Europe and England was still under way then.[2] The claims that printing fixed consistent glyph shapes and that the dust board was a common European tool were cut, because no source reviewed supports them. The claims that Europeans treated the notation as a foreign merchant's trick for two centuries, and that it became the base of modern computing, were cut for the same reason. Fibonacci's case for the new method is now given in his own terms, as better than the other methods he studied, because his prologue does not compare it with Roman numerals for speed.[1]",
+  "caution": "This case follows European adoption from Fibonacci onward. It compresses the earlier origin of the numerals in India, their transmission across the Mediterranean, and their introduction into Europe from the 10th century, centuries before Liber Abaci.[2] Popular claims that medieval Europe feared zero, or that the Church or other powers banned the new numerals, are false or unsupported. The documented restrictions are narrow ones, such as the 1299 rule of the Florentine money-changers' guild.[3]",
+  "uncertaintyNotes": "This case gives no adoption percentages, because Danna's study counts arithmetic manuals and says more research is needed on when and where merchants adopted the numerals in their accounts.[2] Boncompagni's edition prints the revised Liber Abaci of 1228, dedicated to Michael Scot; its incipit keeps the date 1202 of the first redaction.[1][3] The 1299 restriction was a rule of Florence's money-changers' guild about its members' account books, not a city ban on official financial records.[3] The reason for the guild's rule is unknown; forgery is only a popular explanation.[3] Adoption in northern Europe and England was still under way in the mid-16th century, so the case does not call the numerals dominant in European accounting by then.[2] The claims that printing fixed consistent glyph shapes, that the dust board was a common European tool, that Europeans treated the notation as a foreign merchant's trick for two centuries, and that it became the base of modern computing were cut because no source reviewed supports them. Fibonacci's case for the new method is given in his own terms, as better than the other methods he studied; his prologue does not compare it with Roman numerals for speed.[1] The claim that the notation's practical knowledge fed \"major work in theoretical mathematics\" was narrowed to what Danna documents: 16th-century abacus-trained figures who combined practical and university mathematics, and the practical-arithmetic origins of modern algebraic notation.[2]",
   "sources": [
     {
-      "citation": "Leonardo Pisano (Fibonacci), Liber abbaci, in Baldassarre Boncompagni, ed., Scritti di Leonardo Pisano, matematico del secolo decimoterzo, vol. 1, Il Liber abbaci di Leonardo Pisano (Rome: Tipografia delle scienze matematiche e fisiche, 1857), 1–2 (incipit, prologue, list of chapters, and opening of chapter 1).",
+      "citation": "Leonardo Pisano (Fibonacci), Liber abbaci (revised redaction, 1228), in Baldassarre Boncompagni, ed., Scritti di Leonardo Pisano, matematico del secolo decimoterzo, vol. 1, Il Liber abbaci di Leonardo Pisano (Rome: Tipografia delle scienze matematiche e fisiche, 1857), 1–2 (incipit, prologue, list of chapters, and opening of chapter 1).",
       "url": "https://archive.org/details/bub_gb_w86fLKi88pYC",
-      "note": "Primary source. Fibonacci's own text dates the book to 1202, describes his training in the 'nine figures of the Indians' at Bugia, where his father was a scribe for Pisan merchants, his later study in Egypt, Syria, Greece, Sicily, and Provence, his judgment that the Indian method was better, the commercial chapter topics, and the sign 0 'called zephirum in Arabic.'"
+      "note": "Primary source. Fibonacci's own text: the incipit dates the book to 1202; the prologue describes his training in the 'nine figures of the Indians' at Bugia, where his father was public scribe for Pisan merchants at the customs house, his later study in Egypt, Syria, Greece, Sicily, and Provence, and his judgment that the Indian method was better; the chapter list gives the commercial topics; chapter 1 gives the sign 0 'called zephirum in Arabic.'"
     },
     {
       "citation": "Raffaele Danna, \"Figuring Out: The Spread of Hindu-Arabic Numerals in the European Tradition of Practical Mathematics (13th–16th Centuries),\" Nuncius 36, no. 1 (2021): 5–48, https://doi.org/10.1163/18253911-bja10004.",
       "url": "https://www.iris.santannapisa.it/retrieve/0c610bfa-bdda-43f5-930e-fd0176341ae9/Danna_Nuncius_2021.pdf",
-      "note": "Peer-reviewed open-access study supporting the Indian origin and Mediterranean transmission, Liber Abaci's role, merchants' continued use of Roman numerals and the reckoning table, abacus schools, adoption in Italian, Antwerp, and English accounts, the role of printing from the 1478 Treviso arithmetic, the two-century length of the transition, and the link to later European mathematical symbolism."
+      "note": "Peer-reviewed open-access study (author's PDF of the published article) supporting the probable 5th-century Indian origin and Mediterranean transmission, Liber Abaci's role, Tuscan merchant-bankers' adoption with the bill of exchange, merchants' continued use of Roman numerals and the reckoning table, abacus schools, the 1427 Catasto, adoption in Antwerp and English accounts, printing from the 1478 Treviso arithmetic, the two-century length of the transition, and the link to European mathematical symbolism and algebraic notation."
     },
     {
       "citation": "C. Philipp E. Nothaft, \"Medieval Europe's Satanic Ciphers: On the Genesis of a Modern Myth,\" British Journal for the History of Mathematics 35, no. 2 (2020): 107–136, https://doi.org/10.1080/26375451.2020.1726050.",
       "url": "https://ora.ox.ac.uk/objects/uuid:71f4c8ca-2b6a-4393-94dc-8d81096985bc",
-      "note": "Peer-reviewed study (accepted manuscript in Oxford's repository) that quotes article 102 of the 1299 Arte del Cambio statutes, notes that the statute gives no reason and that the forgery explanation is not in the source, and shows that claims of a general medieval ban on or fear of the numerals are false or unsupported."
+      "note": "Peer-reviewed study (accepted manuscript in Oxford's repository) that quotes article 102 of the 1299 Arte del Cambio statutes, says the reasons for it are speculation and forgery only a popular explanation, dates Liber Abaci's two redactions to 1202 and 1228, and shows that claims of a medieval fear of zero or a Church ban on the numerals are false or unsupported."
     }
   ]
 },
@@ -5030,7 +5030,7 @@ export const cases: Case[] = [
   {
   "id": "fourdrinier-machine-continuous-papermaking",
   "title": "The Fourdrinier Machine",
-  "subtitle": "A machine that made paper as one endless sheet threatened the hand papermakers' trade and bankrupted the brothers who paid to develop it.",
+  "subtitle": "A machine that made paper as one endless sheet threatened the hand papermakers' trade, and the brothers who paid to develop it went bankrupt in 1810.",
   "category": "work-and-materials",
   "theme": "factories-and-machines",
   "scale": "local-institution",
@@ -5043,7 +5043,7 @@ export const cases: Case[] = [
     "label": "Frogmore Mill, Apsley, Hertfordshire, England",
     "latitude": 51.7136,
     "longitude": -0.4463,
-    "role": "Site of the world's first production papermaking machine, installed 1803"
+    "role": "Where Bryan Donkin erected his papermaking machine for the Fourdrinier brothers in 1804"
   },
   "relatedLocations": [
     {
@@ -5054,52 +5054,52 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "A machine that formed paper as a continuous sheet on a moving belt of wire mesh, instead of one sheet at a time made by hand in a mold.[1][2] Nicolas-Louis Robert patented the original design in France on January 18, 1799. His patent rights passed to Saint-Léger Didot, who took Robert's models to his English brother-in-law John Gamble, and Gamble took out an English patent in April 1801.[1][3] Brothers Henry and Sealy Fourdrinier then engaged engineer Bryan Donkin to build an improved working version, which Donkin erected at Frogmore Mill in 1804.[1][5]\n\nIt entered a papermaking trade built around skilled vatmen who dipped a mold into a vat of pulp and formed each sheet by hand, one at a time. This was a long-standing craft, worked by crews of skilled journeymen in both France and England.[2]",
-    "takeOff": "Robert conceived the machine partly to meet an urgent need for banknotes after the French Revolution, at a time of soaring demand for paper.[1][2] Didot later said Robert also wanted a way to make paper without the help of the journeymen papermakers.[2]\n\nHand papermakers saw the threat to their work. In 1830, paperworkers in the Vaucluse in southern France complained that the machine had been invented to ruin the working class, and that many of them could not find a single day's work.[2] In England, the Fourdriniers faced opposition from the established paper manufacturers and many attempts to copy the machine.[7]",
-    "acceleration": "In 1807 the Fourdriniers and John Gamble asked Parliament to extend the term of Gamble's patents of 1801 and 1803, which had passed to the brothers, and an act prolonging them received royal assent that August.[3][4] In 1807 the brothers licensed machines to thirteen firms, and by 1810 eighteen machines had been supplied to mills, even as the brothers who backed it lost their fortune.[5][6]\n\nOver the following decades papermaking moved from vat crews working by hand to mechanized, capital-heavy production, though mill owners still needed skilled workers who understood pulp, finish, and drying.[2] Henry and Sealy Fourdrinier went bankrupt in November 1810.[6] They were said to have spent about 60,000 pounds developing the machine and defending the patent in court, though the 1934 handlist of their business papers calls that figure a gross exaggeration.[1][6][7]",
-    "stabilization": "What people at the time could not yet see was how the economics of patents, royalties, and mill building could ruin the inventors who paid for the winning machine. An error in the patent meant the Fourdriniers received no royalties, and after their bankruptcy their creditors could not agree on who should collect the patent fees until the patent had expired. Bryan Donkin, the engineer, was the only one who gained financial security from the machine.[1][6] Hand papermaking held on in the surviving traditional mills.[2]"
+    "predevelopment": "The machine formed paper as a continuous sheet on a moving belt of wire mesh, instead of one sheet at a time in a hand mould.[2][5] Nicolas-Louis Robert patented the original design in France on January 18, 1799.[1] Saint-Léger Didot bought Robert's patent rights, and Didot's English brother-in-law John Gamble took out an English patent, no. 2487, dated about April 20, 1801.[1][3][5] In 1802 Bryan Donkin, an engineer at John Hall's works in Dartford, agreed with Bloxam and Fourdrinier to build an improved machine, which he erected at Frogmore in 1804.[5]\n\nIn the hand trade, a vatman dipped a mould, a wire mesh in a wooden frame, into a tub of warm pulp and formed each sheet; crews of skilled journeymen did this work in French and English mills.[2]",
+    "takeOff": "Robert conceived the machine to meet an urgent need for banknotes after the French Revolution, when demand for paper was soaring.[1][2] Didot later said Robert, disgusted like Didot with the conduct of the paperworkers' corporation, wanted a way to make paper without the journeymen's help.[2]\n\nIn 1830, paperworkers in the Vaucluse in southern France complained that the machine had been invented to ruin the working class, and that many of them crossed the Midi without finding a single day's work.[2] In England, members of Parliament told the House of Commons in 1839 that the Fourdriniers had been opposed by all the paper manufacturers in the kingdom and that many people had tried to pirate the machine.[7]",
+    "acceleration": "In March 1807 the Fourdriniers and John Gamble gave notice that they would ask Parliament to extend Gamble's patents of 1801 and 1803, which had passed to the brothers, and an act prolonging them received royal assent in August 1807.[3][4] The extension added seven years to the 1801 patent, and in 1807 the brothers licensed machines to thirteen firms.[6] By 1810 mills had received eighteen of Donkin's machines.[5]\n\nPapermaking then moved from vat crews working by hand to mechanized, capital-heavy production, though mill owners still needed skilled workers who understood pulp, finish, and drying.[2] Henry and Sealy Fourdrinier retired from their London stationery firm in October 1810 and went bankrupt on November 8, 1810.[6] H. G. Pollard, who catalogued their business papers in 1934, found that they had drawn the money for the machine from the firm's capital, and that outside speculations and a bad hop market may also have contributed to the bankruptcy.[6] In 1839 one member of Parliament said the brothers were 60,000 pounds out of pocket by 1807, and another put their outlay at upwards of 40,000 pounds; Pollard called the 60,000 pound figure a gross exaggeration.[7][6]",
+    "stabilization": "After the bankruptcy, Matthew Twogood and the Fourdriniers' assignees disputed who was entitled to the patent dues, so the dues went uncollected until the patent expired on August 14, 1822.[6] Some papermakers, including Richard Elliott of Chesham Mills, then refused to pay arrears on the ground that the original specification was incorrect.[6] The Robert C. Williams Museum of Papermaking states that the Fourdriniers received no royalties because of an error in their patent, and that Donkin was the only person who gained financial security from the machine.[1] Donkin built his 191st paper machine in 1851.[5] Traditional hand mills in Kent still employed vatmen in 1865.[2]"
   },
   "questionsForPresent": [
     "When the people most threatened by a new machine are proven right about losing their jobs, does that change how much weight their protest should have carried beforehand?[2]",
-    "Why do the financiers of a winning technology sometimes end up worse off than the technology's eventual adopters?"
+    "Why do the financiers of a winning technology sometimes end up worse off than the technology's eventual adopters?[1][6]"
   ],
-  "caution": "Robert's French prototype of 1798 and 1799 and the machine Donkin developed in England for the Fourdriniers are related but distinct, with different backers. Robert's rights passed through Didot to John Gamble before the Fourdriniers took them up, and Donkin made the machine commercially workable within about a decade of Robert's patent.[1][2][3]",
-  "uncertaintyNotes": "An earlier version described riots outside the Fourdriniers' Two Waters mill, with windows boarded up against protesters; no primary or scholarly source for this could be found, so the riots have been cut and replaced with documented worker complaints.[2] An earlier version dated the Frogmore machine to 1803; the Dictionary of National Biography gives 1804, which this case now uses, and the exact year was not confirmed in a primary source.[5] An earlier version said the Fourdriniers patented their improved machine in 1806 and 1807; the patents confirmed here are Gamble's of 1801 and 1803, extended by Act of Parliament in 1807, so the text now says that.[3][4] The 60,000 pound cost figure comes from the Fourdriniers' side and is disputed in the archival handlist of their papers, so it is reported as a claim.[6][7] An earlier version said the machine was driven by wartime demand for banknotes; the source says only an urgent need for banknotes after the Revolution, so 'wartime' was removed.[1] The claim that the hand trade 'would not recover' was narrowed to what the source shows, that hand papermaking continued in surviving traditional mills.[2]",
+  "caution": "Robert's French prototype of 1798 and 1799 and the machine Donkin built in England are related but distinct, with different backers. Robert's rights passed through Didot to John Gamble before the Fourdriniers took them up, and Donkin had a commercially viable machine within about ten years of Robert's patent.[1][2][3]",
+  "uncertaintyNotes": "Riots outside the Fourdriniers' Two Waters mill, with windows boarded up against protesters, were cut because no primary or scholarly source for them could be found. The Dictionary of National Biography dates Donkin's Frogmore machine to 1804, which this case uses; other accounts give 1803, and no primary source consulted settles the year, so the claim that Frogmore held the world's first production machine was also dropped.[5] The Dictionary of National Biography places Frogmore in Kent; the mill stands at Apsley in Hertfordshire, a location not confirmed in an acceptable source consulted here.[5] The patents confirmed here are Gamble's of 1801 and 1803, extended by Act of Parliament in 1807, not new Fourdrinier patents of 1806 and 1807.[3][4] The 60,000 pound cost figure comes from statements made for the Fourdriniers in Parliament and is disputed in Pollard's handlist of their papers, so it is reported as a claim.[6][7] Robert's motive is given as the urgent need for banknotes after the Revolution, as the museum source states, without the word 'wartime'.[1] The earlier statement that the brothers lost their fortune to the machine was narrowed, because Pollard names outside speculations and a bad hop market as possible further causes of the 1810 bankruptcy.[6] The claim that the hand trade would not recover was narrowed to the source's evidence that traditional hand mills in Kent still operated in 1865.[2]",
   "sources": [
     {
-      "citation": "Robert C. Williams Museum of Papermaking, \"The Advent of the Paper Machine,\" Georgia Institute of Technology, accessed December 18, 2026.",
+      "citation": "Robert C. Williams Museum of Papermaking, \"The Advent of the Paper Machine,\" Georgia Institute of Technology, accessed December 23, 2026.",
       "url": "https://paper.gatech.edu/advent-paper-machine",
-      "note": "Institutional history giving Robert's patent date of January 18, 1799, the banknote motive, the transfer to Didot and Gamble's 1801 English patent, the Fourdriniers' hiring of Donkin, their spending of up to 60,000 pounds, their lack of royalties because of a patent error, and Donkin as the only one to gain financially."
+      "note": "Museum history giving Robert's French patent of January 18, 1799, his banknote motive, Didot's purchase of the rights, Gamble's English patent 2487, the Fourdriniers' spending of up to 60,000 pounds, their lack of royalties because of a patent error, and Donkin as the only one to gain financial security."
     },
     {
-      "citation": "Leonard N. Rosenband, \"Industriousness and Its Discontents: Wages, Workloads, and the Mechanisation of Papermaking, 1750–1820,\" Continuity and Change 36 (2021): 357–373, esp. 361–362, 369–370.",
+      "citation": "Leonard N. Rosenband, \"Industriousness and Its Discontents: Wages, Workloads, and the Mechanisation of Papermaking, 1750–1820,\" Continuity and Change 36, no. 3 (2021): 357–373.",
       "url": "https://doi.org/10.1017/S026841602100031X",
-      "note": "Peer-reviewed study describing the vat crew and hand mold, Robert's wire-mesh machine and Didot's account of its anti-journeyman motive, the 1830 Vaucluse workers' complaint, Donkin's commercially viable machine, and the shift to mechanized production that still needed skilled workers."
+      "note": "Peer-reviewed study describing the vatman and hand mould, Robert's wire-mesh machine amid soaring paper demand, Didot's account of its anti-journeyman motive, the 1830 Vaucluse complaint, Donkin's commercially viable machine, manufacturers' continued need for skilled hands, and Kent's surviving hand mills in 1865."
     },
     {
-      "citation": "\"Invention of Paper-Making by Machinery,\" notice by Henry Fourdrinier, Sealy Fourdrinier, and John Gamble of application to Parliament to prolong letters patent, London, March 23, 1807, London Gazette, no. 16014 (March 28, 1807): 396.",
+      "citation": "Henry Fourdrinier, Sealy Fourdrinier, and John Gamble, notice of application to Parliament for a bill prolonging letters patent for a machine for making paper, London Gazette, no. 16014 (March 28, 1807): 396.",
       "url": "https://www.thegazette.co.uk/London/issue/16014/page/396",
-      "note": "Primary source. Lists Gamble's English patent of about April 20, 1801, his improvement patent of about June 7, 1803, and the Fourdriniers' and Gamble's application to Parliament to extend them."
+      "note": "Primary source. Lists Gamble's English patent of about April 20, 1801, his Irish and Scottish patents, his improvement patent of about June 7, 1803, and the Fourdriniers' and Gamble's application to Parliament to extend them."
     },
     {
-      "citation": "\"An Act for prolonging the Term of certain Letters Patent assigned to Henry Fourdrinier and Sealy Fourdrinier, for the Invention of making Paper by Means of Machinery,\" in list of acts given royal assent, London Gazette, no. 16056 (August 15, 1807): 1069–1070.",
+      "citation": "\"An Act for prolonging the Term of certain Letters Patent assigned to Henry Fourdrinier and Sealy Fourdrinier, for the Invention of making Paper by Means of Machinery,\" in list of acts given royal assent, Westminster, August 13, 1807, London Gazette, no. 16056 (August 15, 1807): 1069–1070.",
       "url": "https://www.thegazette.co.uk/London/issue/16056/page/1070",
       "note": "Primary source. Records royal assent in August 1807 to the act extending the patents assigned to the Fourdriniers."
     },
     {
-      "citation": "George Clement Boase, \"Donkin, Bryan,\" in Dictionary of National Biography, ed. Leslie Stephen, vol. 15 (London: Smith, Elder, 1888).",
-      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Donkin,_Bryan",
-      "note": "National biography stating that Donkin erected his machine at Frogmore in 1804 and that eighteen machines had been supplied to mills by 1810."
+      "citation": "George Clement Boase, \"Donkin, Bryan,\" in Dictionary of National Biography, ed. Leslie Stephen, vol. 15 (London: Smith, Elder, 1888), 217–218.",
+      "url": "https://archive.org/details/dictionaryofnati15stepuoft/page/217/mode/1up",
+      "note": "National biography stating that Gamble's patent no. 2487 of April 20, 1801, was assigned to Bloxam and Fourdrinier, that Donkin agreed in 1802 to build a machine he erected at Frogmore in 1804, that eighteen machines had been supplied to mills by 1810, and that he built his 191st machine in 1851."
     },
     {
-      "citation": "H. G. Pollard, \"The Introduction of Machinery into English Paper Making as Shown in the Fourdrinier-Twogood Papers, 1803–1838\" (1934), in Fourdrinier Papers handlist, John Johnson Collection, Bodleian Libraries, University of Oxford (index 1995).",
+      "citation": "H. G. Pollard, \"The Introduction of Machinery into English Paper Making as Shown in the Fourdrinier-Twogood Papers, 1803–1838\" (1934), in Fourdrinier Papers handlist, John Johnson Collection, Bodleian Libraries, University of Oxford.",
       "url": "https://www.bodleian.ox.ac.uk/sites/default/files/bodreader/documents/media/foudrinier-papers.pdf",
-      "note": "Archival collection record of the Fourdriniers' legal and business papers, stating that the brothers licensed machines to thirteen firms in 1807, went bankrupt on November 8, 1810, that the 60,000 pound cost figure was a gross exaggeration, and that creditors disputed the patent dues until the patent expired."
+      "note": "Archival collection record of the Fourdriniers' legal and business papers, stating that the 1807 act added seven years to the patent, that the brothers licensed thirteen firms in 1807, drew the development money from their firm's capital, and went bankrupt on November 8, 1810, that the 60,000 pound figure was a gross exaggeration, and that disputed patent dues went uncollected until the patent expired on August 14, 1822."
     },
     {
       "citation": "\"Fourdrinier's Claim,\" House of Commons debate, April 25, 1839, Hansard's Parliamentary Debates, 3rd ser., vol. 47, cols. 512–522.",
       "url": "https://api.parliament.uk/historic-hansard/commons/1839/apr/25/fourdriniers-claim",
-      "note": "Primary source. Records members' statements that the Fourdriniers were opposed by the paper manufacturers, faced many attempts to pirate the machine and much litigation, and were 60,000 pounds out of pocket."
+      "note": "Primary source. Records members' statements that the Fourdriniers were opposed by all the paper manufacturers, faced many attempts to pirate the machine, and were 60,000 pounds out of pocket by 1807, or upwards of 40,000 pounds by another member's figure."
     }
   ]
 },
@@ -5876,13 +5876,13 @@ export const cases: Case[] = [
   {
   "id": "photography-fixing-a-moment",
   "title": "Photography",
-  "subtitle": "A pewter plate left facing a window for eight hours produced the first image light had ever written by itself.",
+  "subtitle": "Nicéphore Niépce left a bitumen-coated pewter plate in a camera at his window for hours or days around 1827, and the view it recorded still survives.",
   "category": "knowledge-and-communication",
   "theme": "instruments-and-images",
   "scale": "civilizational-long-horizon",
   "reversibility": "effectively-irreversible",
-  "researchStatus": "research-backed-sources-linked",
-  "period": "1826-1850s",
+  "researchStatus": "prototype-verification-in-progress",
+  "period": "1826-1860s",
   "periodStartYear": 1826,
   "geography": "France, later spreading to Britain and the United States",
   "primaryLocation": {
@@ -5906,39 +5906,75 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "The ability to fix an image formed by light onto a permanent surface. Nicéphore Niépce achieved this around 1826-27 using a pewter plate coated in bitumen of Judea, in an exposure that took roughly eight hours.[1] Niépce's collaborator Louis Daguerre later refined the process into the daguerreotype, a sharper image on a silvered copper plate, which the French government announced to the Académie des Sciences in August 1839 and gave 'free to the world.'[2]\n\nIt entered a visual culture built around portrait miniaturists, painters of small, precise likenesses on ivory who had for generations been the main way a family of modest means could own an image of a loved one's face.[3]",
-    "takeOff": "Its advocates promised a permanent, exact record of a person or a place that did not depend on an artist's trained hand, promising to be faster and eventually cheaper than a painted portrait.\n\nNiépce's 1827 approach to the Royal Society in London went nowhere, in part because he insisted on keeping his method secret.[1] Once Daguerre's process spread, it was the portrait miniaturists themselves who felt the sharpest impact: within a single working generation, a craft that could not compete with photography on speed, price, or likeness was largely gone.[3]",
-    "acceleration": "The French government's 1839 decision to give Daguerre's process 'free to the world' is usually treated as the moment photography stopped being a private experiment and became a public technology anyone could take up.[2]\n\nStudios needed new business models, and the profession of photographer had to be invented out of a mix of chemists, former painters, and entrepreneurs. Exposure times had to fall from hours to minutes before sitting for a portrait was bearable, and new conventions emerged for how a person should pose and hold still.",
-    "stabilization": "What people at the time could not yet see was that photographs would become evidence, used in courtrooms, on identity documents, in scientific records, and eventually as the visual record of war that painting had never been able to supply at the same speed or scale. Just as invisible at the time was how easily a photograph, despite looking like an unmediated record, could still mislead."
+    "predevelopment": "Nicéphore Niépce, a landowner near Chalon-sur-Saône, recorded the view from his window in 1826 or 1827 on a polished pewter plate coated with bitumen of Judea dissolved in oil of lavender; the bitumen hardened where light struck it.[1][2] Niépce never recorded his exposure times.[2] In 1839 François Arago said Niépce's method needed ten to twelve hours to make an image, a Science Museum Group curator gives about eight hours, and the Harry Ransom Center, which holds the plate, describes several days.[3][10][1] Niépce and Louis Daguerre, proprietor of the Diorama in Paris, signed a partnership on 14 December 1829.[3][1] Daguerre's later process, the daguerreotype, fixed a sharper image on a silver-coated copper plate, and Arago described it to a joint meeting of the Académie des Sciences and the Académie des Beaux-Arts in Paris on 19 August 1839.[3][6]\n\nBefore 1839, a small likeness of a person was painted by hand. Royalty, courtiers, gentry and aristocracy had commissioned portrait miniatures since the 16th century, and from about 1700 miniaturists painted them in watercolour on ivory.[8][7]",
+    "takeOff": "In 1839 Arago told the Chamber of Deputies that the daguerreotype required no knowledge of drawing and no manual dexterity, and that anyone who followed a few simple instructions would succeed as well as Daguerre.[3] He put the price of a plate at three or four francs and said one plate could take a hundred images in succession.[3] Jane Boyd of the Science History Institute writes that the process ended the restriction of portraiture to people wealthy enough to hire a painter.[6]\n\nNiépce had taken six plates to England in 1827, hoping to show them to George IV and the Royal Society, and sent the Society a memoir dated 8 December 1827.[10][2][3] William Abney told the Society of Arts in 1882 that the Royal Society did not receive the communication because the process was secret.[4] The Linda Hall Library's historian William Ashworth adds that the Royal Society was practically dysfunctional at the time.[9] Niépce left his plates with the botanist Francis Bauer at Kew.[2][10]",
+    "acceleration": "On 19 August 1839 Arago described the daguerreotype in full to the Académie, after the French government had bought the process.[3][6] The bill to pay for it gave Daguerre a life pension of 6,000 francs a year and Niépce's son Isidore 4,000 francs.[5][6] Arago said France was proud to give the process freely to the whole world.[3] Daguerre had nonetheless patented it in England, where the daguerreotype stayed relatively uncommon.[6]\n\nArago gave exposures of ten to twelve minutes for a view in winter, five to six in summer sun, and two to three in southern climates.[3] He reported general doubt that the process could make portraits, because a sitter could hold still for only four or five minutes and full sun made faces squint; Daguerre proposed softening the light with blue glass.[3] Arago also proposed scientific uses, including copying the hieroglyphs on Egyptian monuments and mapping the Moon.[3] Within months, makers introduced more sensitive chemicals and faster lenses.[6]",
+    "stabilization": "In 1865 the museum now called the Victoria and Albert Museum showed more than 3,000 portrait miniatures, and the exhibition's director wrote that miniature painting had \"suddenly collapsed before the cheap mechanical processes of photography.\"[7] The V&A's curators write that photography, introduced 25 years earlier, had by then effectively replaced the need for miniaturists.[7]"
   },
   "questionsForPresent": [
-    "A photograph could look like unmediated truth and still mislead. What should that caution us about other outputs that look equally authoritative today?",
-    "Photography needed decades to be trusted as evidence in courts and newsrooms. What does a comparably new kind of output need before it earns that same trust?"
+    "In 1839 Arago told French legislators that the daguerreotype needed no drawing skill or manual dexterity. Which trades today face a tool sold on the same promise?",
+    "The French government bought the daguerreotype and gave it away, while Daguerre's English patent kept it relatively uncommon in England. How do purchase and patent choices decide where a new tool spreads first?",
+    "Portrait miniaturists lost most of their trade within about 25 years of 1839. What would a similar timescale mean for workers whose skill a new technology copies?"
   ],
-  "caution": "This case draws mainly on the invention and early adoption of still photography from Niépce and Daguerre through the mid-19th century. It does not attempt to cover the later history of film, digital photography, or photojournalism ethics, which followed different adjustment paths.",
-  "uncertaintyNotes": "Sources differ slightly on the exact date of Niépce's first surviving photograph, commonly given as 1826 or 1827, and on the precise exposure time, with estimates ranging from about eight hours to several days depending on conditions. This write-up follows the commonly cited figure of roughly eight hours.",
+  "caution": "This case covers still photography in France and Britain, from Niépce's heliograph of 1826 or 1827 to the decline of the portrait miniature by 1865. It does not cover film, digital photography, or the later use of photographs as legal and news evidence.",
+  "uncertaintyNotes": "The Ransom Center dates Niépce's plate to 1827, while Arago's 1839 report leaves the window view undated and other accounts give 1826. Niépce never recorded the exposure time, and sources give about eight hours, ten to twelve hours, or several days.[2][3][10][1] The claim that Niépce's approach to the Royal Society failed because he kept his method secret rests on Abney's 1882 lecture; Ashworth points instead to the Society's disorder at the time.[4][9] The claim that miniatures were the main likeness a family of modest means could own was cut, because the V&A pages name royalty, courtiers, gentry and aristocracy as owners. The claim that the profession of photographer was assembled from chemists, former painters and entrepreneurs was cut, because no source I could open supports it. The claims that photographs later became courtroom, identity, scientific and war evidence, and that they could mislead, were cut for the same reason.",
   "sources": [
     {
-      "citation": "Britannica, \"Nicéphore Niépce\"",
-      "url": "https://www.britannica.com/biography/Nicephore-Niepce",
-      "note": "Biography covering Niépce's heliography process and 1827 approach to the Royal Society."
+      "citation": "Harry Ransom Center, University of Texas at Austin, \"The Niépce Heliograph,\" collection and exhibition page, accessed December 2026.",
+      "url": "https://www.hrc.utexas.edu/niepce-heliograph/",
+      "note": "The plate's holding institution dates the heliograph to 1827, describes bitumen dissolved in oil of lavender on a polished pewter plate, an exposure of several days showing the courtyard, outbuildings and trees, and the 1829 partnership with Daguerre, proprietor of the Paris Diorama."
     },
     {
-      "citation": "The Metropolitan Museum of Art, \"Daguerre (1787–1851) and the Invention of Photography\"",
-      "url": "https://www.metmuseum.org/essays/daguerre-1787-1851-and-the-invention-of-photography",
-      "note": "Essay on Daguerre's process and its 1839 public release."
+      "citation": "Helmut Gernsheim, \"La première photographie au monde,\" trans. Irène Gernsheim, *Études photographiques*, no. 3 (November 1997).",
+      "url": "https://journals.openedition.org/etudesphotographiques/92",
+      "note": "Supports the polished tin (pewter) plate coated with bitumen of Judea, which hardens in light; Niépce's memoir of 8 December 1827 to the Royal Society; his leaving the plate with Francis Bauer at Kew; and the statement that Niépce never recorded his exposure times."
     },
     {
-      "citation": "Britannica, \"History of photography: Early Evolution\"",
-      "url": "https://www.britannica.com/technology/photography/Photographys-early-evolution-c-1840-c-1900",
-      "note": "Overview of early photography's effect on portrait miniature painting and its rapid spread."
+      "citation": "François Arago, \"Le Daguerréotype,\" *Comptes rendus hebdomadaires des séances de l'Académie des sciences* 9 (séance du 19 août 1839): 250–267.",
+      "url": "https://archive.org/details/comptesrendusheb09acad",
+      "note": "Primary source. Arago's account to the Académie (reproducing his report to the Chamber of Deputies) of Niépce at Chalon, the 1827 memoir to the Royal Society, the 14 December 1829 partnership, Niépce's ten-to-twelve-hour exposures, the daguerreotype's exposure times, plate cost, ease of use, doubts about portraits, proposed scientific uses, and France's gift of the process to the world."
+    },
+    {
+      "citation": "William de Wiveleslie Abney, *Cantor Lectures on Recent Advances in Photography*, Lecture I, delivered 30 January 1882 (London: Society for the Encouragement of Arts, Manufactures, and Commerce, 1882).",
+      "url": "https://archive.org/details/cantorlectureson02abne",
+      "note": "An 1882 account by a Fellow of the Royal Society stating that Niépce came to England in 1827 and that the Royal Society did not receive his communication because the process was secret."
+    },
+    {
+      "citation": "\"Bulletin bibliographique,\" *Comptes rendus hebdomadaires des séances de l'Académie des sciences* 9 (1839): 89–90.",
+      "url": "https://archive.org/details/comptesrendusheb09acad",
+      "note": "Primary source. Records Arago's report to the Chamber of Deputies on the bill granting Daguerre a life pension of 6,000 francs and Isidore Niépce one of 4,000 francs for ceding the process."
+    },
+    {
+      "citation": "Jane E. Boyd, \"Silver and Sunlight,\" *Distillations* (Science History Institute), July 4, 2010.",
+      "url": "https://www.sciencehistory.org/distillations/article/silver-and-sunlight",
+      "note": "Supports the 19 August 1839 joint meeting at the Institut de France, the French government's purchase and pensions, the process becoming freely available except in England where Daguerre held a patent, improvements within months, and portraiture no longer being restricted to the wealthy."
+    },
+    {
+      "citation": "Victoria and Albert Museum, \"Portrait Miniatures at the V&A,\" last updated September 1, 2025.",
+      "url": "https://www.vam.ac.uk/articles/portrait-miniatures-at-the-va",
+      "note": "Supports ivory replacing vellum as the miniature support from about 1700, the 1865 exhibition of over 3,000 miniatures, its director's statement that miniature painting had collapsed before photography, and the museum's judgment that photography had effectively replaced miniaturists."
+    },
+    {
+      "citation": "Victoria and Albert Museum, \"Portrait Miniatures,\" last updated March 2, 2026.",
+      "url": "https://www.vam.ac.uk/articles/portrait-miniatures",
+      "note": "Supports royalty, courtiers, gentry and aristocracy as owners of portrait miniatures from the 16th century onward."
+    },
+    {
+      "citation": "William B. Ashworth Jr., \"Joseph Nicéphore Niépce,\" Scientist of the Day, Linda Hall Library, March 7, 2018.",
+      "url": "https://lindahall.org/joseph-nicephore-niepce",
+      "note": "Supports Niépce's 1827 trip to England to tend his brother, his attempt to demonstrate heliographs to the Royal Society, the Society being practically dysfunctional at the time, and an exposure of several days."
+    },
+    {
+      "citation": "Colin Harding, \"N is for… Joseph Nicéphore Niépce, Creator of the First Photograph,\" National Science and Media Museum blog, November 25, 2013.",
+      "url": "https://blog.scienceandmediamuseum.org.uk/a-z-of-photography-joseph-nicephore-niepce-first-photograph/",
+      "note": "A Science Museum Group curator's account that Niépce took six plates to England in 1827 hoping to show them to George IV and the Royal Society, left them with Franz Bauer, and that the window view needed about eight hours."
     }
   ]
 },
   {
   "id": "mccormick-reaper-farm-labor",
   "title": "The Mechanical Reaper",
-  "subtitle": "A horse-drawn blade let one farmer do the cutting work of eight, and grain farming spread west to match.",
+  "subtitle": "Cyrus McCormick's horse-drawn reaper, patented in Virginia in 1834, cut ten to twelve acres of wheat a day, and Midwestern farmers bought it by the thousands from the late 1840s.",
   "category": "work-and-materials",
   "theme": "farming-and-food-supply",
   "scale": "national-government",
@@ -5962,39 +5998,49 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "A horse-drawn machine with a vibrating cutting blade, a reel to bring standing grain within reach, and a platform to catch the cut stalks, publicly demonstrated by Cyrus McCormick in 1831 and patented in 1834.[1]\n\nIt entered grain harvest done by hand with a scythe or cradle, seasonal work that pulled entire communities of laborers onto a farm for the few weeks when ripe grain had to be cut before it spoiled or shattered.",
-    "takeOff": "McCormick's 1831 machine cut about six acres of oats in a day, compared with roughly four acres for a team of hand laborers, and an improved 1832 model reached about twelve acres a day, promising that a farmer's harvest would no longer be capped by how many hands could be hired for a few weeks each summer.[1]\n\nSales were slow through the 1830s: farmers were reluctant to trust an unproven machine over the cradle scythe they already knew, and McCormick did not build a real market until he moved production to Chicago and began selling in volume in the 1840s.[2]",
-    "acceleration": "Total US wheat production went from about 40 million bushels in the 1830s to more than 170 million bushels by the time of the Civil War, as the reaper let cultivation spread across an expanding wheat belt that hand harvesting could never have supported.[3]\n\nFarms needed repair networks and replacement parts within reach, since a broken reaper during harvest could ruin a season. Farm sizes grew because one family could now manage far more acreage than hand labor alone would allow, and workers no longer needed for the harvest moved west or into other industries.[2]",
-    "stabilization": "What people at the time could not yet see was that freeing farm labor from the harvest would help decide a war: many historians argue that Northern farms, having adopted the reaper more widely than the South, could keep growing food while sending men to fight, a possibility nobody watching McCormick's Virginia demonstration in 1831 could have imagined.[3]"
+    "predevelopment": "In late July 1831 Cyrus McCormick tested a horse-drawn reaper on John Steele's farm, next to the McCormick farm at Walnut Grove in Rockbridge County, Virginia, where it cut about six acres of oats.[1] His patent of June 21, 1834 describes a wooden platform about six feet wide, a crank-driven vibrating blade with a toothed edge, a reel that pressed standing grain against the blade and laid it on the platform, and a man with a rake who cleared the cut grain off the platform.[2]\n\nBefore the reaper, Valley of Virginia farmers cut grain with sickles, scythes and cradles from the barley harvest in mid-June until the last oats six or eight weeks later.[1] A man with a sickle, with the binders and shockers he needed, harvested about two acres a day, and a skilled cradler about three; harvest hands earned 75 cents to a dollar a day, and very ripe grain shattered and was lost.[1]",
+    "takeOff": "In 1832, at a public trial near Lexington, Virginia, farmer John Ruff ordered McCormick's machine off his land after it shelled grain and crushed stalks, and his neighbor William Taylor let McCormick finish in his smoother wheat field.[1] In the 1833 harvest the improved machine cut ten to twelve acres of wheat a day, more than three times an expert cradler's work, and farmer James McDowell wrote in the Lexington Union that it would cut about twelve acres a day.[1]\n\nMcCormick waited until 1840 to offer the reaper for sale; the two he sold that year worked badly, he sold none in 1841 while reworking it, and he sold six in 1842.[1] In 1845 Corbin Braxton, a planter on the lower James River, asked him for a spare blade for each of the six older reapers near him and recommended a Mr. Parker near Richmond for repairs, and McCormick warned his brother William of \"great opposition by day laborers\" in the Virginia trade.[1] Reapers by Obed Hussey and McCormick were demonstrated in 1833 and 1834, and about twenty years passed before a significant number of American farmers replaced their cradles and scythes with them.[3]",
+    "acceleration": "In 1847 McCormick chose Chicago as the home of his reaper business and contracted with Charles M. Gray to build machines there for the 1848 harvest.[1] The Chicago Daily Journal wrote in July 1848 that reapers suited the prairies, \"where more grain is sown than can possibly be gathered in the ordinary way,\" and the Prairie Farmer reckoned in 1849 that each reaper did the work of four and a half men, with about 2,800 McCormick machines sold in three years.[1] McCormick's reaper won a Council Medal at the Great Exhibition in London in 1851 and was first tried in English wheat on J. J. Mechi's farm at Tiptree Heath on July 24, 1851.[1]\n\nUS wheat output rose from 100.5 million bushels in 1850 to 173.1 million in 1860, and the western states from Ohio to Kansas raised their share from 46.1 million to 102.3 million bushels.[4] In 1860 one Chicago establishment, the largest in the country, made 4,131 reapers and mowers worth $414,000.[4] McCormick sold 20,015 machines from 1856 to 1860, but after several of his key patents expired in the 1850s rival makers such as Walter A. Wood and the Buckeye works entered the trade, and by the end of the Civil War several firms outsold him.[5]",
+    "stabilization": "In 1863 the Commissioner of Patents reported that half a million Union farmers had been withdrawn into military service.[4] Historians long argued that this labor shortage caused a wartime boom in reaper sales, and economists Thomas Cochran and Stanley Engerman disputed that there was a boom at all.[5] Alan Olmstead, checking contemporary sources, found that sales of reapers and mowers in 1864 were at least three times those of any prewar year, and attributed the growth mainly to new manufacturers driving down the real price of machines, a change already under way before 1861.[5] The census office's 1864 report on agriculture judged it \"difficult to conceive that American agriculture could have attained its present condition had the invention of reaping and mowing machines been delayed thirty years.\"[4]"
   },
   "questionsForPresent": [
-    "The reaper displaced roughly eight to ten hand laborers per machine and pushed that labor toward cities and the frontier.[3] When automation frees up labor today, where does that labor actually go, and how long does the transition take?",
-    "Contemporaries could measure the reaper's effect on acres cut per day almost immediately, but its effect on the outcome of a war took decades to become visible. What slower, larger effects of today's labor-saving tools might we not be able to see yet?"
+    "In 1849 the Prairie Farmer counted each reaper as doing the work of four and a half harvest hands.[1] When a machine replaces hired hands today, where do those workers go, and how quickly?",
+    "Farmers could count acres cut per day at McCormick's 1833 trials, yet economists and historians still disagree about whether the Civil War sped up reaper buying.[5] Which effects of today's labor-saving tools will take decades to measure?"
   ],
-  "caution": "This case focuses on the US reaper's introduction and its documented effects on wheat yields and farm labor between roughly 1831 and the Civil War. The claim that the reaper materially helped the Union win the Civil War is a common historical argument, not a settled consensus, and is presented here as such.",
-  "uncertaintyNotes": "The precise scale of the reaper's effect on Civil War outcomes is debated among historians and is described here as a widely repeated argument rather than an established fact. Early sales figures for the 1830s reaper vary somewhat between sources.",
+  "caution": "This case covers McCormick's reaper in the United States from the 1831 trial to the Civil War. Obed Hussey of Cincinnati patented a reaper in December 1833, six months before McCormick's patent, and by 1860 the census counted many reaper makers, so national sales and wheat figures cover more than McCormick's machine.[4][5]",
+  "uncertaintyNotes": "Sources record that the 1831 trial cut about six acres of oats but do not say in how long, so no daily rate is given for it.[1] The rate of ten to twelve acres a day comes from the 1833 harvest, not from an 1832 model.[1] A pre-1840 national wheat total of about 40 million bushels could not be confirmed and was replaced with the census totals for 1850 and 1860.[4] Statements that the reaper enlarged farms and sent displaced harvest workers west or into industry were cut because no source opened supports them. The argument that wider reaper use on Northern farms helped the Union win the Civil War was cut; the scholarship opened addresses whether the war sped reaper sales, which remains disputed.[5] The figure of eight to ten hand laborers displaced per machine was replaced with the Prairie Farmer's 1849 estimate of four and a half men.[1] McCormick later said he sold no reaper before 1839 or 1840, while James McDowell's 1833 testimonial says he bought one.[1] Wartime sales estimates for reapers and mowers vary widely between contemporary sources.[5]",
   "sources": [
     {
-      "citation": "Britannica, \"Cyrus McCormick\"",
-      "url": "https://www.britannica.com/biography/Cyrus-McCormick",
-      "note": "Biography with details on the 1831 demonstration and 1834 patent."
+      "citation": "William T. Hutchinson, *Cyrus Hall McCormick: Seed-Time, 1809–1856* (New York: Century Co., 1930), 71, 73, 83, 87–89, 182–184, 206–208, 226–227, 251–252, 388–389.",
+      "url": "https://archive.org/details/cyrushallmccormi007444mbp",
+      "note": "Archive-based biography by a University of Chicago historian, quoting depositions, letters and period farm papers, supporting the 1831 trial, hand-harvest rates and wages, the 1832 and 1833 trials, sales of 1840 to 1842, the 1845 letters, the move to Chicago, the 1848 and 1849 press estimates, and the 1851 London medal and Tiptree Heath trial."
     },
     {
-      "citation": "The National Inventors Hall of Fame, \"Cyrus McCormick\"",
-      "url": "https://www.invent.org/inductees/cyrus-mccormick",
-      "note": "Overview of McCormick's business history and the move to Chicago manufacturing."
+      "citation": "Cyrus H. McCormick, \"Improvement in Machines for Reaping Small Grain,\" US Patent X8277, issued June 21, 1834.",
+      "url": "https://patents.google.com/patent/USX8277",
+      "note": "Primary source. Patent specification describing the platform, vibrating crank-driven blade, reel and hand raking of the reaper."
     },
     {
-      "citation": "EBSCO Research Starters, \"McCormick Invents the Reaper\"",
-      "url": "https://www.ebsco.com/research-starters/history/mccormick-invents-reaper",
-      "note": "Covers labor-hours-per-bushel decline, labor displacement per machine, and wheat belt expansion figures."
+      "citation": "Alan L. Olmstead, \"The Mechanization of Reaping and Mowing in American Agriculture, 1833–1870,\" *Journal of Economic History* 35, no. 2 (1975): 327–352.",
+      "url": "https://doi.org/10.1017/S0022050700075082",
+      "note": "Peer-reviewed article whose opening (the only part opened) dates the Hussey and McCormick demonstrations to 1833 and 1834 and notes a twenty-year lag before significant adoption."
+    },
+    {
+      "citation": "US Census Office, *Agriculture of the United States in 1860; Compiled from the Original Returns of the Eighth Census* (Washington: Government Printing Office, 1864), introduction, xii, xvi, xx–xxii, xxxi.",
+      "url": "https://www2.census.gov/library/publications/decennial/1860/agriculture/1860b-02.pdf",
+      "note": "Primary source. Census report giving wheat output for 1850 and 1860, the 4,131 reapers and mowers made by one Chicago establishment in 1860, Hussey's December 1833 patent, the 1863 Commissioner of Patents report on farmers in military service, and the report's own judgment of the reaper's importance."
+    },
+    {
+      "citation": "Alan L. Olmstead, \"The Civil War as a Catalyst of Technological Change in Agriculture,\" *Business and Economic History*, 2nd ser., 5 (1976): 36–50.",
+      "url": "https://thebhc.org/drupal10/web/sites/default/files/beh/BEHprint/v005/p0036-p0050.pdf",
+      "note": "Peer-reviewed article on the historians' and economists' debate over wartime reaper sales, McCormick's 1856–1860 sales and falling market share, expiry of his patents and entry of rivals."
     }
   ]
 },
   {
   "id": "sewing-machine-garment-labor",
   "title": "The Sewing Machine",
-  "subtitle": "A needle-and-shuttle machine that could out-stitch any hand met a mob of tailors before it met a market.",
+  "subtitle": "Paris tailors attacked Barthélemy Thimonnier's sewing machines in 1831; by the 1850s American makers had pooled their patents and were selling machines to home seamstresses on credit.",
   "category": "work-and-materials",
   "theme": "factories-and-machines",
   "scale": "international-transnational-network",
@@ -6007,50 +6053,65 @@ export const cases: Case[] = [
     "label": "Paris, France",
     "latitude": 48.8566,
     "longitude": 2.3522,
-    "role": "Where Barthélemy Thimonnier's workshop of eighty chain-stitch machines was destroyed by tailors in 1831"
+    "role": "Where tailors attacked Barthélemy Thimonnier's workshop of 80 army-clothing sewing machines in 1831"
   },
   "relatedLocations": [
     {
       "label": "New York City, United States",
       "latitude": 40.7128,
       "longitude": -74.006,
-      "role": "Where Elias Howe patented an improved machine in 1846 and Isaac Singer began commercial sale in 1851"
+      "role": "Where Walter Hunt built a lockstitch sewing machine between 1832 and 1834, and where Isaac M. Singer lived when he patented his machine in 1851"
     }
   ],
   "course": {
-    "predevelopment": "A mechanical needle-and-shuttle system that could interlock stitches faster than a hand could sew. Walter Hunt built a working version in New York around 1834 but never patented it;[1] French tailor Barthélemy Thimonnier patented a chain-stitch machine around 1830 and put eighty of them to work sewing army uniforms in a Paris workshop;[2] Elias Howe's 1846 US patent and Isaac Singer's improvements, sold from 1851, made the machine commercially practical.[1]\n\nIt entered a garment trade built on skilled hand-sewing, done stitch by stitch by seamstresses and tailors, many of them working piecework at home or in small shops.",
-    "takeOff": "Clothing, especially uniforms and eventually everyday garments, could be sewn far faster than by hand, opening the possibility of cheap, ready-made clothing for people who had previously had to sew their own or pay a tailor for each piece.\n\nWalter Hunt abandoned his own machine in the 1830s because he feared it would throw seamstresses out of work.[1] In Paris, a mob of about two hundred tailors, afraid for their livelihoods, stormed Thimonnier's workshop in 1831, destroyed his eighty machines, and he narrowly escaped with his life.[2]",
-    "acceleration": "Isaac Singer's machine, sold commercially from 1851 under licenses that combined several inventors' patents, was what actually turned the sewing machine from a workshop curiosity into a mass-market product.[1]\n\nGarment production reorganized around machines rather than individual hand-sewing, giving rise to a factory-based ready-to-wear clothing industry, and with it, crowded sweatshop labor. Competing patent claims among Hunt, Howe, Singer, and others had to be resolved, largely through licensing and lawsuits, before the industry could scale.[1]",
-    "stabilization": "What people at the time could not yet see was that the machine would reorganize seamstresses' work into factories rather than simply eliminate it, the outcome Hunt had feared, and that mass-produced clothing would eventually change how many garments an ordinary household owned and how often people replaced them."
+    "predevelopment": "Barthélemy Thimonnier, a French tailor, received a French patent on 17 July 1830 for a machine that made a chain stitch with a hooked needle.[1] By 1831 he had 80 of his machines sewing uniforms for the French army in Paris.[2] Between 1832 and 1834 Walter Hunt built a lockstitch machine at his New York shop, using an eye-pointed needle and a shuttle carrying a second thread, and did not patent it.[1] Elias Howe Jr. of Cambridge, Massachusetts, patented a lockstitch machine on 10 September 1846.[4] Isaac M. Singer built his first machine in Orson Phelps's Boston shop in September 1850 and patented it on 12 August 1851.[1][5]\n\nNew York's wholesale ready-made clothing trade began about 1834 to 1835. Its makers cut cloth in multiple layers and sent the garments out to seamstresses who sewed them by hand at home. By 1850 the United States had 4,278 clothing manufacturing establishments, most of them small shops.[1]",
+    "takeOff": "In January 1831 about 150 journeyman tailors forced their way into a building at 155 rue de Sèvres in Paris to break the sewing machines used there for military clothing. Soldiers and national guardsmen drove them out, and police held 75 of them.[6] The tailors destroyed the 80 machines, and Thimonnier fled Paris.[2][3]\n\nHunt is often said to have shelved his machine because he feared it would put seamstresses out of work, but the recorded objections came from others.[2] In 1834 Hunt sold a half interest in the machine, and later the rest, to George A. Arrowsmith, a New York blacksmith; friends of hand sewers who objected on religious and moral grounds were among the reasons Arrowsmith never developed it.[2] In 1838 Hunt's daughter Caroline, then about 15, refused to use the machine to make corsets because it would hurt hand sewers.[2] Hunt himself rated the machine no higher than his other inventions and sold it cheaply.[1]",
+    "acceleration": "Elias Howe sued firms that sold Singer machines, among others, for infringing his patent. Singer's company argued that Hunt's 1834 machine came before Howe's, then settled on 1 July 1854 by paying Howe $15,000 for a license.[1] In 1856 Orlando B. Potter, president of the Grover and Baker company, proposed that Howe, Wheeler and Wilson, I. M. Singer and Company, and Grover and Baker pool their patents. This patent pool, called the Sewing-Machine Combination, licensed other manufacturers for one fee of $15 per machine and lasted until 1877.[1]\n\nSewing-machine companies sold machines to home seamstresses for a small payment and a dollar or two a month, an installment plan begun by Edward Clark of the Singer company. The seamstresses used the machines to sew more piecework and earn more.[1]",
+    "stabilization": "In 1860 Oliver F. Winchester, a New Haven shirt manufacturer, said 400 machine operators in his factory, paid $4 a week, did the work of 2,000 hand sewers paid $3 a week.[1] In Wheeler and Wilson's trials, published in 1861, a gentleman's shirt took 14 hours 26 minutes to sew by hand and 1 hour 16 minutes by machine.[1] The Paris tailors in 1831 and Caroline Hunt in 1838 had expected the machine to take work from hand sewers; in the United States much of that work moved onto machines.[1][2][6] Machine sewing, adopted for women's cloaks in 1853, cut their making cost by about 80 percent, and New York's cloak and mantilla makers produced $618,400 worth in 1860.[1]"
   },
   "questionsForPresent": [
-    "Walter Hunt walked away from his own invention out of concern for seamstresses, then someone else built the same idea a decade later anyway.[1] Does declining to build something ever actually stop it from being built?",
-    "The tailors who destroyed Thimonnier's workshop were reacting to an immediate, visible threat to their trade.[2] What happens when a new tool threatens a livelihood just as much, but too slowly or diffusely to provoke that kind of direct response?"
+    "Caroline Hunt refused in 1838 to use her father's machine because it would hurt hand sewers, and Elias Howe patented a lockstitch machine eight years later.[2][4] Does declining to use or develop an invention ever keep it from being built?",
+    "About 150 Paris tailors went after machines they could see in a single building.[6] What happens when a tool threatens a trade as much, but too slowly or too widely for that kind of direct response?"
   ],
-  "caution": "This case covers the sewing machine's early invention and contested origins between roughly 1830 and 1851. It does not address the later 19th and 20th century history of the global garment industry, including sweatshop labor conditions, which is a separate and extensive subject.",
-  "uncertaintyNotes": "Priority for the sewing machine's invention is genuinely disputed among Hunt, Thimonnier, Howe, and others. The US Patent Office later recognized Hunt's machine as preceding Howe's but did not grant Hunt a patent because he had not filed one in time. This write-up presents Hunt, Thimonnier, and Howe as parallel and overlapping contributors rather than assigning a single inventor.",
+  "caution": "This case covers the sewing machine's invention, the first resistance to it, and its adoption in the United States from 1830 to about 1860. It covers France only through Thimonnier and leaves out the later history of the garment industry, including sweatshop labor.",
+  "uncertaintyNotes": "Thimonnier, Hunt, and Howe each have a claim to priority for different parts of the machine. In 1854 Commissioner of Patents Charles Mason found that Hunt had built a working machine in 1834 or 1835 but ruled for Howe because Hunt had left the invention unused for eighteen years.[1] The January 1831 newspaper report names the building's occupant as M. Gombert, does not name Thimonnier, and does not say whether any machines were broken.[6] Lewton and the Science Museum describe the 1831 destruction of Thimonnier's 80 army-clothing machines in Paris without giving an address; this case treats the two accounts as the same event.[2][3] Cooper dates the attack to 1841, but the 1831 newspaper report, Lewton, and the Science Museum all place it in 1831.[1][2][3][6] The number of tailors is given as about 150, the figure in the 1831 report, in place of an unsourced figure of about 200. The claim that Thimonnier narrowly escaped with his life was narrowed to his flight from Paris, which Lewton and Cooper report.[1][2] The claim that Singer sold machines from 1851 under pooled licenses was corrected: the patent pool formed in 1856.[1] Claims that the machine gave rise to factory ready-to-wear and sweatshop labor, and that it changed how many garments households owned, were cut because the sources here show a ready-made trade that predated the machine and give no figures on household wardrobes.[1]",
   "sources": [
     {
-      "citation": "Encyclopedia.com, \"Walter Hunt\"",
-      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/walter-hunt",
-      "note": "Covers Hunt's 1834 machine and his decision not to patent it."
+      "citation": "Grace Rogers Cooper, The Invention of the Sewing Machine, United States National Museum Bulletin 254 (Washington, DC: Smithsonian Institution, 1968), esp. pp. 4–8, 20–42, 57–59, 137–141.",
+      "url": "https://www.gutenberg.org/ebooks/32677",
+      "note": "Smithsonian curator's history covering Thimonnier's 1830 patent, Hunt's 1832–34 machine and Mason's 1854 ruling, Singer's 1850 machine, the Howe suits and 1854 settlement, the 1856 Sewing-Machine Combination, the ready-made clothing trade, installment sales, Wheeler and Wilson's timing trials, Winchester's factory, and cloak manufacture."
     },
     {
-      "citation": "Britannica, \"Barthélemy Thimonnier\"",
-      "url": "https://www.britannica.com/biography/Barthelemy-Thimonnier",
-      "note": "Biography including the 1831 destruction of his workshop by tailors."
+      "citation": "Frederick L. Lewton, \"The Servant in the House: A Brief History of the Sewing Machine,\" in Annual Report of the Board of Regents of the Smithsonian Institution for 1929 (Washington, DC: Government Printing Office, 1930), 559–583.",
+      "url": "https://archive.org/details/servanthouse00Lewt",
+      "note": "Smithsonian curator's account of Thimonnier's 80 machines sewing army uniforms by 1831, their destruction by tailors and his flight, Hunt's sale to Arrowsmith, the objections of hand sewers' friends, and Caroline Hunt's 1838 refusal; its introduction also repeats the version that Hunt's machine was laid aside for fear of hurting seamstresses."
     },
     {
-      "citation": "Library of Congress, \"Elias Howe Issued a Patent for the Sewing Machine\"",
-      "url": "https://guides.loc.gov/this-month-in-business-history/september/elias-howe-patented-sewing-machine",
-      "note": "Covers Howe's 1846 patent and its role in the machine's commercialization."
+      "citation": "Science Museum Group, \"Copy of Thimonnier's Chain-Stitch Sewing Machine, 1830,\" object no. 1881-53, Science Museum Group Collection.",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co44718/copy-of-thimonniers-chain-stitch-sewing-machine-1830",
+      "note": "Museum record stating that a mob of tailors destroyed Thimonnier's 80 army-clothing machines in Paris in 1831."
+    },
+    {
+      "citation": "Elias Howe Jr., \"Improvement in Sewing-Machines,\" U.S. Patent 4,750, issued September 10, 1846.",
+      "url": "https://patents.google.com/patent/US4750A/en",
+      "note": "Primary source. Howe's lockstitch patent, issued to him as a resident of Cambridge, Massachusetts."
+    },
+    {
+      "citation": "Isaac M. Singer, \"Improvement in Sewing-Machines,\" U.S. Patent 8,294, issued August 12, 1851.",
+      "url": "https://patents.google.com/patent/US8294A/en",
+      "note": "Primary source. Singer's first sewing-machine patent, issued to him as a resident of New York."
+    },
+    {
+      "citation": "\"Une troupe de garçons tailleurs, au nombre de 150 environ...,\" reprinted from Le Moniteur, Journal des débats politiques et littéraires (Paris), January 1831, p. 3, Bibliothèque nationale de France, Gallica, ark:/12148/bpt6k4371930.",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k4371930",
+      "note": "Primary source. Period report that about 150 journeyman tailors broke into 155 rue de Sèvres to break the sewing machines used for military clothing, and that 75 were taken to the Prefecture of Police."
     }
   ]
 },
   {
   "id": "incandescent-light-bulb-artificial-light",
   "title": "The Incandescent Light Bulb",
-  "subtitle": "A glowing filament promised light without flame, decades before any city had the wires to make use of it.",
+  "subtitle": "James Bowman Lindsay read by electric light in Dundee in 1835; Joseph Swan and Thomas Edison made carbon-filament lamps practical in 1879 and 1880.",
   "category": "work-and-materials",
   "theme": "energy-and-power",
   "scale": "civilizational-long-horizon",
@@ -6063,55 +6124,75 @@ export const cases: Case[] = [
     "label": "Dundee, Scotland",
     "latitude": 56.462,
     "longitude": -2.9707,
-    "role": "Where James Bowman Lindsay demonstrated a constant electric light in 1835"
+    "role": "Where James Bowman Lindsay produced a constant electric light in July 1835"
   },
   "relatedLocations": [
     {
       "label": "Menlo Park, New Jersey, United States",
       "latitude": 40.5187,
       "longitude": -74.3374,
-      "role": "Where Edison developed a commercially practical incandescent lamp by 1879"
+      "role": "Where Edison was based when he filed his November 1879 patent for a carbon-filament lamp"
     }
   ],
   "course": {
-    "predevelopment": "A way to make light by heating a filament with electricity until it glowed, instead of burning an open flame of oil, gas, or wax. James Bowman Lindsay demonstrated a constant electric light in Dundee, Scotland in 1835, bright enough to read by at eighteen inches, but did not pursue it commercially, turning instead to wireless telegraphy.[1] Decades later, Joseph Swan in England and Thomas Edison in the United States separately developed commercially practical incandescent lamps by around 1879-1880.[2]\n\nIt entered homes, streets, and workplaces lit by gas flame, oil lamp, or candle, light sources that flickered, produced open flame and fumes, and set a natural boundary on how late work or public life could continue.",
-    "takeOff": "Its advocates promised a light that did not need an open flame, could in principle burn steadily for hours, and promised safer, cleaner illumination than gas.\n\nLindsay's early demonstration went nowhere commercially since the materials of the time could not sustain a filament long enough to be practical,[1] and once electric lighting did become viable decades later, the entrenched gas lighting industry fought to keep its business, with New York gas companies merging into Consolidated Gas in 1884 and expanding into heating and cooking to compete.[3]",
-    "acceleration": "The commercially practical, long-lasting filament lamps developed independently by Swan and Edison around 1879-1880 converted incandescent light from a laboratory curiosity into something cities would build infrastructure around.[2]\n\nCities needed entirely new infrastructure, central power stations and wiring, before electric light could reach beyond a demonstration. Edison founded the Edison Illuminating Company in 1880 explicitly to build that infrastructure and compete with gas utilities on their own ground.[3]",
-    "stabilization": "What people at the time could not yet see was that cheap, steady artificial light would extend the working day, reshape shift work and factory schedules, and make continuous urban nightlife normal in ways gaslight, with its dimmer and more dangerous flame, never quite allowed."
+    "predevelopment": "James Bowman Lindsay, a teacher in Dundee, Scotland, recorded that he \"obtained a constant stream of light\" from electricity on 25 July 1835.[1] In a letter printed in the *Dundee Advertiser* that October, he wrote that he could read a book by it at a foot and a half, that it burned in open air or in a glass tube without air, and that his apparatus was \"merely a small model.\"[1] He then went back to his language studies, and from 1843 worked on telegraphy, including sending signals through water without a submerged wire.[1]\n\nLindsay's April 1834 notice for a course of electricity lectures predicted that \"houses and towns will in a short time be lighted by electricity instead of gas.\"[1] His 1835 letter promised a light that needed no air, gave off no smell, and would not set paper alight, so that fires in spinning mills would end; he expected it to be used in drawing rooms, crowded halls, lighthouses and street lighting.[1]",
+    "takeOff": "In January 1879 Joseph Swan showed his incandescent lamps in Newcastle, England.[2] He had experimented with filaments of carbonised paper since around 1850 and sealed them in a glass bulb in 1860, but the bulbs blackened because he could not remove enough air, a problem he solved in 1875 with a Sprengel air pump.[2]\n\nOn 4 November 1879 Thomas Edison, of Menlo Park, New Jersey, filed for a United States patent on a lamp with a high-resistance carbon filament, made from materials such as carbonized cotton thread or paper, in a glass bulb emptied of air; the patent was granted on 27 January 1880.[4]",
+    "acceleration": "In October 1880 Swan demonstrated a lamp with a filament of carbonized thread at a public lecture, and a company was set up to make it.[3] The company making Edison's lamp sued Swan's company in Britain for infringing Edison's patents; the case never came to trial because the two firms merged, forming the Edison and Swan United Electric Light Company in October 1883.[2][3]\n\nElectric lamps needed generating stations and wiring. The Edison Electric Illuminating Company of New York was organized on 17 December 1880 to build generating stations in New York City, and its first, on Pearl Street in lower Manhattan, opened on 4 September 1882.[5] In 1884 six New York City gas companies merged into the Consolidated Gas Company.[6]",
+    "stabilization": "The Pearl Street company became the model for the local illuminating companies set up across the United States in the 1880s.[5] The management scholars Andrew Hargadon and Yellowlees Douglas argue that the design of Edison's lighting system let his organization win acceptance while the gas industry was still established, and that electric lighting eventually displaced that industry.[7]"
   },
   "questionsForPresent": [
-    "Lindsay's 1835 demonstration worked but went nowhere for over forty years because the surrounding infrastructure, power generation, distribution, affordable filaments, did not exist yet. What capabilities do we already have today that are similarly waiting on infrastructure rather than invention?",
-    "The gas industry did not simply disappear when electric light arrived; it consolidated and found new markets in heating and cooking.[3] Which existing industries facing pressure from new tools might adapt sideways rather than vanish?"
+    "Lindsay read by electric light in Dundee in 1835, and New York's first central generating station opened 47 years later, in 1882.[1][5] Which capabilities working in laboratories today are waiting on generation, distribution or supply networks rather than on further invention?",
+    "Six New York City gas companies merged into the Consolidated Gas Company in 1884, two years after Edison's Pearl Street station opened.[5][6] Which industries facing a new technology today are merging, and what does merging gain them?"
   ],
-  "caution": "This case treats the incandescent light bulb as a decades-long arc from Lindsay's 1835 demonstration through Swan and Edison's commercially practical lamps around 1879-1880. It does not cover 20th-century developments like fluorescent or LED lighting.",
-  "uncertaintyNotes": "Historical credit for the incandescent bulb is genuinely contested among Lindsay, Swan, Edison, Warren de la Rue, and others who worked on versions of the idea across the 19th century. This case follows the commonly cited sequence but does not treat Edison as the sole inventor.",
+  "caution": "This case runs from Lindsay's 1835 electric light to Swan's and Edison's carbon-filament lamps of 1879 and 1880 and the first New York generating station and gas merger of the early 1880s. It does not cover fluorescent or LED lighting.",
+  "uncertaintyNotes": "Lindsay's own letter and notes do not say how his 1835 light was made, so this case does not call it a filament lamp.[1] Credit for the incandescent lamp is contested among Lindsay, Swan, Edison and other 19th-century experimenters; Swan was working with carbon filaments decades before Edison's 1879 patent, and this case does not treat Edison as the sole inventor.[2][4] The earlier claim that Lindsay's lamp failed because materials could not sustain a filament was cut because no source supports it. The earlier claims that New York gas companies merged in order to fight electric light and moved into heating and cooking were cut because no acceptable source opened for this case supports them. The earlier claim that cheap electric light extended the working day, reshaped shift work and made urban nightlife normal was cut because no acceptable source supporting it could be opened. Warren de la Rue was dropped from the list of rival claimants because no acceptable source on his work was found.",
   "sources": [
     {
-      "citation": "Wikipedia, \"James Bowman Lindsay\"",
-      "url": "https://en.wikipedia.org/wiki/James_Bowman_Lindsay",
-      "note": "Covers Lindsay's 1835 demonstration of constant electric light."
+      "citation": "James Bowman Lindsay, notice in the *Dundee Advertiser*, 11 April 1834; undated manuscript notes; and letter \"Electric Light,\" *Dundee Advertiser*, 30 October 1835; reprinted in J. J. Fahie, *A History of Wireless Telegraphy, 1838–1899*, 3rd ed., rev. (New York: Dodd, Mead; Edinburgh and London: William Blackwood and Sons, 1902), 15–25.",
+      "url": "https://archive.org/details/ahistorywireles01fahigoog",
+      "note": "Primary source (Lindsay's own notice, notes and letter, reprinted in full), supporting the 25 July 1835 light, reading distance, open-air and airless burning, his promised uses, the 'small model,' his return to language study and telegraphy from 1843, and his 1853 lecture on signalling through water."
     },
     {
-      "citation": "U.S. Department of Energy, \"The History of the Light Bulb\"",
-      "url": "https://www.energy.gov/articles/history-light-bulb",
-      "note": "Overview of the sequence of inventors from de la Rue through Swan and Edison."
+      "citation": "IET Archives, \"Joseph Swan,\" Institution of Engineering and Technology, biographies.",
+      "url": "https://www.theiet.org/membership/library-archives/the-iet-archives/biographies/joseph-swan/",
+      "note": "Supports Swan's carbonised-paper filaments around 1850, the 1860 bulb that blackened, the 1875 Sprengel-pump solution, his January 1879 Newcastle demonstration, and the October 1883 Edison and Swan merger."
     },
     {
-      "citation": "American Oil & Gas Historical Society, \"History of Con Edison\"",
-      "url": "https://aoghs.org/old-oil-stocks/con-edison-american-utility-company/",
-      "note": "Covers the gas industry's consolidation and competitive response to electric light."
+      "citation": "Science Museum Group Collection, \"Joseph Wilson Swan 1828–1914,\" people record ap24422.",
+      "url": "https://collection.sciencemuseumgroup.org.uk/people/ap24422/swan-joseph-wilson",
+      "note": "Supports Swan's October 1880 public demonstration of a carbonized-thread lamp, the company set up to make it, and the Edison lamp company's infringement suit that ended in a merger."
+    },
+    {
+      "citation": "Thomas A. Edison, \"Electric-Lamp,\" U.S. Patent 223,898, filed 4 November 1879, issued 27 January 1880.",
+      "url": "https://patents.google.com/patent/US223898A/en",
+      "note": "Primary source: Edison of Menlo Park, New Jersey, claims a high-resistance carbon filament in an all-glass exhausted bulb, made from carbonized cotton or linen thread, wood splints or paper."
+    },
+    {
+      "citation": "Thomas A. Edison Papers, Rutgers University, \"Edison Electric Illuminating Company of New York,\" company details.",
+      "url": "https://edison.rutgers.edu/life-of-edison/companies/company-details/electric-light,-domestic/edison-electric-illuminating-company-of-new-york",
+      "note": "Supports the company's organization on 17 December 1880 to build New York generating stations, the opening of Pearl Street station on 4 September 1882, and its role as the prototype for other local illuminating companies in the 1880s."
+    },
+    {
+      "citation": "*Newton v. Consolidated Gas Co.*, 258 U.S. 165 (1922).",
+      "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep258/usrep258165/usrep258165.pdf",
+      "note": "Primary source (U.S. Supreme Court opinion): states that the Consolidated Gas Company was organized in 1884 by consolidation of six corporations then making and selling gas in New York City."
+    },
+    {
+      "citation": "Andrew B. Hargadon and Yellowlees Douglas, \"When Innovations Meet Institutions: Edison and the Design of the Electric Light,\" *Administrative Science Quarterly* 46, no. 3 (2001): 476–501.",
+      "url": "https://doi.org/10.2307/3094872",
+      "note": "Supports (from the abstract) the argument that Edison's design strategy gained acceptance for electric lighting, which ultimately displaced the institutions of the gas industry."
     }
   ]
 },
   {
   "id": "babbage-analytical-engine-programmable-computation",
   "title": "Babbage's Analytical Engine",
-  "subtitle": "A machine of brass gears was designed to be given instructions on cards, a century before anyone built one that worked.",
+  "subtitle": "Charles Babbage designed a calculating engine run by punched cards in London from 1834, but the British government stopped funding his work in 1842.",
   "category": "knowledge-and-communication",
   "theme": "computing-and-networks",
   "scale": "national-government",
   "reversibility": "reversible-with-cost",
-  "researchStatus": "research-backed-sources-linked",
+  "researchStatus": "prototype-verification-in-progress",
   "period": "1822-1842",
   "periodStartYear": 1822,
   "geography": "England",
@@ -6123,44 +6204,69 @@ export const cases: Case[] = [
   },
   "relatedLocations": [],
   "course": {
-    "predevelopment": "A design for calculating by gears and levers instead of by a human hand. Babbage began the Difference Engine in the 1820s to produce error-free mathematical and navigation tables, then, from the mid-1830s, designed the far more ambitious Analytical Engine, meant to be given instructions on punched cards and built around a 'store' and a 'mill,' the rough equivalents of memory and a processor.[1]\n\nIt entered an era when the tables used for navigation, engineering, and finance were compiled by hand by human 'computers,' a job title that then meant a person, and one prone to transcription errors that could compound into real hazards at sea or in construction.",
-    "takeOff": "Its advocates promised a machine that would calculate without the errors human calculators introduced, and, in the Analytical Engine's design, one that could be given a general set of instructions and carry them out automatically rather than being built for one fixed calculation.[1]\n\nConstruction of the Difference Engine stalled in 1833 after Babbage's engineer, Joseph Clement, halted work in a dispute over tools and payment, and in November 1842 Prime Minister Robert Peel told Babbage the government would fund the project no further, after some £17,000 had already been spent, roughly ten times the original estimate.[1]",
-    "acceleration": "In 1991, the Science Museum in London completed a working reconstruction of Difference Engine No. 2 built to Babbage's original drawings, finally demonstrating that the design would have worked had 19th-century machining been precise enough to build it.[2]\n\nBabbage never completed a working engine in his lifetime, so it took Ada Lovelace's 1843 notes on the Analytical Engine, describing how it could be made to do more than arithmetic, to make the idea's implications legible to anyone beyond Babbage himself.[1]",
-    "stabilization": "What people at the time could not yet see was that the underlying idea, a machine storing data and following a stored sequence of instructions to act on it, would resurface a century later as the basic architecture of the electronic computer, built from electronics rather than brass gears, long after Babbage and his engines were gone."
+    "predevelopment": "In 1822 Charles Babbage described a machine for calculating astronomical and mathematical tables in the Memoirs of the Astronomical Society in London.[2] This Difference Engine was to calculate tables of polynomial functions with gears and print the results. From 1834 Babbage designed the Analytical Engine, which was to take its instructions on punched cards, an idea borrowed from the Jacquard loom, and to hold numbers in a 'store' and do arithmetic in a 'mill.'[1][4]\n\nAstronomers and navigators worked from printed tables calculated by hand by 'computers,' a job title that then meant a person. During the French Republic, the government's table project under Prony employed nearly one hundred computers and had each number calculated by two or more of them independently.[2] One reader found more than a thousand errors in the first edition of the Board of Longitude's tables for finding latitude and longitude at sea.[2]",
+    "takeOff": "In July 1823 the Chancellor of the Exchequer granted Babbage £1,500 to build the Difference Engine. Babbage expected it to take two or three years and to cost £3,000, or at most £5,000.[1] In the Edinburgh Review in 1834, Dionysius Lardner promoted the engine as a way to produce tables 'absolutely accurate in every individual copy.'[1][2] In 1836 Babbage told the Treasury that the Analytical Engine could do every calculation the Difference Engine could, faster, and 'completely supersedes the Difference Engine.'[1]\n\nIn 1833, after Babbage told his engineer, Joseph Clement, that he would no longer pay him in advance of Treasury money, Clement stopped work and dismissed the workmen.[1][6] On 4 November 1842 the Chancellor of the Exchequer, Goulburn, wrote that he and Prime Minister Robert Peel had decided to abandon the engine because finishing it would cost more than they could justify. The government had spent about £17,000 on it.[1]",
+    "acceleration": "In 1843 Ada Lovelace published an English translation of L. F. Menabrea's account of the Analytical Engine in Richard Taylor's Scientific Memoirs, with notes she signed 'A.A.L.' She wrote that the engine 'weaves algebraical patterns just as the Jacquard-loom weaves flowers and leaves,' and that it might act 'upon other things besides number,' composing music if the rules of harmony could be expressed in its notation.[3]\n\nBabbage never completed an engine. When he died in 1871 he had built only a trial piece of the Analytical Engine's mill, with a printing mechanism.[8]",
+    "stabilization": "In June 1991 the Science Museum in London completed the calculating section of Difference Engine No. 2, which Babbage had designed in 1847–1849, and added its printer in 2002.[6][7] The builders made new drawings for about 8,000 parts from Babbage's twenty drawings, and the machine works as Babbage intended. Babbage's failure is often blamed on the limits of 19th-century machining, but the builders concluded that achievable precision did not limit him and that the outcome had as much to do with politics, economics and personalities.[5]"
   },
   "questionsForPresent": [
-    "Babbage's government funders judged the Analytical Engine by whether it could deliver the tables it was commissioned for, not by the general-purpose programmability that turned out to matter most.[1] How do we know whether we're judging a new tool by the right criteria while we're still inside its own moment?",
-    "It took roughly a century and a change of underlying material, from mechanical gears to electronics, for Babbage's core idea to become practical.[2] What ideas that fail today for want of the right supporting technology might resurface decades from now?"
+    "Robert Peel's government ended funding in 1842 because finishing the Difference Engine would cost too much, six years after Babbage had told the Treasury that his Analytical Engine 'completely supersedes the Difference Engine.'[1] How should a funder judge a half-built project when its inventor says a better design has replaced it?",
+    "The Science Museum's builders found that Babbage was stopped by politics, money and personalities as much as by the machining of his day.[5] Which stalled projects today are blamed on technology when the obstacle is funding or management?"
   ],
-  "caution": "This case focuses narrowly on Babbage's Difference Engine and Analytical Engine designs between the 1820s and 1842, when government funding ended. It does not cover the 20th-century development of electronic computing, which was a largely independent rediscovery of similar principles rather than a direct continuation of Babbage's work.",
-  "uncertaintyNotes": "Because no complete Analytical Engine was built in Babbage's lifetime, claims about how it would have performed rely on his surviving designs and the 1991 reconstruction of the simpler Difference Engine No. 2, not on the Analytical Engine itself, which remains only partially built even today.",
+  "caution": "This case covers Babbage's Difference Engine and Analytical Engine from his 1822 paper to the end of government funding in 1842, with Lovelace's 1843 notes, the trial piece left at his death in 1871, and the Science Museum's build of Difference Engine No. 2 in 1991 and 2002. It does not trace whether 20th-century builders of electronic computers drew on Babbage's designs.",
+  "uncertaintyNotes": "No complete Analytical Engine was ever built, so claims about how it would have performed rest on Babbage's designs and on the 1991 build of the simpler Difference Engine No. 2.[5][8] The claim that Babbage's design became the basic architecture of the electronic computer a century later was cut, because no source opened for this case supports it. The claim that 20th-century electronic computing was a largely independent rediscovery of Babbage's principles was cut for the same reason. The statement that the government's spending reached roughly ten times the original estimate was replaced with Babbage's own 1823 expectation of £3,000 to £5,000 against about £17,000 spent.[1] The statement that table errors caused hazards at sea or in construction was cut, because the sources give counts of errors, not accidents. The dispute with Clement is described as one over payment only, because Babbage's account does not mention tools. The claim that Lovelace's notes made the engine's implications understood beyond Babbage was cut as unsupported interpretation. The Computer History Museum dates Clement's stoppage to 1832, but Babbage's own account and the Science Museum place it in 1833.[1][4][6]",
   "sources": [
     {
-      "citation": "Computer History Museum, \"The Engines | Babbage Engine\"",
+      "citation": "Charles Babbage, *Passages from the Life of a Philosopher* (London: Longman, Green, Longman, Roberts, & Green, 1864), 62–63, 68–104, 112–118.",
+      "url": "https://archive.org/details/bub_gb_2T0AAAAAQAAJ",
+      "note": "Primary source. Babbage's account of the 1823 grant and his cost estimate, Clement's 1833 stoppage, his 1836 statement to the Treasury that the Analytical Engine superseded the Difference Engine, Goulburn's letter of 4 November 1842 ending funding, the government's outlay of about £17,000, and the store and mill."
+    },
+    {
+      "citation": "[Dionysius Lardner], \"The Calculating Engine,\" *Edinburgh Review*, no. 120 (July 1834). Transcribed from the HathiTrust scan by Project Gutenberg, eBook #71292.",
+      "url": "https://www.gutenberg.org/ebooks/71292",
+      "note": "Primary source. Lists Babbage's 1822 paper in the Memoirs of the Astronomical Society and describes Prony's corps of nearly one hundred human computers and the error counts in the Board of Longitude's navigation tables."
+    },
+    {
+      "citation": "L. F. Menabrea, \"Sketch of the Analytical Engine Invented by Charles Babbage, Esq.,\" translated with notes by A.A.L. [Augusta Ada Lovelace], *Scientific Memoirs* 3 (London: Richard and John E. Taylor, 1843): 666–731. Transcription in Classics in the History of Psychology, York University.",
+      "url": "https://psychclassics.yorku.ca/Lovelace/lovelace.htm",
+      "note": "Primary source. Lovelace's 1843 notes, including the Jacquard-loom comparison and the passage on the engine acting on things besides number, such as music."
+    },
+    {
+      "citation": "Computer History Museum, \"The Engines,\" *The Babbage Engine* (Mountain View, CA: Computer History Museum).",
       "url": "https://www.computerhistory.org/babbage/engines/",
-      "note": "Overview of the Difference Engine and Analytical Engine designs and their history."
+      "note": "Museum account of the Difference Engine's purpose and the 1834 Analytical Engine design with punched cards borrowed from the Jacquard loom, a store and a mill."
     },
     {
-      "citation": "Science Museum, \"Charles Babbage's Difference Engines and the Science Museum\"",
+      "citation": "Computer History Museum, \"A Modern Sequel,\" *The Babbage Engine* (Mountain View, CA: Computer History Museum).",
+      "url": "https://www.computerhistory.org/babbage/modernsequel/",
+      "note": "Museum account of the Science Museum build of Difference Engine No. 2: new drawings for about 8,000 parts, completion of the calculating section in 1991, the finding that the machine works as Babbage intended and that achievable precision did not limit him."
+    },
+    {
+      "citation": "Science Museum, \"Charles Babbage's Difference Engines and the Science Museum,\" Science Museum, London.",
       "url": "https://www.sciencemuseum.org.uk/objects-and-stories/charles-babbages-difference-engines-and-science-museum",
-      "note": "Covers the 1991 working reconstruction of Difference Engine No. 2."
+      "note": "Museum account of the 1833 halt after the dispute with Clement and the completion of Difference Engine No. 2 in 1991, with the printer added in 2002."
     },
     {
-      "citation": "Britannica, \"Charles Babbage\"",
-      "url": "https://www.britannica.com/biography/Charles-Babbage",
-      "note": "Biography covering funding history and the Analytical Engine's design."
+      "citation": "Science Museum Group, \"Difference Engine No. 2,\" object record, Science Museum Group Collection.",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co526657/difference-engine-no-2",
+      "note": "Collection record giving Babbage's design dates of 1847–1849, completion of the main part in June 1991 and of the printing mechanism in 2002."
+    },
+    {
+      "citation": "Science Museum Group, \"Babbage's Analytical Engine, 1834–1871 (Trial Model),\" object record, Science Museum Group Collection.",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62245/babbages-analytical-engine-1834-1871-trial-model-analytical-engine",
+      "note": "Collection record stating that only a trial piece of the Analytical Engine's mill, with printing mechanism, was completed before Babbage's death in 1871."
     }
   ]
 },
   {
   "id": "vulcanization-stable-rubber",
   "title": "Vulcanized Rubber",
-  "subtitle": "A patch of sulfur-treated rubber dropped on a hot stove refused to melt, and rubber became a material that could survive weather.",
+  "subtitle": "In the winter of 1838–39 Charles Goodyear saw sulfur-treated rubber char instead of melt against a hot stove, and worked out a heat cure that kept rubber from stiffening in cold or softening in heat.",
   "category": "work-and-materials",
   "theme": "materials-and-chemistry",
   "scale": "international-transnational-network",
   "reversibility": "hard-to-reverse",
-  "researchStatus": "research-backed-sources-linked",
+  "researchStatus": "prototype-verification-in-progress",
   "period": "1839-1844",
   "periodStartYear": 1839,
   "geography": "United States and England",
@@ -6168,50 +6274,75 @@ export const cases: Case[] = [
     "label": "Woburn, Massachusetts",
     "latitude": 42.4793,
     "longitude": -71.1523,
-    "role": "Where Charles Goodyear accidentally discovered heat-stabilized rubber in the winter of 1839"
+    "role": "Where Charles Goodyear, by his own account, first saw sulfur-treated rubber char instead of melt on a hot stove in the winter of 1838–39"
   },
   "relatedLocations": [
     {
       "label": "London, England",
       "latitude": 51.5074,
       "longitude": -0.1278,
-      "role": "Where Thomas Hancock filed a competing vulcanization patent in November 1843"
+      "role": "Where Thomas Hancock experimented at Stoke Newington and obtained an English vulcanization patent sealed on 21 November 1843"
     }
   ],
   "course": {
-    "predevelopment": "A process for treating natural rubber with sulfur and heat so it stayed flexible across a wide range of temperatures instead of turning sticky in summer heat and brittle in winter cold. Charles Goodyear found the effect by accident in the winter of 1839, when a piece of sulfur-treated rubber he dropped on a hot stove charred instead of melting, then stayed flexible through a night in the cold.[1]\n\nIt entered a rubber-goods industry that had already collapsed at least once, since untreated rubber products melted into a sticky mess in summer and cracked apart in winter, ruining investors and disappointing customers in the years before 1839.[1]",
-    "takeOff": "Its advocates promised a rubber that would hold its shape and elasticity in ordinary weather, opening it to uses, waterproof clothing, hoses, industrial belting, tires, that raw rubber could never reliably support.\n\nGoodyear spent years unable to interest manufacturers or investors, in part because rubber's earlier boom-and-bust history had already burned so many of them, and he did not secure a US patent until 1844, five years after his discovery, leaving the process vulnerable to rivals in the meantime.[1]",
-    "acceleration": "Once Goodyear's 1844 US patent and Hancock's competing British patent gave manufacturers licensed, legally secure access to the process, rubber-goods factories scaled quickly in both countries through the 1840s and 1850s, though Goodyear himself struggled financially for years defending his patent rather than profiting from it.[2]\n\nPatent law itself became the battleground: when Thomas Hancock filed a vulcanization patent in Britain in November 1843, narrowly ahead of Goodyear's own filing there, British courts ruled that priority belonged to whoever filed first rather than whoever invented first, splitting control of the process, Goodyear in the United States, Hancock in Britain, and triggering a dispute over whether Hancock had reverse-engineered a rubber sample Goodyear had sent him.[2]",
-    "stabilization": "What people at the time could not yet see was that stabilized rubber would become essential to the bicycle and automobile industries decades later, and that the resulting global demand for raw rubber would help drive brutal colonial extraction economies in places like the Congo Free State and the Amazon, a cost with no place in Goodyear's kitchen-stove discovery."
+    "predevelopment": "Charles Goodyear found that sulfur and high heat cured natural rubber so that it no longer stiffened in cold or softened in heat. By his own account, he first saw the change at Woburn, Massachusetts, in the winter of 1838–39, while testing heat on a sulfur compound that had decomposed in mailbags; a specimen that touched a hot stove charred like leather instead of melting.[1] The episode is usually told as a lucky accident, but Goodyear wrote that he was running heat experiments at the time and credited close observation rather than accident.[1] A further trial before an open fire left an uncharred, cured border at the edge of the charred cloth, and he spent the following months at Woburn working out the process.[1]\n\nThe American rubber-goods business had already collapsed once. The Roxbury India Rubber Company, begun near Boston in 1832 with $300,000 in capital, and factories in Boston, Chelsea, Woburn, Framingham, New York, Staten Island and Troy turned out goods that grew sticky and decomposed; within one to three years most of them abandoned the business, generally losing all the capital invested.[1]",
+    "takeOff": "Goodyear reported that specimens cured in the winter of 1839 did not stiffen in the cold and did not soften when summer returned.[1] He could not find partners. By his account, investors who had lost money on rubber in the 1830s would not work with him, and money that backers put up for a brick oven and full pieces of fabric was used up three times when the goods fermented in warm weather before they could be heated.[1]\n\nIn 1841 Goodyear deposited a signed specification with the US Patent Office as a caveat instead of applying for a patent. He gave four reasons: he could not afford to make articles to demonstrate the process, he hoped to find a substitute for sulfur, he feared the patent would be lost to his creditors, and he wanted to apply in England and France at the same time as in the United States.[1] He made those applications in 1843. US Patent 3,633, for combining rubber with sulfur and white lead and heating it, issued on 15 June 1844.[1][2]",
+    "acceleration": "Thomas Hancock, a London rubber manufacturer and partner of Charles Macintosh, first saw the American cured rubber in autumn 1842, when William Brockedon gave him two small pieces cut from samples left by a man who called himself the inventor's agent.[3] Hancock wrote that he noticed a slight smell of sulfur, made no analysis of the pieces, and then experimented with sulfur and heat in his laboratory at Stoke Newington; his patent passed the great seal on 21 November 1843, and he enrolled the specification on 30 May 1844.[1][3] Brockedon proposed the name \"vulcanization.\"[3] Goodyear wrote in 1853 that Hancock's patented process was the same as the one he had discovered in 1839, and declined to say how Hancock came by it.[1]\n\nHancock and his partners licensed the process and sued infringers. In 1847 they sued over American overshoes made by the Hayward Rubber Company of Connecticut, which then came to terms. Dealers who disputed the patent lost a jury trial in the Court of Common Pleas in June 1851, and in July 1855 a writ of scire facias, a proceeding to revoke the patent, went to trial in the Court of Queen's Bench before Lord Campbell, where the jury again found for Hancock.[3] In 1858 US Commissioner of Patents Holt extended Goodyear's 1844 patent for seven years. Holt described Goodyear as still poor and in debt, said infringers had cost him millions of dollars, and put the American rubber trade at about $7 million in manufacturing capital and some 10,000 workers.[4]",
+    "stabilization": "In 1888 John Boyd Dunlop made a pneumatic tyre of sailcloth and India rubber for his son's tricycle, a design that made air-filled tyres practical for bicycles and later for automobiles.[5] From 1890 to 1913 the world rubber market drove an African rubber boom; in the Congo Free State, concession companies such as Abir pressed for ever higher output until rubber supplies ran out.[6] In 1903 the British consul Roger Casement met refugees in the Upper Congo who said government soldiers killed people who failed to bring in enough rubber, and he saw men and boys whose hands soldiers had cut off during the rubber regime.[7] In the Putumayo district of the Peruvian Amazon, Casement later reported on the torture of Indians made to collect rubber.[8]"
   },
   "questionsForPresent": [
-    "Goodyear discovered vulcanization by accident and spent years failing to convince manufacturers it was real, while Hancock filed a patent for essentially the same process just ahead of him abroad.[1][2] When priority is decided by who files first rather than who discovers first, what gets lost?",
-    "The demand vulcanized rubber eventually created helped drive some of the worst colonial labor abuses of the late 19th century, a consequence entirely invisible from Goodyear's kitchen in 1839. What downstream costs of a material or tool are structurally impossible to foresee at the moment of discovery?"
+    "Hancock saw samples of Goodyear's rubber in 1842 and patented a sulfur cure in England in November 1843, seven months before Goodyear's US patent issued, and English juries upheld Hancock's patent in 1851 and 1855.[1][3] When a patent goes to the first person to file in a country rather than the first to invent, who gains and who loses?",
+    "Goodyear's 1844 patent covered a sulfur cure for rubber cloth; by the 1890s the same material went into bicycle tyres, and Congo Free State soldiers were cutting off the hands of people in rubber districts.[2][5][7] Which costs of a material can its inventor be expected to foresee?"
   ],
-  "caution": "This case covers Goodyear's 1839 discovery and the Goodyear-Hancock patent dispute through the mid-1840s. It does not attempt to cover the later 19th and 20th century global rubber trade or its documented human costs in colonial territories in depth; that is referenced only as a longer-term consequence.",
-  "uncertaintyNotes": "Accounts differ on exactly how much Hancock's own vulcanization work depended on samples of Goodyear's rubber versus independent experimentation; the historical record, based on conflicting testimony at the time, does not fully resolve this. The connection between vulcanized rubber and later colonial rubber extraction economies in the Congo Free State and the Amazon is well established in broader histories of the rubber trade, though it is not covered in the three sources cited directly for this case and is included here as important context rather than a claim drawn from them.",
+  "caution": "This case covers Goodyear's 1838–39 discovery, his 1844 US patent, and Hancock's English patent and its defence in court through 1855. It mentions the Congo and Amazon rubber booms of about 1890 to 1913 only as later consequences and does not cover them in depth.",
+  "uncertaintyNotes": "The stove episode rests on Goodyear's own account, published in 1853, fourteen years after the event; the detail that the rubber was dropped on the stove and then stayed flexible through a night in the cold does not appear in it and was cut. Whether Hancock's work depended on Goodyear's samples remains disputed: Hancock wrote that he made no analysis and saw the pieces only as proof the change was possible, Goodyear wrote that Hancock's process was the same as his, and no court record of the 1851 or 1855 evidence was opened for this case. The earlier claim that British courts ruled priority by first filing rather than first invention, and that Hancock filed narrowly ahead of Goodyear in Britain, was cut; Goodyear states only that he applied in England in 1843, and the date of that application was not confirmed. A list of promised uses (hoses, belting, tires) had no source from the period and was cut. The link between rubber demand and the Congo boom rests here on the abstract of Harms (1975), and the Putumayo sentence on the catalogue record of Taussig (1984); neither full text was opened.",
   "sources": [
     {
-      "citation": "Connecticut History, \"Charles Goodyear and the Vulcanization of Rubber\"",
-      "url": "https://connecticuthistory.org/charles-goodyear-and-the-vulcanization-of-rubber/",
-      "note": "Covers the 1839 accidental discovery and Goodyear's financial struggles."
+      "citation": "Charles Goodyear, *Gum-Elastic and Its Varieties, with a Detailed Account of Its Applications and Uses, and of the Discovery of Vulcanization*, vol. 1 (New Haven: Published for the author, 1853), 54, 85–88, 100, 107–108, 111, 115–121.",
+      "url": "https://archive.org/details/gumelasticitsva121853good",
+      "note": "Primary source. Goodyear's account of the 1830s rubber bust, the Woburn stove episode of winter 1838–39, his rejection of the word accident, the failed attempts to raise capital, the 1841 caveat and his reasons for delaying a patent, his 1843 applications in the US, England and France, and his statement that Hancock's 1844 patent covered the same process."
     },
     {
-      "citation": "R.K. Dewan & Co., \"The Patent Feud Behind Vulcanized Rubber\"",
-      "url": "https://www.rkdewan.com/articles/the-patent-feud-behind-vulcanized-rubber/",
-      "note": "Covers the Goodyear-Hancock patent dispute and its legal resolution."
+      "citation": "Charles Goodyear, \"Improvement in India-Rubber Fabrics,\" US Patent 3,633, issued June 15, 1844.",
+      "url": "https://patents.google.com/patent/US3633A/en",
+      "note": "Primary source. Goodyear's US patent, issued 15 June 1844, claiming rubber compounded with sulfur and white lead and exposed to high heat."
     },
     {
-      "citation": "Britannica, \"Charles Goodyear\"",
-      "url": "https://www.britannica.com/biography/Charles-Goodyear",
-      "note": "Biography with background on vulcanization's later industrial impact."
+      "citation": "Thomas Hancock, *Personal Narrative of the Origin and Progress of the Caoutchouc or India-Rubber Manufacture in England* (London: Longman, Brown, Green, Longmans, & Roberts, 1857), 91–101, 107, 127, 142–145.",
+      "url": "https://archive.org/details/personalnarrativ57hanc",
+      "note": "Primary source. Hancock's account of receiving Brockedon's American samples in autumn 1842, his denial that he analysed them, his Stoke Newington experiments, his patent sealed 21 November 1843, Brockedon's coining of \"vulcanization,\" and the 1847 Hayward suit and the 1851 and 1855 trials."
+    },
+    {
+      "citation": "\"Goodyear's Patent Extension: Commissioner Holt's Decision,\" *Scientific American* 13, no. 45 (July 17, 1858): 358.",
+      "url": "https://doi.org/10.1038/scientificamerican07171858-358",
+      "note": "Primary source. Report of the Commissioner of Patents' 1858 decision extending Goodyear's 1844 patent for seven years, describing him as poor and in debt and giving figures for the American rubber trade."
+    },
+    {
+      "citation": "National Museums Scotland, \"Dunlop Tyre: Air Apparent,\" collection story on object T.1910.27.",
+      "url": "https://www.nms.ac.uk/discover-catalogue/dunlop-tyre-air-apparent",
+      "note": "Museum curatorial account of John Boyd Dunlop's 1888 pneumatic tyre of sailcloth and India rubber, made for his son's tricycle, and its later use on bicycles and automobiles."
+    },
+    {
+      "citation": "Robert Harms, \"The End of Red Rubber: A Reassessment,\" *Journal of African History* 16, no. 1 (1975): 73–88.",
+      "url": "https://doi.org/10.1017/S0021853700014110",
+      "note": "Peer-reviewed article (cited for its abstract only) dating the African rubber boom to 1890–1913, tying it to the world market, and describing how the Abir concession in the Congo Free State pushed output until rubber supplies were depleted."
+    },
+    {
+      "citation": "Roger Casement, \"Report by His Majesty's Consul at Boma Respecting the Administration of the Independent State of the Congo,\" in *Correspondence and Report from His Majesty's Consul at Boma Respecting the Administration of the Independent State of the Congo*, Africa No. 1 (1904), Cd. 1933 (London: HMSO, 1904), 29–35.",
+      "url": "https://archive.org/details/CasementReport",
+      "note": "Primary source. Casement's 1903 testimony from Upper Congo refugees who fled killings over rubber quotas, and his record of people whose hands government soldiers had cut off during the rubber regime."
+    },
+    {
+      "citation": "Michael Taussig, \"Culture of Terror—Space of Death: Roger Casement's Putumayo Report and the Explanation of Torture,\" *Comparative Studies in Society and History* 26, no. 3 (1984): 467–497.",
+      "url": "https://doi.org/10.1017/S0010417500011105",
+      "note": "Peer-reviewed article (cited from its catalogue record and notes only) on Casement's report on torture of Indians in the Putumayo rubber district of the Peruvian Amazon."
     }
   ]
 },
   {
   "id": "artificial-fertilizer-soil-chemistry",
   "title": "Artificial Fertilizer",
-  "subtitle": "A chemist argued that soil fertility was a matter of minerals, not magic, and farming stopped depending only on manure and rotation.",
+  "subtitle": "Justus von Liebig argued in 1840 that plants feed on inorganic substances, and John Bennet Lawes began selling patented superphosphate from a London factory in 1843.",
   "category": "work-and-materials",
   "theme": "farming-and-food-supply",
   "scale": "civilizational-long-horizon",
@@ -6231,43 +6362,68 @@ export const cases: Case[] = [
       "label": "Harpenden, England",
       "latitude": 51.806,
       "longitude": -0.3617,
-      "role": "Site of John Bennet Lawes's 1842 superphosphate patent and Rothamsted experimental farm"
+      "role": "Rothamsted, John Bennet Lawes's estate, where Lawes and Joseph Henry Gilbert began fertilizer field experiments in 1843"
     }
   ],
   "course": {
-    "predevelopment": "The theory, published by Justus von Liebig in his 1840 book 'Organic Chemistry in Its Applications to Agriculture and Physiology,' that plants draw their nutrients mainly from inorganic minerals, nitrogen, phosphorus, potassium, rather than from complex organic matter, and that depleted soil could be restored with manufactured mineral compounds rather than only manure and rotation.[1]\n\nIt entered a farming tradition, largely unchanged for centuries, that maintained soil fertility through manure, fallowing, and crop rotation, alongside a growing 19th-century dependence on imported Peruvian guano as a natural but limited and increasingly expensive nutrient source.[2]",
-    "takeOff": "Soil fertility, and with it how much food a given acre could produce, no longer had to depend on the slow accumulation of manure or the luck of untouched land; it could in principle be engineered chemically and replenished on demand.[1]\n\nLiebig's own early fertilizer formula, patented in 1845, did not actually raise crop yields as promised, which undercut confidence in the theory for a time.[1] Farmers were also generally slow to trust manufactured chemicals, partly because heavy guano use had already stoked fears that forcing extraordinary yields would exhaust a field's underlying productivity.[2]",
-    "acceleration": "By 1900, world superphosphate production had grown to more than 4.5 million tons a year, evidence that Liebig's mineral theory, however flawed his own 1845 fertilizer formula had been, had become the foundation of a real industry.[2]\n\nAgricultural science had to separate itself from inherited folk practice and become a laboratory discipline. John Bennet Lawes's 1842 patent for treating phosphate rock with sulfuric acid to make superphosphate, developed at his Rothamsted experimental farm, turned Liebig's mineral theory into a working industrial product, and by the 1850s a dozen or more superphosphate factories were operating across Britain and Germany.[2]",
-    "stabilization": "What people at the time could not yet see was that chemical fertilizer, later joined by synthetic nitrogen from the 20th-century Haber-Bosch process, would eventually let global food production far outrun what manure and rotation alone could ever have supported, while tying farming to industrial chemical supply chains and, much later, to the runoff pollution problems that neither Liebig nor Lawes anticipated."
+    "predevelopment": "Justus von Liebig, professor of chemistry at Giessen, published *Organic Chemistry in Its Applications to Agriculture and Physiology* in London in 1840, in an edition by Lyon Playfair dedicated to the British Association for the Advancement of Science. He wrote that plants \"find new nutritive material only in inorganic substances\": carbonic acid, water and ammonia, plus alkalies, phosphates and other salts drawn from the soil. He argued that fallow land lost fertility because its soluble alkalies were used up, and that loss of humus did not explain it. He also advised dissolving powdered bones in dilute sulphuric acid and sprinkling the mixture on fields before ploughing.[1]\n\nBritish farmers kept their land fertile with farmyard manure, fallow years and crop rotation, and from about 1840 they also bought imported Peruvian guano.[1][2] By 1854 guano sold through a Peruvian monopoly held by one trading house at £11 a ton, and in the House of Commons Colonel James Blair cited a naval despatch estimating that the Chincha Islands deposits would last only eight to ten years.[3]",
+    "takeOff": "John Bennet Lawes, owner of the Rothamsted estate at Harpenden, received British patent no. 9,353 in November 1842 for making superphosphate by treating bones or mineral phosphates with sulphuric acid. He opened a factory at Deptford Creek in 1843 to sell \"J. B. Lawes's Patent Manures,\" and in June 1843 he hired Joseph Henry Gilbert, who had studied under Liebig at Giessen, to supervise the Rothamsted laboratory.[4][5]\n\nIn 1845 Liebig designed a series of mineral manures for different crops and engaged his friend James Muspratt to manufacture them for the British market. The patent manure failed: production ran into supply and manufacturing problems, and the product was too insoluble to release much of its minerals to plants.[6] In Lawes and Gilbert's trial for the 1846 wheat harvest at Rothamsted, 4 hundredweight per acre of Liebig's patent wheat manure gave just over 2 bushels more than an unmanured plot, and adding sulphate and muriate of ammonia raised the yield by nearly 9 bushels more. Liebig blamed the manure's \"mechanical form and chemical qualities\"; Lawes and Gilbert argued that the wheat needed nitrogen.[7] News of the failure reached Liebig from England in April 1846 and damaged his standing with agronomists across Europe.[6]",
+    "acceleration": "Mineral phosphates were scarce in Britain until coprolite phosphate deposits were found in England in 1845.[2] In 1857 Lawes paid £12,000 for 98 acres of marsh at Barking Creek and built works there to make the sulphuric acid for his superphosphate.[5] Rival fertilizer makers contested his patent in court, and Lawes gave up his claim to the treatment of bone ash while keeping his rights to mineral phosphate.[4] Around 1860 German salt producers began selling the potassium salts that lay above their rock-salt beds as fertilizer.[2]\n\nLawes sold his manure company in 1872 and pledged £100,000 to keep the Rothamsted laboratory and experimental fields running after his death.[5]",
+    "stabilization": "In an 1851 paper in the *Journal of the Royal Agricultural Society of England*, Lawes and Gilbert rejected Liebig's \"mineral theory,\" his statement that crops diminish or increase \"in exact proportion\" to the mineral substances supplied in manure, and argued from their Rothamsted plots that wheat on exhausted land responded mainly to nitrogen.[7] Their field experiments showed that many common crops depend on a supply of combined nitrogen, and that potash and phosphoric acid matter most among the ash constituents.[2] In the twentieth century the Haber–Bosch process supplied synthetic nitrogen in quantity. Jan Willem Erisman and colleagues estimate that by 2008 nitrogen fertilizer fed about 48 percent of the world's population, and that the nitrogen carried from land to coastal waters had doubled since pre-industrial times, causing algal blooms and poorer water quality.[8]"
   },
   "questionsForPresent": [
-    "Liebig's underlying theory was sound, but his own first product failed to deliver on it, and it took Lawes's separate superphosphate patent to actually make the idea work commercially.[1][2] How often does a correct theory need a second, unrelated party to turn it into something that works?",
-    "Farmers who feared guano-driven yields would exhaust the soil were, in a rough sense, worried about something real: intensive chemical farming does carry long-term costs that took generations to show up as runoff pollution.[2] How do you tell early, vague public unease about a new practice from unease that turns out to be justified decades later?"
+    "Liebig had the theory and the reputation, yet his 1845 manure failed in the field, while Lawes, who had tested manures on his own plots since 1843, sold superphosphate until 1872.[5][6][7] How much does a new product depend on testing under the conditions where it will be used?",
+    "In 1854 members of Parliament worried that Peru's guano would run out within a decade; the harm that later came from manufactured nitrogen was polluted coastal water.[3][8] How well can people predict which risk of a new farm input will matter?"
   ],
-  "caution": "This case focuses on the emergence of chemical fertilizer theory and industry in Germany and Britain between 1840 and 1900. It does not cover the 20th-century Haber-Bosch process for synthetic nitrogen, referenced only briefly as a later consequence, nor the contemporary environmental debate over fertilizer runoff, which deserves its own separate treatment.",
-  "uncertaintyNotes": "Sources agree Liebig's 1845 commercial fertilizer formula underperformed, but accounts differ on exactly why, whether due to the specific minerals he chose, their solubility, or application methods, and this write-up does not resolve that technical debate.",
+  "caution": "This case covers the theory and manufacture of artificial fertilizer in Germany and Britain from 1840 to 1900. It mentions the twentieth-century Haber–Bosch process and modern nitrogen pollution only as later consequences.",
+  "uncertaintyNotes": "Accounts of why Liebig's 1845 patent manure failed differ: Pat Munday cites supply and manufacturing problems and insolubility,[6] Liebig blamed its mechanical form and chemical qualities, and Lawes and Gilbert blamed its lack of nitrogen.[7] No accessible source was found for the figures that world superphosphate output passed 4.5 million tons a year by 1900 or that a dozen superphosphate factories operated in Britain and Germany by the 1850s, so both were cut. No acceptable source was found for the claim that heavy guano use made British farmers fear their fields would be exhausted, so it was cut. The date of the court cases over Lawes's patent is not given in the source used.[4] The statement that guano imports began about 1840, that coprolites were found in 1845, and that German potash salts came into use around 1860 rests on a 1913 agricultural textbook.[2]",
   "sources": [
     {
-      "citation": "EBSCO Research Starters, \"Liebig Advocates Artificial Fertilizers\"",
-      "url": "https://www.ebsco.com/research-starters/history/liebig-advocates-artificial-fertilizers",
-      "note": "Covers Liebig's 1840 theory and the failure of his 1845 fertilizer formula."
+      "citation": "Justus Liebig, *Organic Chemistry in Its Applications to Agriculture and Physiology*, ed. Lyon Playfair (London: Taylor and Walton, 1840), 1–2, 92, 149, 159–186.",
+      "url": "https://archive.org/details/organicchemistry00liebrich",
+      "note": "Primary source. Liebig's 1840 statement that plants take nutriment only from inorganic substances, that fallow land loses fertility through exhausted alkalies, his chapters on manure, rotation and fallow, and his advice to dissolve bones in sulphuric acid (pp. 184–185)."
     },
     {
-      "citation": "Wikipedia, \"Superphosphate\"",
-      "url": "https://en.wikipedia.org/wiki/Superphosphate",
-      "note": "Covers Lawes's 1842 patent, the growth of the superphosphate industry, and guano-era farmer skepticism."
+      "citation": "Homer Jay Wheeler, *Manures and Fertilizers: A Text-Book for College Students* (New York: Macmillan, 1913), 3–7.",
+      "url": "https://archive.org/details/cu31924058817531",
+      "note": "Historical introduction giving the start of Peruvian guano imports into England about 1840, the 1845 discovery of English coprolites, German potash salts from about 1860, and Lawes and Gilbert's findings on nitrogen, potash and phosphoric acid."
     },
     {
-      "citation": "New World Encyclopedia, \"Justus von Liebig\"",
-      "url": "https://www.newworldencyclopedia.org/entry/Justus_von_Liebig",
-      "note": "Biography with background on Liebig's role in founding agricultural chemistry."
+      "citation": "\"Importation of Guano,\" House of Commons debate, 14 February 1854, *Hansard's Parliamentary Debates*, 3rd ser., vol. 130, cols. 687–692.",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1854/feb/14/importation-of-guano",
+      "note": "Primary source. Colonel James Blair's statement of the £11-a-ton guano price, the monopoly held through one trading house, and a naval estimate that the Chincha Islands supply would last eight to ten years."
+    },
+    {
+      "citation": "Tad Brown, \"Humus Gnosis: Soil Fertility, Research and Funding in the Life of Sir Albert Howard,\" *British Journal for the History of Science* 58, no. 1 (2025): 61–80.",
+      "url": "https://doi.org/10.1017/S0007087424001468",
+      "note": "Gives Lawes's patent as GB 9,353 (applied 23 May 1842, granted November 1842) for superphosphate made with sulphuric acid, and the rival manufacturers' challenge that led Lawes to disclaim bone ash while keeping mineral phosphate."
+    },
+    {
+      "citation": "Rothamsted Research, *A Visual History of Rothamsted* (Harpenden: Rothamsted Research, n.d.).",
+      "url": "https://www.rothamsted.ac.uk/sites/default/files/pages/history-heritage/visual-history-of-rothamsted.pdf",
+      "note": "Rothamsted's institutional timeline: patent no. 9353 granted November 1842, the Deptford Creek factory of 1843, Gilbert's appointment on 1 June 1843, the Barking Creek works of 1857, and the 1872 sale of the manure company with a £100,000 endowment."
+    },
+    {
+      "citation": "Pat Munday, \"Sturm und Dung: Justus von Liebig and the Chemistry of Agriculture,\" *Mitteilungen, Gesellschaft Deutscher Chemiker, Fachgruppe Geschichte der Chemie* 11 (1995): 3–15.",
+      "url": "https://archiv.gdch.de/fileadmin/downloads/Netzwerk_und_Strukturen/Fachgruppen/Geschichte_der_Chemie/Mitteilungen_Band_11/1995-11-02.pdf",
+      "note": "Liebig's 1845 mineral manures made by James Muspratt, their failure through supply and manufacturing problems and insolubility, news of the failure in April 1846, and the damage to Liebig's credibility (pp. 10–11)."
+    },
+    {
+      "citation": "J. B. Lawes and J. H. Gilbert, \"On Agricultural Chemistry, Especially in Relation to the Mineral Theory of Baron Liebig,\" *Journal of the Royal Agricultural Society of England* 12 (1851): 1–40.",
+      "url": "https://archive.org/details/journalroyalagr03englgoog",
+      "note": "Primary source. Lawes and Gilbert's 1846 Rothamsted trial of Liebig's patent wheat manure, with and without ammonium salts, Liebig's own explanation of its failure, and their rejection of his mineral theory in favour of nitrogen."
+    },
+    {
+      "citation": "Jan Willem Erisman, Mark A. Sutton, James Galloway, Zbigniew Klimont, and Wilfried Winiwarter, \"How a Century of Ammonia Synthesis Changed the World,\" *Nature Geoscience* 1 (2008): 636–639.",
+      "url": "https://doi.org/10.1038/ngeo325",
+      "note": "Estimate that nitrogen fertilizer fed about 48 percent of the world's population in 2008, and that nitrogen transfer to coastal systems has doubled since pre-industrial times, causing algal blooms."
     }
   ]
 },
   {
   "id": "uniform-penny-post-postage-stamp",
   "title": "The Penny Post",
-  "subtitle": "Cutting the price of a letter to one prepaid penny turned the mail from a luxury into a habit.",
+  "subtitle": "In 1840 Britain cut the price of an inland letter to one prepaid penny, and chargeable letters rose from about 76 million in 1839 to 347 million in 1850.",
   "category": "knowledge-and-communication",
   "theme": "writing-print-and-post",
   "scale": "national-government",
@@ -6284,47 +6440,52 @@ export const cases: Case[] = [
   },
   "relatedLocations": [],
   "course": {
-    "predevelopment": "A uniform postage rate of one penny for a standard letter sent anywhere in the United Kingdom, prepaid by the sender rather than charged to the recipient by distance. It was made practical by an adhesive stamp, the Penny Black, issued from May 1840, bearing a profile of the young Queen Victoria.[1]\n\nIt entered a postal system that charged by distance and number of sheets, paid by the recipient rather than the sender, which made letters expensive and unpredictable, and which recipients sometimes simply refused to pay for at the door.[2]",
-    "takeOff": "Rowland Hill's 1837 pamphlet 'Post Office Reform, its Importance and Practicability' argued that a flat, low, prepaid rate would increase the volume of mail enough to offset the lost per-letter revenue, making the post more useful to ordinary people without ruining its finances.[2]\n\nThe Post Office's own leadership fought the plan. Secretary Colonel William Maberly argued that a flat penny rate would not generate enough new mail to make up for the lost revenue, and dismissed Hill's projections as unrealistic.[3]",
-    "acceleration": "Maberly's fiscal warnings were not entirely wrong: postal revenue fell sharply under the new system and took more than thirty years to climb back to its pre-1840 level, even as the volume and reach of ordinary correspondence expanded permanently.[3]\n\nThe Treasury had to build an entirely new prepayment infrastructure, printed stamps sold in advance, rather than clerks calculating a distance-based fee at the counter, and Hill was given a temporary two-year Treasury post to implement his own reform, but without much real institutional authority.[2]",
-    "stabilization": "What people at the time could not yet see was that cheap postage would create a mass letter-writing habit that had barely existed before, rather than simply moving the same letters more efficiently. Chargeable letters roughly doubled from about 76 million in 1839 to over 169 million in the reform's first year, and reached almost 350 million by 1850.[1]"
+    "predevelopment": "From 10 January 1840 the British Post Office charged one penny for an inland letter of up to half an ounce sent anywhere in the United Kingdom, whatever the distance.[2] Prepayment by adhesive stamp began on 6 May 1840. The first stamp, the Penny Black, carried a portrait of the young Queen Victoria based on William Wyon's medal for her 1837 visit to the City of London.[4]\n\nBefore 1840, Post Office clerks charged each letter by the distance to the post town it was addressed to and by whether it was single or double, holding it to a candle to check, and letter carriers stopped at each door to collect unpaid postage from the recipient.[1] Rowland Hill reported that returned, refused, mis-sent and redirected letters and overcharges cut the Post Office's gross revenue for 1835 by £110,000.[1]",
+    "takeOff": "Rowland Hill circulated his pamphlet Post Office Reform: Its Importance and Practicability privately in January 1837 and published a revised edition through Charles Knight in London later that year. He proposed a uniform rate of one penny per half ounce, paid in advance, and estimated that the extra letters would leave the Exchequer a net revenue of about £1,278,000 a year, about £280,000 less than it then received.[1]\n\nColonel William Maberly, Secretary of the Post Office, opposed the plan before the 1838 Select Committee on Postage. The committee's digest of evidence recorded that he thought the scheme \"utterly fallacious\" and \"a most preposterous one,\" and that at a penny rate \"revenue would not recover itself for forty or fifty years.\"[2]",
+    "acceleration": "In the first year of penny postage the Post Office's gross revenue fell by about £1 million, and net revenue fell from about £1,660,000 in 1838 to roughly £465,000.[2][3] By Hill's account, drawn from Post Office returns, gross revenue regained its old level in 1851, and net revenue nearly equalled its largest amount under the old rates in 1862 and exceeded it after that.[3] Hill blamed the slow recovery of net revenue on higher spending, especially the cost of carrying mail by railway.[2]\n\nThe Treasury, not the Post Office, employed Hill to carry out the reform. Chancellor of the Exchequer Francis Baring's 1839 letter of appointment gave him two years' employment at £1,500 a year and told him he would \"not exercise any direct authority, or give any immediate orders to the officers of the Post Office.\"[2] A Treasury minute of 22 April 1840 set 6 May as the day prepayment by stamps would begin, with prepayment in cash still allowed.[2]",
+    "stabilization": "Chargeable letters in the United Kingdom rose from an estimated 76 million in 1839 to 169 million in 1840, the first year of penny postage, and reached 347 million in 1850, about four and a half times the 1839 figure.[3]"
   },
   "questionsForPresent": [
-    "Postal revenue collapsed for over thirty years while letter-writing became a mass habit for the first time.[3] How should a reform be judged when its costs are immediate and measurable but its benefits are diffuse and take a generation to show up?",
-    "Rowland Hill argued a lower price would create enough new demand to pay for itself, and he was eventually proven right on volume even though he was wrong on the timeline for revenue.[1][3] How do you tell a good bet on future demand from a bad one before the evidence is in?"
+    "The Post Office's net revenue fell from about £1,660,000 in 1838 to roughly £465,000 in the first year of penny postage and did not regain its old level until about 1862, while chargeable letters rose more than fourfold by 1850.[2][3] How should a reform be judged when its costs are immediate and measurable but its benefits take two decades to show up?",
+    "Rowland Hill predicted that letters would increase about fivefold and that gross revenue would return to its old level. Gross revenue recovered in 1851 on a four-and-three-quarters-fold increase in letters, but net revenue stayed far below his estimate for years.[2][3] How do you tell a good bet on future demand from a bad one before the evidence is in?"
   ],
-  "caution": "This case covers the design and 1840 rollout of the Uniform Penny Post and Penny Black in the United Kingdom. It does not cover the broader international spread of the postage stamp system to other countries later in the 19th century.",
-  "uncertaintyNotes": "Figures for chargeable letters before and after the reform vary slightly by source depending on what counts as a 'chargeable' letter; this write-up uses the commonly cited figures of about 76 million in 1839 and over 169 million in 1840.",
+  "caution": "This case covers the design and 1840 rollout of the Uniform Penny Post and Penny Black in the United Kingdom. It does not cover the spread of postage stamps to other countries later in the 19th century. Most revenue and letter figures here come from Rowland Hill's own Life, which drew on Post Office returns but was written to vindicate his plan.[2][3]",
+  "uncertaintyNotes": "The figure of 76 million chargeable letters for 1839 is an estimate based on a count of letters for one week in November, for the year ending 5 December 1839; Hill elsewhere gives 76 million as the figure for 1838.[3] The recovery dates for revenue (gross in 1851, net in about 1862) rest on Hill's figures from Post Office returns; no independent revenue series was checked.[3] The sentence saying contemporaries could not foresee a mass letter-writing habit was cut because no source checked supports it. The claim that the Penny Black made the uniform rate practical was cut as interpretation without a source; the text now gives only the dates of the rate and of stamp prepayment. The first-year net revenue of about £465,000 is derived from Hill's statement that net revenue for 1841 was about £565,000, £100,000 more than in the first year of penny postage.[2]",
   "sources": [
     {
-      "citation": "The Postal Museum, \"The first ever stamp: the Penny Black\"",
-      "url": "https://www.postalmuseum.org/collections/highlights/the-first-ever-stamp-the-penny-black/",
-      "note": "Covers the Penny Black's 1840 issue and mail volume figures."
+      "citation": "Rowland Hill, Post Office Reform: Its Importance and Practicability (London: Charles Knight and Co., 1837), 19-36, 101-102.",
+      "url": "https://archive.org/details/cihm_21617",
+      "note": "Primary source. Hill's pamphlet describing the distance- and enclosure-based charges and collection at the door, the £110,000 lost to returned and refused letters in 1835, and his proposal of a prepaid uniform penny rate with an estimated net revenue of about £1,278,000."
     },
     {
-      "citation": "The Postal Museum, \"Rowland Hill's postal reforms\"",
-      "url": "https://www.postalmuseum.org/collections/rowland-hill-postal-reforms/",
-      "note": "Covers Hill's 1837 pamphlet and the reform's implementation."
+      "citation": "Rowland Hill and George Birkbeck Hill, The Life of Sir Rowland Hill and the History of Penny Postage, vol. 1 (London: Thos. De La Rue & Co., 1880), 325-326, 369-371, 386, 396, 464, 533.",
+      "url": "https://archive.org/details/lifeofsirrowland01hilluoft",
+      "note": "Primary source. Hill's memoir, quoting the 1838 Select Committee's digest of Maberly's evidence, Baring's 1839 letter of appointment, the 10 January 1840 start of penny postage, the 22 April 1840 Treasury minute on stamps, the 1841 net revenue, the 1851 recovery of gross revenue, and Hill's view that railway costs held down net revenue."
     },
     {
-      "citation": "Wikipedia, \"Uniform Penny Post\"",
-      "url": "https://en.wikipedia.org/wiki/Uniform_Penny_Post",
-      "note": "Covers official opposition to the reform and its long-term fiscal impact."
+      "citation": "Rowland Hill and George Birkbeck Hill, The Life of Sir Rowland Hill and the History of Penny Postage, vol. 2 (London: Thos. De La Rue & Co., 1880), 86, 188, 297, 382-383.",
+      "url": "https://archive.org/details/lifeofsirrowland02hilluoft",
+      "note": "Primary source. Hill's table of chargeable letters for 1839-1847 (76 million to 169 million in the first year), the 347 million letters of 1850, the gross and net revenue for 1838 and the first-year fall, and the recovery of net revenue by 1862."
+    },
+    {
+      "citation": "Douglas N. Muir, \"William Wyon & the Penny Black,\" Royal Mint Museum, guest article.",
+      "url": "https://www.royalmintmuseum.org.uk/journal/guest-articles/penny-black",
+      "note": "Article by the Postal Museum's senior curator of philately stating that the Penny Black, valid for postage from 6 May 1840, used a portrait of Queen Victoria based on Wyon's medal for her 1837 City of London visit."
     }
   ]
 },
   {
   "id": "standardized-screw-thread-whitworth",
   "title": "The Standardized Screw Thread",
-  "subtitle": "One engineer's proposed shape for a nut and bolt slowly became the size every workshop in an empire had to match.",
+  "subtitle": "In 1841 Joseph Whitworth averaged the bolt threads of English workshops into one table; railways and the Woolwich dockyard took it up, and Britain's standards body adopted it in 1905.",
   "category": "knowledge-and-communication",
   "theme": "measures-and-standards",
   "scale": "national-government",
   "reversibility": "effectively-irreversible",
   "researchStatus": "research-backed-sources-linked",
-  "period": "1841-1860s",
+  "period": "1841-1905",
   "periodStartYear": 1841,
-  "geography": "United Kingdom, later spreading through the British Empire and industrial world",
+  "geography": "United Kingdom; from 1948 a shared standard with the United States and Canada",
   "primaryLocation": {
     "label": "Manchester, England",
     "latitude": 53.4808,
@@ -6336,43 +6497,58 @@ export const cases: Case[] = [
       "label": "Woolwich, England",
       "latitude": 51.488,
       "longitude": 0.0648,
-      "role": "Royal Arsenal and dockyards, among the early institutional adopters of the Whitworth standard."
+      "role": "Royal Dockyard at Woolwich, which introduced the Whitworth thread in 1841, according to Whitworth."
     }
   ],
   "course": {
-    "predevelopment": "In 1841 the English engineer Joseph Whitworth proposed a single standard shape and pitch for screw threads, a fixed 55-degree angle with proportions set by a mathematical formula, meant to replace the patchwork of thread sizes each workshop had cut to suit itself.[1]\n\nIt entered a world of machine shops where every nut had effectively been hand-fitted to its own bolt, so that before 1841 threads were made on a one-off basis and only one nut reliably fit any one bolt.[2]",
-    "takeOff": "Interchangeable parts: a nut made in one town would fit a bolt made in another, so a broken part on a locomotive, ship, or machine could be replaced from stock rather than refitted by hand.[1]\n\nWhitworth had no authority to compel anyone to adopt his thread, and many workshops kept using their own established sizes rather than retool; the standard spread gradually through voluntary adoption, first by railway companies, then the Royal Dockyards and shipping firms, rather than by any decree.[1][3]",
-    "acceleration": "Railway companies' adoption gave the Whitworth thread enough scale to become Britain's de facto national standard, later carried by British engineering firms into the empire and beyond, even as competing systems, notably the American Sellers thread, emerged to solve the same problem for a different industrial network.[1][3]\n\nMachine shops needed matching taps, dies, and gauges cut to the new proportions, and firms had to trust that a part ordered to a Whitworth size would arrive correct without personal inspection, a new kind of trust in a shared, abstract specification rather than a known local maker.[1][3]",
-    "stabilization": "What people at the time could not yet see was that a private engineer's proposal, adopted piecemeal by individual industries rather than imposed by government, would become the template for how entire nations and later international bodies agree on measurement, well after Whitworth's own thread was eventually superseded by metric and other systems.[2]"
+    "predevelopment": "In 1841 Joseph Whitworth, whose firm had made machine tools in Manchester since 1833,[4] read a paper at the Institution of Civil Engineers in London proposing one system of screw threads for the bolts used in steam engines and other machinery.[1] He wrote that each manufacturer used its own threads, so the repair shop of a railway or steam packet company needed a separate set of screwing tools for every engine maker that supplied it, and bolts and nuts were made to fit each other rather than to a common gauge.[1]\n\nWhitworth's firm collected bolts from the principal workshops in England and took the average thread for each diameter, from 20 threads per inch on a quarter-inch bolt to 3½ on a 3-inch bolt.[1] The 55-degree angle between the thread's sides was the mean measured on 1-inch screws, and one-sixth of the depth was rounded off at the top and at the bottom of the thread.[1] The figures are sometimes described as set by a mathematical formula, but Whitworth wrote that no precise rule could be deduced from mechanical principles and offered his table as a compromise among existing practice.[1][2]",
+    "takeOff": "In 1841 Whitworth reported that his system had been adopted exclusively on many of the railways and in some of the largest engineering works in England and Scotland, that the Royal Dockyard at Woolwich had introduced it that year, and that it was being applied to engines under construction for the Royal Mail Steam Packet Company.[1] No law required it. Whitworth asked engineers to accept a common average for the sake of uniformity, and warned that the cost of changing tools in existing works would slow adoption.[1]\n\nIn the same paper Whitworth called for standard gauges graduated to a fixed scale, so that matching parts could be made separately instead of being fitted one to another.[1] The Journal of the Franklin Institute in Philadelphia reprinted an abridged version of the paper in May 1842.[6]",
+    "acceleration": "In 1858, in a footnote to a reprint of the paper, Whitworth claimed that his system had been \"universally adopted\" since 1841.[1] In February 1865 the American engineer Robert Briggs gave a narrower account in the Journal of the Franklin Institute. Nearly all makers used Whitworth's pitches for bolts from a quarter-inch to 2 inches, with exceptions such as the half-inch size, but his 55-degree angle had not won general acceptance: a 60-degree angle was the most common in England and the only one used in the United States.[2] Briggs explained that a 60-degree thread could be finished with an ordinary three-cornered file, while Whitworth's rounded form needed master taps, hobs and gauges, and he wrote that Whitworth had spent 23 years trying to introduce it.[2]\n\nIn Philadelphia, William Sellers read a paper proposing a different thread system to the Franklin Institute on 21 April 1864, and an institute committee endorsed his system on 15 December 1864.[2] Sellers's thread had sharp-cornered flat tops and roots instead of Whitworth's rounded ones, and he described a gauge with which any workman could reproduce the exact shape for each size.[2]",
+    "stabilization": "In 1905 the British Engineering Standards Association adopted Whitworth's series as British Standard Whitworth (BSW) and published its dimensions, with the 55-degree angle and crests and roots rounded equally.[3] On 18 November 1948 representatives of the British Standards Institution, the Canadian Standards Association and United States standards bodies signed a Declaration of Accord in Washington on the Unified screw thread, which has a 60-degree angle.[5] Percy Good, director of the British Standards Institution, told the meeting that in changing over to the Unified thread Britain was \"making a very major change.\"[5]"
   },
   "questionsForPresent": [
-    "When a private engineer's or company's standard becomes the default an entire industry builds around, who decides when and how it should later be revised or replaced?[1]",
+    "When one firm's table of sizes becomes the default an industry builds around, as Whitworth's did, who decides when to replace it, and who pays for the new taps, dies and gauges?[1][5]",
     "Does voluntary convergence on one standard, without anyone being forced to adopt it, count as consent in the same way that formal regulation does?"
   ],
-  "caution": "Sources describe adoption as gradual and voluntary rather than mandated; the pace and completeness of adoption across different industries and decades is not precisely documented in the sources consulted here.",
-  "uncertaintyNotes": "Accounts agree on the 1841 date and Whitworth's authorship, but the exact timeline of adoption by different industries (railways, then dockyards, then shipping) is described only in general terms in the sources found, and competing national standards (such as the American Sellers thread) mean the Whitworth thread was never a truly universal standard.",
+  "caution": "Whitworth's statements about adoption in 1841 and 1858 are a promoter's claims.[1] Briggs's 1865 account shows that Whitworth's pitches spread much further than his 55-degree thread form.[2] No source consulted counts the railways, firms or dockyards that used the system.",
+  "uncertaintyNotes": "The claim that Whitworth set the thread proportions by a mathematical formula was corrected: his paper says he averaged existing practice.[1] The claim that only one nut fit any one bolt before 1841 was narrowed to Whitworth's own description of parts fitted to each other and threads varying by manufacturer.[1] The claim that the Whitworth thread was carried through the British Empire was cut because no acceptable source consulted documents it. The adoption sequence of railways, then dockyards, then shipping was replaced by the adopters Whitworth himself named in 1841.[1] The claim that the Whitworth precedent became the template for national and international measurement agreements was cut as unsourced, and replaced with the 1905 British Standard and the 1948 Unified thread accord.[3][5] The claim that Whitworth's thread was later superseded by metric systems was narrowed to the 1948 British change-over to the Unified thread.[5] Briggs's statement that Whitworth's form was little used by 1865 conflicts with Whitworth's 1858 claim of universal adoption; both are reported.[1][2]",
   "sources": [
     {
-      "citation": "Wikipedia, \"British Standard Whitworth\"",
-      "url": "https://en.wikipedia.org/wiki/British_Standard_Whitworth",
-      "note": "Overview of the 1841 standard, its specification, and its adoption."
+      "citation": "Joseph Whitworth, \"A Paper on an Uniform System of Screw Threads,\" read at the Institution of Civil Engineers, 1841 (published in Minutes of Proceedings of the Institution of Civil Engineers 1 (1841): 157–160), reprinted in Joseph Whitworth, Miscellaneous Papers on Mechanical Subjects (London: Longman, Brown, Green, Longmans, and Roberts, 1858), 23–36.",
+      "url": "https://archive.org/details/miscellaneouspa03whitgoog",
+      "note": "Primary source. Whitworth's paper gives the problem of varying threads, the averaging of bolts from English workshops, the pitch table, the 55-degree angle and rounding, the adopters named in 1841 (railways, Woolwich dockyard, Royal Mail Steam Packet Company), the cost of changing tools, the call for standard gauges, and his 1858 footnote claiming universal adoption."
     },
     {
-      "citation": "Wikipedia, \"Joseph Whitworth\"",
-      "url": "https://en.wikipedia.org/wiki/Joseph_Whitworth",
-      "note": "Biography and context on Whitworth's engineering career."
+      "citation": "Robert Briggs, \"A Uniform System of Screw Threads,\" Journal of the Franklin Institute, 3rd ser., 49, no. 2 (February 1865): 111–125.",
+      "url": "https://doi.org/10.1016/0016-0032(65)90195-x",
+      "note": "Primary source. Briggs records the Sellers paper of 21 April 1864 and the committee report of 15 December 1864, states that Whitworth's pitches were widely used but his 55-degree form was not, that 60 degrees prevailed in England and the United States, and compares the Whitworth and Sellers forms."
     },
     {
-      "citation": "Evolvent Design, \"Designing the Pitch of a Screw: History of Whitworth\"",
-      "url": "https://evolventdesign.com/blogs/history/whitworth-and-the-history-of-pitch",
-      "note": "History of the pre-standardization state of screw threads and Whitworth's proposal."
+      "citation": "U.S. Bureau of Standards, Important European Screw Thread Systems and Dimensions of Bolt and Screw Heads and Nuts, Letter Circular LC 18 (Washington, DC, revised May 1933).",
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/LC/nbslettercircular18.pdf",
+      "note": "States that the British Engineering Standards Association adopted British Standard Whitworth threads in 1905 and gives the standard's 55-degree angle and equal rounding at crest and root."
+    },
+    {
+      "citation": "Science Museum Group, \"Joseph Whitworth and Company, 1834–1874,\" Science Museum Group Collection, people record cp146659.",
+      "url": "https://collection.sciencemuseumgroup.org.uk/people/cp146659/joseph-whitworth-and-company",
+      "note": "States that Joseph Whitworth rented rooms in Manchester and started making tools in 1833."
+    },
+    {
+      "citation": "U.S. National Bureau of Standards, Unified Screw Thread Standards: Proceedings of the Joint Session of the Representatives of Canada, United Kingdom, and United States on the Unification of Screw Threads, November 18, 1948, Circular 479 (Washington, DC: Government Printing Office, 1949).",
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular479.pdf",
+      "note": "Primary source. Prints the Declaration of Accord signed on 18 November 1948, the Unified thread's 60-degree angle, and Percy Good's remarks on Britain's change-over."
+    },
+    {
+      "citation": "Joseph Whitworth, \"On an Uniform System of Screw Threads, Communicated to the Institution of Civil Engineers, 1841,\" Journal of the Franklin Institute 33, no. 5 (May 1842): 327–328.",
+      "url": "https://doi.org/10.1016/s0016-0032(42)90958-x",
+      "note": "Primary source. An abridged reprint of Whitworth's paper in a Philadelphia journal, showing that it was published in the United States by May 1842."
     }
   ]
 },
   {
   "id": "mechanical-typewriter-thurber-sholes",
   "title": "The Mechanical Typewriter",
-  "subtitle": "A slow, unmanufactured 1843 patent for the blind eventually became the machine that put women behind office desks.",
+  "subtitle": "Charles Thurber patented a key-operated printer for the blind in 1843; Remington put the first commercially successful typewriter on sale in 1874.",
   "category": "knowledge-and-communication",
   "theme": "writing-print-and-post",
   "scale": "international-transnational-network",
@@ -6398,43 +6574,58 @@ export const cases: Case[] = [
       "label": "Ilion, New York, United States",
       "latitude": 43.0245,
       "longitude": -75.0335,
-      "role": "Site of the Remington factory that mass-produced the Sholes and Glidden Type Writer from 1873."
+      "role": "Site of the E. Remington & Sons factory, which contracted in 1873 to build the Sholes and Glidden Type Writer and put it on sale in 1874."
     }
   ],
   "course": {
-    "predevelopment": "In 1843 the American inventor Charles Thurber patented a machine for printing by pressing keys instead of writing by hand, intended to help blind people and those with poor handwriting produce legible text.[1]\n\nIt entered a world where every letter, contract, and ledger entry was formed by hand, and legibility depended entirely on the writer's own penmanship and training.[1]",
-    "takeOff": "Writing that anyone could read, produced without dependence on a trained hand, and in Thurber's case, writing that a blind person could compose independently by feeling the keys.[1]\n\nThurber's own machine was slow and crude and was never manufactured for sale; only a single model survives today, and three more decades passed before any writing machine reached the market at all.[1]",
-    "acceleration": "Remington began manufacturing the Sholes and Glidden Type Writer in 1873, and the improved Remington No. 2 of 1878, which added upper and lower case letters via a shift key, made the machine practical enough that typing schools opened across the country in the early 1880s.[2][3]\n\nIt took Christopher Latham Sholes, Carlos Glidden, and Samuel Soule's redesign in the 1860s, and Remington's sewing-machine manufacturing expertise, to turn the idea into a mass-produced object; the now-familiar QWERTY keyboard layout was arranged to keep mechanical type bars from jamming, not for typing speed.[2][3]",
-    "stabilization": "What people at the time could not yet see was that mechanized writing would open an entirely new category of clerical work, filled overwhelmingly by women; women held about 2.5 percent of U.S. clerical jobs in 1870 and more than half by 1930, and typewriting became one of the few paths to paid independence open to women without a professional degree.[3]"
+    "predevelopment": "On August 26, 1843, Charles Thurber of Worcester, Massachusetts, received U.S. Patent 3,228 for a machine \"for printing by hand by pressing upon keys which contain the type,\" which he called \"Thurber's Patent Printer.\"[1] The specification says it was meant chiefly for blind people, who could find letters by touch from raised characters on the keys, and for people too nervous to write with a pen; Thurber also proposed it for public records that others could read \"with ease and dispatch.\"[1] The machine held the paper on a roller that moved lengthwise, with spacing for letters and words. The operator turned a horizontal wheel carrying type rods until the wanted letter came into place, inking the type as it turned, and pressed the rod's finger key to print.[3] Jerome Bruce Crabtree, writing in 1901, called the machine slow and crude, and reported that it was never manufactured and that a museum in Worcester held the only model.[3]\n\nIn American offices of the time, copyists wrote out letters and legal documents with quill pens, and they were hired above all for a neat, legible hand. A lawyer handling a real estate sale would have at least four copies made by hand: for the seller, the buyer, the public records office, and himself.[2] In 1868 Christopher Latham Sholes, Carlos Glidden, and Samuel Soule of Milwaukee patented a type-bar machine with a keyboard.[4]",
+    "takeOff": "In 1872 James Densmore, the Milwaukee inventors' backer, sold every machine his shop built, mostly to telegraphers and shorthand reporters.[2] E. Remington & Sons, gunmakers of Ilion, New York, signed a contract with Densmore on March 1, 1873, to build one thousand machines, and put the Sholes & Glidden Type Writer on sale in 1874 for $125. About 400 had sold by the end of that year.[2][6] It printed only capital letters.[5] Many operations in Remington's factory could be adapted to the machine, and the first Type Writer came on a sewing-machine stand with a treadle for the carriage return and a decorated black case like Remington's sewing machines.[2][5] Some recipients objected to typed letters: a Texas insurance agent told the man who sent him one that he did not need letters \"set up like a handbill.\"[2]\n\nRemington's Type-Writer No. 2, released in January 1878, added a platen shift invented by Byron Brooks, so one key could print either a capital or a small letter.[6] That year William Wyckoff of Ithaca, New York, began teaching typing to his shorthand pupils.[6] The keyboard used the QWERTY arrangement from the first Remington model.[5] Smithsonian curators say the designers chose it to keep the type bars from clashing.[5] Koichi and Motoko Yasuoka reject that explanation: they trace the layout to telegraph operators, the machine's first customers, who used it to take down Morse code, and show that it changed many times.[6]",
+    "acceleration": "In 1882, after comparatively few sales, Remington gave exclusive selling rights to a new firm, Wyckoff, Seamans & Benedict.[3][6] Its Remington Standard No. 2 moved M and swapped C and X to evade earlier patents, which produced the QWERTY arrangement used today.[6] The New York YWCA had begun training women typists in 1881, and Elizabeth Longley opened a typing school in Cincinnati in 1882.[2][6] By 1886 all typewriter factories together made 15,000 machines a year, and two years later Remington alone made more than 1,500 a month.[2]\n\nStenographers and typists replaced copyists. In some offices the work one copyist had done was split between a stenographer, who took dictation, and typists, who produced the copies.[2]",
+    "stabilization": "In 1887 the Penman's Art Journal wrote that five years earlier the typewriter had been \"simply a mechanical curiosity\" and that its click could now be heard \"in almost every well regulated business establishment in the country.\"[2] Women held 1,893 of the 76,777 U.S. clerical jobs counted in 1870, about 2.5 percent, and about 51 percent in 1930. Among stenographers and typists, women numbered 7 in 1870 and made up 95.4 percent in 1930.[2] The typewriter is often credited with bringing women into offices, as a U.S. Women's Bureau pamphlet did, but Margery Davies shows that women's share also rose among bookkeepers, cashiers, and accountants (2.0 to 51.9 percent) and office clerks (3.1 to 35.4 percent). She attributes the change to the growth of firms after the Civil War, and argues that the typewriter, too new to be thought of as a man's machine, made women's entry easier.[2]"
   },
   "questionsForPresent": [
-    "When a new tool reduces the skill or training needed to produce professional-looking output, who gains the newly opened work, and who loses the work that depended on the old skill?",
-    "How much of a communication technology's eventual social effect, like the typewriter opening clerical work to women, is foreseeable at the moment of invention versus discovered only through decades of use?"
+    "Stenographers and typists replaced copyists, whose job had rested on penmanship.[2] When a new tool removes the need for a trained hand, who gets the new jobs, and what happens to the people whose skill it replaced?",
+    "Davies argues that the growth of firms, more than the typewriter, brought women into offices.[2] When a new device arrives at the same time as a change in who does the work, how can we tell which caused which?"
   ],
-  "caution": "Thurber is often called the inventor of the 'first practical typewriter,' but earlier writing machines were patented elsewhere (for example by Pellegrino Turri in Italy and William Austin Burt in the United States), and 'first' claims in this history are genuinely contested across different countries and definitions.",
-  "uncertaintyNotes": "Sources agree on Thurber's 1843 patent and its non-manufacture, and on the Sholes/Remington commercial breakthrough of 1873-1878, but exact figures on early sales volumes and the precise pace of women's entry into clerical work vary somewhat between sources.",
+  "caution": "Crabtree called Thurber's machine \"the first practical typewriter\" in 1901, but Henry Mill took out an English patent for a letter-printing machine in 1714, and William Austin Burt built a \"typographer\" in Michigan in 1829 that printed more slowly than handwriting.[3][2] Sholes is often called the \"Father of the Typewriter\"; Davies, citing Bruce Bliven's reading of patent files, counts him as the fifty-second inventor of one.[2] The Smithsonian's record calls the Remington-made Type Writer the earliest writing machine to sell with commercial success and says it was not the first.[5]",
+  "uncertaintyNotes": "Crabtree's statement that a Worcester museum held the only Thurber model describes 1901; where that model is now was not confirmed.[3] The earlier text said three decades passed after 1843 before any writing machine reached the market; Densmore sold Milwaukee-built machines in 1872, so the claim was cut.[2] The earlier text dated Remington's manufacture to 1873; the contract was signed in 1873 and the machines went on sale in 1874.[2][6] The explanation for the QWERTY layout is disputed: the Smithsonian gives type-bar clashing, and the Yasuokas reject it.[5][6] The 2.5 and 51 percent figures are sums of the four clerical categories in Davies's Table 1, which reproduces Alba Edwards's 1943 census tables.[2] The earlier claim that typing schools opened across the country in the early 1880s was narrowed to the three named teachers and schools. The earlier claim that typewriting was one of the few paths to paid independence for women without a professional degree was cut because no source checked supports it. Pellegrino Turri was dropped from the list of earlier inventors because no source checked shows that he held a patent.",
   "sources": [
     {
-      "citation": "EDN, \"1st practical typewriter is patented, August 26, 1843\"",
-      "url": "https://www.edn.com/1st-practical-typewriter-is-patented-august-26-1843/",
-      "note": "Details on Thurber's 1843 patent, design, and lack of manufacture."
+      "citation": "Charles Thurber, \"Improvement in Machines for Printing,\" U.S. Patent 3,228, issued August 26, 1843.",
+      "url": "https://patents.google.com/patent/US3228A/en",
+      "note": "Primary source. Supports the patent's date, number, Thurber's residence in Worcester, the name \"Thurber's Patent Printer,\" and its stated purposes: use by the blind through raised letters on the keys, by people too nervous to write with a pen, and for public records others could read with ease."
     },
     {
-      "citation": "Smithsonian National Museum of American History, \"Sholes & Glidden Type Writer\"",
+      "citation": "Margery W. Davies, *Woman's Place Is at the Typewriter: Office Work and Office Workers, 1870–1930* (Philadelphia: Temple University Press, 1982; reissued 2018), 12–13, 30–38, 52–55, and Appendix, Table 1.",
+      "url": "https://temple.manifoldapp.org/projects/woman-s-place-is-at-the-typewriter",
+      "note": "Supports pre-Civil War copyists' work and their replacement by stenographers and typists, Mill's 1714 patent and Burt's 1829 typographer, Bliven's count of Sholes as the fifty-second inventor, Densmore's 1872 sales, the 1 March 1873 Remington contract, the $125 price and 400 sales by the end of 1874, the objection to typed letters, the YWCA's 1881 typing classes, production figures for 1886 and 1888, the 1887 Penman's Art Journal quotation, the clerical employment figures by sex for 1870–1930 (from Alba Edwards's 1943 census tables), and Davies's argument that the typewriter eased but did not cause women's entry into offices."
+    },
+    {
+      "citation": "Jerome Bruce Crabtree, *The Marvels of Modern Mechanism and Their Relation to Social Betterment* (Springfield, MA: King-Richardson Company, 1901), 612–614.",
+      "url": "https://archive.org/details/marvelsofmodernm00crabrich",
+      "note": "Primary source for what a 1901 writer reported: Thurber's machine described as the first practical typewriter, slow and crude, with its roller, type wheel and finger keys, never manufactured, and its only model then held in a Worcester museum; and that few Remington machines sold until the 1882 reorganization under Wyckoff, Seamans and Benedict."
+    },
+    {
+      "citation": "C. Latham Sholes, Carlos Glidden, and Samuel W. Soule, \"Improvement in Type-Writing Machines,\" U.S. Patent 79,265, issued June 23, 1868.",
+      "url": "https://patents.google.com/patent/US79265A/en",
+      "note": "Primary source. Supports the 1868 patent by Sholes, Glidden and Soule of Milwaukee for a type-bar writing machine with a keyboard."
+    },
+    {
+      "citation": "National Museum of American History, Smithsonian Institution, \"Sholes & Glidden Type Writer,\" object record ME.276068 (made by E. Remington & Sons, Ilion, NY, 1874–1878).",
       "url": "https://americanhistory.si.edu/collections/object/nmah_850542",
-      "note": "Museum record on the first commercially successful typewriter."
+      "note": "Supports the capitals-only first model, the 1878 second model with upper and lower case, the sewing-machine stand, treadle and decorated case, the QWERTY layout from the first model and the curators' type-bar-clash explanation for it, and the description of it as the earliest commercially successful writing machine but not the first."
     },
     {
-      "citation": "Missed History, \"The Typewriter: Christopher Latham Sholes and the QWERTY Keyboard\"",
-      "url": "https://www.missedhistory.com/article/typewriter-qwerty-sholes-remington-1874",
-      "note": "Narrative of the Remington commercialization and its effect on women's clerical employment."
+      "citation": "Koichi Yasuoka and Motoko Yasuoka, \"On the Prehistory of QWERTY,\" *Zinbun* 42 (2011): 161–174.",
+      "url": "https://hdl.handle.net/2433/139379",
+      "note": "Supports the April 1874 release, the January 1878 Remington Type-Writer No. 2 and Byron Brooks's platen shift, Wyckoff's 1878 typing lessons and Longley's 1882 Cincinnati school, the telegraph origins and many changes of the keyboard, the 1882 Remington Standard No. 2 changes, and the authors' rejection of the type-bar-jamming explanation."
     }
   ]
 },
   {
   "id": "coal-shale-oil-refining-young",
   "title": "Coal and Shale Oil Refining",
-  "subtitle": "A chemist's patent for distilling oil out of rock built the first oil industry, just before rock oil was made obsolete by oil from the ground.",
+  "subtitle": "James Young's 1850 patent for distilling oil from coal started Scotland's mineral oil industry, which within a decade faced cheaper petroleum from Pennsylvania wells.",
   "category": "work-and-materials",
   "theme": "energy-and-power",
   "scale": "international-transnational-network",
@@ -6447,55 +6638,80 @@ export const cases: Case[] = [
     "label": "Bathgate, Scotland, United Kingdom",
     "latitude": 55.9033,
     "longitude": -3.6438,
-    "role": "Site of James Young's first commercial oil works, completed 1851."
+    "role": "Site of the paraffin oil works that James Young, Edward Meldrum and Edward William Binney were building in 1851."
   },
   "relatedLocations": [
     {
       "label": "Titusville, Pennsylvania, United States",
       "latitude": 41.6273,
       "longitude": -79.6756,
-      "role": "Site of the 1859 Drake Well, which shifted the industry toward drilled petroleum rather than mined coal or shale."
+      "role": "Site of Edwin Drake's 1859 well, the first commercial oil well drilled in the United States."
     }
   ],
   "course": {
-    "predevelopment": "In 1850 the Scottish chemist James Young patented a process for heating cannel coal, and later oil shale, in sealed retorts to drive off a vapor that condensed into crude oil, which could then be distilled into lighting oil, lubricants, and other products.[1]\n\nIt entered a lighting economy built on whale oil, tallow candles, and coal gas, all expensive or limited, at a moment when whaling grounds were being depleted and demand for cheap indoor light was rising with urban and industrial growth.[2][3]",
-    "takeOff": "Bright, clean-burning lamp oil produced cheaply from abundant mineral rock, freeing households from costly whale oil that consumers could switch to simply by changing a lamp's burner.[1][3]\n\nYoung's Bathgate works of 1851, arguably the first commercial mineral oil works in the world, depended on a single seam of cannel coal that was exhausted within a few years, forcing an expensive pivot to mining oil shale instead, a harder and more capital-intensive process.[1]",
-    "acceleration": "By the early 1860s Scotland's shale oil works had briefly made it the world's largest source of refined mineral oil, even as Pennsylvania's Drake well showed petroleum could be pumped directly from the ground, setting refining on a path toward crude oil rather than coal or shale.[1][3]\n\nA new industry had to be built from nothing: shale mines, retort works, distillation plants, refining expertise, and distribution networks to get refined oil into households, none of which existed before Young's patent.[1]",
-    "stabilization": "What people at the time could not yet see was that within a decade the 1859 discovery of liquid petroleum in Pennsylvania would make coal and shale oil largely obsolete for lighting, and that refining itself, not the particular raw material, would become the industry's most durable and valuable skill.[2][3]"
+    "predevelopment": "In October 1850 James Young, a chemist living in Manchester, took out a British patent for making paraffin oil from coal, and on 23 March 1852 he received US patent 8,833 for the same process.[1][2][3] The US specification describes breaking cannel or other gas coal into pieces the size of a hen's egg, heating it slowly in a gas retort to a low red heat, and condensing the vapour into a crude \"paraffine oil,\" which was purified with oil of vitriol and caustic soda and sold for lubricating machinery and for burning in Argand lamps.[1] Thomas Antisell, a chemist at the US Patent Office, reported in 1859 that Young's process yielded 40 per cent oil and 10 per cent paraffin wax from cannel coal.[3]\n\nAntisell wrote that in Britain and the United States whale fishing supplied lamp oil in abundance, while on the European continent the high price of animal oils had already led makers in France and Germany to distil lamp oil from bituminous shale and asphalt.[3] He reported that mineral oils gave a whiter light than fish or lard oil and cost much less to produce.[3]",
+    "takeOff": "In 1851 local newspapers reported an \"extensive chemical work\" under construction near Boghead, by the Torbanehill estate outside Bathgate, where an unusually rich cannel coal, called Boghead coal or Torbanehill mineral, had been found around 1846.[6] Young, Edward Meldrum and Edward William Binney ran the Bathgate works as E. W. Binney & Company, alongside sister firms in Glasgow and Manchester.[2] The Museum of the Scottish Shale Oil Industry describes Bathgate as perhaps the world's first commercial-scale oil refinery.[5]\n\nYoung's patent covered coal. Boghead coal supplies ran short in the early 1860s and costs rose, and by 1870 most of the Boghead coal on the Torbanehill estate had been mined out.[4][6] Oil shale lay outside the patent, so rival firms opened shale oil works around Broxburn, and Young secretly bought the mineral rights to oil shale around West Calder.[4]",
+    "acceleration": "On 27 August 1859 Edwin Drake struck oil 69 feet down at Titusville, Pennsylvania, using salt-well drilling methods, in the first commercial oil well in the United States.[8] Within two or three years, large quantities of American petroleum were being shipped to Britain and mainland Europe.[4] In July 1861 the New Bedford *Whalemen's Shipping List* reprinted a *New York Journal of Commerce* report that coal oil had cut New Bedford's whaling business by about a third in three years, leaving more than fifty whaling ships idle at the wharves and whale oil selling for 40 cents against a production cost of 60.[7]\n\nThe Bathgate partnership was dissolved in 1864, when Young's patent expired; Young bought out Meldrum and Binney and began building a larger works and refinery at Addiewell, which the shale oil museum describes as a vertically integrated industrial complex.[4]",
+    "stabilization": "By 1873 the Bathgate works was retorting 236,379 tons of shale a year and producing sulphuric acid, naphtha, crude paraffin, illuminating oil and 250,000 gallons of lubricating oil.[5] American petroleum was cheaper than Scottish shale oil but more crudely refined, and it had a reputation for causing explosions and house fires.[4] Petroleum is often said to have made shale oil obsolete within a decade, but Scottish producers competed with American imports for the next century.[4]"
   },
   "questionsForPresent": [
-    "When infrastructure gets built around a resource before anyone knows how long it will last, who absorbs the cost if the underlying resource turns out to be short-lived?",
-    "How much of the decision to build an economy around a new fuel or system is really reversible once refineries, distribution networks, and consumer habits already exist?"
+    "Young's Bathgate works depended on one deposit of Boghead coal that was running short within about a decade. When a plant is built around a single deposit, who bears the cost when it runs out?",
+    "Scottish shale oil firms kept operating for a century against cheaper American petroleum. How reversible is the choice of a fuel once mines, retorts, refineries and lamps exist?"
   ],
-  "caution": "Multiple regions claim early or 'first' oil refining in roughly the same period, including work by Ignacy Lukasiewicz in what is now Poland and Samuel Kier in Pennsylvania; Young's Bathgate works is well documented as an early large-scale commercial operation but not the only claimant to being 'first.'",
-  "uncertaintyNotes": "Sources agree on the 1850 patent date and the Bathgate works' commercial significance, but claims about being the 'first' refinery in the world depend on definitions (coal versus shale versus petroleum, and scale of operation) that different sources apply inconsistently.",
+  "caution": "Young's Bathgate works is one of several claimants to the first mineral oil refining. Before his patent, Selligue, in France, had made lamp oil from the bituminous schists of Autun; paraffin works opened at Beuel near Bonn, at Ludwigshafen and at Teplitz in 1855; and Gesner tried making oil from the bituminous shales of Dorchester, New Brunswick.[3] Which works counts as first depends on whether coal, shale or petroleum is counted, and at what scale.",
+  "uncertaintyNotes": "Sources differ on the day of Young's British patent: Lucier gives 17 October 1850 and Antisell's 1859 patent list gives 7 October 1850.[2][3] The museum describes Bathgate only as \"perhaps\" the first commercial-scale refinery.[5] A claim that Scotland's shale works briefly made it the world's largest source of refined mineral oil in the early 1860s was cut because no acceptable source for it was found. A claim that depleted whaling grounds drove up lamp-oil prices was cut; Antisell described whale oil as abundant in Britain and the United States.[3] A claim that the Boghead coal seam was exhausted within a few years was narrowed to rising costs in the early 1860s and most of the seam mined out by 1870.[4][6] A claim that consumers could switch to mineral oil by changing a lamp burner was cut for lack of a source. A claim that refining, not the raw material, became the industry's most durable skill was cut as unsourced interpretation. Names of Ignacy Łukasiewicz and Samuel Kier were removed from the caution because no acceptable source for their works could be opened; they remain plausible claimants.",
   "sources": [
     {
-      "citation": "Scottish Shale, \"A Brief Biography of James 'Paraffin' Young\"",
+      "citation": "James Young, \"Improvement in Making Paraffine-Oil,\" US Patent 8,833, issued March 23, 1852.",
+      "url": "https://patents.google.com/patent/US8833A/en",
+      "note": "Primary source. Young's US specification: coal broken to egg size, heated slowly to a low red heat in a gas retort, the paraffine oil purified with vitriol and soda and used for lubrication and Argand lamps."
+    },
+    {
+      "citation": "Paul Lucier, \"Court and Controversy: Patenting Science in the Nineteenth Century,\" *The British Journal for the History of Science* 29, no. 2 (1996): 139–154.",
+      "url": "https://doi.org/10.1017/S0007087400034191",
+      "note": "Gives Young's British Patent No. 13,292 of 17 October 1850 and US Patent 8,833 of 23 March 1852, and names E. W. Binney & Company of Bathgate and sister firms in Glasgow and Manchester run with Meldrum and Binney."
+    },
+    {
+      "citation": "Thomas Antisell, *The Manufacture of Photogenic or Hydro-Carbon Oils, from Coal and Other Bituminous Substances, Capable of Supplying Burning Fluids* (New York: D. Appleton, 1859), 9–17, 25–26, 136, 142.",
+      "url": "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101638056-bk",
+      "note": "Primary source. A US Patent Office chemist's 1859 account of Young's patent and yields, earlier French and German shale oil works, Gesner in New Brunswick, the abundance of whale oil in Britain and the US, and the lower cost of mineral oils."
+    },
+    {
+      "citation": "Museum of the Scottish Shale Oil Industry (Almond Valley Heritage Trust), \"A Brief Biography of James 'Paraffin' Young,\" Scottish Shale, accessed December 2026.",
       "url": "https://www.scottishshale.co.uk/stories/brief-biography-james-paraffin-young/",
-      "note": "Detailed account of Young's process, patent, and the Bathgate and Addiewell works."
+      "note": "Curatorial account of rising Boghead coal costs in the early 1860s, shale outside the patent, Young's West Calder shale rights, the 1864 patent expiry and Addiewell, and American petroleum imports and competition."
     },
     {
-      "citation": "Wikipedia, \"James Young (chemist)\"",
-      "url": "https://en.wikipedia.org/wiki/James_Young_(chemist)",
-      "note": "Biographical overview and summary of the shale oil industry he founded."
+      "citation": "Museum of the Scottish Shale Oil Industry (Almond Valley Heritage Trust), \"Bathgate Chemical Works,\" Scottish Shale, accessed December 2026.",
+      "url": "https://scottishshale.co.uk/places/oil-works/bathgate-chemical-works",
+      "note": "Museum site record describing Bathgate as perhaps the world's first commercial-scale oil refinery and reproducing an 1873 report of its shale throughput and products."
     },
     {
-      "citation": "American Oil & Gas Historical Society, \"Camphene to Kerosene Lamps\"",
-      "url": "https://aoghs.org/products/camphene-to-kerosene-lamps/",
-      "note": "Context on the whale oil and camphene lighting economy that refined mineral oil displaced."
+      "citation": "Museum of the Scottish Shale Oil Industry (Almond Valley Heritage Trust), \"The Remarkable Torbanehill Mineral,\" Scottish Shale, accessed December 2026.",
+      "url": "https://scottishshale.co.uk/stories/remarkable-torbanehill-mineral/",
+      "note": "Dates the Boghead coal find to about 1846, quotes 1851 newspaper reports of the chemical works under construction, and states most of the Torbanehill coal was mined out by 1870."
+    },
+    {
+      "citation": "\"The Whaling Interest,\" *Whalemen's Shipping List and Merchants' Transcript* (New Bedford, MA), July 2, 1861, reprinting the *New York Journal of Commerce*; scan held by Yale University Energy History project.",
+      "url": "https://energyhistory.yale.edu/the-whaling-interest-whalemens-shipping-list-and-merchants-transcript-new-bedford-ma-july-2-1861",
+      "note": "Primary source. Reports that coal oil had cut New Bedford's whaling business by about a third in three years, with more than fifty whalers idle and oil costing 60 cents to produce selling for 40."
+    },
+    {
+      "citation": "American Society of Mechanical Engineers, \"Drake Oil Well,\" National Historic Mechanical Engineering Landmark no. 40, ASME.",
+      "url": "https://www.asme.org/About-ASME/Engineering-History/Landmarks/40-Drake-Oil-Well",
+      "note": "Landmark record dating Drake's strike to August 27, 1859, at 69 feet in Titusville, by salt-well drilling, as the first commercial oil well in the US."
     }
   ]
 },
   {
   "id": "otis-safety-passenger-elevator",
   "title": "The Otis Safety Elevator",
-  "subtitle": "A cut rope and a crowd at an 1854 exhibition proved that a mechanical brake could be trusted with a person's life, and cities began to grow up instead of out.",
+  "subtitle": "In 1852 Elisha Otis built a catch that stopped a hoist platform from falling if its rope broke; by 1870 New York builders were using passenger elevators to put office buildings at twice the usual height.",
   "category": "work-and-materials",
   "theme": "building-and-infrastructure",
   "scale": "city-regional-authority",
   "reversibility": "effectively-irreversible",
-  "researchStatus": "research-backed-sources-linked",
+  "researchStatus": "prototype-verification-in-progress",
   "period": "1852-1870",
   "periodStartYear": 1852,
   "geography": "United States",
@@ -6503,43 +6719,63 @@ export const cases: Case[] = [
     "label": "Yonkers, New York, United States",
     "latitude": 40.9312,
     "longitude": -73.8988,
-    "role": "Otis's workshop, where the safety elevator was developed in 1852."
+    "role": "The bedstead factory where Otis built a hoist with his safety catch in 1852, and the elevator works he set up in 1854."
   },
   "relatedLocations": [
     {
       "label": "New York, New York, United States",
       "latitude": 40.7128,
       "longitude": -74.006,
-      "role": "Site of Otis's 1854 Crystal Palace demonstration and, later, the 1870 Equitable Life Building, the first office building designed around passenger elevators."
+      "role": "Site of the Crystal Palace, where Otis exhibited his elevator in 1854; the E. V. Haughwout store, which installed an Otis passenger elevator in 1857; and the Equitable Life Assurance Society building of 1868–70."
     }
   ],
   "course": {
-    "predevelopment": "In 1852 Elisha Otis, working at a bedstead factory in Yonkers, New York, devised a hoist fitted with a safety brake that would catch the platform automatically if its lifting rope broke, and began selling it commercially in 1853.[1][2]\n\nIt entered a world where freight and passenger hoists existed but were widely distrusted, since an ordinary rope-and-pulley hoist offered no protection if the rope snapped, and buildings stayed low, with upper floors treated as undesirable space reached only by stairs.[1][3]",
-    "takeOff": "Its advocates promised a form of vertical travel safe enough that ordinary people, not just cargo, could ride to upper floors without fear of a fatal fall if the machinery failed.[1]\n\nThe public did not trust hoisting machinery, so Otis proved his brake in public: at the 1854 New York Crystal Palace exhibition he stood on a platform and had the cable holding him cut in front of a crowd, and the safety catch stopped his fall.[1][2]",
-    "acceleration": "The 1857 installation of the first Otis passenger elevator in commercial service, at the E.V. Haughwout & Co. store in New York, and the 1870 Equitable Life Building, demonstrated that the technology was ready to shape how buildings were designed, not just how people moved through them.[1][3]\n\nBuilding design itself had to change; low, wide floor plans had made economic sense because people avoided climbing stairs to upper stories, and only after elevators earned trust did architects begin designing taller buildings around them, culminating in the 1870 Equitable Life Building, the first office building designed from the start around passenger elevators.[3]",
-    "stabilization": "What people at the time could not yet see was that the elevator's deepest effect would be architectural, not mechanical: once vertical travel was safe and unremarkable, the entire logic of which floors were valuable would eventually flip, with upper floors becoming premium space instead of servants' quarters.[3]"
+    "predevelopment": "In 1852 Elisha Otis moved to Yonkers, New York, to run the machinery department of a bedstead factory. While building a hoist for the factory, he devised a catch that kept the platform from falling if the lifting rope broke.[1] Spring-loaded pawls on the platform's frame were held clear of toothed racks on the uprights while the rope pulled, and snapped into the racks when it went slack.[2] New York manufacturers who saw the machine soon ordered two or more.[1]\n\nAn ordinary rope hoist had no such catch, so a broken rope dropped the platform and its load.[2] Hotel rooms on upper floors, reached by stairs, were let \"only under a press of business … or at reduced prices,\" in the words of a later Otis Brothers catalogue.[7]",
+    "takeOff": "In 1854 Otis set up his elevator works in Yonkers.[1] That season he showed a platform elevator at New York's Crystal Palace exhibition, and *Scientific American* reported that it \"was much admired.\"[2]\n\nAt the Crystal Palace Otis stood on the platform, had it raised, and cut the rope, and the catch held.[1] *Scientific American* told readers that if the rope broke the platform \"will be sustained, and no injury or accident can possibly occur.\"[2]",
+    "acceleration": "In 1857 E. V. Haughwout installed an Otis passenger elevator in his new store for cut glass, silverware, clocks and chandeliers at Broadway and Broome Street in New York. Passenger elevators had run before, but this was the first cable-hung one with automatic safety devices,[4] and the store was the first in New York with a passenger elevator designed for customers.[5] On January 15, 1861, Otis received U.S. Patent 31,128 for the pawl-and-rack catch.[3]\n\nIn an 1869 catalogue, Otis Brothers & Co., the firm his sons ran after his death in 1861, told hotel owners that with an elevator the upper stories would become \"the best and most profitable parts of the house.\"[1][7] The Equitable Life Assurance Society's building on Broadway, designed by Gilman & Kendall and George B. Post and built in 1868–70, used passenger elevators and iron construction to rise about 142 feet, twice the height of an average commercial building.[6]",
+    "stabilization": "By 1875 New York had two more skyscrapers, the Tribune Building at 260 feet and the Western Union Building at 230 feet. From about 1879 New York builders replaced older commercial palaces with larger elevator buildings.[6]"
   },
   "questionsForPresent": [
     "What kind of public demonstration, if any, would convince people to trust an automated safety system, rather than a human's judgment, with their life?",
     "Once a safety mechanism becomes invisible and routine, like the elevator brake almost no rider thinks about today, does the underlying risk actually disappear or just stop being visible?"
   ],
-  "caution": "The famous 1854 Crystal Palace demonstration is well documented, but some retellings compress or dramatize the sequence of events; the core facts of the cut rope and working brake are corroborated across sources, though exact staging details vary.",
-  "uncertaintyNotes": "Sources agree on the 1852 invention, 1853 commercial sale, and 1857 first passenger installation, though some accounts date Otis's key public demonstration to the 1853-54 New York exhibition rather than a single fixed day, and the exact framing of the 1870 Equitable Building's architectural significance varies by source.",
+  "caution": "Contemporary evidence for the Crystal Palace show is thin. *Scientific American* in November 1854 records the elevator on exhibition there but does not describe a rope being cut;[2] the rope-cutting account used here comes from an 1886 county history,[1] and the line \"All safe, gentlemen, all safe!\" appears in later retellings without a contemporary source.[7]",
+  "uncertaintyNotes": "The claim that Otis began selling the hoist in 1853 was narrowed to an undated first order, because no acceptable source gives the year of the first sale.[1] The claim that the public distrusted hoists before Otis was cut, because no source checked documents that distrust. The 1854 demonstration's exact date is not given in any source checked; *Scientific American* places the exhibit in the 1854 season.[2] The claim that the 1870 Equitable building was the first office building designed around passenger elevators was narrowed to its use of passenger elevators to reach about 142 feet.[6] The shift in value toward upper floors rests on an 1869 Otis Brothers catalogue known here only through a quotation in a 1978 magazine article; the catalogue itself was not found.[7] The Haughwout elevator is described as the first cable-hung passenger elevator with automatic safety devices, following the National Register nomination, which notes that passenger elevators had been used earlier.[4]",
   "sources": [
     {
-      "citation": "Time, \"How the First Safe Passenger Elevator Was Invented\"",
-      "url": "https://time.com/4700084/elevator-patent-history-otis-safety/",
-      "note": "Narrative account of Otis's invention and public demonstration."
+      "citation": "J. Thomas Scharf, *History of Westchester County, New York, Including Morrisania, Kings Bridge, and West Farms*, vol. 2 (Philadelphia: L. E. Preston & Co., 1886), 97, 99–100.",
+      "url": "https://archive.org/details/historyofwestche00scha_0",
+      "note": "Period source (county history published 1886, 25 years after Otis's death): Otis's 1852 move to the Yonkers bedstead factory, his device to stop the platform falling if the lifting rope broke, the first order from New York manufacturers, the rope-cutting demonstration at the Crystal Palace, and the founding of the elevator works in 1854."
     },
     {
-      "citation": "Wikipedia, \"Elisha Otis\"",
-      "url": "https://en.wikipedia.org/wiki/Elisha_Otis",
-      "note": "Biographical and timeline details on Otis's invention and commercialization."
+      "citation": "\"Otis' Improved Elevator,\" *Scientific American* 10, no. 11 (November 25, 1854): 85.",
+      "url": "https://archive.org/details/sim_scientific-american_1854-11-25_10_11",
+      "note": "Primary source. Describes Otis's pawl-and-rack platform elevator, states that the platform is held if the rope breaks, and records that it was on exhibition in the Crystal Palace during the 1854 season."
     },
     {
-      "citation": "Untapped New York, \"How Elevators Helped NYC Reach New Heights\"",
-      "url": "https://www.untappedcities.com/elevators-nyc/",
-      "note": "Detail on the Equitable Life Building and elevators' effect on building design and floor value."
+      "citation": "Elisha G. Otis, \"Improvement in Hoisting Apparatus,\" U.S. Patent 31,128, issued January 15, 1861.",
+      "url": "https://patents.google.com/patent/US31128",
+      "note": "Primary source. Otis's patent claiming spring-loaded pawls that lock into hook-toothed racks to hold the platform when the lifting rope fails."
+    },
+    {
+      "citation": "Stephen S. Lash and Ellen Rosebrock Associates, \"National Register of Historic Places Inventory–Nomination Form: E. V. Haughwout Building,\" prepared for the New York City Landmarks Preservation Commission, October 23, 1971, Records of the National Park Service, RG 79, National Archives at College Park.",
+      "url": "https://catalog.archives.gov/id/75319588",
+      "note": "Government record stating that the Haughwout Building's 1857 elevator, designed by Otis, was the first suspended cable passenger elevator fitted with automatic safety devices, and that passenger elevators had been used earlier."
+    },
+    {
+      "citation": "New York City Landmarks Preservation Commission, \"E. V. Haughwout Building,\" Designation Report LP-0017, November 23, 1965.",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/0017.pdf",
+      "note": "Government record describing the Haughwout store at 488–492 Broadway as the first store in New York with a passenger elevator designed for customers."
+    },
+    {
+      "citation": "Anthony W. Robins, \"Equitable Building,\" Designation Report LP-1935, New York City Landmarks Preservation Commission, June 25, 1996, 2.",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1935.pdf",
+      "note": "Institutional history of the 1868–70 Equitable Life Assurance Society building (about 142 feet, passenger elevators), the Tribune and Western Union buildings of 1872–75, and the post-1879 replacement of commercial palaces with elevator buildings."
+    },
+    {
+      "citation": "Spencer Klaw, \"All Safe, Gentlemen, All Safe!,\" *American Heritage* 29, no. 5 (August/September 1978).",
+      "url": "https://www.americanheritage.com/all-safe-gentlemen-all-safe",
+      "note": "Quotes the 1869 Otis Brothers & Co. catalogue on upper stories becoming the most profitable parts of a hotel, and gives the \"All safe, gentlemen\" line without a contemporary source."
     }
   ]
 },

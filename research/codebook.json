@@ -1,0 +1,314 @@
+{
+  "version": "0.1",
+  "variables": {
+    "inventionYear": {
+      "group": "timing",
+      "type": "year"
+    },
+    "firstUseYear": {
+      "group": "timing",
+      "type": "year"
+    },
+    "takeOffYear": {
+      "group": "timing",
+      "type": "year"
+    },
+    "accelerationYear": {
+      "group": "timing",
+      "type": "year"
+    },
+    "stabilizationYear": {
+      "group": "timing",
+      "type": "year"
+    },
+    "datePrecision": {
+      "group": "timing",
+      "type": "enum",
+      "values": [
+        "exact",
+        "decade",
+        "quarter-century",
+        "century"
+      ]
+    },
+    "adopterUnit": {
+      "group": "technology",
+      "type": "enum",
+      "values": [
+        "household-individual",
+        "workshop-firm",
+        "farm",
+        "professional",
+        "municipality-public-body",
+        "state-military",
+        "mixed"
+      ]
+    },
+    "novelty": {
+      "group": "technology",
+      "type": "ordinal",
+      "min": 1,
+      "max": 3
+    },
+    "infrastructureDependence": {
+      "group": "technology",
+      "type": "ordinal",
+      "min": 0,
+      "max": 3
+    },
+    "adoptionCost": {
+      "group": "technology",
+      "type": "ordinal",
+      "min": 0,
+      "max": 3
+    },
+    "trialability": {
+      "group": "technology",
+      "type": "ordinal",
+      "min": 0,
+      "max": 2
+    },
+    "networkEffects": {
+      "group": "technology",
+      "type": "binary"
+    },
+    "standardRequired": {
+      "group": "technology",
+      "type": "binary"
+    },
+    "laborEffectType": {
+      "group": "technology",
+      "type": "enum",
+      "values": [
+        "replaces-skilled",
+        "replaces-unskilled",
+        "augments",
+        "new-tasks-only",
+        "none"
+      ]
+    },
+    "knowledgeBase": {
+      "group": "technology",
+      "type": "ordinal",
+      "min": 0,
+      "max": 2
+    },
+    "originatorType": {
+      "group": "origin",
+      "type": "enum",
+      "values": [
+        "independent-individual",
+        "craft-workshop-firm",
+        "scientist-academy",
+        "state-military",
+        "religious-institution",
+        "collective-unattributable"
+      ]
+    },
+    "originRegion": {
+      "group": "origin",
+      "type": "enum",
+      "values": [
+        "western-europe",
+        "southern-europe",
+        "northern-central-europe",
+        "eastern-europe",
+        "middle-east-north-africa",
+        "sub-saharan-africa",
+        "south-asia",
+        "east-asia",
+        "southeast-asia",
+        "north-america",
+        "latin-america",
+        "oceania"
+      ]
+    },
+    "regimeAtOrigin": {
+      "group": "origin",
+      "type": "enum",
+      "values": [
+        "absolute-monarchy",
+        "constitutional-monarchy",
+        "republic-representative",
+        "multiethnic-empire",
+        "colonial-administration",
+        "one-party-authoritarian",
+        "city-state-oligarchy",
+        "other"
+      ]
+    },
+    "statePromotionAtOrigin": {
+      "group": "origin",
+      "type": "binary"
+    },
+    "legalProtection": {
+      "group": "origin",
+      "type": "enum",
+      "values": [
+        "none",
+        "patent",
+        "privilege-monopoly",
+        "secrecy"
+      ]
+    },
+    "transferMode": {
+      "group": "origin",
+      "type": "enum",
+      "values": [
+        "trade-in-goods",
+        "migration-of-workers",
+        "publication",
+        "licensing",
+        "copying-espionage",
+        "conquest-colonial",
+        "did-not-spread"
+      ]
+    },
+    "oppositionPresent": {
+      "group": "opposition",
+      "type": "binary"
+    },
+    "oppositionIntensity": {
+      "group": "opposition",
+      "type": "ordinal",
+      "min": 0,
+      "max": 4
+    },
+    "opponents": {
+      "group": "opposition",
+      "type": "multi",
+      "values": [
+        "workers-craft",
+        "workers-unskilled",
+        "incumbent-producers",
+        "professionals",
+        "religious-authorities",
+        "state-officials",
+        "consumers-public",
+        "intellectuals-press",
+        "foreign-rivals"
+      ]
+    },
+    "oppositionGrounds": {
+      "group": "opposition",
+      "type": "multi",
+      "values": [
+        "livelihood",
+        "safety-health",
+        "moral-religious",
+        "doubt-it-works",
+        "political-sovereignty",
+        "cultural-aesthetic",
+        "cost"
+      ]
+    },
+    "oppositionOutcome": {
+      "group": "opposition",
+      "type": "enum",
+      "values": [
+        "no-effect",
+        "delayed",
+        "modified",
+        "restricted",
+        "blocked"
+      ]
+    },
+    "oppositionVindicated": {
+      "group": "opposition",
+      "type": "ordinal",
+      "min": 0,
+      "max": 2
+    },
+    "stateStanceAtTakeOff": {
+      "group": "state",
+      "type": "ordinal",
+      "min": -2,
+      "max": 2
+    },
+    "militaryRole": {
+      "group": "state",
+      "type": "enum",
+      "values": [
+        "none",
+        "military-origin",
+        "major-military-adoption"
+      ]
+    },
+    "stateStandardSetting": {
+      "group": "state",
+      "type": "binary"
+    },
+    "publicProvision": {
+      "group": "state",
+      "type": "binary"
+    },
+    "displacedTechnology": {
+      "group": "diffusion",
+      "type": "binary"
+    },
+    "incumbentPersisted": {
+      "group": "diffusion",
+      "type": "binary"
+    },
+    "crossBorderLagYears": {
+      "group": "diffusion",
+      "type": "integer"
+    },
+    "reversal": {
+      "group": "diffusion",
+      "type": "binary"
+    },
+    "effectIncumbentEmployment": {
+      "group": "effects",
+      "type": "ordinal",
+      "min": -2,
+      "max": 2
+    },
+    "effectWages": {
+      "group": "effects",
+      "type": "ordinal",
+      "min": -2,
+      "max": 2
+    },
+    "effectConsumerAccess": {
+      "group": "effects",
+      "type": "ordinal",
+      "min": -2,
+      "max": 2
+    },
+    "effectHealth": {
+      "group": "effects",
+      "type": "ordinal",
+      "min": -2,
+      "max": 2
+    },
+    "effectStateCapacity": {
+      "group": "effects",
+      "type": "ordinal",
+      "min": -2,
+      "max": 2
+    },
+    "effectInequality": {
+      "group": "effects",
+      "type": "ordinal",
+      "min": -2,
+      "max": 2
+    },
+    "effectEnvironment": {
+      "group": "effects",
+      "type": "ordinal",
+      "min": -2,
+      "max": 2
+    },
+    "gainsDistribution": {
+      "group": "effects",
+      "type": "ordinal",
+      "min": 0,
+      "max": 2
+    },
+    "unforeseenConsequence": {
+      "group": "effects",
+      "type": "binary"
+    }
+  }
+}

@@ -1,0 +1,5064 @@
+{
+  "artificial-fertilizer-soil-chemistry": {
+    "codebookVersion": "0.1",
+    "variables": {
+      "inventionYear": {
+        "value": 1842,
+        "confidence": "medium",
+        "sources": [
+          4,
+          5
+        ],
+        "note": "Lawes's superphosphate patent of 1842 is the first documented working manufacturing method; Liebig had proposed dissolving bones in sulphuric acid in 1840 and reported only a brief soil trial."
+      },
+      "firstUseYear": {
+        "value": 1843,
+        "confidence": "high",
+        "sources": [
+          5
+        ],
+        "note": "Lawes's Deptford Creek factory opened in 1843 to sell 'J. B. Lawes's Patent Manures'."
+      },
+      "takeOffYear": {
+        "value": 1842,
+        "confidence": "high",
+        "sources": [
+          4,
+          5
+        ],
+        "note": "Take-off paragraph begins with the November 1842 patent."
+      },
+      "accelerationYear": {
+        "value": 1845,
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "Acceleration paragraph begins with the 1845 discovery of English coprolites."
+      },
+      "stabilizationYear": {
+        "value": null,
+        "sources": [
+          7
+        ],
+        "note": "Coordinator reconciliation under codebook rule 5: no source dates when superphosphate became routine on British farms; 1851 is the date of Lawes and Gilbert's paper."
+      },
+      "datePrecision": {
+        "value": "exact",
+        "confidence": "medium",
+        "sources": [
+          4,
+          5,
+          7
+        ],
+        "note": "Phase and origin years are single dated events, though 1851 is a proxy for routine use."
+      },
+      "adopterUnit": {
+        "value": "farm",
+        "confidence": "high",
+        "sources": [
+          1,
+          7
+        ],
+        "note": "Manures were bought and applied by farmers to their fields, as in the Rothamsted plot trials."
+      },
+      "novelty": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          1,
+          4
+        ],
+        "note": "Superphosphate was a new manufactured product for the existing task of manuring fields, previously done with farmyard manure, bones and guano."
+      },
+      "infrastructureDependence": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          4,
+          5
+        ],
+        "note": "Farmers depended on factories supplied with sulphuric acid and phosphate raw materials, but no shared network."
+      },
+      "adoptionCost": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          3,
+          7
+        ],
+        "note": "Manures were bought by the hundredweight or ton and applied at about 4 cwt per acre; no source gives the price of superphosphate at take-off."
+      },
+      "trialability": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          7
+        ],
+        "note": "Lawes and Gilbert tested manures on small plots at set rates per acre, showing a farmer could try a manure on part of a field."
+      },
+      "networkEffects": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          7
+        ],
+        "note": "Each farm's yield depended only on its own application, as the plot trials measured."
+      },
+      "standardRequired": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          7
+        ],
+        "note": "Manures worked field by field without any common standard among users."
+      },
+      "laborEffectType": {
+        "value": null,
+        "note": "Looked for effects on farm labour or bone-grinding and manure trades in all eight sources; none addresses labour."
+      },
+      "knowledgeBase": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1,
+          4,
+          7
+        ],
+        "note": "Liebig reasoned from chemistry, while Lawes's superphosphate rested on his own manure experiments; the 1845 patent manure designed from theory failed in field trials."
+      },
+      "originatorType": {
+        "value": "independent-individual",
+        "confidence": "medium",
+        "sources": [
+          4,
+          5
+        ],
+        "note": "Lawes, a landowner running his own experiments on his Rothamsted estate, patented and first made superphosphate."
+      },
+      "originRegion": {
+        "value": "western-europe",
+        "confidence": "high",
+        "sources": [
+          5
+        ],
+        "note": "Patent and first factory were in England (Deptford Creek, London)."
+      },
+      "regimeAtOrigin": {
+        "value": "constitutional-monarchy",
+        "confidence": "medium",
+        "sources": [
+          3,
+          5
+        ],
+        "note": "Britain under Queen Victoria with a House of Commons, as the Hansard debate and Rothamsted timeline show."
+      },
+      "statePromotionAtOrigin": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          4,
+          5
+        ],
+        "note": "Sources describe Lawes's patent and private factory and report no government prize, grant or commission; the patent itself is coded under legalProtection."
+      },
+      "legalProtection": {
+        "value": "patent",
+        "confidence": "high",
+        "sources": [
+          4,
+          5
+        ],
+        "note": "British patent no. 9,353, granted November 1842."
+      },
+      "transferMode": {
+        "value": null,
+        "note": "Looked for how superphosphate manufacture first reached Germany or another country; no source in the case says."
+      },
+      "oppositionPresent": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          6,
+          7
+        ],
+        "note": "Agronomists including Lawes and Gilbert criticized Liebig's mineral theory and his 1845 patent manure in print."
+      },
+      "oppositionIntensity": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          4,
+          6,
+          7
+        ],
+        "note": "Opposition was criticism in print; the court challenge to Lawes's patent by rival makers concerned ownership, not use, of the process."
+      },
+      "opponents": {
+        "value": [
+          "professionals"
+        ],
+        "confidence": "medium",
+        "sources": [
+          6,
+          7
+        ],
+        "note": "Agricultural scientists (Lawes, Gilbert, Boussingault, Johnston, Stoeckhardt) criticized Liebig's theory and manure."
+      },
+      "oppositionGrounds": {
+        "value": [
+          "doubt-it-works"
+        ],
+        "confidence": "high",
+        "sources": [
+          7
+        ],
+        "note": "Lawes and Gilbert argued from field trials that mineral manure without nitrogen did not raise wheat yields."
+      },
+      "oppositionOutcome": {
+        "value": "modified",
+        "confidence": "low",
+        "sources": [
+          6,
+          7
+        ],
+        "note": "Liebig's mineral-only patent manure failed and Lawes and Gilbert's results favoured adding nitrogen to manures."
+      },
+      "oppositionVindicated": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          2,
+          6
+        ],
+        "note": "Munday and Wheeler both report that Liebig's manure failed and that crops depend on combined nitrogen, as critics argued."
+      },
+      "stateStanceAtTakeOff": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          4,
+          5
+        ],
+        "note": "Government granted a patent but sources record no promotion or restriction of fertilizer use."
+      },
+      "militaryRole": {
+        "value": "none",
+        "confidence": "medium",
+        "sources": [
+          4,
+          5,
+          6
+        ],
+        "note": "Sources describe civilian makers and farm users only."
+      },
+      "stateStandardSetting": {
+        "value": null,
+        "note": "Looked for any binding government standard for fertilizer composition before 1900; none in the case sources."
+      },
+      "publicProvision": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          4,
+          5,
+          6
+        ],
+        "note": "Manufacture was by private firms (Lawes's manure company, Muspratt)."
+      },
+      "displacedTechnology": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          1,
+          2,
+          7
+        ],
+        "note": "Sources describe superphosphate used alongside farmyard manure and guano, not as their replacement."
+      },
+      "incumbentPersisted": {
+        "value": null,
+        "note": "Not applicable: no displaced technology coded."
+      },
+      "crossBorderLagYears": {
+        "value": null,
+        "note": "Looked for the first documented superphosphate use outside Britain; no source in the case dates it."
+      },
+      "reversal": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          8
+        ],
+        "note": "Manufactured fertilizer use grew through the twentieth century rather than being abandoned."
+      },
+      "effectIncumbentEmployment": {
+        "value": null,
+        "note": "No source addresses employment in manure, bone or guano trades."
+      },
+      "effectWages": {
+        "value": null,
+        "note": "No source addresses wages of farm or factory workers."
+      },
+      "effectConsumerAccess": {
+        "value": null,
+        "note": "No source measures food supply or prices in Britain or Germany by 1900; Erisman et al. cover only the twentieth century."
+      },
+      "effectHealth": {
+        "value": null,
+        "note": "No source addresses health effects within the case period."
+      },
+      "effectStateCapacity": {
+        "value": null,
+        "note": "No source addresses state capacity."
+      },
+      "effectInequality": {
+        "value": null,
+        "note": "No source addresses distribution of gains; Lawes's large estate is not compared with farmers' gains."
+      },
+      "effectEnvironment": {
+        "value": null,
+        "note": "Erisman et al. document nitrogen pollution only in the twentieth century; no source addresses environmental effects by 1900."
+      },
+      "gainsDistribution": {
+        "value": null,
+        "note": "Looked for who gained from superphosphate sales and higher yields; no source assesses it."
+      },
+      "unforeseenConsequence": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          8
+        ],
+        "note": "Erisman et al. document later water pollution from fertilizer nitrogen that Haber did not foresee, outside the 1840-1900 case period."
+      }
+    }
+  },
+  "babbage-analytical-engine-programmable-computation": {
+    "codebookVersion": "0.1",
+    "variables": {
+      "inventionYear": {
+        "value": 1833,
+        "note": "Early in 1833 Babbage had a sixteen-figure portion of the Difference Engine assembled, and he reports that it calculated tables with two or three orders of differences.",
+        "confidence": "medium",
+        "sources": [
+          1
+        ]
+      },
+      "firstUseYear": {
+        "value": null,
+        "note": "Looked for any use of either engine by anyone other than Babbage within the case period; the sources describe only Babbage's 1833 demonstration portion and no outside use."
+      },
+      "takeOffYear": {
+        "value": 1823,
+        "note": "Take-off paragraph begins with the July 1823 Treasury grant of £1,500.",
+        "confidence": "high",
+        "sources": [
+          1
+        ]
+      },
+      "accelerationYear": {
+        "value": null,
+        "note": "Coordinator reconciliation under codebook rule 5: neither engine spread, so there is no acceleration year; 1843 is the narrative's date for Lovelace's notes.",
+        "sources": [
+          3
+        ]
+      },
+      "stabilizationYear": {
+        "value": null,
+        "note": "Coordinator reconciliation under codebook rule 5: neither engine became routine; 1991 is the Science Museum build.",
+        "sources": [
+          6,
+          7
+        ]
+      },
+      "datePrecision": {
+        "value": "exact",
+        "note": "Each phase year is a documented single-year event.",
+        "confidence": "high",
+        "sources": [
+          1,
+          3,
+          7
+        ]
+      },
+      "adopterUnit": {
+        "value": "state-military",
+        "note": "The Treasury paid for the Difference Engine and decided in 1842 to abandon it; Babbage records that the engine was government property.",
+        "confidence": "medium",
+        "sources": [
+          1
+        ]
+      },
+      "novelty": {
+        "value": 2,
+        "note": "The Difference Engine was a new device for an existing task, the calculation of tables then done by human computers.",
+        "confidence": "medium",
+        "sources": [
+          2,
+          4
+        ]
+      },
+      "infrastructureDependence": {
+        "value": 1,
+        "note": "Construction depended on a specialist engineer and toolmaker, Joseph Clement, and his workshop; no network was needed.",
+        "confidence": "low",
+        "sources": [
+          1,
+          6
+        ]
+      },
+      "adoptionCost": {
+        "value": 3,
+        "note": "The government spent about £17,000 on the Difference Engine.",
+        "confidence": "high",
+        "sources": [
+          1
+        ]
+      },
+      "trialability": {
+        "value": 1,
+        "note": "A demonstration portion was assembled in 1833, but trying the full engine required years of funded construction.",
+        "confidence": "low",
+        "sources": [
+          1
+        ]
+      },
+      "networkEffects": {
+        "value": 0,
+        "note": "Nothing in the sources suggests a user of the engine gained from others adopting it; each engine was to produce tables on its own.",
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      "standardRequired": {
+        "value": 0,
+        "note": "The sources describe no common standard that users had to agree on for the engine to work.",
+        "confidence": "low",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      "laborEffectType": {
+        "value": "none",
+        "note": "No engine was completed or put to use in Babbage's lifetime, so it replaced no computers' work within the case period.",
+        "confidence": "medium",
+        "sources": [
+          1,
+          8
+        ]
+      },
+      "knowledgeBase": {
+        "value": 2,
+        "note": "The Difference Engine mechanised the mathematical method of differences for tabulating polynomial functions.",
+        "confidence": "medium",
+        "sources": [
+          2,
+          4
+        ]
+      },
+      "originatorType": {
+        "value": "independent-individual",
+        "note": "Babbage designed both engines himself and gave the Difference Engine invention to the government.",
+        "confidence": "high",
+        "sources": [
+          1
+        ]
+      },
+      "originRegion": {
+        "value": "western-europe",
+        "note": "Babbage designed the engines in London.",
+        "confidence": "high",
+        "sources": [
+          1
+        ]
+      },
+      "regimeAtOrigin": {
+        "value": "constitutional-monarchy",
+        "note": "Babbage's account shows funding decided by the Chancellor of the Exchequer and First Lord of the Treasury answerable to Parliament in the United Kingdom.",
+        "confidence": "medium",
+        "sources": [
+          1
+        ]
+      },
+      "statePromotionAtOrigin": {
+        "value": 1,
+        "note": "The Treasury granted £1,500 in August 1823 and further sums later.",
+        "confidence": "high",
+        "sources": [
+          1
+        ]
+      },
+      "legalProtection": {
+        "value": "none",
+        "note": "Babbage gave the invention to the government; no patent or privilege is recorded.",
+        "confidence": "medium",
+        "sources": [
+          1
+        ]
+      },
+      "transferMode": {
+        "value": "publication",
+        "note": "Menabrea published an account of the Analytical Engine in French in the Bibliothèque Universelle de Genève in 1842, and Lovelace published her English translation in 1843.",
+        "confidence": "high",
+        "sources": [
+          3
+        ]
+      },
+      "oppositionPresent": {
+        "value": 1,
+        "note": "Goulburn and Peel judged in 1842 that finishing the engine would cost more than they could justify.",
+        "confidence": "high",
+        "sources": [
+          1
+        ]
+      },
+      "oppositionIntensity": {
+        "value": 1,
+        "note": "The objection was the ministers' stated judgment on cost, ending funding without any law or ban.",
+        "confidence": "medium",
+        "sources": [
+          1
+        ]
+      },
+      "opponents": {
+        "value": [
+          "state-officials"
+        ],
+        "note": "The objection came from the Chancellor of the Exchequer and the Prime Minister.",
+        "confidence": "high",
+        "sources": [
+          1
+        ]
+      },
+      "oppositionGrounds": {
+        "value": [
+          "cost"
+        ],
+        "note": "Goulburn cited the expense needed to make the engine satisfactory to Babbage or generally useful.",
+        "confidence": "high",
+        "sources": [
+          1
+        ]
+      },
+      "oppositionOutcome": {
+        "value": "blocked",
+        "note": "The government abandoned construction in 1842 and nothing further was done on the Difference Engine.",
+        "confidence": "high",
+        "sources": [
+          1
+        ]
+      },
+      "oppositionVindicated": {
+        "value": null,
+        "note": "Looked for a source assessing whether the engine would have cost as much as Goulburn feared; the Computer History Museum blames politics, economics and personalities but does not assess the cost claim."
+      },
+      "stateStanceAtTakeOff": {
+        "value": 2,
+        "note": "The Treasury funded construction from 1823.",
+        "confidence": "high",
+        "sources": [
+          1
+        ]
+      },
+      "militaryRole": {
+        "value": "none",
+        "note": "The sources describe the engine as funded through the Treasury for nautical and astronomical tables, with no military origin or adoption.",
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      "stateStandardSetting": {
+        "value": 0,
+        "note": "Babbage's account of the government's dealings records no standard set for the engine.",
+        "confidence": "medium",
+        "sources": [
+          1
+        ]
+      },
+      "publicProvision": {
+        "value": 0,
+        "note": "The government owned the unfinished engine but never ran it for public use.",
+        "confidence": "medium",
+        "sources": [
+          1
+        ]
+      },
+      "displacedTechnology": {
+        "value": 0,
+        "note": "No engine came into use, so hand computation of tables was not displaced within the case period.",
+        "confidence": "medium",
+        "sources": [
+          1,
+          8
+        ]
+      },
+      "incumbentPersisted": {
+        "value": null,
+        "note": "Not applicable: nothing was displaced within the case period."
+      },
+      "crossBorderLagYears": {
+        "value": null,
+        "note": "Looked for use of a Babbage engine outside Britain; the sources record only publication abroad, not use."
+      },
+      "reversal": {
+        "value": 1,
+        "note": "The government abandoned the Difference Engine in 1842 after funding it since 1823.",
+        "confidence": "medium",
+        "sources": [
+          1
+        ]
+      },
+      "effectIncumbentEmployment": {
+        "value": null,
+        "note": "Looked for effects on human computers' employment; none reported, as no engine was used."
+      },
+      "effectWages": {
+        "value": null,
+        "note": "Looked for effects on computers' wages; none reported."
+      },
+      "effectConsumerAccess": {
+        "value": null,
+        "note": "Looked for effects on access to tables; none reported."
+      },
+      "effectHealth": {
+        "value": null,
+        "note": "Looked for health effects; none reported."
+      },
+      "effectStateCapacity": {
+        "value": null,
+        "note": "Looked for effects on government capacity, such as navigation tables; none reported."
+      },
+      "effectInequality": {
+        "value": null,
+        "note": "Looked for distributional effects; none reported."
+      },
+      "effectEnvironment": {
+        "value": null,
+        "note": "Looked for environmental effects; none reported."
+      },
+      "gainsDistribution": {
+        "value": null,
+        "note": "Looked for who gained from the engines; no gains are reported within the case period."
+      },
+      "unforeseenConsequence": {
+        "value": null,
+        "note": "Looked for a documented major effect nobody predicted; the sources opened for this case do not document one."
+      }
+    }
+  },
+  "coal-shale-oil-refining-young": {
+    "codebookVersion": "0.1",
+    "variables": {
+      "inventionYear": {
+        "value": 1850,
+        "confidence": "high",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "Young's British patent for paraffin oil from coal dates to October 1850; Antisell says the manufacture succeeded only from 1850."
+      },
+      "firstUseYear": {
+        "value": 1851,
+        "confidence": "medium",
+        "sources": [
+          6,
+          2
+        ],
+        "note": "Newspapers reported the Bathgate works under construction in 1851, run by E. W. Binney & Co.; no source gives the first day of sales."
+      },
+      "takeOffYear": {
+        "value": 1851,
+        "confidence": "high",
+        "sources": [
+          6
+        ],
+        "note": "The take-off paragraph opens with the 1851 construction reports."
+      },
+      "accelerationYear": {
+        "value": 1859,
+        "confidence": "high",
+        "sources": [
+          8
+        ],
+        "note": "The acceleration paragraph opens with Drake's well of 27 August 1859."
+      },
+      "stabilizationYear": {
+        "value": 1873,
+        "confidence": "high",
+        "sources": [
+          5
+        ],
+        "note": "The stabilization paragraph opens with the 1873 report of Bathgate's shale throughput."
+      },
+      "datePrecision": {
+        "value": "exact",
+        "confidence": "high",
+        "sources": [
+          2,
+          6,
+          8,
+          5
+        ],
+        "note": "All four years are stated exactly in the sources."
+      },
+      "adopterUnit": {
+        "value": "workshop-firm",
+        "confidence": "high",
+        "sources": [
+          2,
+          4
+        ],
+        "note": "The process was taken up by oil works such as E. W. Binney & Co., the Broxburn shale firms and Addiewell."
+      },
+      "novelty": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Young's process made lamp and lubricating oil, an existing need met by whale, fish and lard oils, by a new method."
+      },
+      "infrastructureDependence": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          4,
+          6
+        ],
+        "note": "The works needed a steady supply of Boghead coal or shale and did not depend on a shared network."
+      },
+      "adoptionCost": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          2,
+          4
+        ],
+        "note": "Adopters were partnerships and firms building works and buying mineral rights, which needs a firm's capital."
+      },
+      "trialability": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          1
+        ],
+        "note": "A retort works was a substantial build, but the process used ordinary gas retorts, so a trial was costly but possible."
+      },
+      "networkEffects": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Nothing in the process made one works' output more valuable as others adopted it."
+      },
+      "standardRequired": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "The process worked without any agreed common standard."
+      },
+      "laborEffectType": {
+        "value": "new-tasks-only",
+        "confidence": "low",
+        "sources": [
+          4,
+          7
+        ],
+        "note": "The process created mining, retorting and refining work; the whaling jobs it hurt were a different trade, not work the process did."
+      },
+      "knowledgeBase": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "Antisell says Young practically demonstrated Reichenbach's chemical finding that bituminous coal yields paraffin oils on slow distillation."
+      },
+      "originatorType": {
+        "value": "independent-individual",
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Young, a chemist of Manchester, held the patent in his own name before forming partnerships."
+      },
+      "originRegion": {
+        "value": "western-europe",
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "Young patented the process in Britain; Britain is western Europe by any standard reference."
+      },
+      "regimeAtOrigin": {
+        "value": "constitutional-monarchy",
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "The United Kingdom in 1850 was a constitutional monarchy under Queen Victoria (standard reference)."
+      },
+      "statePromotionAtOrigin": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          2,
+          4
+        ],
+        "note": "The sources describe the patent and private partnership finance in detail and mention no government prize, grant or commission."
+      },
+      "legalProtection": {
+        "value": "patent",
+        "confidence": "high",
+        "sources": [
+          1,
+          2,
+          4
+        ],
+        "note": "British patent of October 1850 and US patent 8,833; Lucier records Binney & Co. v. Clydesdale Chemical Co. (1860) and Young v. Fernie (1864) as patent suits, and the patent expired in 1864."
+      },
+      "transferMode": {
+        "value": null,
+        "note": "Looked for how the process first reached another country: Young took a US patent in 1852 and Antisell says the owners withheld US licences until late, but no source says how the first foreign works got the method."
+      },
+      "oppositionPresent": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "Antisell and the museum describe reception in detail and record only patent disputes and ill-feeling among rival coal-oil makers, which the codebook excludes."
+      },
+      "oppositionIntensity": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "No opposition beyond rival makers' patent disputes is recorded."
+      },
+      "opponents": {
+        "value": [],
+        "confidence": "low",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "No opponents other than rival makers are recorded."
+      },
+      "oppositionGrounds": {
+        "value": [],
+        "confidence": "low",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "No opposition recorded."
+      },
+      "oppositionOutcome": {
+        "value": null,
+        "note": "No opposition recorded, so no outcome."
+      },
+      "oppositionVindicated": {
+        "value": null,
+        "note": "No opposition recorded, so nothing to vindicate."
+      },
+      "stateStanceAtTakeOff": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          2,
+          4
+        ],
+        "note": "The British state granted an ordinary patent and the sources record no restriction or promotion during take-off."
+      },
+      "militaryRole": {
+        "value": "none",
+        "confidence": "medium",
+        "sources": [
+          1,
+          4
+        ],
+        "note": "Products went to lamps and machinery; no source mentions armed forces using the process."
+      },
+      "stateStandardSetting": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          4,
+          5
+        ],
+        "note": "The museum records describe the works in detail and mention no government standard for the oil in the case period."
+      },
+      "publicProvision": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          4,
+          5
+        ],
+        "note": "All works named were private partnerships or companies."
+      },
+      "displacedTechnology": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          3,
+          7
+        ],
+        "note": "Antisell says mineral oils superseded fish and lard oils, and the 1861 report says coal oil was superseding whale oil."
+      },
+      "incumbentPersisted": {
+        "value": null,
+        "note": "Looked for how long whale and fish oil stayed in common use after 1851 in Scotland; no case source says."
+      },
+      "crossBorderLagYears": {
+        "value": null,
+        "note": "Looked for the first documented use of Young's process outside Britain; the 1852 US patent is a grant, not use, and no source dates the first foreign works using it."
+      },
+      "reversal": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          4
+        ],
+        "note": "Scottish shale oil producers kept competing with American petroleum for the next century."
+      },
+      "effectIncumbentEmployment": {
+        "value": -1,
+        "confidence": "low",
+        "sources": [
+          7
+        ],
+        "note": "The 1861 report says coal oil cut New Bedford whaling by about a third and left over fifty whalers idle; this is US whaling, not Scotland."
+      },
+      "effectWages": {
+        "value": null,
+        "note": "Looked for wages of oil-works or whaling workers; no case source reports them."
+      },
+      "effectConsumerAccess": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "Antisell says mineral oils gave a whiter light at much less cost than fish or lard oil."
+      },
+      "effectHealth": {
+        "value": null,
+        "note": "Looked for health effects of Scottish paraffin oil; the only hazard reported (explosions and fires) concerns American petroleum."
+      },
+      "effectStateCapacity": {
+        "value": null,
+        "note": "Looked for effects on government capacity; none reported in case sources."
+      },
+      "effectInequality": {
+        "value": null,
+        "note": "Looked for effects on the gap between gainers and losers; none assessed in case sources."
+      },
+      "effectEnvironment": {
+        "value": null,
+        "note": "Looked for pollution or landscape effects of the works and mines; none reported in case sources."
+      },
+      "gainsDistribution": {
+        "value": null,
+        "note": "Looked for who gained from the industry; sources describe owners and cheaper oil but do not assess distribution."
+      },
+      "unforeseenConsequence": {
+        "value": null,
+        "note": "Looked for a documented unpredicted major effect; sources do not say whether the coal's exhaustion or petroleum competition was foreseen."
+      }
+    }
+  },
+  "fourdrinier-machine-continuous-papermaking": {
+    "codebookVersion": "0.1",
+    "variables": {
+      "inventionYear": {
+        "value": 1799,
+        "confidence": "high",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Robert's prototype received a French patent on January 18, 1799; Pollard dates the idea to about 1798."
+      },
+      "firstUseYear": {
+        "value": 1804,
+        "confidence": "medium",
+        "sources": [
+          5
+        ],
+        "note": "Donkin erected the first machine for Bloxam and Fourdrinier at Frogmore in 1804, the first use by someone other than Robert documented in the sources."
+      },
+      "takeOffYear": {
+        "value": 1804,
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Coordinator reconciliation under codebook rule 5: first users: Donkin erected the first machine for the Fourdriniers at Frogmore in 1804; 1799 is the patent."
+      },
+      "accelerationYear": {
+        "value": 1807,
+        "confidence": "high",
+        "sources": [
+          3,
+          4,
+          6
+        ],
+        "note": "The acceleration paragraph begins in March 1807 with the patent extension; thirteen firms were licensed that year."
+      },
+      "stabilizationYear": {
+        "value": 1822,
+        "confidence": "medium",
+        "sources": [
+          6
+        ],
+        "note": "The first explicit date in the stabilization paragraph is the patent's expiry on August 14, 1822 (the paragraph opens 'After the bankruptcy', which the previous paragraph dates to 1810)."
+      },
+      "datePrecision": {
+        "value": "exact",
+        "confidence": "high",
+        "sources": [
+          1,
+          3,
+          5,
+          6
+        ],
+        "note": "All coded years come from dated patents, Gazette notices and the DNB."
+      },
+      "adopterUnit": {
+        "value": "workshop-firm",
+        "confidence": "high",
+        "sources": [
+          6
+        ],
+        "note": "Machines were licensed to thirteen paper firms in 1807."
+      },
+      "novelty": {
+        "value": 2,
+        "confidence": "high",
+        "sources": [
+          2,
+          5
+        ],
+        "note": "The machine made the same product, paper, that vat crews made by hand, as a continuous sheet instead of single sheets."
+      },
+      "infrastructureDependence": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          5,
+          6
+        ],
+        "note": "Mills depended on Donkin's firm to build and erect the machines and paid licence dues, but no shared network was needed."
+      },
+      "adoptionCost": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          5,
+          6
+        ],
+        "note": "Adopters were paper firms buying complex machines under licence; the Fourdriniers drew development money from their firm's capital."
+      },
+      "trialability": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          5,
+          6
+        ],
+        "note": "Adopting meant taking a licence and installing a large machine built and erected by Donkin, so a mill could not try it without full commitment."
+      },
+      "networkEffects": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          2,
+          5
+        ],
+        "note": "The machine as described is a self-contained mill installation; one mill's output did not depend on other mills adopting it."
+      },
+      "standardRequired": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          2,
+          5
+        ],
+        "note": "The device as described worked in a single mill without any shared standard among users."
+      },
+      "laborEffectType": {
+        "value": "replaces-skilled",
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "Rosenband calls Robert's machine a mechanical mimic of the journeymen's skills, made to produce paper without the vat crews."
+      },
+      "knowledgeBase": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          2,
+          5,
+          6
+        ],
+        "note": "The machine copied the journeymen's craft, and Donkin made it work through years of costly experiments; no source names a scientific theory."
+      },
+      "originatorType": {
+        "value": "independent-individual",
+        "confidence": "medium",
+        "sources": [
+          1,
+          6
+        ],
+        "note": "Nicolas-Louis Robert, a worker at the Essonnes mill, devised the prototype and sold the idea to his employer Didot."
+      },
+      "originRegion": {
+        "value": "western-europe",
+        "confidence": "high",
+        "sources": [
+          1,
+          6
+        ],
+        "note": "The prototype was made at Essonnes, France."
+      },
+      "regimeAtOrigin": {
+        "value": "republic-representative",
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Source 1 places Robert's patent in France in January 1799; France was then governed by the Directory, a republic with an elected legislature (Encyclopaedia Britannica, 'Directory, French history')."
+      },
+      "statePromotionAtOrigin": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          1,
+          2,
+          6
+        ],
+        "note": "The sources describe how Robert's invention was funded (Didot's purchase of the rights, Gamble's and the Fourdriniers' money) and mention only an ordinary French patent, which rule 10 excludes; no prize or grant is reported."
+      },
+      "legalProtection": {
+        "value": "patent",
+        "confidence": "high",
+        "sources": [
+          1,
+          3,
+          6,
+          7
+        ],
+        "note": "Robert held a French patent of 1799 and Gamble English patents of 1801 and 1803, extended in 1807; MPs in 1839 said the Fourdriniers faced many piracy attempts and lawsuits, and some mill owners later refused dues on the ground that the specification was defective."
+      },
+      "transferMode": {
+        "value": "licensing",
+        "confidence": "medium",
+        "sources": [
+          1,
+          5,
+          6
+        ],
+        "note": "Didot bought Robert's patent rights and his brother-in-law Gamble patented the machine in England, then sold the patent to the Fourdriniers."
+      },
+      "oppositionPresent": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "Vaucluse paperworkers complained in 1830 that the machine was invented to ruin the working class."
+      },
+      "oppositionIntensity": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "The recorded opposition is the Vaucluse workers' written complaint; no petition, ban or machine-breaking is documented."
+      },
+      "opponents": {
+        "value": [
+          "workers-craft"
+        ],
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "Vaucluse paperworkers complained in 1830; the 1839 statement that paper manufacturers opposed the Fourdriniers concerns patent piracy and suits over dues, which rule 12 excludes."
+      },
+      "oppositionGrounds": {
+        "value": [
+          "livelihood"
+        ],
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "The Vaucluse workers said the machine was made to ruin the working class and left them without a day's work; the manufacturers' reasons are not recorded."
+      },
+      "oppositionOutcome": {
+        "value": "no-effect",
+        "confidence": "medium",
+        "sources": [
+          5,
+          6
+        ],
+        "note": "Machines spread to thirteen licensed firms by 1807 and eighteen mills by 1810."
+      },
+      "oppositionVindicated": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "Rosenband says the machine unravelled the skilled vat trade and strengthened employers, but manufacturers still needed skilled men and some hand mills survived to 1865."
+      },
+      "stateStanceAtTakeOff": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "France and England granted ordinary patents; no source records aid or restriction at take-off (Parliament's extension came in 1807)."
+      },
+      "militaryRole": {
+        "value": "none",
+        "confidence": "medium",
+        "sources": [
+          1,
+          2,
+          5
+        ],
+        "note": "Sources describe civilian paper firms as the makers and users; the only state link is the need for banknotes."
+      },
+      "stateStandardSetting": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          3,
+          4,
+          7
+        ],
+        "note": "The Gazette notices and the 1839 Commons debate record Parliament's dealings with the machine in detail (patent extension, compensation claim) and mention no standard."
+      },
+      "publicProvision": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          5,
+          6
+        ],
+        "note": "The sources describe ownership in detail: Donkin's firm built the machines and privately owned licensed mills ran them; no public ownership is mentioned."
+      },
+      "displacedTechnology": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          2,
+          5
+        ],
+        "note": "The machine displaced sheet-by-sheet hand forming by vat crews with a mould."
+      },
+      "incumbentPersisted": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "Traditional hand mills in Kent still employed vatmen in 1865, more than 25 years after take-off, though not necessarily in common use."
+      },
+      "crossBorderLagYears": {
+        "value": null,
+        "note": "Looked for the first documented use outside England after Frogmore in 1804; no source gives a date."
+      },
+      "reversal": {
+        "value": 0,
+        "confidence": "high",
+        "sources": [
+          5
+        ],
+        "note": "Machines rapidly superseded hand papermaking, and Donkin had built 191 by 1851."
+      },
+      "effectIncumbentEmployment": {
+        "value": -1,
+        "confidence": "medium",
+        "sources": [
+          2,
+          5
+        ],
+        "note": "DNB says machines rapidly superseded hand papermaking, and Vaucluse workers in 1830 reported many paperworkers unable to find a day's work."
+      },
+      "effectWages": {
+        "value": null,
+        "note": "Rosenband discusses wages before mechanization but no source opened reports how the machine changed papermakers' earnings."
+      },
+      "effectConsumerAccess": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          7
+        ],
+        "note": "An MP said in 1839 that the invention considerably reduced the price of paper."
+      },
+      "effectHealth": {
+        "value": null,
+        "note": "No source addresses health effects."
+      },
+      "effectStateCapacity": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          7
+        ],
+        "note": "An MP in 1839 attributed growth in paper duty receipts, from 193,533 pounds in 1800 to 833,832 pounds in 1835, to the machine."
+      },
+      "effectInequality": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Rosenband says the machine vastly strengthened the entrepreneurs' hand in the labour market."
+      },
+      "effectEnvironment": {
+        "value": null,
+        "note": "No source addresses environmental effects."
+      },
+      "gainsDistribution": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          1,
+          2,
+          7
+        ],
+        "note": "Employers gained over workers and Donkin alone among the developers gained financially, while an MP claimed an immense boon to the public through cheaper paper."
+      },
+      "unforeseenConsequence": {
+        "value": null,
+        "note": "Looked for a documented effect that neither promoters nor opponents predicted; the sources do not frame any effect this way."
+      }
+    }
+  },
+  "germ-theory-antisepsis-hospital-practice": {
+    "codebookVersion": "0.1",
+    "variables": {
+      "inventionYear": {
+        "value": 1847,
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "Semmelweis began chlorine hand-washing at Vienna's First Obstetric Clinic about mid-May 1847."
+      },
+      "firstUseYear": {
+        "value": 1847,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "From mid-May 1847 every student had to wash in chlorine before examining, which is regular use by people other than Semmelweis; Michaelis's use at Kiel (source 5) came by 1848."
+      },
+      "takeOffYear": {
+        "value": 1847,
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "The take-off paragraph begins with the mid-May 1847 washing order."
+      },
+      "accelerationYear": {
+        "value": 1880,
+        "confidence": "medium",
+        "sources": [
+          6
+        ],
+        "note": "Under rule 5, the first dated event in the acceleration paragraph is William MacCormac's 1880 reference book; the paragraph's earlier sentences on Lister's 1867 method carry no year in the text."
+      },
+      "stabilizationYear": {
+        "value": null,
+        "note": "Under rule 5 the first dated event in the stabilization paragraph is the 1861 dispute, which falls before the take-off-to-acceleration sequence (1847, 1880) and fails the order check. The paragraph summarises Semmelweis's reception rather than describing antisepsis becoming routine, and Worboys (source 6) reports slow, partial uptake, so the year is left null."
+      },
+      "datePrecision": {
+        "value": "exact",
+        "confidence": "high",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "The coded years 1847 and 1867 are given exactly in the primary sources."
+      },
+      "adopterUnit": {
+        "value": "professional",
+        "confidence": "high",
+        "sources": [
+          1,
+          3,
+          6
+        ],
+        "note": "Individual obstetricians and surgeons (Semmelweis, Lister, Lister's students) decided whether to use the method."
+      },
+      "novelty": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Chemical disinfection of hands and wounds was a new method for an existing task, preventing childbed fever and wound infection, replacing soap washing and ordinary dressings."
+      },
+      "infrastructureDependence": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "The method needed a steady supply of chlorine solution, chloride of lime, or carbolic acid."
+      },
+      "adoptionCost": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          1
+        ],
+        "note": "Semmelweis switched from liquid chlorine to the much cheaper chloride of lime because of price, so supplies were cheap for a clinic."
+      },
+      "trialability": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "A clinic or surgeon could begin or drop washing and dressing with disinfectant at once, as Semmelweis did mid-month in May 1847."
+      },
+      "networkEffects": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "One clinic's or surgeon's results did not depend on others adopting the method."
+      },
+      "standardRequired": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "The method worked in one clinic or ward without any shared standard among users."
+      },
+      "laborEffectType": {
+        "value": "new-tasks-only",
+        "confidence": "medium",
+        "sources": [
+          1,
+          5,
+          6
+        ],
+        "note": "Antisepsis added routine tasks (hand washing, wound cleaning, dressing) to doctors' work without replacing any workers."
+      },
+      "knowledgeBase": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Semmelweis worked from mortality statistics and a theory of decaying organic matter; Lister designed his practice from Pasteur's germ findings."
+      },
+      "originatorType": {
+        "value": "scientist-academy",
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Semmelweis was an assistant at the University of Vienna's First Obstetric Clinic, a teaching clinic, when he introduced the method."
+      },
+      "originRegion": {
+        "value": "northern-central-europe",
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "The method was first used in Vienna."
+      },
+      "regimeAtOrigin": {
+        "value": "multiethnic-empire",
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Vienna in 1847 was the capital of the Habsburg Monarchy, a polity of 'multiple nationalisms' governed in an absolutist way under Metternich's System (standard reference: Steven Beller, The Habsburg Monarchy 1815–1918, Cambridge University Press, 2018, ch. 2); source 1 places the event in Vienna."
+      },
+      "statePromotionAtOrigin": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          1
+        ],
+        "note": "Semmelweis describes the state commissions into the clinic's mortality in detail, and says a commission was stopped by higher order, but records no prize, grant, or privilege for his method; coded 0 at low confidence on that basis."
+      },
+      "legalProtection": {
+        "value": "none",
+        "confidence": "medium",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Semmelweis and Lister published their methods openly."
+      },
+      "transferMode": {
+        "value": "publication",
+        "confidence": "medium",
+        "sources": [
+          5
+        ],
+        "note": "Hebra told the Viennese Society of Physicians about the discovery in 1847, a note appeared in the French Academy of Sciences' report in 1848, and Michaelis in Kiel then applied the technique."
+      },
+      "oppositionPresent": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          4,
+          5,
+          6
+        ],
+        "note": "Colleagues questioned Semmelweis's findings for years, and Lister's contemporaries contested every part of his system."
+      },
+      "oppositionIntensity": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          4,
+          5
+        ],
+        "note": "Opposition took the form of criticism in print and speech, such as Follin and Lasègue's review and the views of Siebold and Scanzoni."
+      },
+      "opponents": {
+        "value": [
+          "professionals"
+        ],
+        "confidence": "high",
+        "sources": [
+          4,
+          5,
+          6
+        ],
+        "note": "The objectors were obstetricians and surgeons."
+      },
+      "oppositionGrounds": {
+        "value": [
+          "doubt-it-works"
+        ],
+        "confidence": "medium",
+        "sources": [
+          5,
+          6
+        ],
+        "note": "Critics questioned Semmelweis's observations and judged his results uninformative, and surgeons contested Lister's principles and practices."
+      },
+      "oppositionOutcome": {
+        "value": "delayed",
+        "confidence": "medium",
+        "sources": [
+          5,
+          6
+        ],
+        "note": "Hygienic prophylaxis was not widely accepted until much later, and antiseptic methods spread neither easily nor rapidly."
+      },
+      "oppositionVindicated": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          5
+        ],
+        "note": "Pasteur's 1879 identification of the streptococcus in childbed fever confirmed Semmelweis, so doubt that the method worked was not borne out."
+      },
+      "stateStanceAtTakeOff": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          1
+        ],
+        "note": "Semmelweis's detailed account of the state commissions records no order banning or promoting chlorine washing; coded 0 at low confidence on that basis."
+      },
+      "militaryRole": {
+        "value": "none",
+        "confidence": "medium",
+        "sources": [
+          3,
+          5
+        ],
+        "note": "The method was made for civilian clinics and wards; Lister's antisepsis was used in the Franco-Prussian War of 1870, but armed forces were not its main adopter."
+      },
+      "stateStandardSetting": {
+        "value": null,
+        "note": "Looked for any binding government rule on antiseptic practice in Vienna or Glasgow by the 1870s; none of the six sources mentions one."
+      },
+      "publicProvision": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1,
+          4
+        ],
+        "note": "The method was introduced in the First Obstetric Clinic, which Semmelweis called a state-maintained institution."
+      },
+      "displacedTechnology": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Chlorine washing replaced washing with ordinary soap, which Semmelweis found left cadaveric matter on the hands."
+      },
+      "incumbentPersisted": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          5,
+          6
+        ],
+        "note": "Many surgeons were never persuaded, and hygienic prophylaxis was not accepted widely until much later, more than 25 years after 1847."
+      },
+      "crossBorderLagYears": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          5
+        ],
+        "note": "Michaelis applied Semmelweis's technique at Kiel, Germany, before his death in 1848."
+      },
+      "reversal": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          6
+        ],
+        "note": "Antiseptic practice was codified in textbooks by 1880 and 1882 and later adapted into asepsis, not abandoned."
+      },
+      "effectIncumbentEmployment": {
+        "value": null,
+        "note": "Looked for any effect on the employment of workers in a displaced practice; the sources report none."
+      },
+      "effectWages": {
+        "value": null,
+        "note": "Looked for effects on doctors' or attendants' earnings; the sources report none."
+      },
+      "effectConsumerAccess": {
+        "value": null,
+        "note": "Looked for changes in how many patients could reach care; the sources do not address it."
+      },
+      "effectHealth": {
+        "value": 2,
+        "confidence": "high",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "First Clinic mortality fell from 11.4 percent in 1846 to 1.27 percent in 1848, and Lister's wards had no pyaemia, hospital gangrene, or erysipelas for nine months."
+      },
+      "effectStateCapacity": {
+        "value": null,
+        "note": "Looked for effects on government capacity; the sources do not address it."
+      },
+      "effectInequality": {
+        "value": null,
+        "note": "Looked for effects on gaps in wealth or power; the sources do not address it."
+      },
+      "effectEnvironment": {
+        "value": null,
+        "note": "Looked for environmental effects such as disinfectant pollution; the sources do not address them."
+      },
+      "gainsDistribution": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Lower mortality benefited the women in the clinic and the patients in Lister's wards at large."
+      },
+      "unforeseenConsequence": {
+        "value": null,
+        "note": "Looked for a major effect that promoters and opponents did not predict; the sources document none."
+      }
+    }
+  },
+  "hindu-arabic-numerals-europe": {
+    "codebookVersion": "0.1",
+    "variables": {
+      "inventionYear": {
+        "value": 450,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "Danna says the numerals were probably first developed in 5th-century India; 450 is the midpoint of that century."
+      },
+      "firstUseYear": {
+        "value": 1202,
+        "confidence": "low",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "First use in the case's own place (Pisa/Italy): Liber Abaci, dated 1202, set the numerals out for Latin readers and merchants; Danna notes earlier, scattered introductions elsewhere in Europe from the 10th century."
+      },
+      "takeOffYear": {
+        "value": 1202,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "Coordinator reconciliation under codebook rule 5: take-off is first users; Fibonacci finished Liber abaci in 1202 and the take-off paragraph describes its readers before the 1299 guild statute."
+      },
+      "accelerationYear": {
+        "value": 1317,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "The acceleration paragraph opens with 'early 14th century'; coded as the midpoint of 1300–1333."
+      },
+      "stabilizationYear": {
+        "value": 1550,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "The stabilization paragraph's only date is '16th-century Italy'; coded as the century's midpoint."
+      },
+      "datePrecision": {
+        "value": "century",
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "inventionYear is known only as 'probably 5th century'."
+      },
+      "adopterUnit": {
+        "value": "workshop-firm",
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Danna presents merchants and merchant-bankers as the first and main adopters, with public officials (the 1427 Catasto) later."
+      },
+      "novelty": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "A new notation and method for recording and calculating, tasks done before with Roman numerals and the reckoning table."
+      },
+      "infrastructureDependence": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Danna notes written calculation needs no separate reckoning tool; it needs training but no supplies or shared network."
+      },
+      "adoptionCost": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "Adoption meant schooling: abacus schools, private and public, taught children aged about 11 to 13; no capital outlay is reported."
+      },
+      "trialability": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "Learning took schooling, but Italian merchants could keep Roman numerals and the reckoning table and switch between systems as convenient."
+      },
+      "networkEffects": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "Numerals are a script read by counterparties and officials; the Florentine guild's demand that amounts be written in letters and slow adoption in public accounts point to readers' acceptance mattering, though no source states the benefit directly."
+      },
+      "standardRequired": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "Nothaft notes the numerals existed in a variety of forms, yet they were used throughout the period."
+      },
+      "laborEffectType": {
+        "value": "augments",
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Danna says the notation let merchants handle large numbers, fractions, multiplication and division, and check calculations; no source reports it replacing workers."
+      },
+      "knowledgeBase": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Liber Abaci rests on demonstrations and Euclidean geometry, while abacus mathematics was practical training for merchants."
+      },
+      "originatorType": {
+        "value": "collective-unattributable",
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "Danna attributes the numerals to the East, probably 5th-century India, with no named originator."
+      },
+      "originRegion": {
+        "value": "south-asia",
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Danna: 'probably in 5th century India'."
+      },
+      "regimeAtOrigin": {
+        "value": null,
+        "note": "Danna places the origin only in 'probably 5th-century India', without a region or state; Britannica could not be opened, and no standard reference found settles which polity it was."
+      },
+      "statePromotionAtOrigin": {
+        "value": null,
+        "note": "No source in the case discusses any government role in the numerals' origin in India."
+      },
+      "legalProtection": {
+        "value": null,
+        "note": "No source in the case discusses protection held by the system's unnamed originators."
+      },
+      "transferMode": {
+        "value": "publication",
+        "confidence": "low",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Within the case, Liber Abaci and later manuscript and printed arithmetic manuals carried the method; Danna also credits merchants trained in Italy for the spread north."
+      },
+      "oppositionPresent": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          3
+        ],
+        "note": "The 1299 Arte del Cambio statute barred members from writing account-book entries 'by the abacus'."
+      },
+      "oppositionIntensity": {
+        "value": 3,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "A binding guild statute (article 102, repeated in 1300, 1313 and 1316) restricted members' use of the numerals; no state law is recorded."
+      },
+      "opponents": {
+        "value": [
+          "incumbent-producers"
+        ],
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "Florence's money-changers' guild, the Arte del Cambio, issued the restriction."
+      },
+      "oppositionGrounds": {
+        "value": null,
+        "note": "Nothaft says the statute gives no reason and the reasons are speculation, so no ground can be coded."
+      },
+      "oppositionOutcome": {
+        "value": "restricted",
+        "confidence": "medium",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "The guild repeated the rule in its revised statutes to 1316, while Tuscan merchant-bankers still adopted the numerals in the 14th century."
+      },
+      "oppositionVindicated": {
+        "value": null,
+        "note": "The guild named no harm, and no source assesses whether a feared harm (such as forgery) occurred."
+      },
+      "stateStanceAtTakeOff": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "Nothaft shows claims of a Church or state ban are false or unsupported; the documented restriction was a guild rule."
+      },
+      "militaryRole": {
+        "value": "none",
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Danna describes adoption by merchants, schools and public accountants; no military origin or adoption is reported."
+      },
+      "stateStandardSetting": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "Danna describes Florentine public accounts (Estimo, Prestanze, 1427 Catasto) and Nothaft surveys every recorded official rule on the numerals; neither reports a government mandate, so coded 0 at low confidence."
+      },
+      "publicProvision": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Danna says abacus schools teaching the numerals were both private and public."
+      },
+      "displacedTechnology": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "The numerals replaced Roman numerals and the reckoning table in commercial practice."
+      },
+      "incumbentPersisted": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "Italian merchants kept using Roman numerals and the reckoning table, and English public accounts resisted the new numerals into the 17th century."
+      },
+      "crossBorderLagYears": {
+        "value": null,
+        "note": "Danna dates the earliest non-Italian practical arithmetics to Spain c. 1395, but says they drew on a Latin tradition from 12th-century al-Andalus that predates Liber Abaci, so no lag from Italian first use can be fixed."
+      },
+      "reversal": {
+        "value": 0,
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "Danna describes a completed transition from Roman to Hindu-Arabic numerals."
+      },
+      "effectIncumbentEmployment": {
+        "value": null,
+        "note": "No source reports on employment in reckoning-table calculation or any displaced trade."
+      },
+      "effectWages": {
+        "value": null,
+        "note": "No source reports wage effects."
+      },
+      "effectConsumerAccess": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "Danna says printing lowered access costs to arithmetic manuals, and abacus schools spread through Italian commercial cities."
+      },
+      "effectHealth": {
+        "value": null,
+        "note": "No source addresses health."
+      },
+      "effectStateCapacity": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "Florence's officials used the numerals as main notation in the 1427 Catasto tax survey; Danna does not measure a change in capacity."
+      },
+      "effectInequality": {
+        "value": null,
+        "note": "No source addresses the distribution of gains or power."
+      },
+      "effectEnvironment": {
+        "value": null,
+        "note": "No source addresses environmental effects."
+      },
+      "gainsDistribution": {
+        "value": null,
+        "note": "Danna reports wide schooling among Florentine practitioners but does not say who gained."
+      },
+      "unforeseenConsequence": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Danna shows the merchants' practical notation became the first step toward modern European mathematical symbolism and algebraic notation."
+      }
+    }
+  },
+  "incandescent-light-bulb-artificial-light": {
+    "codebookVersion": "0.1",
+    "variables": {
+      "inventionYear": {
+        "value": 1879,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Swan showed working incandescent carbon lamps in Newcastle in January 1879; Lindsay's 1835 light is not coded because no source says it was an incandescent lamp, and Swan's 1860 bulbs blackened."
+      },
+      "firstUseYear": {
+        "value": 1882,
+        "confidence": "medium",
+        "sources": [
+          5
+        ],
+        "note": "Pearl Street station, the first central station of the Edison Electric Illuminating Company of New York, opened 4 September 1882; no source documents an earlier sale of lamps."
+      },
+      "takeOffYear": {
+        "value": 1879,
+        "confidence": "high",
+        "sources": [
+          2,
+          4
+        ],
+        "note": "Take-off paragraph begins with Swan's January 1879 Newcastle demonstration."
+      },
+      "accelerationYear": {
+        "value": 1880,
+        "confidence": "medium",
+        "sources": [
+          3,
+          5
+        ],
+        "note": "Acceleration paragraph begins with Swan's October 1880 lecture and the company formed to make his lamp; the New York illuminating company was organized December 1880."
+      },
+      "stabilizationYear": {
+        "value": 1885,
+        "confidence": "low",
+        "sources": [
+          5
+        ],
+        "note": "The stabilization paragraph's first dated event is the spread of local illuminating companies 'in the 1880s'; midpoint 1885 under codebook rule 5."
+      },
+      "datePrecision": {
+        "value": "decade",
+        "confidence": "high",
+        "sources": [
+          5
+        ],
+        "note": "stabilizationYear rests on 'the 1880s'; the other years are exact."
+      },
+      "adopterUnit": {
+        "value": "workshop-firm",
+        "confidence": "low",
+        "sources": [
+          5
+        ],
+        "note": "The Edison Electric Illuminating Company of New York and the local illuminating companies modeled on it built the stations that lamps depended on; sources say nothing about household decisions."
+      },
+      "novelty": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          1,
+          4
+        ],
+        "note": "The lamp was a new device for lighting, a task already done by gas, candles and oil; Lindsay's 1834 notice names gas as the lighting it would replace."
+      },
+      "infrastructureDependence": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          5
+        ],
+        "note": "Lamps needed generating stations, which the Edison Electric Illuminating Company of New York was organized in 1880 to build."
+      },
+      "adoptionCost": {
+        "value": null,
+        "note": "Looked for lamp or wiring prices for a household or firm at take-off; no case source gives costs."
+      },
+      "trialability": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          5
+        ],
+        "note": "A user could try the lamp only once a generating station and wiring reached the building, which the New York illuminating company was organized to build; trial was possible but costly."
+      },
+      "networkEffects": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          4,
+          5
+        ],
+        "note": "Each lamp lit a room on its own once supplied; the case describes no gain to one user from others adopting, apart from the shared station."
+      },
+      "standardRequired": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          4,
+          5
+        ],
+        "note": "The case describes lamps supplied by one company's own station, with no common standard agreed among users."
+      },
+      "laborEffectType": {
+        "value": "augments",
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "The case describes the lamp as light for reading, homes and spinning mills, letting people work by it without replacing a trade."
+      },
+      "knowledgeBase": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          2,
+          4
+        ],
+        "note": "Swan spent 1850-1875 trying carbonised paper and better vacuum pumps, and Edison's patent lists the materials he carbonized and tried, so electrical science combined with trial and error."
+      },
+      "originatorType": {
+        "value": "independent-individual",
+        "confidence": "medium",
+        "sources": [
+          2,
+          4
+        ],
+        "note": "Swan worked on carbon filaments on his own from about 1850, and Edison filed his 1879 patent as an individual inventor."
+      },
+      "originRegion": {
+        "value": "western-europe",
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Swan's first working lamps were shown in Newcastle, England, in January 1879; Edison's lamp in New Jersey followed the same year."
+      },
+      "regimeAtOrigin": {
+        "value": "constitutional-monarchy",
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Swan worked in Newcastle, England (source 2); Britain was a constitutional monarchy, per the British Monarchy's official site, royal.uk, 'The role of the Monarchy' (standard reference under rule 6)."
+      },
+      "statePromotionAtOrigin": {
+        "value": null,
+        "note": "Looked for a government prize, grant or commission to Swan or Edison; none in the sources."
+      },
+      "legalProtection": {
+        "value": "patent",
+        "confidence": "high",
+        "sources": [
+          2,
+          3,
+          4
+        ],
+        "note": "Edison held U.S. Patent 223,898 (filed November 1879), and Swan applied for a patent on improved filaments in November 1880. Edison's British lamp company sued Swan's firm for patent infringement; the firms merged in 1883 before trial (sources 2, 3)."
+      },
+      "transferMode": {
+        "value": null,
+        "note": "Looked for how the lamp first crossed between Britain and the United States; sources show a British Edison company suing Swan's firm but not how Edison's lamp reached Britain."
+      },
+      "oppositionPresent": {
+        "value": null,
+        "note": "Looked for objections to electric lighting at the time; the only recorded dispute is Edison's company's patent suit against Swan's firm, which rule 12 excludes, and no source on gas-industry opposition could be opened."
+      },
+      "oppositionIntensity": {
+        "value": null,
+        "note": "No source records opposition to the technology; see oppositionPresent."
+      },
+      "opponents": {
+        "value": null,
+        "note": "No source records opposition to the technology; see oppositionPresent."
+      },
+      "oppositionGrounds": {
+        "value": null,
+        "note": "No source records opposition to the technology; see oppositionPresent."
+      },
+      "oppositionOutcome": {
+        "value": null,
+        "note": "No source records opposition to the technology; see oppositionPresent."
+      },
+      "oppositionVindicated": {
+        "value": null,
+        "note": "No source records opposition to the technology; see oppositionPresent."
+      },
+      "stateStanceAtTakeOff": {
+        "value": null,
+        "note": "Looked for British or New York government action on electric lighting in 1879-1880; none in the sources."
+      },
+      "militaryRole": {
+        "value": "none",
+        "confidence": "medium",
+        "sources": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "note": "Swan, Edison and the New York illuminating company developed and sold the lamp for civilian lighting; no source mentions military use."
+      },
+      "stateStandardSetting": {
+        "value": null,
+        "note": "Looked for a government-set electrical standard; none in the sources."
+      },
+      "publicProvision": {
+        "value": null,
+        "note": "Looked for municipal ownership of lighting or stations; the New York station was a private company's, and no source covers municipal plants."
+      },
+      "displacedTechnology": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1,
+          7
+        ],
+        "note": "Lindsay predicted electricity would replace gas lighting, and Hargadon and Douglas argue Edison's electric lighting ultimately displaced the gas industry."
+      },
+      "incumbentPersisted": {
+        "value": null,
+        "note": "Looked for how long gas lighting stayed in common use after 1879; the 1884 Consolidated Gas merger shows gas firms operating five years later, short of the 25-year test."
+      },
+      "crossBorderLagYears": {
+        "value": null,
+        "note": "Looked for the first documented use of the lamp outside its country of origin; sources do not date it."
+      },
+      "reversal": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          5
+        ],
+        "note": "The New York illuminating company was the prototype for other local illuminating companies set up in the 1880s; no source reports abandonment."
+      },
+      "effectIncumbentEmployment": {
+        "value": null,
+        "note": "Looked for employment effects on gas workers or lamplighters; none in the sources."
+      },
+      "effectWages": {
+        "value": null,
+        "note": "Looked for wage effects; none in the sources."
+      },
+      "effectConsumerAccess": {
+        "value": null,
+        "note": "Looked for numbers of customers or lamp prices; none in the sources."
+      },
+      "effectHealth": {
+        "value": null,
+        "note": "Looked for health or fire-safety outcomes; Lindsay predicted fewer mill fires but no source reports the result."
+      },
+      "effectStateCapacity": {
+        "value": null,
+        "note": "Looked for effects on government capacity; none in the sources."
+      },
+      "effectInequality": {
+        "value": null,
+        "note": "Looked for distribution of gains and losses; none in the sources."
+      },
+      "effectEnvironment": {
+        "value": null,
+        "note": "Looked for environmental effects; none in the sources."
+      },
+      "gainsDistribution": {
+        "value": null,
+        "note": "Looked for who gained from electric lighting; none in the sources."
+      },
+      "unforeseenConsequence": {
+        "value": null,
+        "note": "Looked for a documented effect that no one predicted; the case's earlier claim about working hours and nightlife was cut for lack of an openable source."
+      }
+    }
+  },
+  "mccormick-reaper-farm-labor": {
+    "codebookVersion": "0.1",
+    "variables": {
+      "inventionYear": {
+        "value": 1831,
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "McCormick's machine cut about six acres of oats on John Steele's farm in late July 1831."
+      },
+      "firstUseYear": {
+        "value": 1840,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "McCormick sold his first two reapers in 1840 by his own account; James McDowell's 1833 testimonial claims an earlier purchase that Hutchinson treats as doubtful."
+      },
+      "takeOffYear": {
+        "value": 1832,
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "Take-off paragraph begins with the 1832 public trials near Lexington, where John Ruff ordered the machine off his land."
+      },
+      "accelerationYear": {
+        "value": 1847,
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "Acceleration paragraph begins with McCormick's 1847 choice of Chicago and contract for 1848 production."
+      },
+      "stabilizationYear": {
+        "value": 1863,
+        "confidence": "medium",
+        "sources": [
+          4,
+          5
+        ],
+        "note": "Stabilization paragraph begins in 1863; by 1864 annual reaper and mower sales were at least three times any prewar year and the census report called the machines indispensable."
+      },
+      "datePrecision": {
+        "value": "exact",
+        "confidence": "high",
+        "sources": [
+          1,
+          4
+        ],
+        "note": "All phase years are specific years given in the sources."
+      },
+      "adopterUnit": {
+        "value": "farm",
+        "confidence": "high",
+        "sources": [
+          1,
+          4
+        ],
+        "note": "Individual farmers and planters bought reapers for their own grain."
+      },
+      "novelty": {
+        "value": 2,
+        "confidence": "high",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "A horse-drawn machine took over grain cutting previously done with sickles, scythes and cradles."
+      },
+      "infrastructureDependence": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "Owners needed spare blades and repairers; in 1845 Braxton asked for spare blades and named a Richmond repairer."
+      },
+      "adoptionCost": {
+        "value": 2,
+        "confidence": "low",
+        "sources": [
+          1
+        ],
+        "note": "McCormick priced the reaper at $100 in 1841 when harvest hands earned 75 cents to a dollar a day, and period advice held that only farmers with about fifty acres of grain should buy one."
+      },
+      "trialability": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "McCormick put machines on trial on farmers' fields and ran public trials, but a buyer had to pay about $100 for a machine."
+      },
+      "networkEffects": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "A reaper worked on one farm's grain; no source describes a user gaining from others adopting beyond shared repair service."
+      },
+      "standardRequired": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "The patent describes a self-contained machine needing no common standard among users."
+      },
+      "laborEffectType": {
+        "value": "replaces-skilled",
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "The reaper did the work of expert cradlers, whom farmers described as scarce and paid up to two bushels of wheat a day."
+      },
+      "knowledgeBase": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "McCormick developed the reaper by field trial and repeated redesign from 1831 to 1846."
+      },
+      "originatorType": {
+        "value": "independent-individual",
+        "confidence": "high",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Cyrus McCormick, a Virginia farmer's son, built and patented the machine."
+      },
+      "originRegion": {
+        "value": "north-america",
+        "confidence": "high",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "First built in Rockbridge County, Virginia."
+      },
+      "regimeAtOrigin": {
+        "value": "republic-representative",
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "Patented under the United States government in 1834."
+      },
+      "statePromotionAtOrigin": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Hutchinson covers 1831 to 1840 in detail and records only an ordinary 1834 patent, with no prize, grant, commission or purchase; low confidence because absence is inferred."
+      },
+      "legalProtection": {
+        "value": "patent",
+        "confidence": "high",
+        "sources": [
+          2,
+          4,
+          5
+        ],
+        "note": "US Patent X8277, June 21, 1834; Obed Hussey held a rival patent from December 1833, and several of McCormick's key patents expired in the 1850s, letting rivals enter."
+      },
+      "transferMode": {
+        "value": "trade-in-goods",
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "McCormick's machine was shipped to the 1851 Great Exhibition in London and tried in English wheat at Tiptree Heath."
+      },
+      "oppositionPresent": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "John Ruff ordered the machine off his land in 1832, and in 1845 McCormick reported great opposition by day laborers."
+      },
+      "oppositionIntensity": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Recorded opposition is ridicule and refusal by a farmer and day laborers' opposition in Virginia; no petitions, laws or machine breaking are recorded."
+      },
+      "opponents": {
+        "value": [
+          "workers-unskilled",
+          "consumers-public"
+        ],
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Day laborers (hired harvest hands) and farmer John Ruff, a potential customer."
+      },
+      "oppositionGrounds": {
+        "value": [
+          "doubt-it-works"
+        ],
+        "confidence": "low",
+        "sources": [
+          1
+        ],
+        "note": "Ruff objected that the machine threshed rather than reaped his wheat; the day laborers' stated reasons are not recorded."
+      },
+      "oppositionOutcome": {
+        "value": "no-effect",
+        "confidence": "low",
+        "sources": [
+          1
+        ],
+        "note": "McCormick finished the 1832 trial on Taylor's farm and kept selling in Virginia; no source records opposition changing the design or sales."
+      },
+      "oppositionVindicated": {
+        "value": null,
+        "note": "Looked for a source assessing whether day laborers lost harvest work or wages because of reapers; none found."
+      },
+      "stateStanceAtTakeOff": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          2,
+          4
+        ],
+        "note": "The government granted patents to McCormick and Hussey; no source records funding, endorsement or restriction of reapers, so absence is inferred."
+      },
+      "militaryRole": {
+        "value": "none",
+        "confidence": "high",
+        "sources": [
+          1,
+          4
+        ],
+        "note": "Built for farm use; no military adoption recorded."
+      },
+      "stateStandardSetting": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          4
+        ],
+        "note": "The 1860 census report describes the reaper trade and its trials in detail and mentions no government standard; absence is inferred."
+      },
+      "publicProvision": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          4
+        ],
+        "note": "The census report describes reapers made by private firms and bought by farmers and mentions no public ownership; absence is inferred."
+      },
+      "displacedTechnology": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Reapers replaced hand harvesting with sickle, scythe and cradle."
+      },
+      "incumbentPersisted": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "About twenty years passed after the 1833 and 1834 demonstrations before a significant number of farmers gave up cradles and scythes."
+      },
+      "crossBorderLagYears": {
+        "value": 11,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "From first sales in 1840 to the reaper's trial in English wheat at Tiptree Heath on July 24, 1851."
+      },
+      "reversal": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          4,
+          5
+        ],
+        "note": "Reaper and mower sales kept rising through the 1860s."
+      },
+      "effectIncumbentEmployment": {
+        "value": -1,
+        "confidence": "low",
+        "sources": [
+          1
+        ],
+        "note": "The Prairie Farmer reckoned in 1849 that each reaper did the work of four and a half men; no count of employed harvest hands is given."
+      },
+      "effectWages": {
+        "value": null,
+        "note": "Looked for harvest wage changes caused by the reaper; Olmstead discusses wartime farm wages but not as an effect of reapers."
+      },
+      "effectConsumerAccess": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          4
+        ],
+        "note": "US wheat output per person rose from 4.33 to 5.50 bushels between 1850 and 1860; the census does not attribute this to reapers alone."
+      },
+      "effectHealth": {
+        "value": null,
+        "note": "Looked for injuries or health effects of reaper use or hand harvest; none reported in the sources."
+      },
+      "effectStateCapacity": {
+        "value": null,
+        "note": "Looked for an effect on the Union war effort; the claim was cut because the sources opened do not support it."
+      },
+      "effectInequality": {
+        "value": null,
+        "note": "Looked for evidence on gains and losses between farmers, manufacturers and harvest hands; none assessed."
+      },
+      "effectEnvironment": {
+        "value": null,
+        "note": "Looked for environmental effects such as new land brought under wheat attributed to reapers; none stated."
+      },
+      "gainsDistribution": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          4,
+          5
+        ],
+        "note": "The census says the reaper gave McCormick a princely income, while Olmstead finds competition from new makers drove down machine prices and profit margins, passing gains to farmers."
+      },
+      "unforeseenConsequence": {
+        "value": null,
+        "note": "Looked for a documented major effect nobody predicted; none found in the sources."
+      }
+    }
+  },
+  "mechanical-typewriter-thurber-sholes": {
+    "codebookVersion": "0.1",
+    "variables": {
+      "inventionYear": {
+        "value": 1843,
+        "confidence": "high",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Under rule 7 the first technology the narrative describes is Thurber's key-operated printer, patented in 1843, of which a model survived in 1901."
+      },
+      "firstUseYear": {
+        "value": 1868,
+        "confidence": "high",
+        "sources": [
+          6
+        ],
+        "note": "Thurber's machine was never manufactured or used beyond his model; the first use of a typewriter in the case's place was in November 1868, when Sholes and his partners shipped a Type-Writer to Edward Payson Porter of Porter's Telegraph College, Chicago."
+      },
+      "takeOffYear": {
+        "value": 1872,
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "The take-off paragraph's first users are the telegraphers and shorthand reporters who bought all of Densmore's 1872 machines."
+      },
+      "accelerationYear": {
+        "value": 1886,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "The acceleration paragraph's first evidence of rapid spread is the 1886 output of 15,000 machines a year across all factories; the 1882 reorganization it opens with is a change of sales agent, not evidence of spread."
+      },
+      "stabilizationYear": {
+        "value": 1887,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "In 1887 the Penman's Art Journal said the typewriter could be heard in almost every well-regulated business; the 1870 employment figure that follows is a comparison."
+      },
+      "datePrecision": {
+        "value": "exact",
+        "confidence": "high",
+        "sources": [
+          1,
+          2,
+          6
+        ],
+        "note": "All phase years are single documented years."
+      },
+      "adopterUnit": {
+        "value": "workshop-firm",
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Buyers were business offices such as Dun, Barlow and Co., along with telegraphers and shorthand reporters; Davies ties adoption to the growth of firms."
+      },
+      "novelty": {
+        "value": 2,
+        "confidence": "high",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "It was a new device for writing letters and documents, work done before by pen."
+      },
+      "infrastructureDependence": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "The machine needed an inking ribbon (1868 patent) and, by 1901, special copying inks for ribbons; it needed no shared network."
+      },
+      "adoptionCost": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "The Remington sold for $125 in 1874, and Davies says buyers were those who could afford that sum."
+      },
+      "trialability": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Showrooms demonstrated machines to prospective buyers, but using one meant buying it for $125, as Mark Twain did before giving his up."
+      },
+      "networkEffects": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          2,
+          4
+        ],
+        "note": "Each machine printed on its own for its buyer, as the 1868 patent and Densmore's 1872 sales to single telegraphers and reporters show; no source describes a user gaining from others adopting."
+      },
+      "standardRequired": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          2,
+          6
+        ],
+        "note": "Single buyers used machines from 1868 to 1872 while the keyboard arrangement kept changing until 1882, so no common standard was needed for the machine to work."
+      },
+      "laborEffectType": {
+        "value": "replaces-skilled",
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Stenographers and typists replaced copyists, whose main skill was penmanship."
+      },
+      "knowledgeBase": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          2,
+          6
+        ],
+        "note": "Sholes reached the keyboard and mechanism by repeated trial and alteration, with Densmore demanding further improvements for years."
+      },
+      "originatorType": {
+        "value": "independent-individual",
+        "confidence": "high",
+        "sources": [
+          1,
+          2,
+          4
+        ],
+        "note": "Thurber and Sholes, a printer and amateur inventor, patented the machines as individuals."
+      },
+      "originRegion": {
+        "value": "north-america",
+        "confidence": "high",
+        "sources": [
+          1,
+          4
+        ],
+        "note": "Thurber worked in Worcester, Massachusetts, and Sholes in Milwaukee, Wisconsin."
+      },
+      "regimeAtOrigin": {
+        "value": "republic-representative",
+        "confidence": "high",
+        "sources": [
+          1,
+          4
+        ],
+        "note": "Both patents were issued by the United States government."
+      },
+      "statePromotionAtOrigin": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "Davies describes the financing in detail (Densmore, his brother Amos, then Remington) and mentions no government prize, grant, commission or purchase; the patents are ordinary patents (rule 10); coded low because this is an absence."
+      },
+      "legalProtection": {
+        "value": "patent",
+        "confidence": "high",
+        "sources": [
+          1,
+          4
+        ],
+        "note": "Thurber held U.S. Patent 3,228 and Sholes, Glidden and Soule U.S. Patent 79,265."
+      },
+      "transferMode": {
+        "value": "trade-in-goods",
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "Davies says that around 1888 Remington set foreign sales aside because domestic demand was so great, which implies exports before then; no source dates the first foreign sale."
+      },
+      "oppositionPresent": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "A Texas insurance agent objected to receiving a typed letter, and for a while typing correspondence was thought rude."
+      },
+      "oppositionIntensity": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "The recorded objections were criticism in letters and etiquette, nothing organized."
+      },
+      "opponents": {
+        "value": [
+          "consumers-public"
+        ],
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "The objectors recorded were recipients of typed letters, such as the Texas insurance agent."
+      },
+      "oppositionGrounds": {
+        "value": [
+          "cultural-aesthetic"
+        ],
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "The objection was that a typed letter looked like a printed handbill and was discourteous."
+      },
+      "oppositionOutcome": {
+        "value": "delayed",
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "Davies says some dictation was at first transcribed in longhand because typing was thought rude, before typed letters became accepted."
+      },
+      "oppositionVindicated": {
+        "value": null,
+        "note": "Looked for any assessment of whether the etiquette objection proved right; no source gives one."
+      },
+      "stateStanceAtTakeOff": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1,
+          4
+        ],
+        "note": "The U.S. government issued patents and neither aided nor limited adoption in any source checked."
+      },
+      "militaryRole": {
+        "value": "none",
+        "confidence": "medium",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "Remington was a gunmaker, but no source records armed forces using the typewriter as an originator or main adopter (rule 11)."
+      },
+      "stateStandardSetting": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          6
+        ],
+        "note": "The Yasuokas trace every keyboard change in detail and name only inventors and firms, so a government standard would likely have been mentioned; coded low because this is an absence."
+      },
+      "publicProvision": {
+        "value": null,
+        "note": "Looked for a government owning or operating typewriters for public use; the sources do not address it."
+      },
+      "displacedTechnology": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "Typewriting replaced copying letters and documents by pen, the copyist's work."
+      },
+      "incumbentPersisted": {
+        "value": null,
+        "note": "Looked for how long handwritten office copying stayed in common use after 1872; Davies says handwritten letters yielded to typed ones but gives no end date."
+      },
+      "crossBorderLagYears": {
+        "value": null,
+        "note": "Looked for the first documented use of the Sholes-Remington machine outside the United States; no source dates it."
+      },
+      "reversal": {
+        "value": 0,
+        "confidence": "high",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "Production grew to 15,000 machines a year by 1886, and by 1901 a dozen makes were on sale."
+      },
+      "effectIncumbentEmployment": {
+        "value": -1,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Davies says stenographers and typists quite rapidly replaced copyists."
+      },
+      "effectWages": {
+        "value": -1,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "Davies argues that office work was degraded and that employers hired typists, mostly women, because their labor was cheaper than men's."
+      },
+      "effectConsumerAccess": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "Typed credit reports let Dun, Barlow and Co. subscribers get data by mail instead of visiting an office to read a handwritten ledger."
+      },
+      "effectHealth": {
+        "value": null,
+        "note": "Looked for effects on typists' or users' health; the sources do not address it."
+      },
+      "effectStateCapacity": {
+        "value": null,
+        "note": "Thurber proposed the machine for public records, but no source reports its effect on government work within the case period."
+      },
+      "effectInequality": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "Davies says the typewriter aided more rigid office hierarchies and reduced the upward mobility of clerical workers."
+      },
+      "effectEnvironment": {
+        "value": null,
+        "note": "Looked for environmental effects; the sources do not address them."
+      },
+      "gainsDistribution": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "Davies's example has the manufacturer saving money by splitting work between a stenographer and cheaper typists, while clerical work lost upward mobility."
+      },
+      "unforeseenConsequence": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Remington's 1875 advertisement in the Nation already promoted the Type-Writer as an avenue of employment for women, so women's typing work was predicted by promoters."
+      }
+    }
+  },
+  "otis-safety-passenger-elevator": {
+    "codebookVersion": "0.1",
+    "variables": {
+      "inventionYear": {
+        "value": 1852,
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "Scharf: Otis moved to the Yonkers bedstead factory in 1852 and devised the safety catch while building its hoist."
+      },
+      "firstUseYear": {
+        "value": null,
+        "note": "Scharf records an order from New York manufacturers 'soon after' the factory hoist but gives no year; no acceptable source dated the first sale (the 1853 date appears only in company marketing pages)."
+      },
+      "takeOffYear": {
+        "value": 1854,
+        "confidence": "high",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Take-off paragraph begins with the 1854 elevator works and Crystal Palace exhibit."
+      },
+      "accelerationYear": {
+        "value": 1857,
+        "confidence": "high",
+        "sources": [
+          4,
+          5
+        ],
+        "note": "Acceleration paragraph begins with the 1857 Haughwout passenger elevator."
+      },
+      "stabilizationYear": {
+        "value": 1875,
+        "confidence": "medium",
+        "sources": [
+          6
+        ],
+        "note": "Stabilization paragraph begins 'By 1875' with the Tribune and Western Union buildings."
+      },
+      "datePrecision": {
+        "value": "exact",
+        "confidence": "high",
+        "sources": [
+          1,
+          2,
+          4,
+          6
+        ],
+        "note": "All phase years are given as single years in the sources."
+      },
+      "adopterUnit": {
+        "value": "workshop-firm",
+        "confidence": "high",
+        "sources": [
+          1,
+          4,
+          6
+        ],
+        "note": "Adopters named are New York manufacturers, the Haughwout store and the Equitable Life Assurance Society."
+      },
+      "novelty": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Added a safety catch to the existing rope-and-platform hoist."
+      },
+      "infrastructureDependence": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "A hoist needs a power source (driving shaft, belts) and mechanical upkeep but no shared network."
+      },
+      "adoptionCost": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          4,
+          6
+        ],
+        "note": "Adopters were firms installing the machine in factories, a large store and an insurance company's headquarters."
+      },
+      "trialability": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          2,
+          4
+        ],
+        "note": "The elevator is built into a building's frame and shaft, so a firm could not try it without installing it; no source states this directly."
+      },
+      "networkEffects": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Each hoist worked alone; one user gained nothing from another's adoption."
+      },
+      "standardRequired": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "The device worked without any common standard among users."
+      },
+      "laborEffectType": {
+        "value": "augments",
+        "confidence": "low",
+        "sources": [
+          2,
+          7
+        ],
+        "note": "It let workers lift loads and passengers ride instead of climbing stairs; no source reports workers replaced."
+      },
+      "knowledgeBase": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Scharf presents Otis as a practical mechanic who developed the device while building a factory hoist."
+      },
+      "originatorType": {
+        "value": "independent-individual",
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Otis, a mechanic employed by the bedstead factory, devised the catch himself and soon set up his own works."
+      },
+      "originRegion": {
+        "value": "north-america",
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "Yonkers, New York."
+      },
+      "regimeAtOrigin": {
+        "value": "republic-representative",
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "United States in 1852, a federal representative republic (standard reference); Scharf places the invention in Yonkers."
+      },
+      "statePromotionAtOrigin": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Scharf and Scientific American describe the origin and first sales in detail and mention no government prize, grant or commission."
+      },
+      "legalProtection": {
+        "value": "patent",
+        "confidence": "high",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "Scientific American (1854) reports Otis seeking a patent; U.S. Patent 31,128 issued January 15, 1861."
+      },
+      "transferMode": {
+        "value": null,
+        "note": "Looked for the first use outside the United States; none of the case sources covers it."
+      },
+      "oppositionPresent": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Scientific American ('much admired') and Scharf ('attracted considerable attention') describe the reception and record no objection."
+      },
+      "oppositionIntensity": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "No objection recorded in sources that describe the reception."
+      },
+      "opponents": {
+        "value": [],
+        "confidence": "low",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "No objection recorded in sources that describe the reception."
+      },
+      "oppositionGrounds": {
+        "value": [],
+        "confidence": "low",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "No objection recorded, so no grounds."
+      },
+      "oppositionOutcome": {
+        "value": null,
+        "note": "No opposition recorded."
+      },
+      "oppositionVindicated": {
+        "value": null,
+        "note": "No opposition recorded."
+      },
+      "stateStanceAtTakeOff": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "The only government action in the sources is the ordinary 1861 patent grant; no restriction or promotion is recorded."
+      },
+      "militaryRole": {
+        "value": "none",
+        "confidence": "medium",
+        "sources": [
+          1,
+          4,
+          6
+        ],
+        "note": "All recorded adopters are civilian firms."
+      },
+      "stateStandardSetting": {
+        "value": null,
+        "note": "Looked for building or elevator safety codes in the period; the sources do not cover regulation."
+      },
+      "publicProvision": {
+        "value": null,
+        "note": "Looked for public ownership or operation; the sources mention only private adopters and do not address it."
+      },
+      "displacedTechnology": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          2,
+          7
+        ],
+        "note": "Replaced the unprotected rope hoist and, for passengers, the stair climb ('a hundred upward steps')."
+      },
+      "incumbentPersisted": {
+        "value": null,
+        "note": "No source says how long unprotected hoists or stair-only buildings stayed in common use."
+      },
+      "crossBorderLagYears": {
+        "value": null,
+        "note": "No case source dates the first use outside the United States."
+      },
+      "reversal": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          6
+        ],
+        "note": "The LPC report shows elevator buildings spreading through 1875 and after 1879, with no abandonment."
+      },
+      "effectIncumbentEmployment": {
+        "value": null,
+        "note": "No source addresses employment in a displaced trade."
+      },
+      "effectWages": {
+        "value": null,
+        "note": "No source addresses wages."
+      },
+      "effectConsumerAccess": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          5,
+          7
+        ],
+        "note": "The Haughwout store offered customers a passenger elevator, and the 1869 catalogue says upper hotel floors no longer required climbing a hundred steps."
+      },
+      "effectHealth": {
+        "value": null,
+        "note": "Scientific American claims no injury could occur, but no source reports actual accident or injury figures."
+      },
+      "effectStateCapacity": {
+        "value": null,
+        "note": "No source addresses government capacity."
+      },
+      "effectInequality": {
+        "value": null,
+        "note": "No source addresses who gained or lost."
+      },
+      "effectEnvironment": {
+        "value": null,
+        "note": "No source addresses environmental effects."
+      },
+      "gainsDistribution": {
+        "value": null,
+        "note": "No source addresses how gains were distributed."
+      },
+      "unforeseenConsequence": {
+        "value": null,
+        "note": "Looked for a documented unpredicted effect; the 1869 catalogue itself predicted the upper-floor shift, and no source names another."
+      }
+    }
+  },
+  "photography-fixing-a-moment": {
+    "codebookVersion": "0.1",
+    "variables": {
+      "inventionYear": {
+        "value": 1827,
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "The Ransom Center dates Niépce's surviving heliograph to 1827; other accounts give 1826."
+      },
+      "firstUseYear": {
+        "value": 1839,
+        "confidence": "high",
+        "sources": [
+          3,
+          6
+        ],
+        "note": "The French government bought the process and Arago published it on 19 August 1839, the first use beyond the inventors."
+      },
+      "takeOffYear": {
+        "value": 1839,
+        "confidence": "high",
+        "sources": [
+          3
+        ],
+        "note": "The take-off paragraph begins with Arago's 1839 report to the Chamber of Deputies."
+      },
+      "accelerationYear": {
+        "value": 1839,
+        "confidence": "medium",
+        "sources": [
+          3,
+          6
+        ],
+        "note": "The acceleration paragraph begins with the 19 August 1839 public release; improvements followed within months."
+      },
+      "stabilizationYear": {
+        "value": 1865,
+        "confidence": "medium",
+        "sources": [
+          7
+        ],
+        "note": "The V&A records that by the 1865 miniatures exhibition photography had effectively replaced miniaturists."
+      },
+      "datePrecision": {
+        "value": "decade",
+        "confidence": "medium",
+        "sources": [
+          1,
+          2,
+          7
+        ],
+        "note": "The invention date is 1826 or 1827 and the 1865 stabilization date is a 'by then' statement, so not every year is exact."
+      },
+      "adopterUnit": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Looked for who bought cameras and ran studios in 1839-1865; the sources describe sitters and the process but not who the operators were."
+      },
+      "novelty": {
+        "value": 3,
+        "confidence": "high",
+        "sources": [
+          3
+        ],
+        "note": "Arago says Niépce solved by 1827 a problem of fixing light images that had defeated Wedgwood and Humphry Davy."
+      },
+      "infrastructureDependence": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "Arago describes silvered plates at three to four francs, iodine and mercury, supplies a user had to buy."
+      },
+      "adoptionCost": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Arago gives plate prices (three to four francs) but no source gives the cost of a camera outfit for one adopter."
+      },
+      "trialability": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source describes whether a buyer could try the process cheaply before committing."
+      },
+      "networkEffects": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "Arago describes each daguerreotype as a standalone image made by one operator; nothing in the process depended on other users."
+      },
+      "standardRequired": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "Arago's description of the process involves no common standard among users."
+      },
+      "laborEffectType": {
+        "value": "replaces-skilled",
+        "confidence": "high",
+        "sources": [
+          3,
+          7
+        ],
+        "note": "Arago says it needed no drawing skill, and the V&A says photography replaced the need for miniaturists."
+      },
+      "knowledgeBase": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "Arago says Niépce reached his method after many fruitless trials and that the mechanism of the light effect was still unknown in 1839."
+      },
+      "originatorType": {
+        "value": "independent-individual",
+        "confidence": "high",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Niépce was a retired landowner doing private research and Daguerre ran the Paris Diorama."
+      },
+      "originRegion": {
+        "value": "western-europe",
+        "confidence": "high",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "The heliograph was made at Niépce's house near Chalon-sur-Saône, France."
+      },
+      "regimeAtOrigin": {
+        "value": "constitutional-monarchy",
+        "confidence": "medium",
+        "sources": [
+          3,
+          5
+        ],
+        "note": "Arago reports to an elected Chamber of Deputies, which passed the pension bill; France was then a monarchy with that chamber."
+      },
+      "statePromotionAtOrigin": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          5,
+          6
+        ],
+        "note": "The French state granted Daguerre and Isidore Niépce life pensions for ceding the process in 1839."
+      },
+      "legalProtection": {
+        "value": "secrecy",
+        "confidence": "high",
+        "sources": [
+          4,
+          6
+        ],
+        "note": "Niépce kept the process secret in 1827 and its details stayed secret until 19 August 1839; Daguerre also held an English patent."
+      },
+      "transferMode": {
+        "value": "publication",
+        "confidence": "medium",
+        "sources": [
+          3,
+          6
+        ],
+        "note": "Arago published the process in 1839 and Daguerre's instruction pamphlet became a best-seller, after which the daguerreotype became a worldwide sensation."
+      },
+      "oppositionPresent": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          3,
+          6
+        ],
+        "note": "Arago and Boyd describe the 1839 reception, crowds and rapid improvement, and record doubt about portraits but no objection to the technology."
+      },
+      "oppositionIntensity": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          3,
+          6
+        ],
+        "note": "No objection to photography is recorded in the sources describing its reception."
+      },
+      "opponents": {
+        "value": [],
+        "confidence": "low",
+        "sources": [
+          3,
+          6
+        ],
+        "note": "No group is recorded objecting."
+      },
+      "oppositionGrounds": {
+        "value": [],
+        "confidence": "low",
+        "sources": [
+          3,
+          6
+        ],
+        "note": "No objection is recorded, so no grounds."
+      },
+      "oppositionOutcome": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No opposition recorded."
+      },
+      "oppositionVindicated": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No opposition recorded."
+      },
+      "stateStanceAtTakeOff": {
+        "value": 2,
+        "confidence": "high",
+        "sources": [
+          3,
+          5,
+          6
+        ],
+        "note": "The French government bought the process, paid life pensions and released it to the public in 1839."
+      },
+      "militaryRole": {
+        "value": "none",
+        "confidence": "medium",
+        "sources": [
+          3,
+          6
+        ],
+        "note": "The sources on the origin and release mention no military role."
+      },
+      "stateStandardSetting": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source addresses any government standard for photography in the case period."
+      },
+      "publicProvision": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          3,
+          6
+        ],
+        "note": "The state bought and published the process but did not run photography for public use; private operators made images."
+      },
+      "displacedTechnology": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          7
+        ],
+        "note": "The V&A says photography replaced the portrait miniature."
+      },
+      "incumbentPersisted": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          7
+        ],
+        "note": "By 1865, 26 years after take-off, the exhibition director wrote that miniature painting had collapsed before photography."
+      },
+      "crossBorderLagYears": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Boyd reports an English patent and popularity in the United States without dates; I could not open a source dating the first American daguerreotypes."
+      },
+      "reversal": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          6,
+          7
+        ],
+        "note": "The sources describe photography spreading and replacing miniatures, with no abandonment."
+      },
+      "effectIncumbentEmployment": {
+        "value": -2,
+        "confidence": "high",
+        "sources": [
+          7
+        ],
+        "note": "The 1865 exhibition director wrote that miniature painting had suddenly collapsed before photography."
+      },
+      "effectWages": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source gives miniaturists' or photographers' earnings."
+      },
+      "effectConsumerAccess": {
+        "value": 2,
+        "confidence": "high",
+        "sources": [
+          6
+        ],
+        "note": "Boyd writes that portraiture was no longer restricted to the wealthy and millions could cheaply own images."
+      },
+      "effectHealth": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source in the case addresses health effects, such as mercury exposure."
+      },
+      "effectStateCapacity": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source addresses state uses of photography in the case period."
+      },
+      "effectInequality": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source assesses wealth or power gaps resulting from photography."
+      },
+      "effectEnvironment": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source addresses environmental effects."
+      },
+      "gainsDistribution": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          3,
+          6
+        ],
+        "note": "The state made the process free and Boyd says millions gained cheap images, while the inventors received fixed pensions."
+      },
+      "unforeseenConsequence": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          3,
+          6
+        ],
+        "note": "Arago reported general doubt in 1839 that the process could make portraits, yet Boyd describes portraits for millions as its main effect."
+      }
+    }
+  },
+  "sewing-machine-garment-labor": {
+    "codebookVersion": "0.1",
+    "variables": {
+      "inventionYear": {
+        "value": 1829,
+        "confidence": "high",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Cooper and Lewton say Thimonnier had a working chain-stitch machine by 1829; his French patent followed on 17 July 1830."
+      },
+      "firstUseYear": {
+        "value": 1831,
+        "confidence": "medium",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "Lewton says 80 of Thimonnier's machines were sewing French army uniforms in Paris by 1831; the Science Museum says by 1830."
+      },
+      "takeOffYear": {
+        "value": 1831,
+        "confidence": "high",
+        "sources": [
+          6,
+          2
+        ],
+        "note": "The take-off paragraph begins with the January 1831 tailors' attack in Paris."
+      },
+      "accelerationYear": {
+        "value": 1854,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "The first dated event in the acceleration paragraph is Singer's 1 July 1854 license from Howe; the paragraph's mention of Hunt's 1834 machine refers back to an earlier event."
+      },
+      "stabilizationYear": {
+        "value": 1860,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "The stabilization paragraph begins with 1860, when Winchester's shirt factory ran 400 machines and 74 US factories made over 111,000 machines a year."
+      },
+      "datePrecision": {
+        "value": "exact",
+        "confidence": "high",
+        "sources": [
+          1,
+          4,
+          5,
+          6
+        ],
+        "note": "All phase years rest on dated patents, a dated newspaper report or dated events in Cooper."
+      },
+      "adopterUnit": {
+        "value": "mixed",
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Clothing firms adopted it (Thimonnier's Paris firm, Winchester's factory) and so did home seamstresses buying on installment; no one unit dominates in the sources."
+      },
+      "novelty": {
+        "value": 2,
+        "confidence": "high",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "The machine did an existing task, sewing seams, which seamstresses and tailors did by hand."
+      },
+      "infrastructureDependence": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Property coded from the device description (rule 9): the machine runs on its own by treadle or hand and needs only needles and thread."
+      },
+      "adoptionCost": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "At take-off Thimonnier needed backers (Ferrand, Beaunier) to equip a Paris shop with 80 machines; Cooper puts a factory machine at $150 in 1860, beyond a household until installment sales."
+      },
+      "trialability": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Property coded from the case's description (rule 9): Howe demonstrated his machine free in a Boston clothing shop and companies sold machines for a small payment and a dollar or two a month, so trial was possible but not cheap."
+      },
+      "networkEffects": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Cooper describes each machine sewing for its own owner; nothing in the sources shows a user gaining from others adopting."
+      },
+      "standardRequired": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Competing makers sold incompatible designs (chain stitch, lockstitch, different feeds) without any common standard in Cooper's account."
+      },
+      "laborEffectType": {
+        "value": "augments",
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Cooper says home seamstresses used machines to sew more piecework and earn more, though Winchester's 400 operators also replaced 2,000 hand sewers."
+      },
+      "knowledgeBase": {
+        "value": 0,
+        "confidence": "high",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Thimonnier, a tailor 'entirely ignorant of the principles of mechanics', worked by trial and error; Howe and Singer were machinists."
+      },
+      "originatorType": {
+        "value": "independent-individual",
+        "confidence": "high",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Thimonnier, a tailor, built the first working machine alone and in secret in Saint-Étienne."
+      },
+      "originRegion": {
+        "value": "western-europe",
+        "confidence": "high",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Thimonnier built his machine in Saint-Étienne, France."
+      },
+      "regimeAtOrigin": {
+        "value": "constitutional-monarchy",
+        "confidence": "medium",
+        "sources": [
+          6
+        ],
+        "note": "France in 1829-31 was a monarchy under a charter; the January 1831 Journal des débats page refers to the King and the Charter of 1830."
+      },
+      "statePromotionAtOrigin": {
+        "value": null,
+        "note": "Looked in Cooper and Lewton for a government prize, grant or commission to Thimonnier; they say his machines sewed army uniforms but do not say whether a government contract was placed for them."
+      },
+      "legalProtection": {
+        "value": "patent",
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "Thimonnier and Ferrand received a French patent on 17 July 1830; the later patent suits between Howe and Singer's company and the 1856 patent pool are disputes among makers, not opposition (rule 12)."
+      },
+      "transferMode": {
+        "value": "licensing",
+        "confidence": "low",
+        "sources": [
+          1
+        ],
+        "note": "The first documented foreign use is Howe's lockstitch machine in England: in 1847 he sold the British patent rights to William Thomas and adapted the machine for Thomas's corset and umbrella manufacture."
+      },
+      "crossBorderLagYears": {
+        "value": null,
+        "note": "Looked for the first documented use of Thimonnier's machine outside France; Cooper and Lewton give only his British (1848) and US (1850) patents, not use, and Howe's English use (1847) is a separate line of invention."
+      },
+      "oppositionPresent": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          1,
+          2,
+          6
+        ],
+        "note": "Paris tailors attacked Thimonnier's machines in 1831, and Boston tailors' protests blocked Howe in 1845-46."
+      },
+      "oppositionIntensity": {
+        "value": 4,
+        "confidence": "high",
+        "sources": [
+          2,
+          3,
+          6
+        ],
+        "note": "About 150 tailors broke into the rue de Sèvres workshop in January 1831 to break the machines, which Lewton and the Science Museum say were destroyed."
+      },
+      "opponents": {
+        "value": [
+          "workers-craft",
+          "consumers-public"
+        ],
+        "confidence": "medium",
+        "sources": [
+          1,
+          2,
+          6
+        ],
+        "note": "Journeyman tailors in Paris and Boston objected; Lewton also records friends of hand sewers and Hunt's daughter Caroline objecting in New York."
+      },
+      "oppositionGrounds": {
+        "value": [
+          "livelihood",
+          "moral-religious",
+          "cost"
+        ],
+        "confidence": "high",
+        "sources": [
+          1,
+          2,
+          6
+        ],
+        "note": "Tailors feared for their livelihood; Lewton records objections 'on religious and moral grounds' to Arrowsmith; Boston clothing firms called Howe's machine too costly."
+      },
+      "oppositionOutcome": {
+        "value": "delayed",
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Thimonnier fled Paris and his first enterprise ended, Hunt's machine went undeveloped, and Howe got no orders, but the machine spread in the US in the 1850s."
+      },
+      "oppositionVindicated": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          1
+        ],
+        "note": "Cooper reports 400 Winchester operators doing the work of 2,000 hand sewers in 1860, but also higher pay for machine operators and more piecework for home seamstresses."
+      },
+      "stateStanceAtTakeOff": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          6
+        ],
+        "note": "In January 1831 soldiers and national guardsmen drove the tailors out and police held 75, which enforced the law but neither aided nor limited adoption; the sources record no government endorsement or restriction of the machines."
+      },
+      "militaryRole": {
+        "value": "none",
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Under codebook rule 11 the army's uniforms do not count; no source records armed forces using sewing machines in the case period."
+      },
+      "stateStandardSetting": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          1
+        ],
+        "note": "Low confidence by rule 9: Cooper's detailed account of the US industry to 1877 covers patents and a private patent pool and would likely have mentioned a government standard, but records none."
+      },
+      "publicProvision": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          1
+        ],
+        "note": "Low confidence by rule 9: Cooper's account of manufacture and sale covers only private makers and buyers and would likely have mentioned public ownership, but records none."
+      },
+      "displacedTechnology": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "The machine replaced hand sewing of seams by seamstresses and tailors."
+      },
+      "incumbentPersisted": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Hand sewers were still employed at $3 a week in 1860 and timed against machines in trials published in 1861, about 30 years after take-off."
+      },
+      "reversal": {
+        "value": 0,
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "The US industry grew to 74 factories making over 111,000 machines a year by 1860."
+      },
+      "effectIncumbentEmployment": {
+        "value": -1,
+        "confidence": "low",
+        "sources": [
+          1
+        ],
+        "note": "Winchester said 400 machine operators did the work of 2,000 hand sewers in 1860; no source gives trade-wide employment figures."
+      },
+      "effectWages": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Winchester's machine operators earned $4 a week against $3 for hand sewers, and home seamstresses earned more piecework with machines."
+      },
+      "effectConsumerAccess": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Cooper says machine sewing lowered the retail cost of garments and cut the cost of making cloaks by about 80 percent."
+      },
+      "effectHealth": {
+        "value": null,
+        "note": "Looked in Cooper and Lewton for health effects on seamstresses or operators; none reported."
+      },
+      "effectStateCapacity": {
+        "value": null,
+        "note": "Looked for effects on French or US government capacity, including army clothing supply; none reported."
+      },
+      "effectInequality": {
+        "value": null,
+        "note": "Looked for evidence on the gap between owners and workers; Cooper gives Howe's royalties (at least $2,000,000) and some wages but no comparison."
+      },
+      "effectEnvironment": {
+        "value": null,
+        "note": "Looked for environmental effects; none reported."
+      },
+      "gainsDistribution": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          1
+        ],
+        "note": "Howe earned at least $2,000,000 in royalties and the pool members profited, while operators' wages and consumers' prices also improved."
+      },
+      "unforeseenConsequence": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          1
+        ],
+        "note": "Cooper says the machine made crinolines, hoopskirts and machine-stitched trimmings popular, an effect no promoter or opponent named at the time."
+      }
+    }
+  },
+  "standardized-screw-thread-whitworth": {
+    "codebookVersion": "0.1",
+    "variables": {
+      "inventionYear": {
+        "value": 1841,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Whitworth's 1841 paper is the first documented statement of the system, though it says his firm had changed its threads on this principle 'some years ago'."
+      },
+      "firstUseYear": {
+        "value": 1841,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "By 1841 Whitworth reported the system in exclusive use on many railways and introduced that year at the Royal Dockyard, Woolwich; earlier dates of outside use are not documented."
+      },
+      "takeOffYear": {
+        "value": 1841,
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "The take-off paragraph begins with Whitworth's 1841 report of adopters."
+      },
+      "accelerationYear": {
+        "value": 1858,
+        "confidence": "low",
+        "sources": [
+          1
+        ],
+        "note": "The acceleration paragraph begins with Whitworth's 1858 claim of universal adoption; no source dates the start of rapid spread more precisely, and Briggs (1865) shows the 55-degree form had spread little."
+      },
+      "stabilizationYear": {
+        "value": 1905,
+        "confidence": "high",
+        "sources": [
+          3
+        ],
+        "note": "The British Engineering Standards Association adopted British Standard Whitworth in 1905."
+      },
+      "datePrecision": {
+        "value": "decade",
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "The invention, take-off and stabilization years are exact, but the 1858 acceleration year rests on a single claim and is reliable only to the decade."
+      },
+      "adopterUnit": {
+        "value": "workshop-firm",
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Whitworth names railways, engineering works and the Royal Mail Steam Packet Company as adopters, with one state dockyard."
+      },
+      "novelty": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "The system was an average of threads already cut in English workshops, applied uniformly."
+      },
+      "infrastructureDependence": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Users needed matching taps, dies and gauges; Briggs says Whitworth's form required master taps, hobs and gauges."
+      },
+      "adoptionCost": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Whitworth warned that the inconvenience and cost of changing tools in existing establishments would retard adoption, a firm-level capital cost."
+      },
+      "trialability": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          1
+        ],
+        "note": "A works could cut new threads for new engines, as the Royal Mail Steam Packet Company's engines show, but uniformity in a shop required replacing its screwing tackle."
+      },
+      "networkEffects": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "Whitworth argued that a repair shop needed one set of screwing tackle only if all its engine suppliers used the same system."
+      },
+      "standardRequired": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "The system's purpose was a common thread for each diameter across manufacturers."
+      },
+      "laborEffectType": {
+        "value": null,
+        "note": "Looked in Whitworth, Briggs and the NBS circulars for effects on fitters' or screw-cutters' work; none is reported beyond Whitworth's hope that parts could be made separately rather than fitted."
+      },
+      "knowledgeBase": {
+        "value": 0,
+        "confidence": "high",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Whitworth wrote that no precise rule could be deduced from mechanical principles and averaged existing practice; Briggs calls the paper founded entirely on practice."
+      },
+      "originatorType": {
+        "value": "craft-workshop-firm",
+        "confidence": "high",
+        "sources": [
+          1,
+          4
+        ],
+        "note": "Whitworth's firm, Whitworth and Company of Manchester, collected the bolts and set the table."
+      },
+      "originRegion": {
+        "value": "western-europe",
+        "confidence": "high",
+        "sources": [
+          1,
+          4
+        ],
+        "note": "Manchester and London, England."
+      },
+      "regimeAtOrigin": {
+        "value": "constitutional-monarchy",
+        "confidence": "low",
+        "sources": [
+          1
+        ],
+        "note": "The paper names a Royal Dockyard and the Institution of Civil Engineers in 1841 England; the sources do not describe the form of government, which is inferred from place and date."
+      },
+      "statePromotionAtOrigin": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Whitworth's account of how the system was devised and adopted mentions no government prize, grant or commission; the dockyard adopted it after it was in use."
+      },
+      "legalProtection": {
+        "value": "none",
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Whitworth published the full pitch table and angle and asked all engineers to adopt them; no patent on the thread is mentioned."
+      },
+      "transferMode": {
+        "value": "publication",
+        "confidence": "high",
+        "sources": [
+          6,
+          2
+        ],
+        "note": "The Journal of the Franklin Institute reprinted the paper in Philadelphia in May 1842, and Briggs says American makers used Whitworth's pitches."
+      },
+      "oppositionPresent": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "In 1865 Briggs criticized Whitworth's rounded 55-degree form in print as costly to make and recommended the 60-degree V thread instead."
+      },
+      "oppositionIntensity": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Recorded objection is criticism in print (Briggs, 1865) and a rival proposal (Sellers, 1864)."
+      },
+      "opponents": {
+        "value": [
+          "professionals"
+        ],
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "Briggs, an engineer writing in the Franklin Institute's journal, is the recorded critic; Sellers proposed an alternative rather than objecting."
+      },
+      "oppositionGrounds": {
+        "value": [
+          "cost"
+        ],
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Briggs said Whitworth's form could only be made with perishable master taps, hobs and chasers 'at great expense of gauges'."
+      },
+      "oppositionOutcome": {
+        "value": "no-effect",
+        "confidence": "low",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "The criticism was American; in Britain the Whitworth series became British Standard Whitworth in 1905."
+      },
+      "oppositionVindicated": {
+        "value": null,
+        "note": "Looked for a source assessing whether Briggs's cost objection was borne out in Britain; none found."
+      },
+      "stateStanceAtTakeOff": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "The Royal Dockyard at Woolwich introduced the system in 1841, a state procurement decision; no law required or restricted it."
+      },
+      "militaryRole": {
+        "value": "none",
+        "confidence": "low",
+        "sources": [
+          1
+        ],
+        "note": "The Royal Dockyard is one adopter among railways and engineering firms; the system was not made for the military and the sources do not show the navy as a main adopter."
+      },
+      "stateStandardSetting": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          3,
+          5
+        ],
+        "note": "The 1905 standard was adopted by the British Engineering Standards Association and the 1948 accord by standards bodies; no source shows a government making the thread legally binding."
+      },
+      "publicProvision": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "The system was a specification used by firms and a dockyard, not a service a government ran for public use."
+      },
+      "displacedTechnology": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "It was meant to replace the variety of threads each manufacturer had adopted."
+      },
+      "incumbentPersisted": {
+        "value": null,
+        "note": "Briggs (1865) shows 60-degree threads still most common in England 24 years after take-off, but no source covers whether makers' own thread systems persisted at the 25-year mark."
+      },
+      "crossBorderLagYears": {
+        "value": null,
+        "note": "Briggs says American makers used Whitworth's pitches but gives no date for first use outside Britain; the 1842 American reprint is publication, not use."
+      },
+      "reversal": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          5
+        ],
+        "note": "In 1948 the British Standards Institution signed the Unified thread accord and its director called the change-over from British practice 'a very major change'; no source gives how fast Whitworth threads fell out of use."
+      },
+      "effectIncumbentEmployment": {
+        "value": null,
+        "note": "Looked for effects on employment in screw-cutting or fitting; none reported."
+      },
+      "effectWages": {
+        "value": null,
+        "note": "Looked for effects on wages of fitters or screw-cutters; none reported."
+      },
+      "effectConsumerAccess": {
+        "value": null,
+        "note": "Looked for effects on the price or availability of bolts or machinery; none reported."
+      },
+      "effectHealth": {
+        "value": null,
+        "note": "Looked for health effects; none reported."
+      },
+      "effectStateCapacity": {
+        "value": null,
+        "note": "Looked for effects on government capacity, including dockyard work; none reported."
+      },
+      "effectInequality": {
+        "value": null,
+        "note": "Looked for distributional effects; none reported."
+      },
+      "effectEnvironment": {
+        "value": null,
+        "note": "Looked for environmental effects; none reported."
+      },
+      "gainsDistribution": {
+        "value": null,
+        "note": "Looked for who gained from the standard; sources state Whitworth's expected savings for repair shops but no realized distribution."
+      },
+      "unforeseenConsequence": {
+        "value": null,
+        "note": "Looked for an effect documented as unpredicted at the time; none found."
+      }
+    }
+  },
+  "uniform-penny-post-postage-stamp": {
+    "codebookVersion": "0.1",
+    "variables": {
+      "inventionYear": {
+        "value": 1837,
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "Hill's pamphlet set out the uniform prepaid penny rate in January 1837."
+      },
+      "firstUseYear": {
+        "value": 1840,
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "Penny postage began throughout the United Kingdom on 10 January 1840."
+      },
+      "takeOffYear": {
+        "value": 1837,
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "Take-off paragraph begins with Hill's 1837 pamphlet."
+      },
+      "accelerationYear": {
+        "value": 1840,
+        "confidence": "medium",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "First dated event in the acceleration paragraph is the revenue fall in the first year of penny postage, 1840."
+      },
+      "stabilizationYear": {
+        "value": 1850,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "By 1850 chargeable letters reached 347 million a year, about four and a half times the 1839 figure, the stabilization paragraph's evidence that cheap postage had become routine."
+      },
+      "datePrecision": {
+        "value": "exact",
+        "confidence": "high",
+        "sources": [
+          1,
+          2,
+          3
+        ],
+        "note": "All phase years are given to the year in the sources."
+      },
+      "adopterUnit": {
+        "value": "state-military",
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "Parliament and the Treasury adopted the rate; the Treasury employed Hill to carry it out."
+      },
+      "novelty": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "A new charging and prepayment method for the existing task of carrying letters."
+      },
+      "infrastructureDependence": {
+        "value": 3,
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "The reform changed how the state postal network itself charged and collected."
+      },
+      "adoptionCost": {
+        "value": 3,
+        "confidence": "medium",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "The adopter, the state, bore a fall in Post Office net revenue from about £1,660,000 to about £465,000."
+      },
+      "trialability": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          1
+        ],
+        "note": "Hill proposed first trying the plan in the London district post, but Parliament adopted it nationwide."
+      },
+      "networkEffects": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "Letters need a correspondent, so each writer gained as more people wrote; Hill's tables show letters rising from 76 to 347 million."
+      },
+      "standardRequired": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Prepayment worked only with one national rate per half ounce and stamps accepted by every post town."
+      },
+      "laborEffectType": {
+        "value": "augments",
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Hill argued prepayment would spare clerks the taxing of letters and let carriers deliver without stopping to collect postage."
+      },
+      "knowledgeBase": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Hill based the rate on a costing of the Post Office (transit cost of about one thirty-sixth of a penny per letter), not on scientific theory."
+      },
+      "originatorType": {
+        "value": "independent-individual",
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "Rowland Hill wrote and published the plan as a private individual."
+      },
+      "originRegion": {
+        "value": "western-europe",
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "Published in London."
+      },
+      "regimeAtOrigin": {
+        "value": "constitutional-monarchy",
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "United Kingdom, 1837-40, with Parliament passing the reform."
+      },
+      "statePromotionAtOrigin": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "The Treasury employed Hill for two years at £1,500 a year from 1839 to introduce the plan."
+      },
+      "legalProtection": {
+        "value": "none",
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Hill published the plan openly; no patent or privilege appears in the sources."
+      },
+      "transferMode": {
+        "value": "copying-espionage",
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "Hill wrote in 1864 that other countries had adopted cheap postage through the force of example; the case does not cover the spread."
+      },
+      "oppositionPresent": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "Post Office Secretary William Maberly opposed the plan before the 1838 Select Committee."
+      },
+      "oppositionIntensity": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "Opposition took the form of official evidence and committee votes; no campaign or law against it is recorded."
+      },
+      "opponents": {
+        "value": [
+          "state-officials"
+        ],
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "Maberly and the senior Post Office officials testified against the plan."
+      },
+      "oppositionGrounds": {
+        "value": [
+          "cost",
+          "doubt-it-works"
+        ],
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "Maberly called the plan 'utterly fallacious' and predicted revenue would not recover for forty or fifty years."
+      },
+      "oppositionOutcome": {
+        "value": "no-effect",
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "The penny rate was adopted in full in 1840, though Post Office objections defeated some of Hill's secondary measures."
+      },
+      "oppositionVindicated": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "Net revenue fell sharply and took until about 1862 to recover, not the forty or fifty years Maberly predicted."
+      },
+      "stateStanceAtTakeOff": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "In 1837-38 the government members of the Select Committee voted against the uniform rate, but no restriction was imposed."
+      },
+      "militaryRole": {
+        "value": "none",
+        "confidence": "low",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Hill's pamphlet and Life describe the reform in detail and mention no military use."
+      },
+      "stateStandardSetting": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "The Treasury fixed a uniform rate of one penny per half ounce across the kingdom."
+      },
+      "publicProvision": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "The state Post Office ran the service."
+      },
+      "displacedTechnology": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Replaced charging by distance and number of sheets, paid mostly by the recipient."
+      },
+      "incumbentPersisted": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Distance-based inland rates ended on 10 January 1840."
+      },
+      "crossBorderLagYears": {
+        "value": null,
+        "note": "Looked for the first adoption of a uniform prepaid rate or stamps outside the UK; the case sources do not date it."
+      },
+      "reversal": {
+        "value": 0,
+        "confidence": "high",
+        "sources": [
+          3
+        ],
+        "note": "Penny postage continued and letters kept rising through 1878."
+      },
+      "effectIncumbentEmployment": {
+        "value": null,
+        "note": "Looked for employment effects on clerks or illicit letter carriers; no source quantifies them."
+      },
+      "effectWages": {
+        "value": null,
+        "note": "Looked for effects on Post Office wages; none reported."
+      },
+      "effectConsumerAccess": {
+        "value": 2,
+        "confidence": "high",
+        "sources": [
+          3
+        ],
+        "note": "Chargeable letters rose from about 76 million in 1839 to 347 million in 1850."
+      },
+      "effectHealth": {
+        "value": null,
+        "note": "No source addresses health."
+      },
+      "effectStateCapacity": {
+        "value": null,
+        "note": "Sources show net postal revenue fell sharply to 1850 while communication grew; the net direction for state capacity is unclear."
+      },
+      "effectInequality": {
+        "value": null,
+        "note": "No source addresses the gap between gainers and losers."
+      },
+      "effectEnvironment": {
+        "value": null,
+        "note": "No source addresses the environment."
+      },
+      "gainsDistribution": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "Hill and the letter figures describe the benefit as going to the public at large through cheaper letters."
+      },
+      "unforeseenConsequence": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "The volume rise was predicted by Hill and the revenue fall by Maberly; the sources record no major effect neither side foresaw."
+      }
+    }
+  },
+  "vulcanization-stable-rubber": {
+    "codebookVersion": "0.1",
+    "variables": {
+      "inventionYear": {
+        "value": 1839,
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "Goodyear dates the discovery to the winter of 1838–39 at Woburn and calls it 'the discovery of 1839'."
+      },
+      "firstUseYear": {
+        "value": 1847,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "Earliest dated use by someone other than the inventors in the case sources: Hayward Rubber Company vulcanized overshoes on sale in England in 1847; earlier licensed use is likely but no source dates it."
+      },
+      "takeOffYear": {
+        "value": 1839,
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "Take-off paragraph opens with specimens cured in the winter of 1839."
+      },
+      "accelerationYear": {
+        "value": 1842,
+        "confidence": "high",
+        "sources": [
+          3
+        ],
+        "note": "Acceleration paragraph opens with Hancock seeing the American samples in autumn 1842."
+      },
+      "stabilizationYear": {
+        "value": 1888,
+        "confidence": "medium",
+        "sources": [
+          5
+        ],
+        "note": "Stabilization paragraph's first dated event is Dunlop's 1888 pneumatic tyre."
+      },
+      "datePrecision": {
+        "value": "exact",
+        "confidence": "high",
+        "sources": [
+          1,
+          3,
+          5
+        ],
+        "note": "All phase years are given as specific years in the sources."
+      },
+      "adopterUnit": {
+        "value": "workshop-firm",
+        "confidence": "high",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "Adopters were rubber manufacturers: Macintosh and Co., its licensees, the Hayward Rubber Company and American firms with $7 million in capital."
+      },
+      "novelty": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Vulcanization was a new method for making rubber goods, which already existed but turned sticky in heat and stiff in cold."
+      },
+      "infrastructureDependence": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "The process needed supplies of rubber and sulfur and ovens or sulfur baths, not a shared network."
+      },
+      "adoptionCost": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Making cured goods at scale required a brick oven and machinery; Goodyear's backers' capital was used up three times."
+      },
+      "trialability": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Small specimens could be cured before an open fire or in a kitchen oven, but production runs failed expensively until the process was mastered."
+      },
+      "networkEffects": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Nothing in the sources suggests a user of vulcanized rubber gained from others adopting it."
+      },
+      "standardRequired": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "The process worked for each manufacturer without any agreed common standard."
+      },
+      "laborEffectType": {
+        "value": null,
+        "confidence": "low",
+        "sources": [],
+        "note": "Looked for effects on rubber workers' tasks in Goodyear, Hancock and the 1858 decision; the sources give a workforce of about 10,000 but say nothing on what work it replaced or augmented."
+      },
+      "knowledgeBase": {
+        "value": 0,
+        "confidence": "high",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Goodyear wrote his discoveries were not the result of scientific chemical investigations, and Hancock describes thousands of trial scraps."
+      },
+      "originatorType": {
+        "value": "independent-individual",
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "Goodyear experimented alone and largely unfunded at Woburn."
+      },
+      "originRegion": {
+        "value": "north-america",
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "Woburn, Massachusetts, per Goodyear's account."
+      },
+      "regimeAtOrigin": {
+        "value": "republic-representative",
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "United States in 1839, a representative republic (standard reference, e.g. Encyclopaedia Britannica, 'United States'); the source places the event in Massachusetts."
+      },
+      "statePromotionAtOrigin": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Goodyear describes funding only from private friends and backers before his 1844 patent; no government prize or grant is mentioned."
+      },
+      "legalProtection": {
+        "value": "patent",
+        "confidence": "high",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Goodyear filed a caveat in 1841 and received US Patent 3,633 in 1844."
+      },
+      "transferMode": {
+        "value": "copying-espionage",
+        "confidence": "low",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Hancock reproduced the cure in England after seeing Goodyear's samples in 1842, without a licence; Hancock denied analysing them, so whether this counts as copying is disputed."
+      },
+      "oppositionPresent": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Goodyear records that after the 1830s losses no one would co-operate with him and friends urged him to stop experimenting."
+      },
+      "oppositionIntensity": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Recorded objections to the technology were refusals and skepticism; the 1851 and 1855 lawsuits challenged Hancock's patent, not vulcanization itself."
+      },
+      "opponents": {
+        "value": [
+          "consumers-public"
+        ],
+        "confidence": "low",
+        "sources": [
+          1
+        ],
+        "note": "Goodyear attributes the refusals to the public and investors who had lost money on rubber goods; no category fits investors exactly."
+      },
+      "oppositionGrounds": {
+        "value": [
+          "doubt-it-works"
+        ],
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Investors doubted rubber goods could be made reliable after the 1830s failures."
+      },
+      "oppositionOutcome": {
+        "value": "delayed",
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Goodyear lists lack of co-operation among his reasons for delaying a patent application from 1841 to 1843."
+      },
+      "oppositionVindicated": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1,
+          4
+        ],
+        "note": "The doubts were not borne out: by 1858 the American rubber trade had about $7 million in capital and 10,000 workers."
+      },
+      "stateStanceAtTakeOff": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "The US government granted a patent but neither funded nor restricted adoption."
+      },
+      "militaryRole": {
+        "value": "none",
+        "confidence": "medium",
+        "sources": [
+          1,
+          3,
+          4
+        ],
+        "note": "No source mentions a military origin or military adoption within the case period."
+      },
+      "stateStandardSetting": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1,
+          3,
+          4
+        ],
+        "note": "No source records a government standard for vulcanized rubber in the case period."
+      },
+      "publicProvision": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1,
+          3,
+          4
+        ],
+        "note": "Production was private; no source records public ownership."
+      },
+      "displacedTechnology": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Vulcanized rubber replaced goods made from untreated or solvent-processed rubber, which turned sticky and decomposed."
+      },
+      "incumbentPersisted": {
+        "value": null,
+        "confidence": "low",
+        "sources": [],
+        "note": "Looked for how long untreated rubber goods stayed in use after 1839; Goodyear says later patents all used sulfur and heat but gives no date for the end of untreated goods."
+      },
+      "crossBorderLagYears": {
+        "value": null,
+        "confidence": "low",
+        "sources": [],
+        "note": "The case spans the US and England and the earliest documented use by others (1847) postdates Hancock's English patent (1843); no source dates first use in each country consistently."
+      },
+      "reversal": {
+        "value": 0,
+        "confidence": "high",
+        "sources": [
+          4,
+          5
+        ],
+        "note": "Use expanded, from the 1858 trade figures to pneumatic tyres in 1888."
+      },
+      "effectIncumbentEmployment": {
+        "value": null,
+        "confidence": "low",
+        "sources": [],
+        "note": "No source addresses employment in untreated rubber manufacture after vulcanization."
+      },
+      "effectWages": {
+        "value": null,
+        "confidence": "low",
+        "sources": [],
+        "note": "No source gives wages of rubber workers."
+      },
+      "effectConsumerAccess": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          4
+        ],
+        "note": "By 1858 the American rubber inland trade was four to five million dollars a year, implying wider availability of rubber goods."
+      },
+      "effectHealth": {
+        "value": null,
+        "confidence": "low",
+        "sources": [],
+        "note": "Congo and Putumayo abuses fall decades after the case period (1839–1844); no source addresses health effects within it."
+      },
+      "effectStateCapacity": {
+        "value": null,
+        "confidence": "low",
+        "sources": [],
+        "note": "No source addresses state capacity."
+      },
+      "effectInequality": {
+        "value": null,
+        "confidence": "low",
+        "sources": [],
+        "note": "Holt found Goodyear received a fraction of the value while infringers profited, but no source addresses wider gaps in wealth or power in the case period."
+      },
+      "effectEnvironment": {
+        "value": null,
+        "confidence": "low",
+        "sources": [],
+        "note": "No source addresses environmental effects in the case period."
+      },
+      "gainsDistribution": {
+        "value": null,
+        "confidence": "low",
+        "sources": [],
+        "note": "Looked for who gained; the 1858 decision says the inventor got little and infringers much, but nothing on how gains spread beyond manufacturers."
+      },
+      "unforeseenConsequence": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          6,
+          7
+        ],
+        "note": "World rubber demand later drove the 1890–1913 African rubber boom and Congo Free State abuses documented by Casement in 1903, which no one at the time of the discovery predicted."
+      }
+    }
+  }
+}
