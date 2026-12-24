@@ -1,25 +1,40 @@
 {
-  "version": "0.1",
+  "version": "0.2.4",
   "variables": {
+    "caseStructure": {
+      "group": "timing",
+      "type": "enum",
+      "values": [
+        "single-transition",
+        "multi-setting-connected",
+        "survey-of-episodes"
+      ],
+      "layer": "core"
+    },
     "inventionYear": {
       "group": "timing",
-      "type": "year"
+      "type": "year",
+      "layer": "core"
     },
     "firstUseYear": {
       "group": "timing",
-      "type": "year"
+      "type": "year",
+      "layer": "core"
     },
     "takeOffYear": {
       "group": "timing",
-      "type": "year"
+      "type": "year",
+      "layer": "core"
     },
     "accelerationYear": {
       "group": "timing",
-      "type": "year"
+      "type": "year",
+      "layer": "core"
     },
     "stabilizationYear": {
       "group": "timing",
-      "type": "year"
+      "type": "year",
+      "layer": "core"
     },
     "datePrecision": {
       "group": "timing",
@@ -28,8 +43,151 @@
         "exact",
         "decade",
         "quarter-century",
-        "century"
-      ]
+        "century",
+        "millennium"
+      ],
+      "layer": "core"
+    },
+    "multipleDiscovery": {
+      "group": "breakthrough",
+      "type": "binary",
+      "layer": "A",
+      "framework": "Merton 1961, multiple discoveries"
+    },
+    "independentInventors": {
+      "group": "breakthrough",
+      "type": "integer",
+      "layer": "A",
+      "framework": "Merton 1961"
+    },
+    "priorAttempts": {
+      "group": "breakthrough",
+      "type": "ordinal",
+      "min": 0,
+      "max": 2,
+      "layer": "core"
+    },
+    "scientificPrincipleYear": {
+      "group": "breakthrough",
+      "type": "year",
+      "layer": "A",
+      "framework": "Rosenberg; Mokyr 2002, propositional knowledge"
+    },
+    "recombination": {
+      "group": "breakthrough",
+      "type": "ordinal",
+      "min": 0,
+      "max": 2,
+      "layer": "A",
+      "framework": "Weitzman 1998; Arthur 2009"
+    },
+    "enablingConditions": {
+      "group": "breakthrough",
+      "type": "multi",
+      "values": [
+        "new-material",
+        "new-power-source",
+        "precision-manufacturing",
+        "scientific-discovery",
+        "cheap-input",
+        "transport-communication-network",
+        "capital-finance",
+        "legal-institution",
+        "organizational-method",
+        "skilled-labor-pool"
+      ],
+      "layer": "core"
+    },
+    "innovationDrivers": {
+      "group": "breakthrough",
+      "type": "multi",
+      "values": [
+        "science-push",
+        "demand-pull",
+        "input-cost",
+        "war-crisis",
+        "rivalry-prize",
+        "state-mission",
+        "religious-ideological",
+        "curiosity-play"
+      ],
+      "layer": "A",
+      "framework": "Schmookler 1966; Hicks 1932 and Allen 2009, induced innovation"
+    },
+    "inventorBackground": {
+      "group": "breakthrough",
+      "type": "enum",
+      "values": [
+        "craft-practitioner",
+        "trained-in-field",
+        "outsider-other-field",
+        "scientist",
+        "entrepreneur-financier",
+        "official-military"
+      ],
+      "layer": "core"
+    },
+    "userInnovation": {
+      "group": "breakthrough",
+      "type": "binary",
+      "layer": "A",
+      "framework": "von Hippel 1988"
+    },
+    "fundingSource": {
+      "group": "breakthrough",
+      "type": "enum",
+      "values": [
+        "personal",
+        "patron",
+        "private-investors",
+        "firm-internal",
+        "state",
+        "religious-institution",
+        "community-collective",
+        "mixed"
+      ],
+      "layer": "core"
+    },
+    "knowledgeChannels": {
+      "group": "breakthrough",
+      "type": "multi",
+      "values": [
+        "apprenticeship-guild",
+        "learned-society-academy",
+        "publication",
+        "correspondence-network",
+        "university",
+        "firm-workshop",
+        "state-institution",
+        "migration-travel",
+        "trade-fair-exhibition",
+        "public-demonstration"
+      ],
+      "layer": "core"
+    },
+    "continuedImprovement": {
+      "group": "breakthrough",
+      "type": "ordinal",
+      "min": 0,
+      "max": 2,
+      "layer": "A",
+      "framework": "Bresnahan and Trajtenberg 1995, GPT"
+    },
+    "pervasiveness": {
+      "group": "breakthrough",
+      "type": "ordinal",
+      "min": 0,
+      "max": 2,
+      "layer": "A",
+      "framework": "Bresnahan and Trajtenberg 1995, GPT"
+    },
+    "spawnedInnovations": {
+      "group": "breakthrough",
+      "type": "ordinal",
+      "min": 0,
+      "max": 2,
+      "layer": "A",
+      "framework": "Bresnahan and Trajtenberg 1995, GPT"
     },
     "adopterUnit": {
       "group": "technology",
@@ -41,40 +199,48 @@
         "professional",
         "municipality-public-body",
         "state-military",
+        "community",
         "mixed"
-      ]
+      ],
+      "layer": "core"
     },
     "novelty": {
       "group": "technology",
       "type": "ordinal",
       "min": 1,
-      "max": 3
+      "max": 3,
+      "layer": "core"
     },
     "infrastructureDependence": {
       "group": "technology",
       "type": "ordinal",
       "min": 0,
-      "max": 3
+      "max": 3,
+      "layer": "core"
     },
     "adoptionCost": {
       "group": "technology",
       "type": "ordinal",
       "min": 0,
-      "max": 3
+      "max": 3,
+      "layer": "core"
     },
     "trialability": {
       "group": "technology",
       "type": "ordinal",
       "min": 0,
-      "max": 2
+      "max": 2,
+      "layer": "core"
     },
     "networkEffects": {
       "group": "technology",
-      "type": "binary"
+      "type": "binary",
+      "layer": "core"
     },
     "standardRequired": {
       "group": "technology",
-      "type": "binary"
+      "type": "binary",
+      "layer": "core"
     },
     "laborEffectType": {
       "group": "technology",
@@ -85,13 +251,47 @@
         "augments",
         "new-tasks-only",
         "none"
-      ]
+      ],
+      "layer": "core"
     },
     "knowledgeBase": {
       "group": "technology",
       "type": "ordinal",
       "min": 0,
-      "max": 2
+      "max": 2,
+      "layer": "core"
+    },
+    "relativeAdvantage": {
+      "group": "technology",
+      "type": "ordinal",
+      "min": 0,
+      "max": 2,
+      "layer": "A",
+      "framework": "Rogers 2003, perceived attributes"
+    },
+    "compatibility": {
+      "group": "technology",
+      "type": "ordinal",
+      "min": 0,
+      "max": 2,
+      "layer": "A",
+      "framework": "Rogers 2003, perceived attributes"
+    },
+    "complexity": {
+      "group": "technology",
+      "type": "ordinal",
+      "min": 0,
+      "max": 2,
+      "layer": "A",
+      "framework": "Rogers 2003, perceived attributes"
+    },
+    "observability": {
+      "group": "technology",
+      "type": "ordinal",
+      "min": 0,
+      "max": 2,
+      "layer": "A",
+      "framework": "Rogers 2003, perceived attributes"
     },
     "originatorType": {
       "group": "origin",
@@ -103,7 +303,8 @@
         "state-military",
         "religious-institution",
         "collective-unattributable"
-      ]
+      ],
+      "layer": "core"
     },
     "originRegion": {
       "group": "origin",
@@ -121,7 +322,8 @@
         "north-america",
         "latin-america",
         "oceania"
-      ]
+      ],
+      "layer": "core"
     },
     "regimeAtOrigin": {
       "group": "origin",
@@ -133,13 +335,17 @@
         "multiethnic-empire",
         "colonial-administration",
         "one-party-authoritarian",
+        "city-state-monarchy",
         "city-state-oligarchy",
+        "temple-state",
         "other"
-      ]
+      ],
+      "layer": "core"
     },
     "statePromotionAtOrigin": {
       "group": "origin",
-      "type": "binary"
+      "type": "binary",
+      "layer": "core"
     },
     "legalProtection": {
       "group": "origin",
@@ -149,7 +355,21 @@
         "patent",
         "privilege-monopoly",
         "secrecy"
-      ]
+      ],
+      "layer": "core"
+    },
+    "arrivalMode": {
+      "group": "origin",
+      "type": "enum",
+      "values": [
+        "trade-in-goods",
+        "migration-of-workers",
+        "publication",
+        "licensing",
+        "copying-espionage",
+        "conquest-colonial"
+      ],
+      "layer": "core"
     },
     "transferMode": {
       "group": "origin",
@@ -162,17 +382,104 @@
         "copying-espionage",
         "conquest-colonial",
         "did-not-spread"
-      ]
+      ],
+      "layer": "core"
+    },
+    "transitionPathway": {
+      "group": "transition",
+      "type": "enum",
+      "values": [
+        "transformation",
+        "reconfiguration",
+        "technological-substitution",
+        "de-alignment-re-alignment"
+      ],
+      "layer": "A",
+      "framework": "Geels and Schot 2007"
+    },
+    "landscapePressures": {
+      "group": "transition",
+      "type": "multi",
+      "values": [
+        "war",
+        "epidemic",
+        "economic-crisis",
+        "demographic-change",
+        "political-revolution",
+        "religious-ideological-movement",
+        "environmental-shock",
+        "disaster"
+      ],
+      "layer": "A",
+      "framework": "Geels 2002"
+    },
+    "cpcClasses": {
+      "group": "classification",
+      "type": "codes",
+      "pattern": "^[A-HY][0-9]{2}[A-Z]$",
+      "layer": "B",
+      "framework": "Cooperative Patent Classification, subclass"
+    },
+    "isicAdopting": {
+      "group": "classification",
+      "type": "codes",
+      "pattern": "^[0-9]{2}$",
+      "layer": "B",
+      "framework": "ISIC Rev. 4 division"
+    },
+    "isicDisplaced": {
+      "group": "classification",
+      "type": "codes",
+      "pattern": "^[0-9]{2}$",
+      "layer": "B",
+      "framework": "ISIC Rev. 4 division"
+    },
+    "hiscoDisplaced": {
+      "group": "classification",
+      "type": "codes",
+      "pattern": "^-?[0-9]-?[0-9]{2}$",
+      "layer": "B",
+      "framework": "HISCO unit group"
+    },
+    "hiscoCreated": {
+      "group": "classification",
+      "type": "codes",
+      "pattern": "^-?[0-9]-?[0-9]{2}$",
+      "layer": "B",
+      "framework": "HISCO unit group"
+    },
+    "wikidataTechnology": {
+      "group": "classification",
+      "type": "code",
+      "pattern": "^Q[1-9][0-9]*$",
+      "layer": "B",
+      "framework": "Wikidata item"
+    },
+    "countryOfOrigin": {
+      "group": "classification",
+      "type": "code",
+      "pattern": "^[A-Z]{3}$",
+      "layer": "B",
+      "framework": "ISO 3166-1 alpha-3, present-day territory"
+    },
+    "countryOfCase": {
+      "group": "classification",
+      "type": "codes",
+      "pattern": "^[A-Z]{3}$",
+      "layer": "B",
+      "framework": "ISO 3166-1 alpha-3, present-day territory"
     },
     "oppositionPresent": {
       "group": "opposition",
-      "type": "binary"
+      "type": "binary",
+      "layer": "core"
     },
     "oppositionIntensity": {
       "group": "opposition",
       "type": "ordinal",
       "min": 0,
-      "max": 4
+      "max": 4,
+      "layer": "core"
     },
     "opponents": {
       "group": "opposition",
@@ -181,13 +488,18 @@
         "workers-craft",
         "workers-unskilled",
         "incumbent-producers",
+        "landowners",
+        "farmers-peasants",
         "professionals",
         "religious-authorities",
         "state-officials",
+        "legislators",
         "consumers-public",
+        "social-movements",
         "intellectuals-press",
         "foreign-rivals"
-      ]
+      ],
+      "layer": "core"
     },
     "oppositionGrounds": {
       "group": "opposition",
@@ -199,8 +511,10 @@
         "doubt-it-works",
         "political-sovereignty",
         "cultural-aesthetic",
-        "cost"
-      ]
+        "cost",
+        "environmental-harm"
+      ],
+      "layer": "core"
     },
     "oppositionOutcome": {
       "group": "opposition",
@@ -211,19 +525,72 @@
         "modified",
         "restricted",
         "blocked"
-      ]
+      ],
+      "layer": "core"
     },
     "oppositionVindicated": {
       "group": "opposition",
       "type": "ordinal",
       "min": 0,
-      "max": 2
+      "max": 2,
+      "layer": "core"
+    },
+    "oppositionForms": {
+      "group": "opposition",
+      "type": "multi",
+      "values": [
+        "publication-speech",
+        "petition",
+        "lawsuit",
+        "lobbying-legislation",
+        "official-ban",
+        "strike-boycott",
+        "demonstration",
+        "machine-breaking",
+        "violence-against-persons"
+      ],
+      "layer": "A",
+      "framework": "Tilly, repertoires of contention; CAMEO protest codes"
+    },
+    "moralFoundations": {
+      "group": "opposition",
+      "type": "multi",
+      "values": [
+        "care",
+        "fairness",
+        "loyalty",
+        "authority",
+        "sanctity",
+        "liberty"
+      ],
+      "layer": "A",
+      "framework": "Graham, Haidt and Nosek 2009"
+    },
+    "advocates": {
+      "group": "opposition",
+      "type": "multi",
+      "values": [
+        "inventor-entrepreneurs",
+        "investors",
+        "workers",
+        "incumbent-producers",
+        "professionals",
+        "religious-authorities",
+        "state-officials",
+        "consumers-public",
+        "intellectuals-press",
+        "scientists",
+        "patrons-philanthropists",
+        "social-movements"
+      ],
+      "layer": "core"
     },
     "stateStanceAtTakeOff": {
       "group": "state",
       "type": "ordinal",
       "min": -2,
-      "max": 2
+      "max": 2,
+      "layer": "core"
     },
     "militaryRole": {
       "group": "state",
@@ -232,83 +599,256 @@
         "none",
         "military-origin",
         "major-military-adoption"
-      ]
+      ],
+      "layer": "core"
     },
     "stateStandardSetting": {
       "group": "state",
-      "type": "binary"
+      "type": "binary",
+      "layer": "core"
     },
     "publicProvision": {
       "group": "state",
-      "type": "binary"
+      "type": "binary",
+      "layer": "core"
+    },
+    "stateInstruments": {
+      "group": "state",
+      "type": "multi",
+      "values": [
+        "information",
+        "authority",
+        "treasure",
+        "organization"
+      ],
+      "layer": "A",
+      "framework": "Hood 1983, NATO"
+    },
+    "technologySpecificLaw": {
+      "group": "state",
+      "type": "binary",
+      "layer": "core"
+    },
+    "taxedOrLicensed": {
+      "group": "state",
+      "type": "binary",
+      "layer": "core"
     },
     "displacedTechnology": {
       "group": "diffusion",
-      "type": "binary"
+      "type": "binary",
+      "layer": "core"
     },
     "incumbentPersisted": {
       "group": "diffusion",
-      "type": "binary"
+      "type": "binary",
+      "layer": "core"
     },
     "crossBorderLagYears": {
       "group": "diffusion",
-      "type": "integer"
+      "type": "integer",
+      "layer": "core"
     },
     "reversal": {
       "group": "diffusion",
-      "type": "binary"
+      "type": "binary",
+      "layer": "core"
     },
     "effectIncumbentEmployment": {
-      "group": "effects",
+      "group": "effects-economic",
       "type": "ordinal",
       "min": -2,
-      "max": 2
+      "max": 2,
+      "layer": "core"
     },
     "effectWages": {
-      "group": "effects",
+      "group": "effects-economic",
       "type": "ordinal",
       "min": -2,
-      "max": 2
+      "max": 2,
+      "layer": "core"
     },
     "effectConsumerAccess": {
-      "group": "effects",
+      "group": "effects-economic",
       "type": "ordinal",
       "min": -2,
-      "max": 2
-    },
-    "effectHealth": {
-      "group": "effects",
-      "type": "ordinal",
-      "min": -2,
-      "max": 2
-    },
-    "effectStateCapacity": {
-      "group": "effects",
-      "type": "ordinal",
-      "min": -2,
-      "max": 2
+      "max": 2,
+      "layer": "core"
     },
     "effectInequality": {
-      "group": "effects",
+      "group": "effects-economic",
       "type": "ordinal",
       "min": -2,
-      "max": 2
-    },
-    "effectEnvironment": {
-      "group": "effects",
-      "type": "ordinal",
-      "min": -2,
-      "max": 2
+      "max": 2,
+      "layer": "core"
     },
     "gainsDistribution": {
-      "group": "effects",
+      "group": "effects-economic",
       "type": "ordinal",
       "min": 0,
-      "max": 2
+      "max": 2,
+      "layer": "core"
+    },
+    "effectProductivity": {
+      "group": "effects-economic",
+      "type": "ordinal",
+      "min": -2,
+      "max": 2,
+      "layer": "core"
+    },
+    "effectPrices": {
+      "group": "effects-economic",
+      "type": "ordinal",
+      "min": -2,
+      "max": 2,
+      "layer": "core"
+    },
+    "effectMarketConcentration": {
+      "group": "effects-economic",
+      "type": "ordinal",
+      "min": -2,
+      "max": 2,
+      "layer": "core"
+    },
+    "effectNewIndustries": {
+      "group": "effects-economic",
+      "type": "ordinal",
+      "min": 0,
+      "max": 2,
+      "layer": "core"
+    },
+    "effectStateCapacity": {
+      "group": "effects-political",
+      "type": "ordinal",
+      "min": -2,
+      "max": 2,
+      "layer": "core"
+    },
+    "effectPowerCentralization": {
+      "group": "effects-political",
+      "type": "ordinal",
+      "min": -2,
+      "max": 2,
+      "layer": "core"
+    },
+    "effectPoliticalParticipation": {
+      "group": "effects-political",
+      "type": "ordinal",
+      "min": -2,
+      "max": 2,
+      "layer": "core"
+    },
+    "newPoliticalActors": {
+      "group": "effects-political",
+      "type": "binary",
+      "layer": "core"
+    },
+    "effectHealth": {
+      "group": "effects-social",
+      "type": "ordinal",
+      "min": -2,
+      "max": 2,
+      "layer": "core"
+    },
+    "effectEnvironment": {
+      "group": "effects-social",
+      "type": "ordinal",
+      "min": -2,
+      "max": 2,
+      "layer": "core"
+    },
+    "effectUrbanization": {
+      "group": "effects-social",
+      "type": "ordinal",
+      "min": -2,
+      "max": 2,
+      "layer": "core"
+    },
+    "effectGenderRoles": {
+      "group": "effects-social",
+      "type": "ordinal",
+      "min": -2,
+      "max": 2,
+      "layer": "core"
+    },
+    "effectSocialMobility": {
+      "group": "effects-social",
+      "type": "ordinal",
+      "min": -2,
+      "max": 2,
+      "layer": "core"
+    },
+    "effectLaborConditions": {
+      "group": "effects-social",
+      "type": "ordinal",
+      "min": -2,
+      "max": 2,
+      "layer": "core"
+    },
+    "effectEducationLiteracy": {
+      "group": "effects-social",
+      "type": "ordinal",
+      "min": -2,
+      "max": 2,
+      "layer": "core"
+    },
+    "effectInformationAccess": {
+      "group": "effects-cultural",
+      "type": "ordinal",
+      "min": -2,
+      "max": 2,
+      "layer": "core"
+    },
+    "effectTraditionalAuthority": {
+      "group": "effects-cultural",
+      "type": "ordinal",
+      "min": -2,
+      "max": 2,
+      "layer": "core"
+    },
+    "culturalDomains": {
+      "group": "effects-cultural",
+      "type": "multi",
+      "values": [
+        "religion-belief",
+        "language-script",
+        "arts-aesthetics",
+        "leisure-entertainment",
+        "time-discipline",
+        "family-intimacy",
+        "identity-nationhood",
+        "knowledge-authority",
+        "everyday-habits"
+      ],
+      "layer": "core"
+    },
+    "culturalHomogenization": {
+      "group": "effects-cultural",
+      "type": "ordinal",
+      "min": -2,
+      "max": 2,
+      "layer": "core"
     },
     "unforeseenConsequence": {
-      "group": "effects",
-      "type": "binary"
+      "group": "effects-general",
+      "type": "binary",
+      "layer": "core"
     }
-  }
+  },
+  "groups": [
+    "timing",
+    "breakthrough",
+    "technology",
+    "origin",
+    "transition",
+    "classification",
+    "opposition",
+    "state",
+    "diffusion",
+    "effects-economic",
+    "effects-political",
+    "effects-social",
+    "effects-cultural",
+    "effects-general"
+  ]
 }

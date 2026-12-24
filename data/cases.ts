@@ -17234,6 +17234,2823 @@ export const cases: Case[] = [
     }
   ]
 },
+  {
+  "id": "cream-separator-danish-cooperative-creameries",
+  "title": "Cream Separator and Danish Cooperative Creameries",
+  "subtitle": "Danish farmers, beginning at Hjedding in 1882, pooled their milk in jointly owned creameries built around steam-driven centrifugal separators and turned Denmark into Britain's leading butter supplier.",
+  "category": "work-and-materials",
+  "theme": "farming-and-food-supply",
+  "scale": "national-government",
+  "reversibility": "hard-to-reverse",
+  "researchStatus": "research-backed-sources-linked",
+  "period": "1878-1914",
+  "periodStartYear": 1878,
+  "geography": "Denmark, beginning in south-west Jutland, with butter shipped to Britain",
+  "primaryLocation": {
+    "label": "Hjedding, near Ølgod, Jutland, Denmark",
+    "latitude": 55.79,
+    "longitude": 8.58,
+    "role": "Site of the cooperative creamery opened in June 1882 whose rules most later Danish cooperatives copied"
+  },
+  "relatedLocations": [
+    {
+      "label": "Copenhagen, Denmark",
+      "latitude": 55.676,
+      "longitude": 12.568,
+      "role": "Where L. C. Nielsen's continuous separator first worked in 1878; home of Burmeister & Wain"
+    },
+    {
+      "label": "Kaslunde, Funen, Denmark",
+      "latitude": 55.43,
+      "longitude": 9.88,
+      "role": "Seven farmers ran a dairy in common here from 1875"
+    },
+    {
+      "label": "Esbjerg, Denmark",
+      "latitude": 55.476,
+      "longitude": 8.459,
+      "role": "Port from which nearly all Danish butter for England was shipped by the early 1890s"
+    },
+    {
+      "label": "Ladelund, near Askov, Denmark",
+      "latitude": 55.47,
+      "longitude": 9.11,
+      "role": "Niels Pedersen's agricultural school, which opened Denmark's first dairy school in 1887"
+    },
+    {
+      "label": "Stockholm, Sweden",
+      "latitude": 59.329,
+      "longitude": 18.069,
+      "role": "Home of Gustaf de Laval, who patented a centrifugal creamer in 1878-1879"
+    }
+  ],
+  "course": {
+    "predevelopment": "Until the 1870s Denmark's export butter came from estates. Farmers from Holstein who bought or leased Danish estates in the 1830s and 1840s brought their dairy methods with them, often through dairymaids from Holstein.[2] Milk was strained into shallow wooden tubs set on cold cellar floors for the cream to rise, and later into deep cans sunk in ice water.[1] Peasant butter came in lots too small to export, and local dealers took it in exchange for groceries at prices below estate butter. In 1879 a Danish peasant with six cows won second prize for salt butter at the International Agricultural Exhibition in London and still could not get the estate price at home.[2]\n\nOverseas grain flooded European markets in the 1870s, and Denmark, with Britain, the Netherlands and Belgium, kept its markets open instead of raising import duties. Danish farmers, who had begun moving from grain toward cattle in the 1860s, finished the shift to dairying in the 1880s.[2] A plan to collect peasant milk at one cooperative dairy was put to the Royal Agricultural Society in 1852, and a dairy at Marslev began buying farmers' milk in 1863, but such dairies failed: with tubs and ice water, cream rose poorly from milk that had been carted.[2]\n\nThe centrifuge removed that obstacle. A German firm built a batch machine in 1877; L. C. Nielsen's continuous separator was working in Copenhagen in 1878, and Burmeister & Wain bought the patent in 1881.[1][2] Gustaf de Laval of Stockholm patented his \"centrifugal creamer\" in several European countries in 1878 and 1879.[3] The first steam-driven separators were sized for the milk of 300 to 400 cows, while the average Danish herd held 6 to 14.[4]",
+    "takeOff": "Estates took up the separator first. Estate dairies bought machines and began buying milk from neighbours, and from about 1880 private investors set up fællesmejerier, creameries that bought milk by contract; Harald Faber, writing in 1918, judged that they often did badly because suppliers had no stake in the milk's condition.[2] Denmark had 90 separators in 1881.[4]\n\nIn the winter of 1881 to 1882 farmers at Hjedding in south-west Jutland met to hire a dairy instructor. The young dairyman Stilling Andersen argued instead for carting all the milk to one creamery, and the meeting agreed to build one if farmers with 400 cows joined.[1][2] Only 300 cows were pledged, because neighbouring owners \"did not think well of this new and untried cooperative scheme\"; Andersen bought their milk on his own account to make up the number.[1] Members bound themselves to deliver all milk not used at home, accepted joint and several liability, paid no cash in, and shared proceeds by milk delivered.[2] The plant cost 8,000 crowns and opened on 10 June 1882, and by the end of its second year every supplier had joined.[1][2] The Hjedding museum calls it the world's first cooperative dairy, but seven farmers at Kaslunde on Funen had run a dairy in common since 1875, dividing the surplus by milk value; nobody copied it.[8][2]\n\nLarge farmers and estate owners gave the movement little support, and the state took no notice of it. As late as 1883 and 1884 agricultural meetings debated whether villages should blend farmers' butter instead of pooling their milk.[2]",
+    "acceleration": "Spread became rapid in the mid-1880s. Danish farmers built 2 cooperative creameries in 1882, then 11, 26, 38, 62, 133 and 217 in the following years, 489 by the end of 1888.[2] The number of separators in Denmark rose from 90 in 1881 to about 2,200 in 1887, and the largest Burmeister & Wain machines grew from 240 kilograms of milk an hour in 1880 to 800 in 1885 while their price fell.[4] Organisers usually waited to build until owners of 300 to 400 cows had signed.[4] They borrowed the capital at 4 percent, repaid it over ten to twenty years, and made each member personally liable in proportion to the cows he entered; members voted by number of cows, or in some societies by its square root.[1]\n\nThe creameries needed trained managers and fair payment. Niels Pedersen opened the first dairy school at Ladelund in 1887, and 43 dairymen attended its first five-month course.[2] N. J. Fjord's \"control\" apparatus, which measured the fat in each supplier's milk, was in use in every creamery by 1893.[1] Suppliers whose cows gave thin milk resisted payment by fat content, and cooperatives adopted it slowly.[4]\n\nExports followed a new route to Britain. A steamship line from Esbjerg to England made that port the shipping point for nearly all Danish butter bound there, and in 1888 the government posted Faber in England as its agent for Danish dairy products.[1] British imports of Danish butter rose from 487,536 hundredweight in 1887 to 876,211 in 1891.[1] Private creameries lost suppliers: when their owners paid too little, farmers built a cooperative and left them without milk.[1]",
+    "stabilization": "By 1900 Denmark had 1,029 cooperative creameries, 266 private collective dairies and 244 estate dairies; by 1914 the figures were 1,168, 196 and 16.[2] Owners of about 80 percent of Danish milch cows supplied a cooperative by 1903.[5] At an 1888 butter show estates took 15 of 16 silver medals; at a 1900 show cooperatives sent 670 of 718 exhibits and took every silver medal.[2] Yearly butter exports rose from about 16,000 tons in 1881 to 1885 to 48,070 tons in 1891 to 1895 and 99,420 tons in 1911 to 1915.[2] In 1900 to 1904 about 90 percent of Danish butter was exported, and butter exports came to roughly 9 percent of Danish GDP.[4] Henriksen, Lampe and Sharp estimate that the separator cut the milk needed per unit of butter by 9 to 20 percent and cooperative management cut it by about 5 percent more.[4]\n\nCooperatives paid a smallholder delivering one gallon the same price as a large farmer delivering hundreds.[2] Faber estimated that a typical 70-acre peasant farm went from 8 cows and 110 pounds of butter per cow before 1882 to 11 cows and 200 pounds each, sold at full market price, with skim milk returned to feed pigs.[2] Rural labourers and the poor, who had often received milk with their wages, found whole milk hard to get once creameries absorbed it.[2]\n\nFaber called the spread of tuberculosis through mixed skim milk returned to the farms \"the principal objection to the co-operative dairy system\"; Bernhard Bang's work had shown that the milk could infect calves and pigs. Creameries had already begun heating cream to improve flavour, rising from 11 percent of dairies in 1892 to 97.5 percent in 1897, and a law of 1898 required dairies to heat returned skim milk and buttermilk to 85°C.[2] Ireland's cooperative creameries spread less widely; Kevin O'Rourke attributes the gap to political conflict over land reform and constitutional questions, not to Catholicism.[6]"
+  },
+  "questionsForPresent": [
+    "Danish smallholders could use a machine sized for 300 cows only by pooling their milk under binding delivery contracts. When a new technology's efficient scale exceeds what small producers own, which ownership rules let them use it without selling out to whoever owns the machine?[4][5]",
+    "Mixing milk from many farms spread tuberculosis until a voluntary practice adopted for flavour was made compulsory in 1898. Which risks of pooled supply chains today are still waiting for a fix that someone has adopted for a different reason?[2]",
+    "Historians disagree whether peasant cooperatives or German-speaking estate owners deserve credit for Danish dairying. How much should present-day development policy rest on either account?[7]"
+  ],
+  "caution": "The dates and rules of the Hjedding creamery, the yearly count of new cooperatives, the export figures and the 1898 pasteurisation law rest on Faber's 1918 book and Georgeson's 1893 report.[1][2] Faber was the Danish government's agent for promoting its dairy products in England, and his book argues for cooperation.[1][2] Georgeson's figure of 1,000 to 1,500 cooperatives in 1893 was his own estimate, higher than the 1,029 Faber reports for 1900.[1][2] The split of productivity gains between the separator and cooperative ownership is an econometric estimate from a sample of creameries.[4] Historians disagree about why cooperatives won. Henriksen stresses their fit for overcoming lock-in and hidden milk quality, O'Rourke stresses Danish social homogeneity, and Lampe and Sharp credit landed elites with laying the groundwork.[5][6][7]",
+  "uncertaintyNotes": "Faber's 1914 survey dates cooperatives by founding year, but some began as private creameries and converted later, and 17 did not answer, so the founding counts are approximate.[2] Faber gives yearly butter exports for 1881 to 1885 as 16,630 tons in his text and 15,630 in his appendix table.[2] Faber names L. C. Nielsen as the builder of the first continuous separator; The scanned text of Georgeson's report reads \"P. Melsen\", probably a misreading of Nielsen, and dates the machine's first successful use in Copenhagen to 1878.[1][2] How many creameries used steam-driven separators in each year, as against hand separators or older setting methods, is not settled by these sources.[1][4]",
+  "sources": [
+    {
+      "citation": "C. C. Georgeson, *Report on the Dairy Industry of Denmark*, U.S. Department of Agriculture, Bureau of Animal Industry, Bulletin No. 5 (Washington: Government Printing Office, 1893), 9, 15-19, 25-26, 95-100, 128-130.",
+      "url": "https://archive.org/details/bullbai005",
+      "note": "Primary source. A US agricultural official's survey of Danish dairying covering older setting methods, separators, the founding and rules of the first cooperative, Fjord's tester, Esbjerg shipping, British imports of Danish butter, and the government agent in England."
+    },
+    {
+      "citation": "Harald Faber, *Co-operation in Danish Agriculture: An English Adaptation of \"Andelsbevægelsen i Danmark\" by H. Hertel* (London: Longmans, Green and Co., 1918), 31-49, 170.",
+      "url": "https://archive.org/details/cu31924013741305",
+      "note": "Primary source. Account by the Danish government's agricultural commissioner in London of the Hjedding and Kaslunde dairies, yearly foundings, dairy counts for 1900-1914, butter shows, exports, smallholder gains, and the 1898 pasteurisation law."
+    },
+    {
+      "citation": "Gustaf de Laval, \"Centrifugal Creamer,\" US Patent 247,804, filed July 31, 1879, issued October 4, 1881.",
+      "url": "https://patents.google.com/patent/US247804A/en",
+      "note": "Primary source. De Laval's patent for a continuous centrifugal cream separator, listing earlier patents in England, France, Belgium and Italy in 1878-1879."
+    },
+    {
+      "citation": "Ingrid Henriksen, Markus Lampe and Paul Sharp, \"The Role of Technology and Institutions for Growth: Danish Creameries in the Late Nineteenth Century,\" Discussion Paper 10-32, Department of Economics, University of Copenhagen, 2010; published in *European Review of Economic History* 15, no. 3 (2011): 475-493.",
+      "url": "https://econpapers.repec.org/paper/kudkuiedp/1032.htm",
+      "note": "Separator capacity, herd sizes, separator counts for 1881 and 1887, cooperative organising practice, resistance to fat-based payment, and estimates of productivity gains from the separator and from cooperative ownership."
+    },
+    {
+      "citation": "Ingrid Henriksen, \"Avoiding Lock-in: Cooperative Creameries in Denmark, 1882-1903,\" *European Review of Economic History* 3, no. 1 (1999): 57-78.",
+      "url": "https://doi.org/10.1017/S1361491699000039",
+      "note": "Supports that owners of about 80 percent of Danish milch cows supplied cooperatives by 1903 and the argument that cooperatives suited the problems of lock-in and asymmetric information."
+    },
+    {
+      "citation": "Kevin H. O'Rourke, \"Culture, Conflict and Cooperation: Irish Dairying Before the Great War,\" *Economic Journal* 117, no. 523 (2007): 1357-1379.",
+      "url": "https://doi.org/10.1111/j.1468-0297.2007.02086.x",
+      "note": "Supports the comparison of Danish and Irish creamery cooperation and the attribution of Ireland's lower rate to political conflict over land, not religion."
+    },
+    {
+      "citation": "Markus Lampe and Paul Sharp, *A Land of Milk and Butter: How Elites Created the Modern Danish Dairy Industry* (Chicago: University of Chicago Press, 2018).",
+      "url": "https://doi.org/10.7208/chicago/9780226549644.001.0001",
+      "note": "Supports the interpretation that German-speaking landed elites, rather than peasant cooperatives alone, set off the development that led to the cooperatives of 1882."
+    },
+    {
+      "citation": "Vardemuseerne, \"Hjedding Andelsmejeri,\" museum record, accessed 2026.",
+      "url": "https://vardemuseerne.dk/museum/hjedding-andelsmejeri/",
+      "note": "The regional museum that keeps the Hjedding creamery describes it as the world's first cooperative dairy, showing how the claim is presented today."
+    }
+  ]
+},
+  {
+  "id": "groundnut-scheme-tanganyika",
+  "title": "Mechanized Groundnut Farming, Tanganyika",
+  "subtitle": "Britain's Ministry of Food, the United Africa Company and then the Overseas Food Corporation sent war-surplus tractors to clear 3.21 million acres of Tanganyikan bush for margarine groundnuts, cleared under a tenth of it, and wrote off about £36 million in 1951.",
+  "category": "work-and-materials",
+  "theme": "farming-and-food-supply",
+  "scale": "national-government",
+  "reversibility": "reversible-with-cost",
+  "researchStatus": "research-backed-sources-linked",
+  "period": "1946-1955",
+  "periodStartYear": 1946,
+  "geography": "Tanganyika Territory (now mainland Tanzania): Kongwa in Central Province, Urambo in Western Province and Nachingwea in Southern Province, run from London by the Ministry of Food",
+  "primaryLocation": {
+    "label": "Kongwa, Tanganyika (now Dodoma Region, Tanzania)",
+    "latitude": -6.2,
+    "longitude": 36.42,
+    "role": "First site cleared and the scheme's headquarters in the field"
+  },
+  "relatedLocations": [
+    {
+      "label": "Urambo, Tanganyika (now Tabora Region, Tanzania)",
+      "latitude": -5.07,
+      "longitude": 32.05,
+      "role": "Western Province site; a planned scheme town, later a tobacco area"
+    },
+    {
+      "label": "Nachingwea, Tanganyika (now Lindi Region, Tanzania)",
+      "latitude": -10.38,
+      "longitude": 38.77,
+      "role": "Southern Province site; later tenant farming schemes"
+    },
+    {
+      "label": "Dar es Salaam, Tanganyika",
+      "latitude": -6.82,
+      "longitude": 39.28,
+      "role": "Port through which men and machinery arrived"
+    },
+    {
+      "label": "London, United Kingdom",
+      "latitude": 51.5074,
+      "longitude": -0.1278,
+      "role": "Ministry of Food, Overseas Food Corporation and Parliament"
+    }
+  ],
+  "course": {
+    "predevelopment": "In 1946 Britain imported 90 percent of the edible oils and fats it used, and ministers met repeatedly in early 1946 about falling stocks during a worldwide shortage.[1] That spring Frank Samuel, managing director of the United Africa Company (UAC), a subsidiary of Unilever, flew over Tanganyika looking for new sources of oil, and on his return proposed to the Minister of Food, John Strachey, that the British state grow groundnuts (peanuts) on a vast scale on land he took to be empty.[1] Samuel enlarged a smaller proposal he had asked for from Tanganyika's Director of Agriculture, R. W. R. Miller.[1]\n\nThe government sent a mission led by John Wakefield, an agronomist with 18 years in Tanganyika. After nine weeks in East Africa it reported in September 1946, enlarging the plan to 3.21 million acres in 107 mechanized units of 30,000 acres each, mostly at three sites in Tanganyika's Central, Western and Southern provinces, with 27 units planned for Kenya and Northern Rhodesia.[1] Hogendorn and Scott found no larger fields ever put under cultivation.[2] The mission wrote that 'nothing but the most highly mechanised methods, on a vast scale never previously envisaged' would relieve the food shortage, forecast 600,000 to 800,000 tons of nuts a year from 1950, and dropped the idea of a pilot project.[1] Tanganyika was one of Britain's poorest territories: whole regions had no roads, and tsetse flies made large areas uninhabitable for people and cattle.[1] The planners chose 'uninhabited, tsetse-infected and waterless areas' so as not to deal with existing African land use.[1]",
+    "takeOff": "On 25 November 1946 Strachey told the House of Commons that the full project would be owned and financed by the government, probably through a state corporation, and that he had asked the UAC to act as managing agents in the meantime; work had to start early in 1947 to reap a crop in the 1947-48 season.[4] The Cabinet approved the plan in January 1947, the White Paper (Cmd. 7030) set capital costs at £24 million against annual savings of £10 million, and the first ships carrying men and machinery landed in February.[1] The Ministry of Food ran the scheme; the Colonial Office and the Tanganyika government were bypassed as too slow.[1] Strachey called it 'Operation Groundnuts', the Conservative MP Charles Ponsonby backed its 'battle of mechanised science against the forces of nature', and more than 100,000 people applied for about 1,250 posts for Europeans.[1]\n\nIn 1946 Colonial Office agronomists wrote that East Africa would hardly offer very large blocks of land uniform enough for mechanized farming.[1] The Governor of Tanganyika advised against Kongwa, local people called the area the 'country of perpetual drought', and rainfall records put it below the minimum groundnuts need; Wakefield's team chose it after digging one-fortieth of an acre of an African groundnut field.[1] C. J. P. Ionides, the game warden near Nachingwea, objected to clearing an area he said held thousands of elephants and was dismissed by the OFC's chairman, Leslie Plummer.[1] African workers on the scheme struck in 1947, and the strike was put down by force.[1]",
+    "acceleration": "By the end of October 1947, 366 heavy tractors with bulldozer blades had reached Tanganyika; Strachey told the Commons they were military surplus, that only 100 were working on 1 September and 131 by the end of October, and that spare parts and a repair organization were hard to find.[6] On 6 November 1947 he reported 15,000 acres flattened, against 150,000 hoped for the 1948 crop, and 5,000 Africans at work.[5] Presenting the Overseas Resources Development Bill, which created the Overseas Food Corporation (OFC) with Exchequer advances of up to £50 million, he read from his wartime diary: 'What could not be done if an expedition of this scope could be fitted out' to develop Africa.[5]\n\nIn the field, thorn bush 15 feet high grew over a mass of rubbery roots; up to 75 percent of the tractors were out of action at times; Sherman tanks refitted by Vickers as 'Shervicks' cost more than the Caterpillar bulldozers they replaced; and Kongwa's soil baked so hard in the dry season that it wore out ploughshares in five hours.[1] An official review in late 1947 found that only 5 percent of the year's planned clearing was done while spending had doubled.[1] The OFC took over from the UAC on 1 April 1948.[1] On 14 March 1949 the Conservative Harry Crookshank told the Commons that the 1948 crop averaged 540 lb an acre against the 750 lb assumed, and that about twice the £10.5 million budgeted for two years had been spent; Strachey replied that about 50,000 acres were under cultivation, mostly at Kongwa, that the Treasury had advanced £20 million, and that reconditioning war-worn tractors in the bush had been a real error.[7] In 1949 the OFC dropped the Kenyan and Rhodesian units.[1]",
+    "stabilization": "A working party sent to Kongwa in the summer of 1950 recommended abandoning large-scale mechanized groundnut production, and late in 1950 the OFC stated that 'the original aims of the scheme have proved incapable of fulfillment'; the final trigger was that the corporation was about to exceed its statutory borrowing limit of £55 million.[1] A White Paper, Cmd. 8125, followed in January 1951.[8] On 20 February 1951 the Minister of Food, Maurice Webb, told the Commons the original plans had 'proved to be beyond attainment', wrote off £35,653,000, and replaced them with an experimental scheme of up to 24,000 acres at Kongwa, about 60,000 at Urambo and smaller plantings in the south, using more hand labour.[9] Under 7 percent of the planned area had been cleared, nine-tenths of that was out of cultivation by 1955, and the scheme had imported more groundnuts as seed than it harvested.[1]\n\nRizzo shows the colonial administration and the scheme's managers fighting over control of the labour market, and Southern Province peasants taking wage work when harvests failed and leaving when they did not.[3][1] Around Nachingwea about eighty men built capital from wages and trade with the new towns; around Kongwa, Gregory Maddox argues, the scheme's labour demand deepened Gogo famines in 1947 and 1949-50.[1] By 1958 Kongwa's cleared land was a cattle ranch, Urambo grew flue-cured tobacco, and Nachingwea's land went into tenant schemes run from 1955 by the Tanganyika Agricultural Corporation; seven of independent Tanzania's 23 settlement schemes in 1966 sat on former groundnut land.[1] In Britain the Conservatives made the scheme their 1950 example of 'socialist mismanagement'; that account blamed public ownership and passed over the UAC, the private firm that proposed the scheme and ran its first year.[1]"
+  },
+  "questionsForPresent": [
+    "When a government commits to a crop or technology at full scale without a pilot, as the Wakefield mission chose in 1946, who inside the system can stop it once warnings start to arrive?[1]",
+    "Planners in 1946 chose land they called empty and waterless to avoid dealing with the people who used it; how do large land projects today learn what local farmers already know about rainfall and soil?[1]",
+    "Wage work on a failed project left some Nachingwea traders richer and, by one argument, Gogo households hungrier; how should the effects of a failed project be counted, and by whom?[1][3]"
+  ],
+  "caution": "The plan's figures, the tractor counts, the acreage cleared by 1947 and 1949, the yields and the £35,653,000 write-off are documented in ministers' statements to Parliament.[5][6][7][9] The account of field conditions, the warnings ignored and the strike of 1947 rests on Esselborn's synthesis of the White Papers, OFC reports, Alan Wood's 1950 memoir The Groundnut Affair and the official history.[1] Wood was the OFC's former head of information and wrote for a popular audience, so details drawn from him are one participant's account.[1] Interpretations differ on what the scheme did to Africans: Maddox links it to famine and impoverishment among the Gogo near Kongwa, while Rizzo argues that Southern Province peasants used its wage work to secure food.[1][3]",
+  "uncertaintyNotes": "The date of abandonment depends on the step counted: the working party's recommendation in 1950, the OFC's admission late that year, the White Paper of January 1951, or Webb's bill of February 1951.[1][8][9] Totals for land cleared differ between sources because some 'cleared' acres were felled but not rooted, and some were grassland that needed only ploughing.[1][9] The strike of 1947 is known here only through secondary sources, without its dates or the number of workers involved.[1] The sources reached do not give African wage rates.[1] Strachey gave the OFC's Exchequer advance limit as £50 million in 1947, while Esselborn gives a £55 million borrowing limit in the founding law; the difference may lie in short-term borrowing, which the sources reached do not settle.[1][5] How much the scheme added to Gogo famines, as against drought and earlier colonial labour policy, remains disputed.[1][3]",
+  "sources": [
+    {
+      "citation": "Stefan Esselborn, \"Environment, Memory, and the Groundnut Scheme: Britain's Largest Colonial Agricultural Development Project and Its Global Legacy,\" *Global Environment* 6, no. 11 (2013): 58-93, https://doi.org/10.3197/ge.2013.061104.",
+      "url": "https://web.archive.org/web/20160826062659/http://whpress.co.uk/GE/Articles/Esselborn.pdf",
+      "note": "Peer-reviewed article (archived copy of the publisher's PDF) synthesizing Cmd. 7030, Cmd. 7314, Cmd. 8125, OFC annual reports, Hansard, Wood and the official history: Samuel's proposal, the Wakefield mission, the plan's scale and forecasts, ignored warnings, machinery and soil failures, the 1947 strike, the OFC's takeover and limits, the outcome, African experiences and the sites' later uses."
+    },
+    {
+      "citation": "J. S. Hogendorn and K. M. Scott, \"The East African Groundnut Scheme: Lessons of a Large-Scale Agricultural Failure,\" *African Economic History* 10 (1981): 81-115.",
+      "url": "https://doi.org/10.2307/3601296",
+      "note": "Peer-reviewed economic history; only its opening page was read, cited for the plan's 3,210,000 acres in 30,000-acre fields, the largest ever put under cultivation, and its force of heavy tractors."
+    },
+    {
+      "citation": "Matteo Rizzo, \"What Was Left of the Groundnut Scheme? Development Disaster and Labour Market in Southern Tanganyika 1946-1952,\" *Journal of Agrarian Change* 6, no. 2 (2006): 205-238.",
+      "url": "https://doi.org/10.1111/j.1471-0366.2006.00120.x",
+      "note": "Peer-reviewed article, cited from its abstract only, for the conflict between the colonial state and scheme managers over labour market control and how Southern Province peasants adjusted their participation in wage work."
+    },
+    {
+      "citation": "John Strachey, statement on the African groundnuts production scheme, House of Commons Debates, 25 November 1946, vol. 430, cols. 1262-1266.",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1946/nov/25/african-groundnuts-production-scheme",
+      "note": "Primary source. The Minister of Food announces state ownership and finance, the UAC as interim managing agent, and the need to start work early in 1947 for a 1947-48 crop."
+    },
+    {
+      "citation": "John Strachey and others, debate on the Overseas Resources Development Bill, second reading, House of Commons Debates, 6 November 1947, vol. 443, cols. 2020-2044 (passages cited).",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1947/nov/06/overseas-resources-development-bill",
+      "note": "Primary source. Strachey reports 15,000 acres cleared against 150,000 hoped for, war-surplus tractors, 5,000 African workers and the OFC's £50 million advance limit, and reads his North Africa diary."
+    },
+    {
+      "citation": "Harry Mackeson and John Strachey, oral answers, \"African Groundnuts Scheme,\" House of Commons Debates, 10 November 1947, vol. 444.",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1947/nov/10/african-groundnuts-scheme",
+      "note": "Primary source. Strachey states that 366 heavy tractors had arrived by the end of October 1947, of which 100 were working on 1 September and 131 by the end of October, and that spares and repairs were the obstacle."
+    },
+    {
+      "citation": "Harry Crookshank, John Strachey and others, debate on the East African groundnut scheme, Committee of Supply, House of Commons Debates, 14 March 1949, vol. 462, cols. 1747-1866.",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1949/mar/14/east-african-groundnut-scheme",
+      "note": "Primary source. Crookshank on the 540 lb yield against 750 lb and spending at twice the budget; Strachey on about 50,000 acres under cultivation, £20 million advanced and the error of reconditioning tractors in the bush."
+    },
+    {
+      "citation": "Nigel Fisher and Maurice Webb, written answer, \"Groundnuts Scheme,\" House of Commons Debates, 29 January 1951, vol. 483, cols. 71-72W.",
+      "url": "https://api.parliament.uk/historic-hansard/written-answers/1951/jan/29/groundnuts-scheme",
+      "note": "Primary source. Asked about abandoning the scheme and writing off £36 million, the Minister of Food refers to the White Paper just published with the Colonial Secretary."
+    },
+    {
+      "citation": "Maurice Webb, Harry Crookshank and others, debate on the Overseas Resources Development Bill, second reading, House of Commons Debates, 20 February 1951, vol. 484.",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1951/feb/20/overseas-resources-development-bill",
+      "note": "Primary source. Webb says the original plans proved beyond attainment, writes off £35,653,000 and sets out the experimental acreages at Kongwa, Urambo and the Southern Province; Crookshank moves the Conservative amendment."
+    }
+  ]
+},
+  {
+  "id": "vernalization-lysenko-soviet-agriculture",
+  "title": "Vernalization in Soviet agriculture",
+  "subtitle": "Trofim Lysenko's seed-chilling and seed-soaking method was ordered onto millions of hectares of collective farms without controlled trials, and with Stalin's backing Lysenko used it to rise to command of Soviet biology until the Academy of Sciences removed him in 1965.",
+  "category": "work-and-materials",
+  "theme": "farming-and-food-supply",
+  "scale": "national-government",
+  "reversibility": "reversible-with-cost",
+  "researchStatus": "research-backed-sources-linked",
+  "period": "1929-1965",
+  "periodStartYear": 1929,
+  "geography": "Soviet Union, chiefly Ukraine (Odessa) and Moscow, with earlier work in Azerbaijan, Leningrad, Ohio and Germany",
+  "primaryLocation": {
+    "label": "Odessa, Ukrainian SSR",
+    "latitude": 46.48,
+    "longitude": 30.73,
+    "role": "Odessa Institute of Genetics and Breeding, where Lysenko's department of vernalization was set up in 1929"
+  },
+  "relatedLocations": [
+    {
+      "label": "Ganja (Gandzha), Azerbaijan",
+      "latitude": 40.68,
+      "longitude": 46.36,
+      "role": "Breeding station where Lysenko ran his first chilling experiments, 1926-1928"
+    },
+    {
+      "label": "Leningrad (St Petersburg)",
+      "latitude": 59.94,
+      "longitude": 30.31,
+      "role": "Site of the January 1929 All-Union genetics and breeding congress, chaired by Vavilov"
+    },
+    {
+      "label": "Moscow",
+      "latitude": 55.75,
+      "longitude": 37.62,
+      "role": "Site of the August 1948 VASKhNIL session at the Ministry of Agriculture"
+    },
+    {
+      "label": "Gorki Leninskie, near Moscow",
+      "latitude": 55.51,
+      "longitude": 37.77,
+      "role": "Lysenko's experimental farm, investigated by a state commission in 1965"
+    },
+    {
+      "label": "Ohio, United States",
+      "latitude": 39.96,
+      "longitude": -83.0,
+      "role": "Where John Klippart described chilling winter wheat for spring sowing in 1857"
+    }
+  ],
+  "course": {
+    "predevelopment": "John H. Klippart, corresponding secretary of the Ohio State Board of Agriculture, reported in 1857, and repeated in his 1860 book The Wheat Plant, that to 'convert winter into spring wheat' farmers soaked and sprouted the seed, froze it, and kept it frozen until spring sowing.[1][2] In Germany Gustav Gassner chilled cereal seedlings in the laboratory in 1918.[2] At Nikolai Vavilov's Institute of Applied Botany, the physiologist N. A. Maksimov had germinated winter cereals in the cold since 1923, on Vavilov's instructions, to protect seed from northern winters.[3]\n\nTrofim Lysenko, an agronomist from a Ukrainian peasant family, worked at a breeding station at Gandzha in Azerbaijan.[6] An August 1927 Pravda feature by the journalist Fedorovich made him known as the 'barefoot professor' who grew peas in winter fields.[3] Studying sowing dates in 1926 to 1928, he found that winter cereals sown in spring would ear after the seed was chilled, and published the results in 1928 as a monograph of the Azerbaijan station.[3] He named the treatment iarovizatsiia, rendered in English as vernalization.[4] At the All-Union Congress of Genetics, Selection and Breeding in Leningrad in January 1929, chaired by Vavilov, Maksimov said Lysenko's results were 'not anything new in principle.'[3][4] Lysenko is often named as the discoverer of vernalization, but Whyte's 1948 review and Medvedev's history both show the effect had been described decades earlier; the name and Lysenko's later claims for it were new.[2][3]\n\nThe method arrived during a grain crisis. About five million hectares of winter wheat perished, chiefly in Ukraine, in the winter of 1927 to 1928, and about seven million in 1928 to 1929, as party leaders struggled to collect enough cheap grain to feed the cities.[4]",
+    "takeOff": "In the spring of 1929 Lysenko's father soaked 48 kilograms of winter wheat, kept it in a snowbank, and sowed it in spring.[4] He harvested 24 centners per hectare, which the first press report inflated to over 30.[3] A commission of the Ukrainian Commissariat of Agriculture endorsed the result, and the Commissariat announced in the press that winter-killing had been solved before its production tests had even begun.[4] It ordered 1,000 one-hectare tests for spring 1930, and the Ukrainian and Union commissariats set up a department of vernalization for Lysenko at the Odessa Institute of Genetics and Breeding in 1929.[3][4]\n\nIn 1930, at the height of collectivization, Lysenko claimed that 900 farms tried vernalization on 342 hectares; most trials were spoiled, and he shifted from chilling winter wheat to moistening spring wheat before sowing.[4] Treated winter varieties had given lower yields.[3] In July 1931 Commissar of Agriculture Iakovlev decreed mass trials for 1932, ordered agronomists to follow Lysenko 'without demur,' and gave him a journal, the Bulletin of Vernalization.[4] In October 1931 Iakovlev called for trials 'on a scale of at least hundreds of thousands of hectares.'[4] Lysenko claimed 200,000 vernalized hectares in 1933.[4]\n\nThe breeders Petr Lisitsyn and Andrei Sapegin warned in Sel'skokhoziaistvennaia gazeta on 11 November 1929 that the method needed full testing first.[6] Maksimov was nearly the only scientist to criticize Lysenko's work in 1929 to 1931; he was briefly arrested, banished to Saratov, and in 1934 recanted.[3] Most other critics conceded vernalization's practical value in print and argued only about its theory.[4]",
+    "acceleration": "In February 1935, at the Second All-Union Congress of Shock Collective Farmers, Lysenko told Stalin and the government that kulaks and saboteurs had whispered to peasants, 'Don't soak the seeds. It will ruin them.' Stalin called out, 'Bravo, comrade Lysenko, bravo!'[3][4] Lysenko announced that vernalization would add 15 million poods (270,000 tonnes) of grain in 1935, multiplying his own estimate of 7 to 8 poods per hectare by the 2,000,000 hectares officials had decreed, without controlled trials.[4] He became director of the Odessa institute in 1934, and Vavilov lost the presidency of the Lenin All-Union Academy of Agricultural Sciences (VASKhNIL) in 1935.[6] In February 1936 the Central Committee and the Council of People's Commissars decreed that almost 5,000,000 hectares be sown with vernalized seed that spring.[4] Lisitsyn asked in print where Lysenko's analysis of failures was, comparing his lists of successful farms to Roman priests who posted thanks from sailors who came home safely.[4]\n\nTwelve of VASKhNIL's 52 academicians were shot in 1936 to 1938.[6] In June 1939 Lysenko and his theorist Isaak Prezent complained to Molotov about Vavilov's statements; Vavilov was arrested in 1940 and died of starvation in prison in early 1943.[6] A speaker at the 1948 VASKhNIL session put the area sown with vernalized seed in 1940 at 13,000,000 hectares.[5] Medvedev, however, found that vernalization of spring grain fell off sharply before the war, and Lysenko himself stopped promoting it.[3]\n\nFrom 31 July to 7 August 1948 about 700 people attended a VASKhNIL session in Moscow.[6] Stalin had reviewed Lysenko's opening report, 'The Situation in Biological Science'; of 56 speakers only 8 defended genetics.[6] In his closing remarks Lysenko announced: 'The Central Committee of the Party examined my report and approved it.'[5]",
+    "stabilization": "On 23 August 1948 the higher-education minister Sergei Kaftanov ordered the dismissal of opponents of Lysenko's 'Michurinist' biology; 127 teachers, 66 of them professors, lost their posts that autumn, and the geneticist Strunnikov estimated that several thousand people were dismissed or demoted in all.[6] Genetic research in the Soviet Union stopped until the mid-1960s.[7] The February 1947 Central Committee plenum had called for vernalization to return where it had worked before the war, and a 1948 target of 7,000,000 hectares was announced, but Joravsky found that few farmers resumed it.[4][5] Grain yields stayed low whether farmers were forced to vernalize, as in the 1930s, or only urged to, as in the late 1940s.[4] Medvedev lists the costs: the soaked seed could overheat and be lost, sowing costs doubled, and without a late-summer drought vernalization lowered yields.[3]\n\nAfter Stalin died in 1953, Nikita Khrushchev kept Lysenko as an adviser; in 1955 more than 300 scientists signed a letter against his control, and he lost the VASKhNIL presidency.[6] In June 1964 the Academy of Sciences rejected his ally Nuzhdin, 126 votes to 22 or 24, after the physicist Andrei Sakharov spoke against him.[3] The Central Committee removed Khrushchev on 14 October 1964.[3] In February 1965 the Academy accepted Lysenko's resignation as director of its Institute of Genetics.[3] A commission of the Academy and the Ministry of Agriculture found falsified data at his Gorki Leninskie experimental farm, and a joint resolution declared his recommendations erroneous and economically harmful.[3] The journal Genetika began publication in September 1965.[3] Of Lysenko's theory of plant development, only the term vernalization survived in plant physiology, in a narrowed sense.[4]"
+  },
+  "questionsForPresent": [
+    "When a government faces a crop failure, what evidence should it require before ordering an untested farm technique onto millions of hectares?[4]",
+    "How can scientists who doubt a politically favoured method report negative results when officials treat doubt as disloyalty?[3][6]",
+    "Who should pay, and who should answer, for losses that farms suffered by following official instructions that later proved wrong?[3]"
+  ],
+  "caution": "The dates of the decrees, the 1948 session and Lysenko's 1965 removal are established in published records and in Medvedev's documentary history.[3][5][6] The hectare figures for vernalized sowing come from Lysenko, his allies and Soviet decrees, and show what was ordered or claimed, not what farms actually did.[4][5] The judgement that vernalization did not raise yields rests on Medvedev's summary of experimental data and Joravsky's reading of yield series; neither gives a national controlled comparison.[3][4] Medvedev wrote as a Soviet biologist and an open opponent of Lysenko.[3] Siegelbaum argues that the late-Stalin science disputes were less clear-cut than a contest between ideology and true science.[7]",
+  "uncertaintyNotes": "No source consulted gives a reliable estimate of the grain gained or lost through vernalization in any year.[3][4] Accounts differ on whether Lysenko directed his father's 1929 trial or heard of it afterwards.[3][4] How much of the 13,000,000 hectares claimed for 1940 was actually treated, and how quickly farms dropped the practice before 1941, is not settled.[3][5] The full number of scientists dismissed after August 1948 rests on estimates.[6]",
+  "sources": [
+    {
+      "citation": "John H. Klippart, The Wheat Plant: Its Origin, Culture, Growth, Development, Composition, Varieties, Diseases, etc. (Cincinnati: Moore, Wilstach, Keys & Co., 1860), 551-552.",
+      "url": "https://archive.org/details/wheatplantitsori00klip",
+      "note": "Primary source. Klippart's description of converting winter into spring wheat by germinating and freezing the seed before spring sowing."
+    },
+    {
+      "citation": "R. O. Whyte, 'History of Research in Vernalization,' in Vernalization and Photoperiodism: A Symposium, ed. A. E. Murneek and R. O. Whyte (Waltham, MA: Chronica Botanica, 1948), 1-38.",
+      "url": "https://archive.org/details/dli.ernet.6418",
+      "note": "Contemporary scientific review of earlier seed-chilling work by Klippart (1857) and Gassner (1918) and of Lysenko's Odessa technique."
+    },
+    {
+      "citation": "Zhores A. Medvedev, The Rise and Fall of T. D. Lysenko, trans. I. Michael Lerner (New York: Columbia University Press, 1969), 11-17, 214-223, 233-239.",
+      "url": "https://archive.org/details/rise-and-fall-of-td-lysenko",
+      "note": "Gandzha, the 1928 monograph, Maksimov's priority, the 1929 father's trial, the 1935 'Bravo' speech, the costs of vernalization, the 1964 Academy vote, Khrushchev's removal and Lysenko's 1965 dismissal and the commission's findings."
+    },
+    {
+      "citation": "David Joravsky, The Lysenko Affair (Cambridge, MA: Harvard University Press, 1970), 59-61, 80-85, 92, 98, 101, 111, 133, 146, 197.",
+      "url": "https://archive.org/details/the-lysenko-affair",
+      "note": "Winter-kill losses of 1927-29, the Ukrainian commissariat's tests, Iakovlev's 1931 decrees, the hectare decrees of 1935-36, Lisitsyn's critique, the 1947 resolutions and the judgement that yields stayed low."
+    },
+    {
+      "citation": "Lenin Academy of Agricultural Sciences of the U.S.S.R., The Situation in Biological Science: Proceedings of the Lenin Academy of Agricultural Sciences of the U.S.S.R., Session July 31-August 7, 1948, Verbatim Report (Moscow: Foreign Languages Publishing House, 1949), 509, 605.",
+      "url": "https://archive.org/details/thesituationinbiologicalscience",
+      "note": "Primary source. S. F. Demidov's figures of 13,000,000 vernalized hectares in 1940 and 7,000,000 planned for 1948, and Lysenko's statement that the Central Committee approved his report."
+    },
+    {
+      "citation": "Svetlana A. Borinskaya, Andrei I. Ermolaev and Eduard I. Kolchinsky, 'Lysenkoism Against Genetics: The Meeting of the Lenin All-Union Academy of Agricultural Sciences of August 1948, Its Background, Causes, and Aftermath,' Genetics 212, no. 1 (2019): 1-12.",
+      "url": "https://doi.org/10.1534/genetics.118.301413",
+      "note": "Lysenko's background, the 1929 warning by Lisitsyn and Sapegin, the 1936-38 executions, Vavilov's arrest and death, the 1948 session and dismissals, the 1955 letter and Lysenko's loss of support in 1964."
+    },
+    {
+      "citation": "Lewis Siegelbaum, 'Lysenkoism in Biology,' Seventeen Moments in Soviet History (Michigan State University), accessed December 2026.",
+      "url": "https://soviethistory.msu.edu/1947/lysenkoism-in-biology/",
+      "note": "Halt to Soviet genetic research until the mid-1960s and the argument that late-Stalin science disputes were not a simple clash of ideology and science."
+    }
+  ]
+},
+  {
+  "id": "newcomen-engine-mine-drainage",
+  "title": "Newcomen's Engine in the Mines",
+  "subtitle": "Thomas Newcomen and John Calley's atmospheric engine began pumping a coal mine near Dudley Castle in 1712, was licensed by Savery's patent holders until 1733, and by 1775 drained hundreds of British collieries and Cornish tin and copper mines.",
+  "category": "work-and-materials",
+  "theme": "energy-and-power",
+  "scale": "international-transnational-network",
+  "reversibility": "hard-to-reverse",
+  "researchStatus": "research-backed-sources-linked",
+  "period": "1698-1800",
+  "periodStartYear": 1698,
+  "geography": "English and Scottish coalfields and the Cornish mining district, with a few engines in Hungary, Sweden and France",
+  "primaryLocation": {
+    "label": "Coneygree coal works, Tipton, near Dudley Castle, Staffordshire, England",
+    "latitude": 52.52,
+    "longitude": -2.05,
+    "role": "Site of the 1712 'Dudley Castle' engine, usually counted as the first successful Newcomen engine"
+  },
+  "relatedLocations": [
+    {
+      "label": "Dartmouth, Devon, England",
+      "latitude": 50.351,
+      "longitude": -3.579,
+      "role": "Home town of Thomas Newcomen and John Calley"
+    },
+    {
+      "label": "Griff colliery, near Coventry, Warwickshire, England",
+      "latitude": 52.505,
+      "longitude": -1.47,
+      "role": "Colliery whose owners turned down Newcomen's first proposal in 1711"
+    },
+    {
+      "label": "Wolverhampton, Staffordshire, England",
+      "latitude": 52.586,
+      "longitude": -2.128,
+      "role": "Where Newcomen and Calley contracted in March 1712 to draw water for Mr. Back"
+    },
+    {
+      "label": "Wheal Vor, Cornwall, England",
+      "latitude": 50.115,
+      "longitude": -5.36,
+      "role": "Tin mine where an engine may have worked as early as 1710"
+    },
+    {
+      "label": "Newcastle upon Tyne, England",
+      "latitude": 54.973,
+      "longitude": -1.614,
+      "role": "Centre of the northeast coalfield, the largest concentration of engines by 1769"
+    },
+    {
+      "label": "Edmonstone colliery, Midlothian, Scotland",
+      "latitude": 55.915,
+      "longitude": -3.115,
+      "role": "Colliery licensed by the Proprietors for one engine in 1725"
+    },
+    {
+      "label": "Nová Baňa (Königsberg), Slovakia, then Hungary",
+      "latitude": 48.427,
+      "longitude": 18.64,
+      "role": "Mine where an English engineer named Potter set up an engine in 1723"
+    },
+    {
+      "label": "Dannemora mine, Uppland, Sweden",
+      "latitude": 60.2,
+      "longitude": 17.86,
+      "role": "Iron mine where Martin Triewald set up an engine with English-made parts"
+    }
+  ],
+  "course": {
+    "predevelopment": "Before 1712 British mine owners drained their pits through adits, water-wheels and horse-driven chain pumps; Scottish coal owners put up windmills after 1708, and in long calms the mines flooded.[8] In 1709 the Earl of Mar's manager, sent to study the Newcastle collieries, found water-wheels and horse-engines with chain-pumps working pits of 20 to 30 fathoms.[8] In Cornwall the most esteemed method was pumps worked by water-wheels, sometimes several placed one above another on the same fall.[8] Thomas Savery won a patent and an act of parliament for an engine that raised water by condensing steam in a vessel, and in 1702 his book *The Miner's Friend* told mine owners that the coal it burned was worth no more than the coal burned at the pit mouth.[1] His engine could suck water up only about 20 feet and used much fuel.[4] J. T. Desaguliers, who watched Savery's trials, wrote that his engines served gentlemen's seats but failed in mines, because high lifts needed steam strong enough to burst the vessels.[2]\n\nThomas Newcomen, an ironmonger, and John Calley, a glazier, both of Dartmouth and both Anabaptists, experimented in private with a different machine: steam condensed inside an open-topped cylinder, and the air's pressure drove the piston down and pulled a beam that lifted the pump rods.[2][5] Writers of the 1720s generally called Newcomen's engine an improvement of Savery's, but Stephen Switzer, reporting that view in 1729, wrote that Newcomen had been 'as early in his invention' and joined Savery as a partner only because Savery, 'nearer the Court', held the patent.[3] Desaguliers likewise wrote that Newcomen's method 'differs much' from Savery's.[2]",
+    "takeOff": "Late in 1711 Newcomen and Calley offered to drain the colliery at Griff in Warwickshire, and the owners turned them down.[2] In March 1712, through Mr. Potter of Bromsgrove, they contracted to draw water for Mr. Back of Wolverhampton, and after many failed attempts made the engine work.[2] The engine usually counted as the first successful one began work in 1712 at the Coneygree coal works in Tipton, near Dudley Castle; Thomas Barney's engraving of it was printed in 1719.[5][6][7] Rolt and Allen judged that an engine at the Wheal Vor tin mine in Cornwall in 1710 may have come first, but dear coal kept other engines out of Cornwall until the 1720s.[4] The first engines made six to ten strokes a minute until a boy tending one, Humphry Potter, tied the valves to the beam with a catch and raised the rate to 15 or 16; in 1718 Henry Beighton replaced the catches and strings with gear worked by the beam on an engine he built at Newcastle upon Tyne.[2]\n\nSavery's patent, extended by act of parliament, ran until 1733, so Newcomen built under it.[1][4] After Savery died in 1715 a syndicate, the Committee of Proprietors of the Invention for Raising Water by Fire, run by its secretary John Meres, sold licences through agents and charged royalties of up to £350 a year.[4] In May 1725 the committee licensed Andrew Wauchope to build one engine at Edmonstone colliery in Midlothian for £80 a year over eight years, with the committee supplying the cylinder and brasswork at his cost.[8] Michael Flinn and other historians have argued that these royalties held adoption back; about 95 engines were built from 1710 to 1733, around four a year, mostly in the Warwickshire and Staffordshire coalfields, Northumberland and Durham, and Cornwall.[4]",
+    "acceleration": "After the patent expired in 1733, building rose to about 11 engines a year, 442 in all from 1734 to 1774.[4] The Proprietors no longer controlled the market, and local craftsmen erected engines, buying the cylinder, its bottom and a few other parts from specialist works; until the early 1780s only four ironworks in Britain could cast the cylinders: Coalbrookdale and New Willey in Shropshire, Bersham in Denbighshire and Carron in Stirlingshire.[4] Collieries took most engines because they could burn their own cheap coal, as Savery had promised in 1702.[4][1] Shropshire ironmasters used engines to pump water back over the wheels that blew their coke blast furnaces in droughts, and engines appeared in the Clyde valley of Scotland.[4] In London a few engines replaced horse engines in supplying houses with water.[8]\n\nIn Cornwall, where coal was dear,[4] Parliament in 1741 granted a drawback of the duty on coal burned in fire-engines at the tin and copper mines.[8] William Pryce wrote in 1778 that 36 years earlier the county had one fire-engine, that above sixty had been built since, and that not one-fifth of them would have been built without the drawback.[9] He wrote that the engines let Cornish miners sink to twice the depth water-wheels allowed, but that every large engine burned £3,000 worth of coal a year, a cost that 'amounts to a prohibition'.[9] Abroad, an English engineer named Potter set up an engine at a mine at Königsberg in Hungary in 1723, and Martin Triewald, a Swede who had tended an engine for a Newcastle coal owner, went home in 1726 and set up one with English-made parts at the Dannemora mine, which worked poorly.[8][4] Bernard Forest de Bélidor wrote in the 1730s that every engine on the continent had been made in England and erected by Englishmen.[8]",
+    "stabilization": "In 1769 John Smeaton listed 100 engines that had been erected at the Newcastle collieries, of which 57 were still working, with a combined power John Farey later put at about 1,188 horsepower; Smeaton measured 15 of them and found that their output bore no settled proportion to the size of their cylinders.[8] His notes for 1770 counted about 18 large engines in Cornwall, built mainly by Jonathan Hornblower and John Nancarrow.[8] James Watt patented a separate condenser in 1769 and first erected a working engine in 1775; it saved the fuel spent reheating the cylinder at every stroke.[8][4] Watt engines reached southeast England, where Newcomen engines had not gone, but they did not displace the older type: from 1775 to 1800 builders put up 616 Newcomen engines and Boulton and Watt 479.[4] From the 1780s some Newcomen engines drove textile machinery, though their motion was unsteady.[4]\n\nCoal owners gained most. Farey wrote that the collieries around Coventry and Newcastle were the first to extend their workings with engines, and that new mines were opened in coal districts across England and Scotland.[8] Water-wheels remained Britain's predominant source of power through the century, and economic historians estimate that steam added little to aggregate productivity growth until at least the 1830s.[4] John Kanefsky and John Robey's survey, as later updated by Kanefsky, lists 2,279 steam engines erected in Britain from 1700 to 1800; it records when each engine was built, not how long it ran.[4]"
+  },
+  "questionsForPresent": [
+    "The Proprietors licensed a machine they had not designed under a patent written for a different one, and charged up to £350 a year for it. When a broad early patent covers a later, better design, who should collect the rent?",
+    "Newcomen engines spread fastest where their fuel was nearly free and needed a tax drawback where it was not. How far does the local price of an input decide where an inefficient new machine is adopted first?",
+    "Hundreds of Newcomen engines were still being built a quarter century after a far more efficient design existed. What keeps an older, cheaper technology in service alongside a better one?"
+  ],
+  "caution": "The sequence of events from 1711 to 1718 rests mainly on Desaguliers's account of 1744, written by a lecturer who knew Savery, Beighton and the early engineers but was not present at the first erections.[2] The counts of engines by period come from Kanefsky and Robey's survey as updated, which may double-count engines that were moved and miss small engines that left no record.[4] The claim that the Proprietors' royalties slowed diffusion is an interpretation by Flinn and others, supported but not proved by the faster building rate after 1733.[4] Pryce's figures for Cornwall (one engine 36 years before 1778, £3,000 of coal a year per large engine) are his own estimates in a book that argued for lower duties on Cornish mining.[9] Farey's figures for Newcastle in 1769 are his own reworking of Smeaton's notes, and Farey elsewhere repeats an error that the first engine worked at Griff in 1712.[8][2]",
+  "uncertaintyNotes": "The sources do not settle which engine was first: Rolt and Allen considered a 1710 engine at Wheal Vor likely, and the 1712 engine near Dudley Castle is the first securely dated one.[4][7] Desaguliers names an engine for Mr. Back of Wolverhampton in 1712, and the sources used here do not settle how it relates to the Dudley Castle engine.[2] The exact date and terms of Savery's patent and the act that extended it are not given in the sources opened for this case. Pryce's 'one fire-engine' in Cornwall around 1742 is hard to square with Rolt and Allen's statement that Cornish engines were introduced from the 1720s.[9][4] No source used here gives the number of horse drivers, pump workers or water-wheel wrights displaced by engines.",
+  "sources": [
+    {
+      "citation": "Thomas Savery, *The Miner's Friend; or, An Engine to Raise Water by Fire* (London: S. Crouch, 1702; reprinted London: W. Clowes, 1827), Project Gutenberg EBook 46879.",
+      "url": "https://www.gutenberg.org/ebooks/46879",
+      "note": "Primary source. Savery's dedication citing his patent and act of parliament, and his claim that coal burned by the engine at a pit was of no account."
+    },
+    {
+      "citation": "J. T. Desaguliers, *A Course of Experimental Philosophy*, vol. 2 (London: W. Innys, M. Senex and T. Longman, 1744), 464–467, 532–533.",
+      "url": "https://archive.org/details/courseofexperime00john_0",
+      "note": "Primary source. A contemporary account of Savery's failure in mines, Newcomen and Calley's background, the rejected Griff proposal of 1711, the Wolverhampton contract of March 1712, Humphry Potter's catch and Beighton's 1718 valve gear."
+    },
+    {
+      "citation": "Stephen Switzer, *An Introduction to a General System of Hydrostaticks and Hydraulicks*, vol. 2 (London, 1729), 341–342.",
+      "url": "https://archive.org/details/bim_eighteenth-century_an-introduction-to-a-gen_switzer-stephen_1729_2",
+      "note": "Primary source. Switzer records that the engine was 'generally said' to improve Savery's, and that Newcomen invented independently and joined Savery's patent as a partner."
+    },
+    {
+      "citation": "Alessandro Nuvolari, Bart Verspagen and Nick von Tunzelmann, 'The Early Diffusion of the Steam Engine in Britain, 1700–1800: A Reappraisal,' *Cliometrica* 5, no. 3 (2011): 291–321.",
+      "url": "https://doi.org/10.1007/s11698-011-0063-6",
+      "note": "Open-access study using Kanefsky's updated engine list for engine counts by period and county, the Proprietors and their royalties, Wheal Vor, cylinder suppliers, Shropshire and Scottish adoption, Watt competition and the predominance of water power."
+    },
+    {
+      "citation": "Science Museum Group, 'Newcomen Atmospheric Engine,' object no. 1920-124/1, made by Francis Thompson, Ashover, 1791.",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co50900/newcomen-atmospheric-engine-atmospheric-steam-engine",
+      "note": "Museum record describing the engine's working principle and stating that the first engine was erected near Dudley in 1712."
+    },
+    {
+      "citation": "Science Museum Group, 'Barney's Print of the Steam Engine at Dudley Castle,' object no. 1930-921, print, 1719.",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co50906/barneys-print-of-the-steam-engine-at-dudley-castle",
+      "note": "Museum record of the 1719 print of the Dudley Castle engine."
+    },
+    {
+      "citation": "J. H. Andrew and J. S. Allen, 'A Confirmation of the Location of the 1712 \"Dudley Castle\" Newcomen Engine at Coneygree, Tipton,' *International Journal for the History of Engineering and Technology* 79, no. 2 (2009): 174–182.",
+      "url": "https://doi.org/10.1179/175812109X449603",
+      "note": "Cited only for what its title and Crossref catalogue record show: the 1712 Dudley Castle engine stood at Coneygree, Tipton."
+    },
+    {
+      "citation": "John Farey, *A Treatise on the Steam Engine, Historical, Practical, and Descriptive* (London: Longman, Rees, Orme, Brown, and Green, 1827), 128, 156, 212–213, 226–229, 233–237, 389.",
+      "url": "https://archive.org/details/treatiseonsteame01fareuoft",
+      "note": "Nineteenth-century engineering history drawing on Smeaton's papers and Bald's colliery records, used for pre-steam drainage methods, the 1725 Edmonstone licence, the 1741 Cornish coal drawback, continental engines, Smeaton's 1769 Newcastle and 1770 Cornwall counts and Watt's 1769 patent."
+    },
+    {
+      "citation": "William Pryce, *Mineralogia Cornubiensis: A Treatise on Minerals, Mines, and Mining* (London: J. Phillips, 1778), xiv, 307–308.",
+      "url": "https://archive.org/details/mineralogiacorn00prycgoog",
+      "note": "Primary source. A Cornish writer's contemporary account of the coal-duty drawback, the number of fire-engines in Cornwall, their fuel cost and the depth they made possible."
+    }
+  ]
+},
+  {
+  "id": "mobile-money-m-pesa-kenya",
+  "title": "M-PESA mobile money in Kenya",
+  "subtitle": "Safaricom and Vodafone launched M-PESA in 2007 so Kenyans could send money by text message through corner-shop agents; banks pressed the government to audit it, the Central Bank of Kenya defended it, and within three years 40 percent of adults used it.",
+  "category": "power-and-order",
+  "theme": "money-and-commerce",
+  "scale": "national-government",
+  "reversibility": "hard-to-reverse",
+  "researchStatus": "research-backed-sources-linked",
+  "period": "2005-2014",
+  "periodStartYear": 2005,
+  "geography": "Kenya, from Nairobi to rural district towns",
+  "primaryLocation": {
+    "label": "Nairobi, Kenya",
+    "latitude": -1.2864,
+    "longitude": 36.8172,
+    "role": "Headquarters of Safaricom and the Central Bank of Kenya; centre of the urban workforce that sent money home"
+  },
+  "relatedLocations": [
+    {
+      "label": "London, United Kingdom",
+      "latitude": 51.5074,
+      "longitude": -0.1278,
+      "role": "Vodafone team that conceived M-PESA and DFID, which funded the pilot"
+    }
+  ],
+  "course": {
+    "predevelopment": "M-PESA began as an idea of a Vodafone team in London led by Nick Hughes and Susie Lonie, who thought the mobile phone could lower what poor people paid for financial services.[1] The Central Bank of Kenya (CBK) dates the concept to 2005.[2] A grant from the UK Department for International Development (DFID) paid for Vodafone to pilot in Kenya a system for microfinance institutions to pay out and collect loans by phone.[1][2] The pilots proved hard to connect to the lenders' systems, and by the national launch the team had changed the service's purpose to sending money between people.[2][3]\n\nKenya's telephone market had already shifted to mobiles. Landlines fell from about 300,000 in 1999 to about 250,000 in 2008, while mobile subscriptions rose from almost none to nearly 17 million.[3] Safaricom, Vodafone's Kenyan affiliate, held around 80 percent of the mobile market.[1] In 2006, 21 percent of Kenyans used Sambaza, Safaricom's service for passing airtime credit from one phone to another.[2] Banks reached far fewer people. The 2006 FinAccess survey found that 19 percent of Kenyans had a bank account, and when Safaricom applied to launch M-PESA the country had 1.5 bank branches per 100,000 people.[2] Among Kenyans who moved money inside the country, 58 percent sent it with family or friends, 27 percent through bus and matatu (shared taxi) companies, and 24 percent by Post Office money order.[2] The bus companies had no licence to carry money, and customers found Kenya Post slow, costly and short of cash at rural branches.[1]",
+    "takeOff": "Safaricom approached the CBK about M-PESA in August 2006, shortly after the FinAccess results came out.[2] In January 2007 the CBK's legal counsel concluded that M-PESA was not banking business under the Banking Act: customers' money sat in a pooled trust account at a bank, was not lent out, and earned no interest.[2] The law gave the CBK no clear power over non-bank money transfer, so in February 2007 the acting governor issued a letter of no objection, on conditions covering fraud, money laundering and record keeping.[2]\n\nSafaricom launched M-PESA nationally in March 2007, with the ministers of Finance and Communications at the launch.[2] After pilots with fewer than 500 customers, it opened with 750 stores covering all 69 district headquarters.[1] Its advertising used three words, \"send money home,\" and first targeted wealthier city workers.[1] Registration and deposits cost nothing; by 2010 a transfer cost about 40 US cents.[1] By June 2007 M-PESA had 175,000 customers and 577 agents.[2] New registrations passed 5,000 a day in August 2007 and reached nearly 10,000 a day in December.[3] In a survey of 3,000 people in late 2008, users were twice as likely as non-users to have a bank account (72 against 36 percent) and spent 65 percent more.[1]\n\nZain, the second mobile operator, launched a rival transfer service, Sokotele, in 2007, and it failed.[2] The Kenya Bankers Association called for M-PESA to be regulated, citing the risk of money laundering.[2]",
+    "acceleration": "In M-PESA's first year customers signed up faster than agents, and the number of users per agent rose from 200 to 1,000; Safaricom then recruited agents faster from mid-2008, bringing the ratio back to about 600.[3] Agent head offices bought and sold electronic float from Safaricom and moved cash for groups of shops, while one contractor, Top Image, trained the shops and inspected each at least monthly.[1] In March 2008 Safaricom let employers pay salaries and schools collect fees through M-PESA.[2] By September 2008 it had 4 million customers and 4,230 agents.[2]\n\nThe banks said Safaricom was doing banking business without a licence and using retail agents, which banks were not allowed to do, and from August 2008 they asked the CBK to freeze the mobile operators' transfer services.[2] In December 2008, a day after Safaricom signed a deal with Western Union for international transfers, Acting Finance Minister John Michuki ordered the CBK to audit M-PESA, telling the Daily Nation, \"I don't know whether M-Pesa will end up well.\"[2] Ignacio Mas and Dan Radcliffe describe the order as following a lobbying campaign by banks seeking to shut the service down.[1] The CBK's analysis of September 2008 data found that only 1.6 percent of 4 million accounts had been inactive for more than 30 days.[2] In January 2009 the CBK and the Treasury placed statements in the Daily Nation saying that M-PESA took no deposits and that customer funds were held in trust at a commercial bank.[2]\n\nBill payment started in March 2009.[1] By January 2010 M-PESA had 9 million registered customers, 40 percent of Kenyan adults, served at 16,900 outlets, against about 840 bank branches nationwide, and carried US$320 million a month in person-to-person transfers.[1]",
+    "stabilization": "From 2008 banks began to work with M-PESA. Customers could withdraw M-PESA money at Equity Bank ATMs and at more than 110 PesaPoint ATMs, and in September 2009 Family Bank let customers move money from M-PESA into their bank accounts.[1][3] Banks still could not run agent networks of their own, and in 2010 the CBK was drafting agent banking rules to let them.[1] Between 2006 and 2009 the bus companies and Kenya Post lost most of their domestic transfer business.[1][2] The share of Kenyan households receiving money rose from 17 percent before M-PESA to 52 percent.[1] Banks with branches in remote areas bore extra costs supplying cash to M-PESA agents.[2] A shop doing 60 transactions a day earned about US$5.50, nearly twice a clerk's daily wage.[1]\n\nInterest on customer balances went to a not-for-profit trust controlled by Safaricom, and Safaricom avoided advertising M-PESA as a place to save for fear the CBK would regulate it more tightly.[1] In William Jack and Tavneet Suri's household panel, first surveyed in late 2008, use rose from 43 to 70 percent; a shock cut consumption by 7 percent in non-user households and left user households' consumption unchanged, because users received more remittances from more senders.[3][4] In July 2014, after a complaint from Airtel, Kenyan regulators ordered Safaricom to let its agents serve rival mobile money platforms.[8] Suri and Jack estimated in 2016 that M-PESA, by then used by most Kenyan households, had lifted 194,000 households, 2 percent of the total, out of poverty, with larger gains in households headed by women, many of whom moved from farming into business.[5] By early 2010 there were reports of people paying bribes to traffic police through M-PESA.[3]"
+  },
+  "questionsForPresent": [
+    "When a telephone company ends up holding the payment accounts of most of a country's adults, which regulator should supervise it, and on what terms?[2][8]",
+    "How much weight should one widely cited estimate, such as 194,000 households lifted out of poverty, carry in decisions to promote mobile money elsewhere?[5][7]",
+    "If customers' balances earn no interest and agents run short of cash, does a payment service serve people as a place to save?[1]"
+  ],
+  "caution": "The launch dates, the CBK's legal reasoning, the letter of no objection, the December 2008 audit order and the customer and agent counts come from the CBK's own case study, which reprints the Daily Nation coverage, and from Safaricom figures reported by Mas and Radcliffe.[1][2] That banks lobbied the minister to shut M-PESA down is Mas and Radcliffe's account; the December 2008 press reports show banks asking the CBK to freeze the operators' transfer services and the Kenya Bankers Association calling for regulation, but do not document the banks' meetings with Michuki.[1][2] The poverty estimate is an econometric result, not a count: Suri and Jack attribute a fall in poverty of about 2 percentage points to access to M-PESA agents,[5][6] and Milford Bateman, Maren Duvendack and Nicholas Loubere argued in 2019 that their analysis and claims are 'extremely problematic.'[7] Several sources on this case were written by people funded by, or working with, the Gates Foundation or the CBK.[1][2][3]",
+  "uncertaintyNotes": "The sources differ on who conceived M-PESA: Mas and Radcliffe credit a Vodafone team in London, while the CBK case study says Safaricom first conceived it in 2005.[1][2] Customer counts mix registered and active accounts and do not separate people holding more than one account.[1][3] The ITU report attributes the July 2014 order on agent exclusivity to the Communications Authority of Kenya after the Competition Authority deferred the matter; this case did not confirm from the order itself which body issued it.[8] The causes of the fall in poverty that Suri and Jack measured, and whether it lasted, remain disputed.[5][7] What became of the trust fund that received interest on customer balances is not settled by these sources, which say only that its use had not been decided by 2010.[1]",
+  "sources": [
+    {
+      "citation": "Ignacio Mas and Dan Radcliffe, \"Mobile Payments Go Viral: M-PESA in Kenya\" (working paper, Bill & Melinda Gates Foundation, March 2010).",
+      "url": "https://www.imtfi.uci.edu/files/articles/Mobile_Payments_Go_Viral_M-PESA_in_Kenya_Mas_and_Radcliffe.doc",
+      "note": "Study of M-PESA's design and growth: Vodafone origins with Hughes and Lonie, DFID seed funding, 750 launch stores in 69 district headquarters, 'send money home' marketing, tariffs, agent structure and earnings, the late-2008 bank lobbying and audit, January 2010 figures (9 million customers, 16,900 outlets, US$320 million a month), bank links, and the interest trust fund."
+    },
+    {
+      "citation": "Alliance for Financial Inclusion, *Enabling Mobile Money Transfer: The Central Bank of Kenya's Treatment of M-Pesa*, AFI Case Study (Bangkok: AFI, February 2010), produced with the Central Bank of Kenya by Bankable Frontier Associates; reprints \"Michuki: Probe Cash Transfer,\" *Daily Nation* (Nairobi), December 2008, and John Njiraini and James Anyanzwa, \"Unmasking the Storm behind M-Pesa,\" *The Standard* (Nairobi), December 2008.",
+      "url": "https://www.findevgateway.org/sites/default/files/publications/files/enabling_mobile_money_transfer_the_central_bank_of_kenyas_treatment_of_m-pesa.pdf",
+      "note": "CBK-backed case study giving the 2006-2008 timeline (approach to CBK, January 2007 legal opinion, February 2007 letter of no objection, customer and agent counts), FinAccess 2006 data, the banks' and Zain's complaints, the account inactivity analysis, the January 2009 public statements, and reprints of the December 2008 newspaper reports of Michuki's audit order."
+    },
+    {
+      "citation": "William Jack, Tavneet Suri, and Robert Townsend, \"Monetary Theory and Electronic Money: Reflections on the Kenyan Experience,\" *Economic Quarterly* (Federal Reserve Bank of Richmond) 96, no. 1 (2010): 83-122.",
+      "url": "http://hdl.handle.net/1721.1/61977",
+      "note": "Peer-reviewed article giving Kenya's landline and mobile subscription figures, the donor-funded microfinance pilot and shift to remittances, daily registration rates in 2007, users per agent from 2007 to 2009, Equity Bank ATM withdrawals, and reports of bribes paid by M-PESA."
+    },
+    {
+      "citation": "William Jack and Tavneet Suri, \"Risk Sharing and Transactions Costs: Evidence from Kenya's Mobile Money Revolution,\" *American Economic Review* 104, no. 1 (2014): 183-223, https://doi.org/10.1257/aer.104.1.183.",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.104.1.183",
+      "note": "Abstract reports adoption in the authors' panel rising from 43 to 70 percent, a 7 percent fall in consumption after shocks for non-users and none for users, driven by more remittances from more senders."
+    },
+    {
+      "citation": "Tavneet Suri and William Jack, \"The Long-Run Poverty and Gender Impacts of Mobile Money,\" *Science* 354, no. 6317 (2016): 1288-1292, https://doi.org/10.1126/science.aah5309.",
+      "url": "https://europepmc.org/article/MED/27940873",
+      "note": "Abstract estimates that access to M-PESA lifted 194,000 households, 2 percent of Kenyan households, out of poverty, with larger effects for female-headed households and women moving from agriculture into business."
+    },
+    {
+      "citation": "Tavneet Suri, \"Mobile Money,\" *Annual Review of Economics* 9 (2017): 497-520.",
+      "url": "https://doi.org/10.1146/annurev-economics-063016-103638",
+      "note": "Review abstract summarising the Kenyan poverty result as a two-percentage-point fall."
+    },
+    {
+      "citation": "Milford Bateman, Maren Duvendack, and Nicholas Loubere, \"Is Fin-Tech the New Panacea for Poverty Alleviation and Local Development? Contesting Suri and Jack's M-Pesa Findings Published in *Science*,\" *Review of African Political Economy* 46, no. 161 (2019).",
+      "url": "https://doi.org/10.1080/03056244.2019.1614552",
+      "note": "Peer-reviewed critique; its summary calls Suri and Jack's analysis and poverty-reduction claims extremely problematic."
+    },
+    {
+      "citation": "International Telecommunication Union, *Trends in Telecommunication Reform 2016: Regulatory Incentives to Achieve Digital Opportunities* (Geneva: ITU, 2016), 150.",
+      "url": "https://www.itu.int/en/publications/Documents/bdt/2016_Trends/files/basic-html/page150.html",
+      "note": "Reports Airtel Money's petition against Safaricom and the July 2014 order that Safaricom let its M-PESA agents work with other platforms."
+    }
+  ]
+},
+  {
+  "id": "beriberi-diet-reform-japanese-navy",
+  "title": "Diet reform against beriberi in the Japanese navy",
+  "subtitle": "Navy surgeon Takaki Kanehiro cut beriberi out of the Japanese navy by changing its rations in 1884–85, while the Army Medical Bureau under Ishiguro Tadanori, backed by Mori Rintarō, kept soldiers on white rice through two wars.",
+  "category": "the-body",
+  "theme": "public-health",
+  "scale": "national-government",
+  "reversibility": "reversible-with-cost",
+  "researchStatus": "research-backed-sources-linked",
+  "period": "1882–1925",
+  "periodStartYear": 1882,
+  "geography": "The Imperial Japanese Navy, based in Tokyo, and the Imperial Japanese Army in Japan, Taiwan and Manchuria",
+  "primaryLocation": {
+    "label": "Tokyo Naval Hospital and Naval Medical Bureau, Tokyo, Japan",
+    "latitude": 35.66,
+    "longitude": 139.75,
+    "role": "Where Takaki Kanehiro studied navy beriberi and drafted the diet reform"
+  },
+  "relatedLocations": [
+    {
+      "label": "Shinagawa, Tokyo, Japan",
+      "latitude": 35.62,
+      "longitude": 139.74,
+      "role": "Departure and return port of the training ships Ryujo (1882–83) and Tsukuba (1884)"
+    },
+    {
+      "label": "Osaka, Japan",
+      "latitude": 34.69,
+      "longitude": 135.5,
+      "role": "Army division that adopted a rice-barley ration around 1884–85"
+    },
+    {
+      "label": "Taiwan",
+      "latitude": 25.04,
+      "longitude": 121.51,
+      "role": "Where army beriberi reached 90 percent incidence in 1895 and Toki Yorinori issued barley in 1896"
+    },
+    {
+      "label": "Port Arthur (Lüshun), Manchuria",
+      "latitude": 38.81,
+      "longitude": 121.26,
+      "role": "Siege of 1904 where navy sailors on barley rations escaped beriberi while soldiers did not"
+    }
+  ],
+  "course": {
+    "predevelopment": "Polished white rice spread in the Edo period from courtiers and high-ranking samurai to lower samurai and townspeople, and beriberi (kakke) became common in Kyoto, Edo and Osaka by the late seventeenth century.[5] After the Meiji Restoration of 1868, the army and the navy both fed recruits polished rice, a food many farm-raised soldiers had rarely eaten; the army ration was 6 gō (about 1.08 litres) of rice a day.[5] In the mid-1880s a soldier received thirty ounces of rice a day and six sen with which to buy everything else he ate, including fuel.[4]\n\nThe navy kept sickness records from 1878. From 1878 to 1880 its men averaged 349 beriberi cases per 1,000 a year.[1] In 1878, when the Meiji Emperor himself had beriberi, he ordered a Beriberi Hospital in Tokyo where two traditional (kanpō) doctors and two Western-trained doctors tried rival treatments; kanpō doctors replaced white rice with barley and red beans.[6] Public health officials closed the hospital in 1882 and moved beriberi research to the laboratories of Tokyo Imperial University's medical school, whose doctors looked for a causal germ.[6]\n\nTakaki Kanehiro entered the navy as a medical officer in 1872 and found that beriberi patients made up three quarters of those at the Naval Hospital.[1] He studied at St Thomas's Hospital Medical School in London from October 1875, returned in November 1880, and took charge of the Tokyo Naval Hospital in December.[1]",
+    "takeOff": "In 1882 three Japanese warships sent to Korea during a crisis stayed only 40 days, yet on one of them 195 of 330 men went down with beriberi; Takaki, now vice-director of the Naval Medical Bureau, sent his chief a memorandum on 24 June 1882.[1] Comparing ships, barracks and ranks, he found that officers, who ate more meat and fish, rarely fell ill, and that the sailors' rations held far less nitrogen relative to carbon than European standards.[1][5] He concluded that beriberi came from too little protein and too much carbohydrate.[1]\n\nIn October 1882 Takaki proposed a new diet to Navy Minister Kawamura Sumiyoshi. Officers at the meeting called the change too radical, citing disturbances that a diet change had caused in the Italian navy, and some naval doctors privately disagreed.[1] The new ration cost 36 sen a day against 18 sen under the old system.[1] Meanwhile the training ship Ryujo sailed from Shinagawa on 19 December 1882 for New Zealand, South America and Hawaii and returned after 271 days on 15 October 1883.[1] Of its 376 crew, 169 had beriberi and 25 died.[5]\n\nOn 29 November 1883, the day Takaki explained his views to the Emperor, the Navy Minister ordered a change of diet across the navy, and new food regulations listing bread, meat, milk and vegetables took effect on 1 February 1884.[1][2] At a meeting of the Sei-I-Kwai medical society, reported in January 1886, other doctors blamed bad ventilation, crowding or constitution, and Takaki conceded he could not explain why an imbalance of nitrogen and carbon caused the disease.[4]",
+    "acceleration": "Takaki arranged for the training ship Tsukuba to repeat the Ryujo's route with the new rations. With the Navy Minister's knowledge he consulted Ito Hirobumi and Finance Minister Matsukata Masayoshi, and the Treasury made a special grant of 60,000 yen for the voyage.[2] The Tsukuba sailed on 2 February 1884 and returned to Shinagawa on 16 November with almost no beriberi aboard.[2][5] Senior officers who had obeyed the regulations only because the minister ordered them now told Takaki they supported him.[2]\n\nSailors disliked the bread and meat, and some threw bread into the sea.[5][6] On 13 February 1885 Takaki proposed mixing barley with rice in equal parts from March, and in August he proposed replacing bread and biscuit with barley-rice altogether; the navy adopted that in November 1885.[2] Navy beriberi fell from 1,236 cases and 49 deaths in 1883 to 718 cases in 1884, 41 in 1885, 3 in 1886 and none in 1887.[6] Takaki's theory was wrong: later animal experiments disproved his nitrogen-to-carbon ratio, and his diet worked because it cut the share of polished rice, which lacks vitamin B1.[5]\n\nThe army moved separately. In 1884 an army edict allowed units to mix barley and other grains into the rice allowance.[6] The Osaka division gave its men rice and barley in a 7 to 3 ratio and saw beriberi fall sharply in 1885, and other divisions followed.[3][5] Ishiguro Tadanori of the Army Medical Bureau held that beriberi was contagious and that barley's effect rested on one year's statistics.[6] Mori Rintarō (the writer Mori Ōgai), an army doctor trained in Germany, fed six soldiers three diets and reported in March 1890 that polished rice was the best of them; Ishiguro then told the Army Minister that a rice-only ration was best.[5][6]",
+    "stabilization": "Barley-rice stayed the navy's ration, and the navy had no beriberi in the Sino-Japanese War of 1894–95.[6] The army fed its troops white rice and had 30,126 beriberi cases with 1,860 deaths.[6] In Taiwan in 1895 the army's beriberi incidence reached 90 percent; when the chief medical officer, Toki Yorinori, issued barley in 1896, Ishiguro ordered that the Taiwan forces stay on white rice.[6] Koike Masanao, who succeeded Ishiguro in 1899, permitted barley without scientific proof, but Mori argued in 1901 that falling beriberi might be a natural trend.[5]\n\nIn 1904 the Army Medical Bureau refused to send barley to the front in the Russo-Japanese War, and about 250,000 soldiers were hospitalized with beriberi, of whom over 27,000 died.[6] Army Minister Terauchi Masatake, who ate barley himself, went around the bureau and ordered barley sent to the troops.[6] Navy sailors serving at the siege of Port Arthur on a pound of meat, ten ounces of barley and twenty ounces of rice a day had no beriberi, while soldiers beside them on five ounces of meat and thirty of rice did.[3] Later accounts often single out Mori for the army's losses, but Ishiguro headed the bureau when it rejected barley in 1890 and 1896, and Mori bore the blame largely because senior supporters of the infection theory had retired.[5][6]\n\nIn 1908 a Special Beriberi Research Council (Rinji Kakkebyō Chōsakai) was formed under army control, chaired by Mori as Surgeon General, with research groups for bacteriology, chemistry, physiology, clinical practice and statistics but none for diet.[5][6] In 1910 the army discharged army doctor Tsuzuki Jinnosuke for promoting a rice-bran extract, the same year Suzuki Umetarō isolated oryzanin from rice bran.[5][6] The council concluded that vitamin B1 deficiency caused beriberi after human trials in 1923–24, and dissolved in 1925.[5][6]"
+  },
+  "questionsForPresent": [
+    "Takaki's diet worked for a reason he had wrong.[5] When a public health measure succeeds without an accepted mechanism, how much proof should a large organization demand before adopting it?",
+    "The army and the navy belonged to the same state yet ran opposite rations for twenty years.[6] What lets one branch of a government ignore results that another branch has already published?",
+    "Army doctors dismissed barley partly because kanpō practitioners also used it.[6] How often do experts reject a remedy because of where it comes from?"
+  ],
+  "caution": "The navy's yearly case and death counts come from Takaki's own records, which he reprinted in 1906 after he had been made a baron and had retired.[1][6] Seizō Yamashita, quoted by Aoki, found no surviving raw survey data for Takaki's early investigations and judged parts of his later reminiscences embellished.[5] The army figures for the Sino-Japanese and Russo-Japanese wars come from army medical reports cited by Bay.[6] Why the Army Medical Bureau held to white rice is interpretation: Bay points to germ-theory training, institutional loyalty to Mori's data, and the bureau's exposure to blame for wartime deaths, and he rejects Yamashita's argument that the bureau lacked power over rations.[6]",
+  "uncertaintyNotes": "Takaki gives the Tsukuba grant as 60,000 yen from the Treasury, while Aoki gives about 50,000 yen, advanced from the next year's naval budget.[2][5] Takaki's account has the Navy Minister ordering a change of diet across the navy on 29 November 1883; Aoki describes improved rations tried first aboard two ships before the Tsukuba voyage.[1][5] Bay dates the addition of barley to navy rations to 1884, while Takaki's own account dates the barley proposal and orders to 1885.[2][6] The exact count of beriberi cases on the Tsukuba is not given in the sources consulted. The Russo-Japanese War figures are rounded: Bay gives about 250,000 hospitalized and over 27,000 deaths, Aoki over 27,800 deaths.[5][6] How far individual army divisions used barley between 1885 and 1904 is unclear, since Takaki says other divisions followed Osaka while Bay records the bureau refusing barley for Taiwan and the front.[3][6]",
+  "sources": [
+    {
+      "citation": "Kanehiro Takaki, 'Three Lectures on the Preservation of Health amongst the Personnel of the Japanese Navy and Army. Lecture I,' *The Lancet* 167, no. 4316 (May 19, 1906): 1369–1374, https://doi.org/10.1016/S0140-6736(00)68249-1.",
+      "url": "https://archive.org/details/sim_the-lancet_1906-05-19_1_4316",
+      "note": "Primary source. Takaki's own account of navy beriberi from 1872, his study at St Thomas's, the 1882 Korea crisis, the nitrogen-to-carbon theory, the October 1882 proposal and its opponents, the hospital diet trial, the doubled ration cost, the Ryujo voyage and committee, and the navy-wide diet order of 29 November 1883."
+    },
+    {
+      "citation": "Kanehiro Takaki, 'Three Lectures on the Preservation of Health amongst the Personnel of the Japanese Navy and Army. Lecture II,' *The Lancet* 167, no. 4317 (May 26, 1906): 1451–1455, https://doi.org/10.1016/S0140-6736(01)10951-7.",
+      "url": "https://archive.org/details/sim_the-lancet_1906-05-26_1_4317",
+      "note": "Primary source. The food regulations of January 1884, the 60,000-yen Treasury grant and dates of the Tsukuba voyage, navy officers' reaction to its result, sailors' dislike of bread and meat, and the 1885 orders adding barley to the navy ration."
+    },
+    {
+      "citation": "Kanehiro Takaki, 'Three Lectures on the Preservation of Health amongst the Personnel of the Japanese Navy and Army. Lecture III,' *The Lancet* 167, no. 4318 (June 2, 1906): 1520–1523, https://doi.org/10.1016/S0140-6736(01)83466-8.",
+      "url": "https://archive.org/details/sim_the-lancet_1906-06-02_1_4318",
+      "note": "Primary source. Army beriberi figures supplied from Tokyo: the Osaka division's 7:3 rice-barley ration from 1885, white rice in the Sino-Japanese War and early Russo-Japanese War, and the naval brigade at Port Arthur without beriberi on a ration of meat, barley and rice."
+    },
+    {
+      "citation": "Sei-I-Kwai (Society for the Advancement of Medical Science in Japan), 'Questions and Answers on the Cause of Kak'ke,' *Transactions of the Sei-I-Kwai*, no. 48, English Supplement no. 13 (January 1886): 12–16.",
+      "url": "https://archive.org/details/transactions-of-the-sei-i-kwai-or-society-of-the_1886-01_supplement-13",
+      "note": "Primary source. Minutes of a society meeting at which Tokyo doctors questioned Takaki's diet theory, citing ventilation, crowding and constitution, and Takaki described the soldier's ration of thirty ounces of rice and six sen and admitted he could not explain the mechanism."
+    },
+    {
+      "citation": "Kunio Aoki, 'Short History of Epidemiology for Noninfectious Diseases in Japan. Part 1: Selected Diseases and Related Episodes from 1880 through 1944,' *Journal of Epidemiology* 17, no. 1 (2007): 1–18.",
+      "url": "https://doi.org/10.2188/jea.17.1",
+      "note": "Peer-reviewed history of the spread of polished rice, army and navy rations, Takaki's investigations, the Ryujo and Tsukuba voyages, Mori Rintarō's criticism, the 1899 policy change under Koike, the beriberi deaths of the Russo-Japanese War, and the army's beriberi research committee."
+    },
+    {
+      "citation": "Alexander R. Bay, 'Beriberi, Military Medicine, and Medical Authority in Prewar Japan,' *Japan Review* 20 (2008): 111–156.",
+      "url": "https://nichibun.repo.nii.ac.jp/record/227/files/JN2004.pdf",
+      "note": "Peer-reviewed history of the beriberi debate: the 1878 Beriberi Hospital, navy incidence tables from Takaki's records, Ogata's bacillus, Ishiguro's and Mori's opposition, army beriberi in the Sino-Japanese War, Taiwan and the Russo-Japanese War, Terauchi's barley order, and the Special Beriberi Research Council of 1908–1925."
+    }
+  ]
+},
+  {
+  "id": "matchlock-firearms-sengoku-tokugawa-japan",
+  "title": "The matchlock gun in Japan",
+  "subtitle": "Portuguese traders brought matchlocks to Tanegashima in 1543; Japanese smiths at Tanegashima, Negoro, Sakai and Kunitomo were copying them within a year, Oda Nobunaga's musketeers won at Nagashino in 1575, and the Tokugawa shogunate put gun making under licence from 1607 while village farmers kept guns against boar and deer.",
+  "category": "power-and-order",
+  "theme": "war-and-weapons",
+  "scale": "national-government",
+  "reversibility": "hard-to-reverse",
+  "researchStatus": "research-backed-sources-linked",
+  "period": "1543-1860s",
+  "periodStartYear": 1543,
+  "geography": "Tanegashima, then Sakai, Negoro and Kunitomo, and across Japan",
+  "primaryLocation": {
+    "label": "Nishinoomote (Akōgi), Tanegashima, Kagoshima Prefecture, Japan",
+    "latitude": 30.73,
+    "longitude": 130.99,
+    "role": "Port where Tanegashima Tokitaka received the Portuguese and their matchlocks in 1543"
+  },
+  "relatedLocations": [
+    {
+      "label": "Sakai, Osaka Prefecture, Japan",
+      "latitude": 34.57,
+      "longitude": 135.48,
+      "role": "Self-governing port and leading commercial gun-making centre"
+    },
+    {
+      "label": "Negoro-ji, Iwade, Wakayama Prefecture, Japan",
+      "latitude": 34.29,
+      "longitude": 135.32,
+      "role": "Temple whose warrior monks made and used guns from about 1544"
+    },
+    {
+      "label": "Kunitomo, Nagahama, Shiga Prefecture, Japan",
+      "latitude": 35.42,
+      "longitude": 136.3,
+      "role": "Smiths' village that supplied the shoguns and became the licensed Tokugawa gun works"
+    },
+    {
+      "label": "Nagashino, Shinshiro, Aichi Prefecture, Japan",
+      "latitude": 34.92,
+      "longitude": 137.56,
+      "role": "Battle of 1575 won by Oda Nobunaga's massed musketeers"
+    }
+  ],
+  "course": {
+    "predevelopment": "Japanese already had a word for a fire weapon before 1543. Teppō appears in the Mōko shūrai ekotoba, a picture scroll of 1293 that shows the explosives Mongol invaders used against Kyushu in 1281.[3] The Kunitomo gunsmiths' chronicle of 1633 claimed that 'southern barbarians' also brought guns in 1501 and 1510 without teaching their use, but Olof Lidin, its translator, rejects those dates as wrong.[2][3]\n\nOn 23 September 1543 a large ship with about 100 people aboard anchored at Nishinomura Bay on Tanegashima, an island south of Kyushu. Its passengers included a Chinese scholar the islanders called Gohō and foreign traders nobody could understand; two days later boats sent by the island's lord, Tanegashima Tokitaka, brought it to his port of Akōgi.[1] The Portuguese chronicler António Galvão recorded that in 1542 three Portuguese, António da Mota, Francisco Zeimoto and António Peixoto, deserted a ship in Siam, sailed in a junk for Ningbo, and were driven by a storm to an island called Japan.[4] Lidin dates the landing to 1543 and concludes that the two traders the Japanese record names, Murashukusha and Kirishita da Mota, were probably Francisco Zeimoto and António da Mota.[3]\n\nTokitaka was fifteen.[3] Tanegashima smelted iron from its beach sand and shipped it to the sword makers of Sakai and Negoro on Honshu.[3] Sakai was a self-governing port that cast temple bells and forged prized swords, and the Shingon temple of Negoro in Kii kept an army of warrior monks that hired itself out to warring lords.[3]",
+    "takeOff": "The traders carried matchlocks two or three shaku (60 to 90 cm) long. According to the Teppōki, a history written for Tokitaka's son in 1606, a Portuguese hit a target with one, and Tokitaka bought two at a high price, set his retainer Sasakawa Koshirō to learn powder making, and practised daily.[1] Later tradition put the price at 2,000 ryō.[3] Tokitaka's smiths copied the gun but could not close the breech until a Portuguese blacksmith arrived on another ship in 1544 and the smith Yaita Kinbee Kiyosada learned from him; within a little over a year they had made several dozen.[1]\n\nThe gun left the island quickly. Tokitaka sent one to the priest Suginobō of Negoro, carried by Tsuda Kenmotsu, and the Sakai merchant's apprentice Tachibanaya Matasaburō learned to shoot on the island and took the skill home.[1] The Kunitomo chronicle says Shogun Ashikaga Yoshiharu received a gun through the Shimazu lords of Satsuma and had four smiths of Kunitomo village in Ōmi copy it; they presented two guns on 7 September 1544, a date Lidin thinks may be reliable.[2][3] Lidin concludes that smiths at Tanegashima, Negoro, Sakai and Kunitomo were all making guns within about a year of the landing.[3] Satsuma forces used guns in battle in 1549, and the Ōtomo chronicle says the Bungo army mustered 1,200 musketeers in 1564.[3] Powder needed imported saltpetre: the shogun asked Sakai for it in 1552, and Ōtomo Sōrin of Bungo asked the Jesuits for it in 1567.[3]\n\nThe sources record no lord who refused the gun; Lidin writes that the daimyo took it up without delay.[3] The friction they record is over secrecy: Yaita is said to have wanted to keep the technique on Tanegashima, while Tokitaka gave it away.[3]",
+    "acceleration": "By about 1560 companies of musketeers were a regular part of Japanese armies; Takeda Shingen used guns at Kawanakajima and Oda Nobunaga at Okehazama.[3] Nobunaga then brought the gun-making centres of Sakai, Kunitomo, Negoro, Hino and Saiga under partial or full control.[3] Sakai, defended by monks armed with guns, held out against him for ten years before a negotiated peace in 1580.[3] Late in 1571, by their chronicle's date, Kunitomo smiths presented Nobunaga at Gifu with two cannon about 2.7 metres long.[2][3]\n\nAt Nagashino in 1575 Nobunaga placed musketeers behind breastworks, and their rotating volleys cut down the cavalry of Kai province.[3] Tradition counts 3,000 musketeers there; historians debate whether there were fewer.[3] In 1578 Satsuma's gunners defeated Bungo at Mimikawa.[3] Toyotomi Hideyoshi subdued Negoro in 1585, and for his 1590 Odawara campaign he asked Tanegashima for 200 guns in place of a contingent of samurai.[3] Japanese musketeers carried the first successes of his invasion of Korea in 1592.[3]\n\nHideyoshi's articles of 29 August 1588, known as the Sword Hunt Edict, forbade farmers to own swords, daggers, bows, spears and firearms and ordered lords to collect them, promising the metal for nails in his Great Buddha temple in Kyoto.[5] The historian David Howell writes that the sword hunts did not in practice reach guns.[6]\n\nAround 1600 Kunitomo had 73 foundries and about 500 artisans.[3] Tokugawa Ieyasu ordered 300 guns from Hino in 1602 and gathered thousands from Kunitomo and Sakai for his sieges of Osaka Castle in 1614 and 1615; the Kunitomo chronicle puts the guns and cannon sent at 20,000.[2][3]",
+    "stabilization": "From 1607 Ieyasu placed the Kunitomo smiths under a commissioner, Naruse Hayato no shō, and gun making went on mainly under licence from the shogunate, at Kunitomo and Sakai.[3] After Osaka fell in 1615, Ieyasu gave the four leading Kunitomo smiths a 900-koku fief and samurai rank, which their families kept until the end of the Tokugawa era.[2][3]\n\nWith no war after the Shimabara revolt of 1637 to 1638, orders fell. Sakai made about 290 guns a year in the early 1620s and 2,500 a year in the 1660s; the shogunate placed no order there after 1668, and its gunsmiths shrank from more than thirty to about fifteen, who supported themselves partly by making iron farm tools.[3] In the eighteenth century the shogunate let the Sakai and Kunitomo foundries sell hunting guns to the public, and by the early 1800s only six foundries were left at Kunitomo.[3] Japanese gun design stood still while Europe's changed.[3]\n\nNoel Perrin's 1979 book Giving Up the Gun told this as Japan returning to the sword, a reading the historian Conrad Totman called 'a bad argument' in a 1980 review.[8] Guns stayed common in villages. Building on Tsukamoto Manabu's research, Howell shows that farmers used them to scare off boar and deer, that the authorities rarely tried to restrict them except under Tokugawa Tsunayoshi in the late 1600s and in the 1850s and 1860s, and that from the 1840s officials came to treat them as weapons again.[6][7] In the last decade of Tokugawa rule the Kantō patrol magistrates told villagers to arm themselves with guns, registered or not, against outlaws.[6] After Commodore Perry's visits of 1853 and 1854, old matchlocks were taken from government storehouses and converted to percussion firing.[3]"
+  },
+  "questionsForPresent": [
+    "Tokugawa-era Japan cut weapons output by ending orders and licensing makers, not by banning the gun. How much of any arms reduction depends on who buys weapons rather than on what the law forbids?",
+    "Village guns in Tokugawa Japan were counted as farm tools for two centuries and then reclassified as weapons in the 1840s. When does an object's legal category follow its use, and who decides when the use has changed?"
+  ],
+  "caution": "The 1543 landing, the early copies at Tanegashima, Negoro, Sakai and Kunitomo, Nobunaga's use of massed musketeers, Hideyoshi's 1588 edict and the 1607 licensing of Kunitomo are established. The Teppōki and Kunitomo chronicle were written 63 and 90 years after the landing to honour their sponsors, and Lidin finds several of their dates wrong. The number of musketeers at Nagashino is disputed. Perrin's thesis that Japan gave up the gun is contested: the decline in output is documented, but village gun ownership continued.",
+  "uncertaintyNotes": "Lidin leaves open whether guns reached Japan earlier or by other routes, for example through Japanese pirates (wakō) who may have met them in Chinese waters before 1543. The Kunitomo chronicle's dates for Nobunaga's 1549 order of 500 guns and his 1557 rules are doubtful, so they are left out. Sakai's output figures come from Perrin, who drew on Arima Seihō, as quoted by Lidin; Perrin's book could not be opened. The claim, often repeated from Perrin, that Japan had more guns around 1600 than any European country could not be checked and is left out. The sword hunts' effect on village guns is stated by Howell; the 1588 text itself names firearms, and how far collection was enforced is not settled here. Lidin gives 73 Kunitomo foundries around 1600 in one place and about thirty at peak production in another; only the later figure of six is used. Perrin's book was read only through Lidin's quotations and Totman's review.",
+  "sources": [
+    {
+      "citation": "Nanpo Bunshi, *Teppōki* [Record of the Musket], written for Tanegashima Hisatoki, 1606, translated in Olof G. Lidin, *Tanegashima: The Arrival of Europe in Japan* (Copenhagen: NIAS Press, 2002), 36–42.",
+      "url": "https://doi.org/10.4324/9780203479575",
+      "note": "Primary source. The Tanegashima house account of the 1543 landing, Tokitaka's purchase of two guns, the 1544 Portuguese blacksmith and Yaita Kinbee's copies, and the transfer of guns and skills to Negoro and Sakai."
+    },
+    {
+      "citation": "Kunitomo elders, *Kunitomo teppōki* [Record of the Kunitomo Musket], 1633, translated in Olof G. Lidin, *Tanegashima: The Arrival of Europe in Japan* (Copenhagen: NIAS Press, 2002), 130–138.",
+      "url": "https://doi.org/10.4324/9780203479575",
+      "note": "Primary source. The Kunitomo gunsmiths' own chronicle: the claimed earlier arrivals, the shogun's 1544 order, the 1571 cannon, the 20,000 guns and cannon for Osaka, and the 900-koku fief of 1615."
+    },
+    {
+      "citation": "Olof G. Lidin, *Tanegashima: The Arrival of Europe in Japan*, NIAS Monographs in Asian Studies 90 (Copenhagen: NIAS Press, 2002; London: RoutledgeCurzon), 4–9, 17–18, 78, 139–163, 245–248.",
+      "url": "https://doi.org/10.4324/9780203479575",
+      "note": "Scholarly monograph covering the dating of the landing, the identity of the Portuguese, early production at Tanegashima, Negoro, Sakai and Kunitomo, spread on Kyushu, Nobunaga's control of gun centres, Nagashino, Tokugawa licensing from 1607, and the decline of Sakai and Kunitomo output."
+    },
+    {
+      "citation": "Antonio Galvano [António Galvão], *The Discoveries of the World, from Their First Original unto the Year of Our Lord 1555*, ed. C. R. Drinkwater Bethune (London: Hakluyt Society, 1862), 229–230. Portuguese original first printed 1563.",
+      "url": "https://archive.org/details/discoveriesworl00galvgoog",
+      "note": "Primary source. Galvão's account of three Portuguese, António da Mota, Francisco Zeimoto and António Peixoto, driven to Japan by a storm on a junk bound for Ningbo in 1542."
+    },
+    {
+      "citation": "Toyotomi Hideyoshi, 'Articles' [Sword Hunt Edict], Tenshō 16.VII.8 (29 August 1588), trans. Jurgis Elisonas, in Wm. Theodore de Bary, Donald Keene, George Tanabe and Paul Varley, comps., *Sources of Japanese Tradition*, vol. 1, *From Earliest Times to 1600*, 2nd ed. (New York: Columbia University Press, 2001), 459–460.",
+      "url": "https://archive.org/details/sourcesofjapanes00colu",
+      "note": "Primary source. Hideyoshi's order forbidding farmers to own swords, daggers, bows, spears and firearms and directing that the collected metal go to the Great Buddha project."
+    },
+    {
+      "citation": "David L. Howell, 'Making Sense of Senseless Violence in Early Meiji Japan,' in *History and Folklore Studies in Japan* (Kyoto: International Research Center for Japanese Studies, 2006), 57–75, at 62.",
+      "url": "https://nichibun.repo.nii.ac.jp/record/1472/files/symp_008__69__57_75__69_87.pdf",
+      "note": "Supports that the sword hunts did not reach guns, that guns were common in villages and used mainly to scare crop-raiding animals, that restrictions came mainly under Tsunayoshi and in the 1850s and 1860s, and that Kantō villagers were told in the 1860s to arm themselves with guns."
+    },
+    {
+      "citation": "David L. Howell, 'The Social Life of Firearms in Tokugawa Japan,' *Japanese Studies* 29, no. 1 (2009): 65–80.",
+      "url": "https://doi.org/10.1080/10371390902780530",
+      "note": "Cited from the published abstract only: guns were common in Tokugawa villages, treated as farm implements against crop-damaging animals, and from the 1840s came to be seen as weapons."
+    },
+    {
+      "citation": "Conrad Totman, review of *Giving Up the Gun: Japan's Reversion to the Sword, 1543–1879*, by Noel Perrin, *Journal of Asian Studies* 39, no. 3 (1980): 599–601.",
+      "url": "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/giving-up-the-gun-japans-reversion-to-the-sword-15431879-by-perrinnoel-boston-david-r-godine-publisher-1979-xii-122-pp-notes-bibliography-illustrations-895/FB19833A0C0D0B18725BC46CAF202A4A",
+      "note": "Cited from the first page only: Totman's judgement that Perrin's book makes 'a bad argument'."
+    }
+  ]
+},
+  {
+  "id": "patio-process-mercury-amalgamation-new-spain",
+  "title": "The patio process in New Spain and Peru",
+  "subtitle": "Bartolomé de Medina refined silver ore with mercury and salt at Pachuca in 1555, and under Viceroy Francisco de Toledo, Pedro Fernández de Velasco brought the method to Potosí in 1571, tying both colonies' silver to Crown mercury from Huancavelica and Almadén and to drafted Indian labor.",
+  "category": "work-and-materials",
+  "theme": "materials-and-chemistry",
+  "scale": "international-transnational-network",
+  "reversibility": "hard-to-reverse",
+  "researchStatus": "research-backed-sources-linked",
+  "period": "1555-1900s",
+  "periodStartYear": 1555,
+  "geography": "Pachuca and Zacatecas in New Spain (Mexico); Potosí and Huancavelica in the Viceroyalty of Peru",
+  "primaryLocation": {
+    "label": "Pachuca, Hidalgo, Mexico",
+    "latitude": 20.1011,
+    "longitude": -98.7591,
+    "role": "Site of Bartolomé de Medina's first working patio amalgamation, 1555"
+  },
+  "relatedLocations": [
+    {
+      "label": "Zacatecas, Mexico",
+      "latitude": 22.7709,
+      "longitude": -102.5832,
+      "role": "Northern silver district with 35 mercury works by 1562"
+    },
+    {
+      "label": "Potosí, Bolivia",
+      "latitude": -19.5836,
+      "longitude": -65.7531,
+      "role": "Andean silver city where amalgamation took hold from 1571"
+    },
+    {
+      "label": "Huancavelica, Peru",
+      "latitude": -12.787,
+      "longitude": -74.976,
+      "role": "Crown mercury mine worked from 1564 with drafted labor"
+    },
+    {
+      "label": "Almadén, Spain",
+      "latitude": 38.7746,
+      "longitude": -4.8382,
+      "role": "Spanish mercury mine supplying New Spain"
+    },
+    {
+      "label": "Guanajuato, Mexico",
+      "latitude": 21.019,
+      "longitude": -101.2574,
+      "role": "Large late-colonial amalgamation district"
+    }
+  ],
+  "course": {
+    "predevelopment": "By the 1550s Spanish miners in New Spain and Peru were running out of rich surface ore. The deeper ores yielded less silver, and smelting them consumed the forests around the mine mouths.[1] At Potosí, where silver was first registered in April 1545, refiners used small Andean furnaces called huayras, fired with ichu grass.[1] José de Acosta wrote in 1590 that more than six thousand huayras had once stood on the slopes of the mountain, and that ore too dry and poor to smelt was thrown aside as waste.[3] German miners had used mercury to collect gold before 1492, but silver ore had never been refined with mercury on an industrial scale.[2][4]\n\nBartolomé de Medina, a native of Seville, made it work in New Spain. Manuel Castillo Martos links his methods to Seville's circle of metallurgists and alchemists who worked with sulphur, mercury and salts.[1] Berrio de Montalvo, a judge of the Mexico City court, wrote in 1643 that Medina had heard in Spain that silver could be extracted with mercury and common salt; Alexander von Humboldt found no convincing proof of this.[2] At the Purísima Grande refining works in Pachuca, Medina had the process running by late December 1555.[1] Workers ground the ore to powder, mixed it with salt, copper and iron sulphates (the magistral) and mercury in an open yard, the patio, and left the mercury to take up the silver as an amalgam, which was then pressed and heated to drive the mercury off.[2] Some older writers credited the invention to Henrique Garcés, who began working the Huancavelica mercury mines in 1566, or to Pedro Fernández de Velasco, who took the method to Peru; Humboldt, citing documents in the Spanish archives, assigned it to Medina.[2]",
+    "takeOff": "New Spain's miners took the process up within a few years. By 1562, according to Castillo Martos, 126 people in New Spain were amalgamating silver ore and paying dues on it,[1] and Zacatecas, far north of Pachuca, had 35 works treating ore with mercury.[2] Mercury paid on the poor ores with silver scattered in fine particles, while very rich ores and lead-bearing ores went on being smelted.[2] Before 1770 New Spain's mercury came only from Almadén in Spain and Huancavelica in Peru.[2] Acosta wrote that once Garcés recognised mercury in the vermilion that Indians dug at Huancavelica, men carried it to Mexico, \"where they refine silver by the meanes of quickesilver.\"[3]\n\nPeru was slower. Castillo Martos dates the first attempts at Potosí to 1560, without success.[1] Viceroy Francisco de Toledo, newly arrived in Peru, pressed for Medina's method after visiting Potosí.[1] In 1571 Pedro Fernández de Velasco, who had seen mercury refining in Mexico, made a successful trial there.[3] Colonial cinnabar mining at Huancavelica had begun in 1564, so Potosí's refiners had a mercury source inside the viceroyalty.[4] Acosta wrote that mercury turned the low-grade ore the miners had discarded as \"scrapings\" into \"an infinite quantity\" of silver, and that by his time refining at Potosí, Zacatecas and other New Spain mines was done mostly with mercury.[3]",
+    "acceleration": "Castillo Martos dates Potosí's peak to 1575-1620.[1] Amalgamation needed finely ground ore, so Toledo had water-powered stamp mills built along a channel, the Ribera de la Vera Cruz, fed by reservoirs in the Kari-Kari hills; the first five reservoirs took two years, 1574 to 1576.[1] A year after Velasco's trial, Potosí's mills were treating more than 1.5 million quintals of ore, and the town opened its first mint.[1] Peru's silver exports rose from 4.6 million pesos in 1571-75 to 23.9 million in 1591-95.[1] Around 1590 Acosta reported that Huancavelica yielded about 8,000 quintals of mercury a year, that Potosí used six or seven thousand, and that more than fifty furnaces recovered further mercury from washing residues.[3] The Crown drew nearly 400,000 pieces of fourteen reales a year from its mercury mines.[3]\n\nThe labor came by draft. Under Toledo's ordinances of 6 August 1578, Potosí's mills were assigned Indian draft workers (mitayos), up to 50 for a two-head water mill on the Ribera.[1] Men aged 18 to 50 from the provinces around Potosí and Huancavelica were subject to this levy, the mita.[4] In 1624 the Ribera's 58 mills held 2,717 mitayos; in 1633 its 109 stamp heads held 3,362.[1] Potosí had about 120,000 inhabitants in 1624.[1]\n\nAndean refiners also changed the method. Álvaro Alonso Barba, a parish priest who served at Potosí, published *Arte de los metales* in Madrid in 1640, describing the cazo y cocimiento process, which heated ore and mercury in copper vessels to speed amalgamation.[5]",
+    "stabilization": "Nicholas Robins and Nicole Hagan put Latin American silver output between 1550 and 1800 at about 136,000 metric tons, some 80 percent of world production.[4] After 1660 New Spain overtook Charcas in silver revenue to the Crown.[1] Humboldt reported New Spain consuming 16,000 quintals of mercury a year, sold by the Crown as a monopoly; between 1762 and 1781 its works used up 191,405 quintals.[2] A quintal cost 187 piastres in Mexico in 1590 and 41 piastres in 1777, and in wartime, when shipments stopped, ore piled up unrefined.[2] Viceroys controlled distribution, so the large works of Guanajuato and Real del Monte got mercury while miners at Taxco and Temascaltepec went without.[2] Each mark of silver cost 11 to 14 ounces of mercury, eight times the loss of the process used in Saxony.[2]\n\nRobins and Hagan estimate that 17,000 metric tons of mercury vapor escaped from Huancavelica's smelters between 1564 and 1810, and 39,000 tons from refining at Potosí between 1574 and 1810.[4] In 1604 Damián de Jeria, an advocate for the Indians, described \"the illness of Huancavelica\" and said sending men to the mercury mines sent them \"to the slaughterhouse\"; by the late 1500s most of the surrounding communities that supplied draft labor had been abandoned.[4] Acosta wrote that fumes from the retorts could kill the men who opened them or make them lose their teeth.[3]\n\nIn Mexico the patio process was still in use in 1883, when Thomas Egleston described mule teams treading the ore piles, their feet washed after work so the mercury would not sicken them.[6] By 1912 one of Pachuca's old patio mills had been refitted for cyanide, and one plant was reworking some two million tons of patio tailings left below the town over 350 years.[7]"
+  },
+  "questionsForPresent": [
+    "Patio refining lost more than a kilogram of mercury for every kilogram of silver, and Robins and Hagan argue some of it may still be bioavailable around Potosí and Huancavelica.[2][4] Who should pay to assess and clean up pollution left by an industry whose owners and governments are centuries gone?",
+    "Spain's Crown held the mercury monopoly and could speed or starve silver output by setting prices and choosing who got supplies.[2] Where does control of one scarce input give a state that kind of leverage over an industry today?",
+    "The method spread in New Spain by voluntary adoption and in Peru alongside a labor draft.[1][4] How much of a technology's success should be credited to the technique, and how much to the coercion that supplied its workers?"
+  ],
+  "caution": "The 1555 working date at Pachuca, the 1571 Potosí trial by Pedro Fernández de Velasco, and Toledo's 1578 mill-labor ordinances are documented in contemporary records and modern scholarship.[1][3] Mercury consumption and price figures come from Humboldt's early nineteenth-century reading of official accounts.[2] Emission tonnages are modern model estimates resting on an assumed ratio of 1.7 pounds of mercury lost per pound of silver.[4] Castillo Martos's link between Medina and Seville's alchemical circles is interpretation.[1] Archival complaints of illness at Huancavelica are consistent with mercury poisoning but do not prove it in individual cases.[4]",
+  "uncertaintyNotes": "Sources disagree on when Medina's process first worked: Castillo Martos gives December 1555, while Humboldt and Egleston give 1557.[1][2][6] Whether Medina learned the idea in Spain is unsettled; Humboldt reports the claim and finds no proof.[2] Acosta dates the discovery of Huancavelica mercury to 1566-67, Humboldt to 1566, and Robins and Hagan date colonial cinnabar mining there to 1564.[2][3][4] Contraband silver and mercury make all production totals uncertain.[4] None of the sources used here measures mercury poisoning among patio workers in New Spain.",
+  "sources": [
+    {
+      "citation": "Manuel Castillo Martos, \"Plata y revolución tecnológica en la América virreinal,\" in *Historia de las ciencias y de las técnicas*, ed. Luis Español González, José Javier Escribano Benito and María Ángeles Martínez García, vol. 1, Actas del VIII Congreso de la Sociedad Española de Historia de las Ciencias y de las Técnicas (Logroño: Universidad de La Rioja, 2004), 79–104.",
+      "url": "https://documat.unirioja.es/descarga/articulo/1090015.pdf",
+      "note": "Supports the mid-century ore crisis, Medina's Seville background, the December 1555 Pachuca date, the 1562 count of amalgamators, Toledo's role, the 1560 and 1571 Potosí trials, the Ribera reservoirs, export figures and the mita allocations of 1578, 1624 and 1633."
+    },
+    {
+      "citation": "Alexander von Humboldt, *Political Essay on the Kingdom of New Spain*, trans. John Black, vol. 3 (London: Longman, Hurst, Rees, Orme, and Brown, 1822), 251–285.",
+      "url": "https://archive.org/details/politicalessayon03humb",
+      "note": "Primary source. Humboldt's account of the origin of the patio process, its chemistry, Zacatecas in 1562, mercury losses per mark of silver, New Spain's mercury consumption, prices and the Crown monopoly."
+    },
+    {
+      "citation": "José de Acosta, *The Natural and Moral History of the Indies*, trans. Edward Grimston (1604), ed. Clements R. Markham, vol. 1 (London: Hakluyt Society, 1880), 210–220; first published as *Historia natural y moral de las Indias* (Seville, 1590), book 4, chapters 8–12.",
+      "url": "https://archive.org/details/india.history.resource.85878",
+      "note": "Primary source. Acosta's description of the huayras, Garcés and the Huancavelica mercury mines, Velasco's 1571 trial at Potosí, mercury output and consumption, and the dangers of mercury fumes."
+    },
+    {
+      "citation": "Nicholas A. Robins and Nicole A. Hagan, \"Mercury Production and Use in Colonial Andean Silver Production: Emissions and Health Implications,\" *Environmental Health Perspectives* 120, no. 5 (2012): 627–631, https://doi.org/10.1289/ehp.1104192.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3346781/",
+      "note": "Supports the 1564 start of Huancavelica cinnabar mining, the early-1570s adoption at Potosí, the mita levy, silver output estimates, mercury emission estimates and colonial reports of illness."
+    },
+    {
+      "citation": "Elisa Silvana Palomares Torres, \"El perpetuo engendrarse de la plata. Libros y experiencia en el saber minero del Nuevo Mundo (siglo XVII),\" *Estudios de Historia Novohispana* 56 (2017): 77–95.",
+      "url": "https://novohispana.historicas.unam.mx/index.php/ehn/article/view/63817",
+      "note": "Supports the account of Álvaro Alonso Barba, his service at Potosí, and his 1640 Arte de los metales describing the cazo y cocimiento process."
+    },
+    {
+      "citation": "Thomas Egleston, \"The Patio and Cazo Processes for Amalgamating Silver Ores,\" *Annals of the New York Academy of Sciences* 3, nos. 1–2 (1883): 1–66; offprint (New York: Gregory Bros., 1884).",
+      "url": "https://archive.org/details/101718840.nlm.nih.gov",
+      "note": "Primary source. A mining engineer's description of the patio process still in use in Mexico in the 1880s, including mule treading and the dating of the invention to about 1557."
+    },
+    {
+      "citation": "Ferdinand McCann, *Cyanide Practice in Mexico* (San Francisco: Mining and Scientific Press; London: The Mining Magazine, 1912), 67, 88.",
+      "url": "https://archive.org/details/cyanidepractice00mccagoog",
+      "note": "Primary source. Shows Pachuca's former patio mills converted to cyanidation and a plant reworking about two million tons of patio tailings by 1909-1912."
+    }
+  ]
+},
+  {
+  "id": "secret-ballot-victoria",
+  "title": "The secret ballot in Victoria",
+  "subtitle": "William Nicholson's 1855 motion and Henry Chapman's drafting gave Victoria a printed ballot marked in private in 1856, weeks after Tasmania passed a similar act, and Britain in 1872 and most American states by 1896 copied the system as the 'Australian ballot'.",
+  "category": "power-and-order",
+  "theme": "law-and-administration",
+  "scale": "national-government",
+  "reversibility": "hard-to-reverse",
+  "researchStatus": "research-backed-sources-linked",
+  "period": "1855-1916",
+  "periodStartYear": 1855,
+  "geography": "Colony of Victoria, with parallel acts in Tasmania and South Australia, later copied in Britain and the United States",
+  "primaryLocation": {
+    "label": "Melbourne, Victoria, Australia",
+    "latitude": -37.8111,
+    "longitude": 144.9734,
+    "role": "Seat of the Victorian Legislative Council, which passed the Electoral Act 1856"
+  },
+  "relatedLocations": [
+    {
+      "label": "Hobart, Tasmania, Australia",
+      "latitude": -42.8821,
+      "longitude": 147.3272,
+      "role": "Tasmania's Legislative Council passed a secret-ballot Electoral Act on 4 February 1856"
+    },
+    {
+      "label": "Adelaide, South Australia, Australia",
+      "latitude": -34.9285,
+      "longitude": 138.6007,
+      "role": "South Australia's Electoral Act 1856 and William Boothby's 1858 refinements"
+    },
+    {
+      "label": "Westminster, London, England",
+      "latitude": 51.4995,
+      "longitude": -0.1248,
+      "role": "Parliament passed the Ballot Act in 1872"
+    },
+    {
+      "label": "Louisville, Kentucky, United States",
+      "latitude": 38.2527,
+      "longitude": -85.7585,
+      "role": "First American 'Australian ballot' law, 24 February 1888"
+    },
+    {
+      "label": "Boston, Massachusetts, United States",
+      "latitude": 42.3601,
+      "longitude": -71.0589,
+      "role": "First statewide American 'Australian ballot' law, 29 May 1888"
+    }
+  ],
+  "course": {
+    "predevelopment": "Until 1856 the Australian colonies elected members the British way. Candidates were nominated and spoke from the hustings, a temporary platform in a public place; a show of hands followed, and a candidate or a set number of electors could then demand a poll at which each elector declared his choice in public.[6] At West Adelaide in 1855 an election-day riot injured civilians and a constable, and mounted police dispersed the crowd.[6] At Tasmania's 1851 Legislative Council elections, a witness recalled each voter announcing his choice from a dais and getting hoots and often a punch in return.[5] Voting by ballot was one of the six points of the People's Charter of 1838, and Chartists who emigrated to the Victorian goldfields brought the demand with them.[6] In the British House of Commons, George Grote moved a ballot resolution every year from 1833 to 1840 without carrying the measure into law.[9]\n\nTwo men in Victoria's Legislative Council supplied the push and the method. Henry Samuel Chapman, a London-born Philosophic Radical, had watched Canadian employers intimidate their workers at open polls in 1834.[6] He served as colonial secretary of Van Diemen's Land from 1852 until he refused to back Governor William Denison on convict transportation and the Colonial Office dismissed him; in February 1855 he was elected to the Victorian Council for South Bourke.[3] William Nicholson, a grocer from Whitehaven who reached Port Phillip in 1842, was mayor of Melbourne from November 1850 and member for North Bourke from 1852.[2] In late 1855 the councils of Victoria, Tasmania and South Australia were all drafting the electoral acts their new self-governing constitutions required.[2][5]",
+    "takeOff": "On 18 December 1855 the Victorian Council carried Nicholson's motion that 'any electoral act should be based upon the principle of voting by ballot' by 33 votes to 25, against the government of William Haines.[2] Haines resigned; Nicholson was asked to form a ministry, failed, and withdrew on 29 December, and Haines returned.[2] Haines, who had argued that secret voting looked furtive, even anti-British, said in January 1856 he would proceed as if the resolution had never passed, and his electoral bill of 6 February left the ballot out.[5] His law officers refused to draft ballot clauses, so Chapman offered to write them at a meeting of Nicholson's supporters.[2][3] His draft let illiterate electors mark a paper and reduced the risk of fraud.[2] Nicholson moved the clauses on 23 February 1856.[5] The ballot provision passed by seven votes,[2] the whole bill passed on 13 March by one vote, and Major-General Edward Macarthur signed it as governor on 19 March.[1] Nicholson is often called the 'Father of the Secret Ballot', and an 1889 American compilation said he carried the act 'at the head of the government'; he never formed a ministry, and his biographer judges the title dubious and gives Chapman at least equal credit.[2][8]\n\nTasmania had moved first on paper. Governor Henry Fox Young proposed the ballot to the Tasmanian Council on 28 November 1855, and its Electoral Act passed on 4 February 1856 and was signed on 7 February.[5] It required booths where each voter could fill in his paper 'in perfect secrecy' and strike through in ink the names of candidates he rejected.[5] South Australia's Council added the ballot to its bill by 10 votes to 4 on 12 February 1856, and the governor signed the act on 2 April.[5][1]",
+    "acceleration": "Victoria used the ballot first, at Legislative Council polls on 27 August 1856 and Legislative Assembly polls from 23 September.[5][6] Voters had their names marked off the roll, received a printed ballot paper, marked it in a separate compartment and put it in a locked box watched by the presiding officer, poll clerks and scrutineers.[6] Victoria's officers wrote the voter's roll number on the back of each paper, which made its vote less secret than South Australia's or Tasmania's.[5] Tasmania's first ballot polls followed writs issued on 25 September 1856; that year voters there decided 5 of 15 Council seats and 8 of 30 Assembly seats by ballot.[5] South Australia's rolls were not ready until February 1857, and it held its first ballot election on 9 March 1857.[5] William Boothby, South Australia's returning officer from 1856, wrote into its Electoral Act of 1858 the rule that the voter put an X beside his candidate instead of crossing out the others, on a paper bearing nothing but the names.[4]\n\nReference works long dated Tasmania's ballot to 1858, the year its act was revised; Terry Newman found the original 1856 act in the Tasmanian Supreme Court's copy and showed the colony had held ballot polls on twenty polling days before 1858.[5][8] New South Wales adopted the ballot in 1858, Queensland in 1859 and Western Australia in 1877.[6] Victoria extended it to local elections under the Local Government Act of about 1861.[8] In Britain a select committee chaired by the Marquis of Hartington heard witnesses from Australia and recommended the ballot in 1870,[9] and Boothby reported on the South Australian system to the House of Commons that year.[4] The House of Lords rejected the first bill, and the Ballot Act became law in 1872.[6][9]",
+    "stabilization": "The ballot became ordinary in Victoria within a few years. William Kelly, an Irish visitor who watched the 1856 general election, wrote that the elector under the ballot no longer ran 'a desperate gauntlet through corruption, drunkenness, violence, and uproar', and that only about one-eighth of enrolled electors voted at Bendigo, Ballarat, Talbot and the Ovens.[6][7] Victoria added manhood suffrage in 1857 and three-year parliaments in 1858, and ended public nomination at the hustings in 1865.[6] In South Australia the minister Robert Torrens, who had opposed the ballot, later testified that it was 'the best and most rapid and facile mode of carrying on elections'.[8] Anthony Trollope, who also opposed the ballot as unmanly, admitted on his 1872 visit that Australian elections had become orderly, adding that 'broken heads are better than political indifference'.[6] The losers were the agents who had bought or coerced votes and, by the historian James Vernon's reading of the British act, the voteless crowds who had taken part in elections at the hustings.[6][7]\n\nThe United States took the system up late. Henry George urged it in the North American Review in 1883.[9] Kentucky enacted the first American law, for Louisville only, on 24 February 1888: the mayor printed the ballots at city expense, listing candidates alphabetically without party labels.[9] Massachusetts passed a statewide act on 29 May 1888.[9] After heavy vote-buying in the 1888 presidential election, seven states passed ballot laws in 1889, thirty-two states and two territories had them before the 1892 election, and seven more states followed by 1896.[9] Americans called it 'the Australian ballot'.[1][9] By 1916 Georgia and South Carolina still had no such law, and Missouri had partly abandoned it in 1897.[9]"
+  },
+  "questionsForPresent": [
+    "Victoria's officers wrote each voter's roll number on the back of the ballot so that fraudulent votes could be traced. How much traceability can a voting system build in before the vote stops being secret?[5][8]",
+    "Kelly praised the calm of the 1856 polls, while turnout on the goldfields fell to about one-eighth of the roll. When a reform makes voting safer and quieter, how should anyone judge whether it also made people less engaged?[7][6]",
+    "The ballot passed in Victoria because a judge-turned-politician wrote clauses the government's own lawyers refused to draft. How often does a reform depend on the person who works out the procedure rather than the person who moves the motion?[2][3]"
+  ],
+  "caution": "The dates of the Victorian, Tasmanian and South Australian acts, the votes of 18 December 1855 and 13 March 1856, and the first polling days are documented in the acts and in parliamentary records summarised by Newman, Cook and the Museum of Australian Democracy.[1][2][5] Which colony deserves to be called first depends on the test used: Tasmania passed its act first, South Australia's Council voted the ballot into its bill on 12 February 1856, and Victoria assented on 19 March but held the first ballot poll.[1][5] The relative credit owed to Nicholson and Chapman is an interpretation; Cook's biography and Neale's favour Chapman's drafting.[2][3] The claim that the ballot made elections orderly rests on contemporary witnesses who supported it, such as Kelly and Torrens, and on Trollope, who opposed it.[6][7][8] Vernon's view that the ballot shut the voteless out of electoral politics is one historian's reading, which Sawer disputes.[6]",
+  "uncertaintyNotes": "Older sources disagree on key facts. Wigmore (1889) gives South Australia's ballot law as the Elections Act of 1857-8 and Tasmania's as 25 February 1858, and Evans (1917) repeats these dates; the 1856 acts were found later.[8][9][5] Sawer's table dates the end of the hustings in Victoria to 1865, while Kelly credits the idea of abolishing them to Nicholson in 1856.[6][7] The exact wording of Victoria's 1856 voting procedure (striking out names or marking) is not quoted in the sources consulted; Wigmore describes striking out under Victoria's Electoral Act of 1865.[8] Newman's statement that Chapman-like clauses reached Tasmania through his contacts there is not documented in detail, and he also notes the colonial bills were drafted independently.[5] Kelly's one-eighth turnout figure is an estimate he gave for four goldfield districts.[7]",
+  "sources": [
+    {
+      "citation": "Victoria, An Act to provide for the Election of Members to serve in the Legislative Council and Legislative Assembly of Victoria, 19 Vic. No. 12 (assented 19 March 1856), described and reproduced in Museum of Australian Democracy at Old Parliament House, 'Electoral Act 1856 (Vic),' Documenting Democracy.",
+      "url": "https://www.foundingdocs.gov.au/item-did-84.html",
+      "note": "Primary source. The act and its catalogue record support the 13 March 1856 passage by one vote, assent on 19 March by Edward Macarthur, South Australia's act of 2 April 1856, and the American name 'Australian ballot'."
+    },
+    {
+      "citation": "Peter Cook, 'Nicholson, William (1816-1865),' Australian Dictionary of Biography, vol. 5 (Melbourne: Melbourne University Press, 1974).",
+      "url": "https://adb.anu.edu.au/biography/nicholson-william-4300",
+      "note": "Supports Nicholson's career, the 18 December 1855 vote of 33 to 25, the Haines resignation and return, the seven-vote majority for the ballot provision, Chapman's drafting, and the judgment that the 'Father of the Secret Ballot' title is dubious."
+    },
+    {
+      "citation": "R. S. Neale, 'Chapman, Henry Samuel (1803-1881),' Australian Dictionary of Biography, vol. 3 (Melbourne: Melbourne University Press, 1969).",
+      "url": "https://adb.anu.edu.au/biography/chapman-henry-samuel-3193",
+      "note": "Supports Chapman's career in Van Diemen's Land and Victoria and his drafting of the ballot clauses after Haines's law officers refused."
+    },
+    {
+      "citation": "G. N. Hawker, 'Boothby, William Robinson (1829-1903),' Australian Dictionary of Biography, vol. 3 (Melbourne: Melbourne University Press, 1969).",
+      "url": "https://adb.anu.edu.au/biography/boothby-william-robinson-3026",
+      "note": "Supports Boothby's role as South Australian returning officer, the X-mark rule of the Electoral Act of 1858, and his 1870 report to the House of Commons."
+    },
+    {
+      "citation": "Terry Newman, 'Tasmania and the Secret Ballot,' Australian Journal of Politics and History 49, no. 1 (2003): 93-101.",
+      "url": "https://doi.org/10.1111/1467-8497.00283",
+      "note": "Supports the Tasmanian Electoral Act of February 1856 and its provisions, the South Australian and Victorian legislative timelines, first polling dates, Haines's objections, and the long misdating of Tasmania's ballot to 1858."
+    },
+    {
+      "citation": "Marian Sawer, 'Inventing the Nation Through the Ballot Box,' Papers on Parliament no. 37 (Canberra: Department of the Senate, 2001).",
+      "url": "https://www.aph.gov.au/binaries/senate/pubs/pops/pop37/sawer.pdf",
+      "note": "Supports the hustings procedure, the 1855 West Adelaide riot, Chapman's Canadian experience, how the 1856 ballot worked, adoption dates by colony, Trollope's remarks, the Lords' rejection of the first British bill, and Vernon's contrary reading."
+    },
+    {
+      "citation": "William Kelly, Life in Victoria, or Victoria in 1853, and Victoria in 1858, vol. 2 (London: Chapman and Hall, 1859), 317-318.",
+      "url": "https://archive.org/details/lifeinvictoriao01kellgoog",
+      "note": "Primary source. An eyewitness account of the 1856 general election under the ballot, including the goldfields turnout estimate."
+    },
+    {
+      "citation": "John H. Wigmore, The Australian Ballot System as Embodied in the Legislation of Various Countries (Boston: Charles C. Soule, 1889), 4-8, 60-61, 135.",
+      "url": "https://archive.org/details/cu31924032466488",
+      "note": "Primary source. An 1889 American compilation of ballot statutes that records Torrens's testimony, Victoria's extension of the ballot to local elections and its later voting rules, and repeats the account of Nicholson carrying the act as head of government."
+    },
+    {
+      "citation": "Eldon Cobb Evans, A History of the Australian Ballot System in the United States (Chicago: University of Chicago Press, 1917), 17-19, 27.",
+      "url": "https://archive.org/details/ahistoryaustral00evangoog",
+      "note": "Supports Grote's motions, the Hartington committee and the 1872 Ballot Act, Henry George's advocacy, the Louisville and Massachusetts acts of 1888, and the count of American states adopting the ballot by 1892 and 1896."
+    }
+  ]
+},
+  {
+  "id": "fordlandia-rubber-plantation",
+  "title": "Fordlândia: Ford's Rubber Plantations on the Tapajós",
+  "subtitle": "The Ford Motor Company's Brazilian subsidiary cleared forest on the Tapajós River from 1928 to grow its own tire rubber, lost the Fordlândia trees to South American leaf blight, moved to Belterra in 1934, and sold both estates to the Brazilian government for Cr$5 million in December 1945.",
+  "category": "work-and-materials",
+  "theme": "farming-and-food-supply",
+  "scale": "city-regional-authority",
+  "reversibility": "reversible-with-cost",
+  "researchStatus": "research-backed-sources-linked",
+  "period": "1927-1945",
+  "periodStartYear": 1927,
+  "geography": "Tapajós River valley, state of Pará, Brazil: Fordlândia (Aveiro municipality) and Belterra (then Santarém municipality)",
+  "primaryLocation": {
+    "label": "Fordlândia (Boa Vista), Tapajós River, Pará, Brazil",
+    "latitude": -3.83,
+    "longitude": -55.5,
+    "role": "First plantation and company town of the Companhia Ford Industrial do Brasil, begun 1928"
+  },
+  "relatedLocations": [
+    {
+      "label": "Belterra, Pará, Brazil",
+      "latitude": -2.64,
+      "longitude": -54.94,
+      "role": "Second plantation on a plateau near Santarém, begun 1934"
+    },
+    {
+      "label": "Santarém, Pará, Brazil",
+      "latitude": -2.44,
+      "longitude": -54.71,
+      "role": "Nearest river port and labor market"
+    },
+    {
+      "label": "Boim, Tapajós River, Pará, Brazil",
+      "latitude": -2.8,
+      "longitude": -55.17,
+      "role": "Area where Henry Wickham collected rubber seed for Kew in 1876"
+    },
+    {
+      "label": "Dearborn, Michigan, United States",
+      "latitude": 42.32,
+      "longitude": -83.18,
+      "role": "Headquarters of the Ford Motor Company"
+    }
+  ],
+  "course": {
+    "predevelopment": "In 1876 Henry Wickham, working for the Royal Botanic Gardens at Kew, sent about 70,000 seeds of the rubber tree *Hevea brasiliensis* from the Boim area of the Tapajós valley to London. Their descendants stocked the plantations of British Malaya, which overtook the Amazon's wild-rubber trade within about fifty years.[2] In 1929 the United States used 58 percent of the world's natural rubber, about 475,000 tons, most of it grown in British (67 percent) and Dutch (24 percent) colonies in Southeast Asia.[3] Cristovam Sena writes that a British planters' cartel's high prices pushed Henry Ford to grow his own.[2]\n\nAmazon rubber was tapped from wild trees under *aviamento*, a credit system in which traders advanced goods to tappers and took their rubber in payment.[3] From August to November 1923 James R. Weir, pathologist of a United States Departments of Agriculture and Commerce expedition, surveyed rubber diseases in the Amazon valley. He found South American leaf blight (*Dothidella ulei*) at almost every station in the lower Amazon, called it the most serious leaf disease of Hevea in the American tropics, and noted that it ravaged plantations in the Guianas but not trees scattered in the forest.[1]\n\nIn the late 1920s land speculators looked for concessions to sell to Ford, Firestone and Goodyear, and by July 1927 one of them held 2.5 million acres on the Tapajós.[4] Sena, following Warren Dean, writes that Jorge Dumont Villares and W. L. Reeves Blakeley got the land free from Pará and that Ford paid Villares $125,000 for it.[2] Pará's contract of 21 July 1927 with the new Companhia Ford Industrial do Brasil, ratified by state law 2.292 of 3 October 1927, granted one million hectares for fifty years, tax-free, for 7 percent of net profits after twelve years.[3]",
+    "takeOff": "In December 1928 the Ford ships *Lake Ormoc* and *Lake Farge* unloaded at Boa Vista, on the Tapajós, the materials for a company town. Brazilian laborers under the American Einar Oxholm built a central office, port, hospital, sawmill, houses, water tower and electric plant.[2] The staff sent in 1927 included engineers, doctors, accountants and electricians but no agronomist or botanist.[2] Gastão Cruls, who visited Belterra in late 1938, recalled that the concession was argued over in Brazilian newspapers when its title was signed in 1928.[6]\n\nThe company recruited migrants from Ceará, Paraíba and Pernambuco and river dwellers from the Tapajós and Amazon, and paid wages in place of *aviamento* credit.[3] Company managers proposed paying 25 to 50 US cents a day, far from the five dollars of Ford's Detroit plants.[3] Elizabeth Esch argues that the company believed Amazonians could be racially improved and recruited single men first, then whole families.[5] Families already living in the concession lost their land: the company asked Pará to compensate and remove them.[3]\n\nThe plan called for 3,000 hectares a year and 7,293 permanent workers.[3] By the end of 1929 only 400 hectares had been cleared and planted, and 900 more followed over the next two years.[2] A plan to pay for clearing by exporting timber was dropped in 1929, because American buyers wanted large lots of single species that the mixed forest could not supply.[2][6] The workforce peaked at 3,100 in 1931.[6] On 22 December 1930 Fordlândia's workers rose in the *Quebra-Panela* (pot-breaking) revolt over food, after the company, short of local supplies, served unfamiliar foods such as spinach.[3]",
+    "acceleration": "At Fordlândia, hills and sandy soil made mechanized planting costly, and in the dry season the Tapajós fell too low there for large ships.[2][6] The trees, 7,500 acres planted mostly from the seed of local jungle trees, were devastated by leaf blight from 1933 to 1940, with epidemics in 1935.[7] Weir, now Ford's adviser, imported 52 high-yielding clones from Southeast Asia in 1934; descended from Tapajós stock, they showed little or no resistance.[7]\n\nOn 4 May 1934 Pará let the company exchange 281,500 hectares at the back of its concession for an equal area at Belterra, a plateau 30 miles from Santarém with a year-round deep-water port.[3][6] By the end of 1938 Belterra had 2.4 million trees, grafted with Asian clones at eighteen months; the company aimed to plant 2,000 hectares a year but managed 800 in 1938 for want of workers.[6] Manager Archibald Johnston told Cruls the company had spent $9 million and expected to spend $19 million more, and that only 1,700 field workers remained: 1,200 at Belterra and 500 at Fordlândia.[6]\n\nBelterra's workers started at 6:30 and stopped at 15:30, clocking in at time clocks set around the estate, and a state decree banned alcohol throughout the concession.[6] Guards searched everyone entering, and rule-breakers were dismissed.[3] In 1938 about 300 men left to gather cumaru seeds when their price jumped, and the company took many back.[6] Belterra's trees were first tapped in 1941, with very low yields.[2] After three years of blight epidemics there, L. A. Beery Jr. of the US Department of Agriculture urged crownbudding in 1941 and 1942, and Ford's managers had more than 2 million trees cut back at about 7 feet and regrafted with resistant crowns. Some 600 laborers finished the work at the end of 1945.[7]",
+    "stabilization": "In 1945 Henry Ford II, then running the company, gave up the plantations; Sena writes that he blamed the fungus and labor problems, while the end of the war and synthetic rubber had cut the need for Amazon rubber.[2] Brazil's Decree-Law 8.440 of 24 December 1945 had the Banco de Crédito da Borracha buy the company's assets for Cr$5,000,000, take possession on 31 December, keep the employees on, and pass the estates to a Ministry of Agriculture agency for tropical agricultural research, with the Instituto Agronômico do Norte in charge meanwhile.[8] The price was about $250,000, which Dean reports matched what Ford owed its workers in severance under Brazilian law; estimates put Ford's investment above $20 million.[2] Costa's study of company papers puts the loss at $9,276,655.04 in 1945 values.[3]\n\nBrazil received six schools, two hospitals, two ports, more than 70 kilometers of roads, 2,000 workers' houses and over five million rubber trees, 1.9 million at Fordlândia and 3.2 million at Belterra.[2] The Department of Agriculture's cooperative rubber program in Latin America took up the Ford experience: Ford had opened its collection of blight-resistant trees at Fordlândia to the cooperating agencies, and Belterra became one of the program's project sites.[7] Fordlândia's buildings were sold off at public auctions and looted.[2] The agronomist Eymar Franco, who saw the Americans arrive as a boy, wrote that after they left in 1945 and 1946 the Tapajós was poorer than before.[2] In Belterra the company siren still sounded in 2013, and former workers remembered the Ford years as a time of prosperity.[3]"
+  },
+  "questionsForPresent": [
+    "Ford's managers brought money, machines and medicine but no agronomist, and the 1923 government survey had already named leaf blight as the main threat to planted rubber in the Amazon. When a firm moves a production model into a new environment, who is responsible for reading the local evidence it already has?",
+    "Pará gave a foreign company a million hectares, tax exemptions and the power to remove residents in exchange for a share of future profits that never came. How should governments price concessions whose returns depend on an untested technique?",
+    "Belterra's grafted, blight-resistant trees were finished the year Ford sold them, and the plant material passed to a public research program. Who captures the value of knowledge produced by a failed private venture?"
+  ],
+  "caution": "The concession terms, the 1934 land exchange, the 1945 decree-law and its price, the blight epidemics and the crownbudding program are documented in Brazilian law, in Gastão Cruls's 1939 report of his visit and the company's own figures, and in US Department of Agriculture publications. Planted areas, worker counts and dollar figures come from company statements and from historians' readings of company records, and they do not always agree. Why the venture failed (blight, site choice, labor turnover, management, or the end of the war and synthetic rubber) is interpretation, and the sources weigh these causes differently. Esch's account of the company's racial thinking is her argument.",
+  "uncertaintyNotes": "Sources differ on several numbers. The 1927 profit share is 7 percent (5 to Pará, 2 to the municipalities) in Matos Pereira's reading of the contract; other accounts give 9 percent. The sale is dated 5 November 1945 at US$244,200 by Matos Pereira and set by the 24 December 1945 decree-law at Cr$5,000,000 (about $250,000 according to Sena). Weir's 1934 import is 52 clones in the USDA report and 53 in Dean as cited by Sena. Planted areas at Fordlândia by 1931 differ between Sena (1,300 hectares) and Matos Pereira (400 hectares). The cause and course of the December 1930 revolt are known here only from Matos Pereira's short summary of Francisco de Assis Costa's work; whether troops were used, and how many workers were dismissed, is not settled by the sources checked. Total investment is given as $20 million or more in later estimates; Johnston gave $9 million spent by late 1938. Contemporary newspaper coverage and the Ford company archives in Dearborn were not consulted.",
+  "sources": [
+    {
+      "citation": "James R. Weir, *A Pathological Survey of the Para Rubber Tree (Hevea brasiliensis) in the Amazon Valley*, US Department of Agriculture Department Bulletin no. 1380 (Washington, DC: Government Printing Office, May 1926), 1–5, 33–35.",
+      "url": "https://archive.org/details/pathologicalsurv1380weir",
+      "note": "Primary source. Weir's account of the August–November 1923 Agriculture and Commerce rubber expedition and his finding that South American leaf blight was widespread in the lower Amazon, the most serious leaf disease of Hevea in the American tropics, and destructive in Guiana plantations but not in the natural forest."
+    },
+    {
+      "citation": "Cristovam Sena, 'Fordlândia: breve relato da presença americana na Amazônia,' *Cadernos de História da Ciência* (Instituto Butantan) 4, no. 2 (2008): 90–107.",
+      "url": "https://periodicos.saude.sp.gov.br/cadernos/article/view/35751",
+      "note": "Wickham's 1876 seed collection, the Villares–Blakeley land sale, the 1928 arrival and construction under Oxholm, the absence of agronomists, planting figures, the failed timber plan, the site's drawbacks, Weir's hiring, first tapping at Belterra in 1941, Henry Ford II's withdrawal, the 1945 price and investment estimates, the assets transferred, and Fordlândia's later decay."
+    },
+    {
+      "citation": "José Carlos Matos Pereira, 'Cidade na floresta: Belterra, a experiência da plantation de seringa de Henry Ford na Amazônia brasileira (1934-1945),' *Avances del Cesor* 10, no. 10 (2013): 129–150.",
+      "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=5635581",
+      "note": "Terms of the 1927 contract and law 2.292, US rubber consumption in 1929, aviamento, recruitment and wages, displacement of residents, the plan for 3,000 hectares a year, the 22 December 1930 Quebra-Panela revolt, the 4 May 1934 exchange, labor discipline at Belterra, the 1945 transfer and Costa's loss figure, and the siren still sounding in 2013."
+    },
+    {
+      "citation": "John Galey, 'Industrialist in the Wilderness: Henry Ford's Amazon Venture,' *Journal of Interamerican Studies and World Affairs* 21, no. 2 (1979): 261–289.",
+      "url": "https://doi.org/10.2307/165528",
+      "note": "Cited from the published abstract only: speculators sought Amazon concessions for Ford, Firestone and Goodyear, and by July 1927 one held 2.5 million acres on the Tapajós that Ford then acquired."
+    },
+    {
+      "citation": "Elizabeth D. Esch, 'Breeding Rubber, Breeding Workers: From Fordlandia to Belterra,' in *The Color Line and the Assembly Line: Managing Race in the Ford Empire* (Oakland: University of California Press, 2018), 119–148.",
+      "url": "https://doi.org/10.1525/california/9780520285378.003.0005",
+      "note": "Cited from the chapter abstract only: the company's belief in the racial improvability of Amazonians and its shift from recruiting single men to whole families."
+    },
+    {
+      "citation": "Gastão Cruls, 'Impressões de uma visita à Companhia Ford Industrial do Brasil no Estado do Pará,' *Revista Brasileira de Geografia* 1, no. 4 (October 1939): 3–25.",
+      "url": "https://biblioteca.ibge.gov.br/visualizacao/periodicos/115/rbg_1939_v1_n4.pdf",
+      "note": "Primary source. A visitor's report from late 1938 with figures from manager Archibald Johnston: the 1934 exchange, trees and acreage at both estates, planting shortfalls, the $9 million spent, peak and current workforce, wages, hours, time clocks, the alcohol ban, the cumaru-seed exodus, and the failed timber exports."
+    },
+    {
+      "citation": "R. D. Rands and L. G. Polhamus, *Progress Report on the Cooperative Hevea Rubber Development Program in Latin America*, US Department of Agriculture Circular no. 976 (Washington, DC, June 1955), 2–8, 12–13.",
+      "url": "https://archive.org/details/progressreporton976rand",
+      "note": "Primary source. USDA account of leaf blight at Fordlândia (1933–40, worst in 1935), Weir's 52 Eastern clones of 1934, the crownbudding of more than 2 million Belterra trees in 1941–45, Ford's resistant collection, and Belterra as a cooperative project site."
+    },
+    {
+      "citation": "Brazil, Decreto-Lei nº 8.440, de 24 de dezembro de 1945 (Dispõe sobre a aquisição, pelo Banco de Crédito da Borracha S.A., do acervo da Companhia Ford Industrial do Brasil), *Diário Oficial da União*, 28 December 1945.",
+      "url": "https://planalto.gov.br/ccivil_03/Decreto-Lei/1937-1946/Del8440.htm",
+      "note": "Primary source. The terms of the 1945 purchase: Cr$5,000,000 price, possession on 31 December, transfer of employees, assignment to a Ministry of Agriculture research agency under the Instituto Agronômico do Norte, and up to Cr$24,300,000 for two years of upkeep."
+    }
+  ]
+},
+  {
+  "id": "printing-press-ottoman-muteferrika",
+  "title": "Arabic-Script Printing in Ottoman Istanbul",
+  "subtitle": "With a 1727 decree from Ahmed III and a mufti's fetva, İbrahim Müteferrika and Said Agha printed seventeen secular books, but the press stalled after Müteferrika died in 1747 and was revived only by decree in 1784.",
+  "category": "knowledge-and-communication",
+  "theme": "writing-print-and-post",
+  "scale": "national-government",
+  "reversibility": "reversible-with-cost",
+  "researchStatus": "research-backed-sources-linked",
+  "period": "1726–1803",
+  "periodStartYear": 1726,
+  "geography": "Istanbul, capital of the Ottoman Empire",
+  "primaryLocation": {
+    "label": "Istanbul (Constantinople), Ottoman Empire",
+    "latitude": 41.0136,
+    "longitude": 28.955,
+    "role": "Site of the Müteferrika press, run from Müteferrika's house"
+  },
+  "relatedLocations": [
+    {
+      "label": "Kolozsvár (Cluj-Napoca), Transylvania",
+      "latitude": 46.7712,
+      "longitude": 23.6236,
+      "role": "Müteferrika's birthplace, where he studied for the Protestant ministry"
+    },
+    {
+      "label": "Paris, France",
+      "latitude": 48.8566,
+      "longitude": 2.3522,
+      "role": "Destination of the 1720–21 Ottoman embassy on which Said Agha saw printing"
+    },
+    {
+      "label": "Üsküdar, Istanbul",
+      "latitude": 41.0226,
+      "longitude": 29.0153,
+      "role": "Site of the press that printed the first religious book in 1803"
+    }
+  ],
+  "course": {
+    "predevelopment": "Sephardic Jews ran the first press in Istanbul from about 1493, when the brothers David and Samuel ibn Nahmias printed the legal code Arba'ah Turim, and Hebrew printers there issued at least 120 titles by 1530.[1] Armenian and Greek communities set up their own presses in the sixteenth and seventeenth centuries.[3] In 1588 Murad III ordered officials to protect two foreign merchants after locals seized, without paying, the Arabic, Persian and Turkish printed books in their cargo.[3] Many accounts, academic ones included, state that Sultans Bayezid II and Selim I banned printing, but Kathryn Schwartz found no documentary trace of such decrees, and the earliest mention of a ban comes from the French cosmographer André Thevet in 1584.[3] Count Marsigli, in Istanbul in 1679–80, wrote in 1732 that the Turks did not print because they worried about the livelihood of copyists and calligraphers, not because of any prohibition.[2]\n\nİbrahim Müteferrika was born in Kolozsvár in Transylvania (now Cluj-Napoca, Romania), studied at a theological college to become a Protestant minister, converted to Islam and served at the Ottoman court.[2] He printed maps before he printed books, including a map of the Black Sea dated 1724–25.[2] His partner Said Agha had gone to Paris in 1720–21 with his father, the envoy Yirmisekiz Mehmed Çelebi.[2] Giambattista Toderini, who lived in Istanbul from 1781 to 1786, wrote that Said was struck in Paris by how easily printing multiplied books and brought the idea to Müteferrika on his return.[8][2] Müteferrika told the grand vizier that he had been trying to print for eight years with the help of Yona, a Jewish printer and typefounder whose own Istanbul press dated from 1711.[2]",
+    "takeOff": "In 1726 Müteferrika wrote a treatise, Vesîletü't-tıbâa (The Means of Printing), arguing that print would save books from the fires and wars that had destroyed manuscripts and would turn out many accurate copies with little labor.[8][3] He promised to print dictionaries and works of history, medicine, philosophy, astronomy and geography, and to leave out Islamic law, Qur'an commentary, prophetic traditions and theology.[3] He petitioned Grand Vizier Nevşehirli Damat İbrahim Pasha for a license and state money, and submitted specimen pages of Vankulu's Arabic-Turkish dictionary with a request to print 500 copies.[2] The grand vizier approved, the Grand Mufti Yenişehirli Abdullah Efendi issued a fetva calling printing a useful way to multiply texts, and in July 1727 Sultan Ahmed III signed a ferman licensing Said Agha and Müteferrika and naming four ulema as proofreaders.[2][3][5] The treasury paid for the press and the workers' wages were charged to the customs, according to Toderini, and the imperial kitchen sent fifteen pairs of loaves a day to the men printing the dictionary.[8][2]\n\nGerman newspapers reported in 1728 that the grand mufti had first opposed the press as a danger to the Prophet's teachings and to the scribes who lived by copying, and that the grand vizier silenced him by threatening to remove him.[2] Johann Christian Kundmann wrote in 1737 that more than 6,000 people in Constantinople alone lived from copying books.[2] No Ottoman source discusses this opposition openly.[2] Müteferrika printed the ferman, the fetva, sixteen endorsements (takariz) by religious officials and his treatise at the front of his first book.[3][5] Radu Dipratu reads that array as an answer to religious objections; Fikret Sarıcaoğlu and Coşkun Yılmaz read it as proof there were none.[3] Printing of the dictionary began in December 1727 and ended on 31 January 1729.[9]",
+    "acceleration": "The Vankulu dictionary, Kâtip Çelebi's history of Ottoman naval wars Tuhfetü'l-Kibâr, and the Jesuit Tadeusz Krusiński's history of Safavid Persia, which Müteferrika may have translated, all bear the date AH 1141 (1728–29).[5][3][13] Tarih-i Hind-i Garbi, a history of the New World printed in 1730 with hand-colored woodcuts and maps, was the first book about the Americas printed by Muslims and the first illustrated book printed in the Islamic world.[6][7] Kâtip Çelebi's geography Cihannüma was finished on 3 July 1732 in 500 copies.[9]\n\nThe Patrona Halil rebellion of September 1730 deposed Ahmed III and the grand vizier, and the Swedish ambassador Edvard Carleson reported that the press's German workers fled.[2] The French writer Mignot and others later claimed that a revolt of copyists closed the press; Toderini rejected this in 1789, noting that printing went on for twelve years after the uprising.[8] The new sultan, Mahmud I, renewed the license in early 1732, and five successive grand muftis appointed after the rebellion had signed endorsements in the Vankulu dictionary.[2][3] Said Agha left the partnership in late 1732, and Müteferrika ran the press alone, employing at his death five full-time workers, with a Jewish typefounder and two engravers working part-time.[2] The seventeenth and last book of his lifetime, Ferheng-i Şuuri, was finished on 1 October 1742.[9] Erhan Afyoncu puts the seventeen titles at 10,000 to 11,000 copies in all.[11] Copies were sold unbound or bound and illuminated, and frames, headings and figures were drawn and colored by hand after printing: of 13 copies of Cihannüma in Istanbul's Süleymaniye Library, only three are as they left the press.[9] No second Arabic-script press opened in Istanbul until 1797, though a French report of 1726 said Said Agha meant to set up presses in the empire's principal cities if the first succeeded.[2][9]",
+    "stabilization": "Müteferrika died on 6 February 1747, according to treasury records found by Erhan Afyoncu, and within days the license passed jointly to two judges, Kadı İbrahim Efendi and Ahmed Efendi.[10] His estate held 3,087 unsold books; Orlin Sabev calculates that Müteferrika had sold about two-thirds of what he printed, and a Greek Orthodox bookseller, İstefanaki son of Dimyaki, bought 747 of the remainder.[4] Kadı İbrahim reprinted earlier titles until war drew the government's attention, his workers scattered and he died.[8] In 1779 a British-backed attempt to restart Turkish printing in Istanbul came to nothing.[12]\n\nAbdülhamid I's decree of 1784 said no book had been printed for twenty years, the equipment sat with Kadı İbrahim's widow, and only two or three people in the capital could still use it.[8] It licensed the chancery chief Mehmed Raşid and the court historian Ahmed Vasıf to revive the press at their own cost, with no treasury money, a monopoly on printing in the languages Muslims used, and the old ban on religious books.[8] The decree claimed that large manuscripts such as Vankulu or Cihannüma had cost 250 to 300 piastres, against 20 or 30 for the printed copies.[8] Kemal Beydilli concludes that printed books cost at least as much as manuscripts and mostly went unsold.[11] Raşid and Vasıf printed six books between 1783 and 1795 before Raşid closed the shop, and in 1797 the engineering school's new press bought its type.[9] The Üsküdar press printed the first religious book in the Islamic world, Birgivi's catechism, in 1803.[9] Printed books outnumbered manuscripts in the Ottoman world only in the second half of the nineteenth century, and one Süleymaniye copy of Cihannüma was copied by hand from a printed copy, colophon included.[9]"
+  },
+  "questionsForPresent": [
+    "When a state licenses a new medium but excludes the content most people read, as the 1727 ferman excluded religious books, how far can the medium spread?[3][9]",
+    "If a technology survives on subsidy and a few skilled people, as the press did when only two or three people in Istanbul could still use its equipment in 1784, what keeps the skill from dying with them?[8]",
+    "How should historians weigh slow sales against weak distribution when only one shop in one city printed books in Ottoman Turkish?[4][11]"
+  ],
+  "caution": "Established from Ottoman documents and the books themselves: the 1726 treatise, the July 1727 ferman and fetva, the four proofreaders, the sixteen endorsements, the first book's completion in January 1729, the seventeen titles to October 1742, Müteferrika's death in February 1747, the 1784 revival decree, and the 1797 sale of the type.[2][3][5][9][10] The grand mufti's initial opposition rests on German and French newspaper reports of 1728–29, not on any Ottoman source.[2] Why the press stayed small is disputed. Kemal Beydilli, Erhan Afyoncu and İlber Ortaylı stress weak demand and an ample supply of manuscripts; Dipratu argues that religious objections were real; Çalışkan argues that one press in one city, never distributed widely, could not test demand.[3][11] Sabev's reading of the probate inventory, that about two-thirds of the books sold, cuts against the image of piles of unsold stock.[4] The 1784 decree's claim that print cut prices tenfold is the government's own case for reviving the press, and Beydilli disputes it.[8][11]",
+  "uncertaintyNotes": "The ferman is dated to the beginning of July 1727 (mid-Zilkade 1139) by Sabev and to July 25, 1727 in McGill University Library's catalogue of the printed text.[2][5] The size and origin of the first workforce are uncertain: German reports of 1728 describe eight masters and 36 apprentices, mostly Greeks, while Müteferrika's probate inventory lists five salaried workers.[2] Whether any type came from Leiden, France or Vienna is unresolved; Toderini and others held that it was cast in Istanbul.[2][8] The figure of 3,087 unsold books comes from Karahasanoğlu's discovery of parts of the inheritance deed, as reported by Çolak; the sources consulted do not give a title-by-title breakdown.[4] When Kadı İbrahim's printing stopped is not settled by the sources consulted; the 1784 decree says only that the press had been idle for twenty years.[8]",
+  "sources": [
+    {
+      "citation": "Taisiya Leber, \"Hebrew Printing in Early Modern Istanbul: Between Mobility and Stability,\" in *Arabic-Type Books Printed in Wallachia, Istanbul, and Beyond*, ed. Radu Dipratu and Samuel Noble, Early Arabic Printing in the East 2 (Berlin: De Gruyter, 2024), 69–88, https://doi.org/10.1515/9783111060392-004.",
+      "url": "https://doi.org/10.1515/9783111060392-004",
+      "note": "Open-access chapter (read in the full-volume PDF at OAPEN) showing that Sephardic Jews began printing in Istanbul around 1493 with the Nahmias brothers' Arba'ah Turim and issued at least 120 titles by 1530."
+    },
+    {
+      "citation": "Orlin Sabev, \"The Müteferrika Press: Obstacles, Circumvention, and Repercussion According to Contemporary German Sources (1727–1741),\" in *Arabic-Type Books Printed in Wallachia, Istanbul, and Beyond*, ed. Radu Dipratu and Samuel Noble, Early Arabic Printing in the East 2 (Berlin: De Gruyter, 2024), 21–47, https://doi.org/10.1515/9783111060392-002.",
+      "url": "https://doi.org/10.1515/9783111060392-002",
+      "note": "Open-access chapter (read in the full-volume PDF at OAPEN) on the 1727 decree, Said Agha and Müteferrika's roles, the petition, fetva and proofreaders, the 1728 German reports of the mufti's opposition, the copyists, Yona the typefounder, staff and presses, the 1730 rebellion and Said Agha's exit in 1732."
+    },
+    {
+      "citation": "Radu Dipratu, \"Ottoman Endorsements of Printing in 18th-Century Istanbul,\" in *Arabic-Type Books Printed in Wallachia, Istanbul, and Beyond*, ed. Radu Dipratu and Samuel Noble, Early Arabic Printing in the East 2 (Berlin: De Gruyter, 2024), 49–68, https://doi.org/10.1515/9783111060392-003.",
+      "url": "https://doi.org/10.1515/9783111060392-003",
+      "note": "Open-access chapter (read in the full-volume PDF at OAPEN) on the unfounded story of sultanic print bans, Murad III's 1588 ferman, the documents and sixteen takariz printed in the Vankulu dictionary, the proofreaders, the exclusion of religious books, and the debate over religious opposition."
+    },
+    {
+      "citation": "Hasan Çolak, \"İbrahim Müteferrika and the Ottoman Intellectual Culture in the Early 18th Century: a Transcultural Perspective,\" in *Arabic-Type Books Printed in Wallachia, Istanbul, and Beyond*, ed. Radu Dipratu and Samuel Noble, Early Arabic Printing in the East 2 (Berlin: De Gruyter, 2024), 3–19, https://doi.org/10.1515/9783111060392-001.",
+      "url": "https://doi.org/10.1515/9783111060392-001",
+      "note": "Open-access chapter (read in the full-volume PDF at OAPEN) reporting Sabev's conclusion that Müteferrika sold about two-thirds of his books, the 3,087 books left at his death, and the 747 bought by a Greek Orthodox bookseller."
+    },
+    {
+      "citation": "Vankulu Mehmed Efendi, trans., *Kitab-i tercüme-i Sihah il-Cevheri* [Lugat-ı Vankulu], 2 vols. (Constantinople: Dār al-ṭibāʻah al-maʻmūrah [İbrahim Müteferrika], 1141 [1729]), McGill University Library copy, digitized by the Internet Archive.",
+      "url": "https://archive.org/details/McGillLibrary-104386-277",
+      "note": "Primary source. Müteferrika's first book; the library record shows it was printed by Müteferrika in AH 1141 in two volumes, with the sultan's hatt-ı şerif of July 1727 and Müteferrika's treatise on printing in its preliminary matter."
+    },
+    {
+      "citation": "*Tarikh al-Hind al-gharbi al-musamma bi-Hadith-i naw* [Tarih-i Hind-i Garbi] (Constantinople: Dār al-Ṭibāʻah al-Maʻmūrah [İbrahim Müteferrika], 1142 [1730]), McGill University Library copy, digitized by the Internet Archive.",
+      "url": "https://archive.org/details/McGillLibrary-104396-349",
+      "note": "Primary source. The 1730 history of the New World; the library record notes its hand-colored woodcuts and metal-cut maps and preliminary pages describing the founding of the press."
+    },
+    {
+      "citation": "Library of Congress, \"Memory Gallery A,\" *American Treasures of the Library of Congress* (exhibition), entry on Mehmet Efendi, *Tarihi Hindi Garbî* (Istanbul: Müteferrika Press, 1730), African and Middle Eastern Division.",
+      "url": "https://www.loc.gov/exhibits/treasures/tr11a.html",
+      "note": "Curatorial record stating that Müteferrika updated and published the work in 1730, the first text about the Americas printed by Muslims and the first illustrated book printed in the Islamic world."
+    },
+    {
+      "citation": "Giambattista Toderini, *De la littérature des Turcs*, trans. Abbé de Cournand, vol. 3 (Paris: Poinçot, 1789), 7–21, 215–230.",
+      "url": "https://archive.org/details/delalittraturede00tode",
+      "note": "Primary source. Account by a writer resident in Istanbul in the 1780s: Said's idea from Paris, the treatise, the mufti's ruling, state funding, his rejection of the copyists'-revolt story, and a translation of Abdülhamid I's 1784 decree reviving the press."
+    },
+    {
+      "citation": "Ekmeleddin İhsanoğlu and Hatice Aynur, \"Yazmadan Basmaya Geçiş: Osmanlı Basma Kitap Geleneğinin Doğuşu (1729–1848),\" *Osmanlı Araştırmaları / The Journal of Ottoman Studies* 22 (2003): 219–255.",
+      "url": "https://dergipark.org.tr/tr/download/article-file/112432",
+      "note": "Peer-reviewed article giving the dates of the first and seventeenth books, the 500-copy Cihannüma and its hand-finished copies, the 1783–1795 revival, the 1797 sale of type, the 1803 Risale-i Birgivi, and the late dominance of print."
+    },
+    {
+      "citation": "Erhan Afyoncu, \"İlk Türk Matbaasının Kurucusu Hakkında Yeni Bilgiler,\" *Belleten* 65, no. 243 (2001): 607–626.",
+      "url": "https://belleten.gov.tr/tam-metin-pdf/2609/tur",
+      "note": "Peer-reviewed article using Ottoman archival records to date Müteferrika's death to 6 February 1747 and the transfer of the press to Kadı İbrahim Efendi and Ahmed Efendi."
+    },
+    {
+      "citation": "Sümeyra Çalışkan, \"Olmayanı Okumamak: İlk Türk Matbaası Üzerine,\" *Dünya İnsan Bilimleri Dergisi* 2023, no. 2 (2023): 305–325, https://doi.org/10.55543/insan.1219028.",
+      "url": "https://dergipark.org.tr/tr/download/article-file/2831842",
+      "note": "Peer-reviewed article reviewing the 'lack of demand' explanation, quoting Kemal Beydilli on prices and unsold stock and Ortaylı and Afyoncu on demand, and criticizing that thesis."
+    },
+    {
+      "citation": "Richard Clogg, \"An Attempt to Revive Turkish Printing in Istanbul in 1779,\" *International Journal of Middle East Studies* 10, no. 1 (1979): 67–70, https://doi.org/10.1017/S0020743800053320.",
+      "url": "https://www.cambridge.org/core/product/identifier/S0020743800053320/type/journal_article",
+      "note": "Scholarly article (first-page extract only consulted) on an abortive attempt to restart Turkish printing in Istanbul under British auspices in 1779."
+    },
+    {
+      "citation": "Tadeusz Jan Krusiński, *Tarih-i seyyah der beyan-i zuhur-i Afganiyan ve sebeb-i inhidam-i bina-i devlet-i Şahan-i Safeviyan* (Constantinople: Dār al-ṭibāʻah al-maʻmūrah [İbrahim Müteferrika], 1141 [1729]), McGill University Library copy, digitized by the Internet Archive.",
+      "url": "https://archive.org/details/McGillLibrary-104395-280",
+      "note": "Primary source. A Jesuit's history of Safavid Persia, translated and printed by Müteferrika in AH 1141; the library record identifies it as the third of his seventeen works."
+    }
+  ]
+},
+  {
+  "id": "oral-rehydration-therapy-bangladesh",
+  "title": "Home oral rehydration therapy in Bangladesh",
+  "subtitle": "Researchers at the Cholera Research Laboratory in Dacca showed in 1968 that drinking a glucose-salt solution could replace most intravenous fluid in cholera, and from 1980 to 1990 BRAC paid village women by results to teach about 12 million households to mix salt, gur and water at home.",
+  "category": "the-body",
+  "theme": "public-health",
+  "scale": "national-government",
+  "reversibility": "hard-to-reverse",
+  "researchStatus": "research-backed-sources-linked",
+  "period": "1967-2000",
+  "periodStartYear": 1967,
+  "geography": "Dacca (Dhaka) and rural Bangladesh, with trials at Malumghat and Matlab and refugee camps near Calcutta",
+  "primaryLocation": {
+    "label": "Dhaka",
+    "latitude": 23.81,
+    "longitude": 90.41,
+    "role": "Site of the Cholera Research Laboratory's 1968 oral therapy trial and BRAC's headquarters"
+  },
+  "relatedLocations": [
+    {
+      "label": "Malumghat",
+      "latitude": 21.75,
+      "longitude": 92.08,
+      "role": "Site of the failed fixed-dose oral trial in autumn 1967"
+    },
+    {
+      "label": "Matlab",
+      "latitude": 23.36,
+      "longitude": 90.71,
+      "role": "Rural treatment centre where paramedical workers tested oral therapy in 1970"
+    },
+    {
+      "label": "Refugee camps near Calcutta",
+      "latitude": 22.57,
+      "longitude": 88.36,
+      "role": "Where Mahalanabis's team treated 3,700 cholera patients orally in 1971"
+    }
+  ],
+  "course": {
+    "predevelopment": "In the early 1960s Robert A. Phillips, a US Navy physician, found that adding glucose to a salt solution perfused into the gut of cholera patients reduced their net loss of sodium, but he wanted glucose to stop the diarrhoea outright, and a test of his concentrated solution in the Philippines killed 5 of about 30 patients.[1] At the Pakistan-SEATO Cholera Research Laboratory in Dacca, the cholera hospital's staff kept patients alive with intravenous fluid, and yearly admissions had grown until the hospital struggled to make enough of it.[1] In autumn 1967 the laboratory's team took a fixed-dose oral solution to an outbreak at Malumghat, near Cox's Bazar; patients alternately dried out and became waterlogged, and the trial was stopped.[1]\n\nThe team redrafted the protocol so that each patient drank a volume equal to what he or she had lost in the previous four to six hours. In the spring 1968 trial in Dacca, patients who drank the solution did as well as those fed by nasogastric tube, and the intravenous needs of the patients admitted in shock fell by 80 percent.[1] David Nalin, Richard Cash, R. Islam, M. Molla and Phillips published the result in *The Lancet* on 17 August 1968.[2][1] In a 1970 report on 56 children and 50 adults, Nalin, Cash and M. Rahman wrote that the solution was cheap and needed no sterile conditions.[3]",
+    "takeOff": "In 1970 Cash, Nalin and colleagues ran a field trial at the rudimentary treatment centre in Matlab Bazaar, where paramedical workers and nurses gave the oral solution.[1] In 1971, during the Bangladesh independence war, cholera broke out in refugee camps near Calcutta. Dilip Mahalanabis and colleagues treated 3,700 patients there with the WHO oral formula, relying on family members to keep patients drinking, and 3.6 percent died, against an estimated 30 percent in the camps generally.[1][4] Nalin credits these results with winning WHO, UNICEF and USAID support for a global oral rehydration programme.[1]\n\nThat programme rested on packets of salts and glucose to be mixed in one litre of water, and WHO at first opposed other delivery methods and any change to the formula.[5] Following the WHO approach, Bangladesh's government set up a National Oral Rehydration Program that sent packets to pharmacies and clinics and trained doctors.[5] In rural Bangladesh fewer than 1 in 10,000 people had a qualified doctor, fewer than 5 percent of women could read, and households had no standard litre containers.[5] Some doctors resisted: giving fluid by mouth for diarrhoea seemed wrong to many, and the cheap remedy earned them little.[5] Diarrhoea caused up to 30 percent of infant and child deaths.[5] In 1971, 251 of every 1,000 Bangladeshi children died before age five.[11]",
+    "acceleration": "BRAC, a Bangladeshi NGO founded in 1972, decided to teach every mother to make the solution at home. A test at the Cholera Research Laboratory showed that a three-finger pinch of salt (lobon) and a fistful of raw sugar (gur) in half a litre of water worked about as well as the WHO solution in adults with mild to moderate non-cholera diarrhoea, though WHO had serious reservations about home-made solutions.[5] In 1980 BRAC's Oral Therapy Extension Programme began a ten-year campaign, paid for mainly by the Swiss Development Cooperation.[5][11]\n\nBRAC hired village women aged 20 to 35 with about ten years of schooling as oral replacement workers. Each visited up to ten mothers a day, taught seven points, and marked each family's pot at the half-litre line. Male monitors later quizzed a 10 percent sample of mothers, and a worker earned 4 taka for each mother who answered six or seven points and mixed the solution, and nothing for a mother who could not mix it.[5] Teams of 6 to 10 workers spent four, later six, weeks in each union.[5] By 1988 BRAC had reached more than 5 million households.[7]\n\nBRAC's own 1988 evaluation of over 7,000 households found that mothers used the solution in only 5 to 10 percent of all diarrhoea episodes, though in 25 to 52 percent of episodes they called severe or cholera, and that their ability to mix a safe solution fell about six months after training.[6] BRAC responded by warning against too much salt, promoting refined sugar when gur was scarce, and teaching neighbours in groups.[7] Group teaching halved the cost of training a mother, from 72 US cents, with no loss in knowledge or use.[8] BRAC also taught men at village markets and taught the method in schools.[5]",
+    "stabilization": "By 1990 BRAC's workers had visited 12 million households in every village except a few in tribal districts troubled by civil unrest.[5] BRAC's researchers counted more than 13 million mothers taught but found the solution used in only about 20 percent of diarrhoea episodes. In a 1991 trial mothers agreed that rice-based solutions stopped diarrhoea faster yet used sugar solutions twice as often, because rice solution took longer and was harder to prepare.[9]\n\nAfter the campaign the government and other agencies promoted packet ORS widely.[10] In a 1993 resurvey of over 9,000 households in 90 villages, more than 70 percent of mothers could make a chemically safe and effective solution, including many who had been children during the campaign, and ORT was used in 60 percent of diarrhoea episodes. Drug sellers and village doctors recommended ORT far more often than before, while qualified and unqualified doctors still lagged in prescribing it, and packets had become common in rural pharmacies.[10] Bangladeshi ORS packets are now sized for half a litre of water, the measure BRAC taught.[5]\n\nBangladesh's ORT use rate for childhood diarrhoea reached 87 percent, the highest in the world, and diarrhoea's share of under-five deaths fell from 25 percent in 1970 to 2 percent in 2000.[11] Chowdhury and colleagues attribute Bangladesh's health gains to focused programmes, ORT among them, carried by community health workers to every household.[12] Cash notes that diarrhoeal mortality is hard to measure and that BRAC's evaluations relied mainly on knowledge and use rates.[5]"
+  },
+  "questionsForPresent": [
+    "BRAC paid its teachers according to what a sample of mothers could recall and do. Which health programmes today could tie pay to verified learning rather than visits made, and what would they risk?",
+    "WHO preferred a complete, standardized packet; BRAC taught an incomplete home mixture that people could make without literacy or a litre jug. When should a health authority accept a less exact remedy that more people will actually use?",
+    "Mothers knew the method in over 90 percent of cases but used it in a minority of episodes for years. What closes the gap between knowing a treatment and using it?"
+  ],
+  "caution": "The trial dates, the 80 percent reduction in intravenous needs, the refugee-camp figures, and BRAC's coverage, payment system and survey results are documented in the investigators' and BRAC's own published reports. Many of these sources were written by participants: Nalin and Cash ran the 1968 trials, Cash advised BRAC, and Chowdhury led BRAC's research, so their accounts of who deserves credit, and Nalin's view that earlier oral treatments such as H. N. Chatterjee's 1953 report do not count as precursors, are interpretations by interested parties. The link between the campaign and the fall in diarrhoeal deaths is an inference from use rates and national mortality trends; no source here measures deaths averted by BRAC's programme.",
+  "uncertaintyNotes": "The sources do not settle how much of the fall in diarrhoeal child deaths came from home lobon-gur solution, packet ORS, measles vaccination, better water, or falling malnutrition. Use rates vary widely with how a diarrhoea episode is defined, from 5 to 10 percent of all episodes in 1988 to 60 percent in 1993. The counts of people taught differ between sources (12 million households, more than 13 million mothers). The original 1968 Lancet paper, the 1970 Matlab report and the 1973 refugee report could be opened only as catalogue records; their contents are taken from Nalin's 2022 review. The 1996 book by Chowdhury and Cash, the fullest account of the programme, was not consulted.",
+  "sources": [
+    {
+      "citation": "David R. Nalin, 'The History of Intravenous and Oral Rehydration and Maintenance Therapy of Cholera and Non-Cholera Diarrheas: A Deeply Flawed Paradigm Shift and Translational Medicine,' *Tropical Medicine and Infectious Disease* 7, no. 3 (2022): 50.",
+      "url": "https://doi.org/10.3390/tropicalmed7030050",
+      "note": "Supports the Pakistan-SEATO Cholera Research Laboratory trials of 1967-68, the 80 percent cut in intravenous needs, the Matlab field trial, the 1971 refugee-camp results, and the barriers investigators faced; written by a lead investigator of the 1968 trial."
+    },
+    {
+      "citation": "David R. Nalin, Richard A. Cash, R. Islam, M. Molla, and Robert A. Phillips, 'Oral Maintenance Therapy for Cholera in Adults,' *The Lancet* 292, no. 7564 (17 August 1968): 370-373.",
+      "url": "https://doi.org/10.1016/s0140-6736(68)90591-6",
+      "note": "Primary source. The published report of the 1968 Dacca oral maintenance trial, cited for its authors and date of publication."
+    },
+    {
+      "citation": "David R. Nalin, Richard A. Cash, and M. Rahman, 'Oral (or Nasogastric) Maintenance Therapy for Cholera Patients in All Age-Groups,' *Bulletin of the World Health Organization* 43, no. 3 (1970): 361-363.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/5312989/",
+      "note": "Primary source. Reports the trial in 56 children and 50 adults and the solution's advantages of low cost and no need for sterile conditions."
+    },
+    {
+      "citation": "Dilip Mahalanabis, A. B. Choudhuri, N. G. Bagchi, A. K. Bhattacharya, and T. W. Simpson, 'Oral Fluid Therapy of Cholera among Bangladesh Refugees,' *Johns Hopkins Medical Journal* 132, no. 4 (1973): 197-205.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/4698667/",
+      "note": "Primary source. The published report of oral treatment of cholera in the 1971 refugee camps, cited for its authors and date."
+    },
+    {
+      "citation": "Richard A. Cash, 'Using Oral Rehydration Therapy (ORT) in the Community,' *Tropical Medicine and Infectious Disease* 6, no. 2 (2021): 92.",
+      "url": "https://doi.org/10.3390/tropicalmed6020092",
+      "note": "Supports the design (under the name Oral Therapy Education Program), payment system, scale, funding and results of BRAC's Oral Therapy Extension Programme, WHO's position, and doctors' resistance; written by a co-investigator who advised the programme."
+    },
+    {
+      "citation": "A. M. R. Chowdhury, J. P. Vaughan, and F. H. Abed, 'Use and Safety of Home-Made Oral Rehydration Solutions: An Epidemiological Evaluation from Bangladesh,' *International Journal of Epidemiology* 17, no. 3 (1988): 655-665.",
+      "url": "https://doi.org/10.1093/ije/17.3.655",
+      "note": "Primary source. BRAC's own evaluation of over 7,000 households, giving usage rates and the decline in mothers' ability to mix a safe solution."
+    },
+    {
+      "citation": "A. M. R. Chowdhury, J. P. Vaughan, and F. H. Abed, 'Mothers Learn How to Save the Lives of Children,' *World Health Forum* 9, no. 2 (1988): 239-244.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3254222/",
+      "note": "Primary source. BRAC's account of reaching over 5 million households and of the changes it made after its evaluation (salt warnings, refined sugar, group teaching)."
+    },
+    {
+      "citation": "A. M. R. Chowdhury, F. Karim, and J. Ahmed, 'Teaching ORT to Women: Individually or in Groups?' *Journal of Tropical Medicine and Hygiene* 91, no. 6 (1988): 283-287.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3204644/",
+      "note": "Primary source. BRAC's comparison of the cost and results of one-to-one and group teaching."
+    },
+    {
+      "citation": "A. M. R. Chowdhury, F. Karim, J. E. Rohde, J. Ahmed, and F. H. Abed, 'Oral Rehydration Therapy: A Community Trial Comparing the Acceptability of Homemade Sucrose and Cereal-Based Solutions,' *Bulletin of the World Health Organization* 69, no. 2 (1991): 229-234.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1860151/",
+      "note": "Primary source. BRAC's trial reporting that more than 13 million mothers had been taught, the 20 percent use rate, and mothers' preference for sugar over rice solutions."
+    },
+    {
+      "citation": "A. M. R. Chowdhury, F. Karim, S. K. Sarkar, R. A. Cash, and A. Bhuiya, 'The Status of ORT (Oral Rehydration Therapy) in Bangladesh: How Widely Is It Used?' *Health Policy and Planning* 12, no. 1 (1997): 58-66.",
+      "url": "https://doi.org/10.1093/heapol/12.1.58",
+      "note": "Primary source. The 1993 resurvey of over 9,000 households showing knowledge, use, and the prescribing habits of drug sellers, village doctors and qualified doctors."
+    },
+    {
+      "citation": "Henry B. Perry and A. Mushtaque R. Chowdhury, 'Bangladesh: 50 Years of Advances in Health and Challenges Ahead,' *Global Health: Science and Practice* 12, no. 1 (2024): e2300419.",
+      "url": "https://doi.org/10.9745/GHSP-D-23-00419",
+      "note": "Supports national child-mortality figures, the fall in diarrhoea's share of under-five deaths, and Bangladesh's 87 percent ORT use rate."
+    },
+    {
+      "citation": "A. Mushtaque R. Chowdhury, Abbas Bhuiya, Mahbub Elahi Chowdhury, Sabrina Rasheed, Zakir Hussain, and Lincoln C. Chen, 'The Bangladesh Paradox: Exceptional Health Achievement Despite Economic Poverty,' *The Lancet* 382, no. 9906 (2013): 1734-1745.",
+      "url": "https://doi.org/10.1016/S0140-6736(13)62148-0",
+      "note": "Supports the attribution of Bangladesh's health gains to community health workers reaching all households with focused programmes including oral rehydration therapy."
+    }
+  ]
+},
+  {
+  "id": "cane-toad-biocontrol-queensland",
+  "title": "Cane toad, Queensland",
+  "subtitle": "Reginald Mungomery of Queensland's Bureau of Sugar Experiment Stations imported toads from Hawaii in 1935 to eat cane beetles; the toads ate few of the beetles, sugar growers turned to insecticides, and the toads spread across northern Australia, poisoning quolls, goannas and snakes.",
+  "category": "work-and-materials",
+  "theme": "farming-and-food-supply",
+  "scale": "city-regional-authority",
+  "reversibility": "effectively-irreversible",
+  "researchStatus": "research-backed-sources-linked",
+  "period": "1932-2011",
+  "periodStartYear": 1932,
+  "geography": "Queensland sugar districts from Mossman to Isis, then northern Australia west to the Northern Territory",
+  "primaryLocation": {
+    "label": "Meringa Sugar Experiment Station, Gordonvale, Queensland",
+    "latitude": -17.07,
+    "longitude": 145.78,
+    "role": "Breeding pond and first release site, 1935"
+  },
+  "relatedLocations": [
+    {
+      "label": "Honolulu, Oahu, Hawaii",
+      "latitude": 21.31,
+      "longitude": -157.86,
+      "role": "Source of the 1935 consignment of toads"
+    },
+    {
+      "label": "San Juan, Puerto Rico",
+      "latitude": 18.47,
+      "longitude": -66.11,
+      "role": "1932 sugar technologists' conference where the BSES first saw the toads"
+    },
+    {
+      "label": "Isis district (Childers), Queensland",
+      "latitude": -25.24,
+      "longitude": 152.28,
+      "role": "Southern cane district stocked after the 1936 ban was lifted"
+    },
+    {
+      "label": "Kakadu National Park, Northern Territory",
+      "latitude": -12.84,
+      "longitude": 132.4,
+      "role": "Reached by the toad front in 2001"
+    }
+  ],
+  "course": {
+    "predevelopment": "In the early 1930s the larvae of the greyback cane beetle (*Dermolepida albohirtum*), called white grubs, were the main insect pest of Queensland's sugar cane.[4] The Bureau of Sugar Experiment Stations (BSES), the Queensland government's sugar research agency, fought them with beetle trapping and white arsenic; in one season over 100,000 beetles were trapped on one farm, and the arsenic trials 'again gave little benefit.'[5]\n\nThe cane toad (*Bufo marinus*, now *Rhinella marina*) is native to tropical America and had been moved around the Caribbean by sugar planters: from French Guiana to Barbados before 1850, and to Puerto Rico in 1920.[2][1] In 1932 the BSES's Arthur F. Bell saw the toads in Puerto Rican canefields at the Fourth Conference of the International Society of Sugar Cane Technologists in San Juan. There a Mrs. Dexter reported that, of the identifiable insects in several hundred toad stomachs, about 51 per cent were pest species.[2] The same year Cyril Pemberton, entomologist of the Hawaiian Sugar Planters' Association, collected 154 toads in Puerto Rico and liberated 149 on Oahu.[1] Wolcott, writing in Puerto Rico, said that the toad was 'almost entirely responsible' for turning white grubs there from a major pest into a rarity, and in a December 1934 paper he predicted that the grub problems of Queensland and Fiji would be solved within ten or fifteen years of the toad's arrival.[2]",
+    "takeOff": "The BSES entomologist Reginald Mungomery went to Hawaii in 1935 to study the toad. On 1 June he, Pemberton and Harry Dennison collected 102 toads in Honolulu, 51 of each sex; 101 survived the voyage and reached Gordonvale, south of Cairns, on 22 June.[3] Mungomery's junior, James Buzacott, kept them in a pond enclosure at the Meringa experiment station, where they laid eggs, the first recorded breeding of the species in captivity.[3][4] On 19 August 1935 Mungomery and Buzacott released 2,400 toads near Gordonvale.[3]\n\nIn the Bureau's July 1935 bulletin Mungomery dismissed fears that the toad would itself become a pest, pointing to nearly a century without harm in Barbados, and wrote that 'time alone will show' whether hopes for 'the total elimination of grub damage' would be met.[2] In the same article he noted that adult greyback beetles spend about 14 days feeding and resting in trees, which toads do not climb.[2]\n\nThe entomologist Walter Froggatt warned that 'this great toad, immune from enemies, omnivorous in its habits, and breeding all the year round, may become as great a pest as the rabbit or cactus'.[3] Late in 1935 the Commonwealth Department of Health, which administered quarantine, banned further distribution beyond the northern districts, and the Director-General of Health asked that the northern results be studied first.[5][6][9] Growers in the southern Isis district, who wanted toads against the Childers grub, had to wait.[6]",
+    "acceleration": "The ban held for about nine months. The BSES analysed the droppings and stomach contents of toads caught around Meringa, sent the Health Department the list of what they had eaten, and the ban was lifted in September 1936.[9][8] Keogh's history of the episode records that Prime Minister Joseph Lyons overruled the Department of Health.[3] The Meringa pond made mass release possible: by mid-1936, 37 females there had laid at least 1,560,000 eggs, and about 62,000 young toads had been caught and distributed.[7] Within months of the ban's end the Bureau had released toads in the Mossman, Babinda, Ingham, Bambaroo, Giru, Ayr, Mackay, Bundaberg and Isis districts.[9]\n\nIn May 1937 Mungomery told the Pests Boards Conference that it was 'much too early' to judge the toad against the greyback, because too few adult toads had been at large during the previous beetle flight.[9] Doubts reached print in December 1938, when J. R. Kinghorn wrote in the *Australian Museum Magazine* that it would have been wiser to postpone release until more searching inquiries had been made.[14] The cane industry defended the animal. In May 1938 Mungomery called press reports of its poison 'sensational but quite unfounded,' and the Cane Pests Boards' conference asked the State government to declare the toad a protected animal.[10]",
+    "stabilization": "In 1939 the BSES reported that toads left the hot, dry red-soil fields at the time of beetle flights.[11] In 1941 C. L. Richardson dissected 107 toads from the Hambledon area and found few greyback beetles; at the same conference delegates noted fewer snakes and death adders, since swallowing a toad usually killed them.[12] Covacevich and Archer of the Queensland Museum concluded in 1975 that by 1941 the toad's role against both beetles was minor: adult greybacks rarely touch the ground, and toads avoided the open canefields during frenchi flights.[14] Grub control came instead from the wartime insecticide benzene hexachloride: in late 1947 growers bought more than 120 tons of it and treated about 2,700 acres, nearly double the largest area ever fumigated in one year with carbon disulphide.[13] The Commonwealth later judged that the toad's effect on pest beetles was never determined, because chemicals took over soon after its release.[15]\n\nDoctors used the toad in pregnancy tests and people released it at Nambour, Fraser Island and Normanton; by 1975 it occupied eastern Queensland from Coen to Ballina in New South Wales.[14] It reached Kakadu National Park in 2001.[3] By 2010 it had moved more than 2,000 km west of Gordonvale, its front speeding up from about 10 km a year at first to about 55 km a year in the Northern Territory.[15] In 2005 the Commonwealth listed its effects as a key threatening process under the *Environment Protection and Biodiversity Conservation Act 1999*, chiefly over local extinctions of the northern quoll.[15] Goannas, snakes and blue-tongued lizards also die from eating toads, though no species extinction has been attributed to the toad.[15] The Commonwealth spent at least $11 million from 1986 on a broad-scale control method without finding one, and in 2011 it judged containment or eradication impossible.[15]"
+  },
+  "questionsForPresent": [
+    "Mungomery himself noted in 1935 that greyback beetles feed in trees out of the toad's reach. What should an agency do when its own evidence weakens a release it has already planned?",
+    "The 1936 ban was lifted on a list of what toads ate, not on what might eat toads. Who should decide which risks a biological control release must be tested for, and with what evidence?",
+    "Insecticides solved the grub problem within twelve years, but the toad could not be recalled. How should the permanence of a living control agent weigh against the shorter life of a chemical one?"
+  ],
+  "caution": "The dates, numbers and releases of 1932–1937 come from the BSES's own bulletin and Pemberton's report, and are well documented.[2][1][9] The toad's failure against the greyback rests on stomach surveys of the period and the Queensland Museum's 1975 review.[12][14] Two points are interpretation: Keogh's account that Froggatt's dissent caused the Health ban and that Prime Minister Lyons overruled it, which the BSES bulletin does not mention, and the Commonwealth's view that the toad's effect was never measured because insecticides arrived.[3][9][15] Links between the toad and declines of particular native predators were long based on anecdote; the 1975 authors said such reports were 'impossible to prove,' and the stronger evidence for northern quolls is recent.[14][15]",
+  "uncertaintyNotes": "The sources do not settle who decided to lift the ban in September 1936: the BSES credits its diet data and the Director of Health, while Keogh credits Lyons.[9][3] The total number of toads released in Queensland in 1935–37 is not recorded in the sources consulted. The toad's spread after 2010 into the Kimberley and its present range are not covered by the sources used here. How much of the decline of goannas, snakes and quolls is due to toads rather than to land clearing, fire or cats is still debated.[14][15]",
+  "sources": [
+    {
+      "citation": "C. E. Pemberton, 'Introduction to Hawaii of the Tropical American Toad Bufo marinus,' *Hawaiian Planters' Record* 37, no. 1 (1933): 15–17.",
+      "url": "https://archive.org/details/hawaiian-planters-record_1933_37_1",
+      "note": "Primary source. Pemberton's account of collecting 154 toads in Puerto Rico in March and April 1932 and liberating 149 on Oahu, with the history of the toad's introduction to Puerto Rico in 1920."
+    },
+    {
+      "citation": "R. W. Mungomery, 'The Giant American Toad (Bufo marinus),' *The Cane Growers' Quarterly Bulletin* (Brisbane: Bureau of Sugar Experiment Stations) 3, no. 1 (1 July 1935): 21–27.",
+      "url": "https://archive.org/details/sim_cane-growers-quarterly-bulletin_1935-07-01_3_1",
+      "note": "Primary source. Mungomery's case for the import: Bell's 1932 visit to Puerto Rico, Dexter's stomach-content figures, Wolcott's claims, the greyback beetle's tree-feeding habit, and his dismissal of fears that the toad would become a pest."
+    },
+    {
+      "citation": "Luke Keogh, 'Introducing the Cane Toad,' *Queensland Historical Atlas* (University of Queensland, 2011).",
+      "url": "https://www.qhatlas.com.au/introducing-cane-toad",
+      "note": "Dated chronology of the 1935 collection in Honolulu, the 102 toads, the Meringa enclosure, the release of 2,400 toads on 19 August 1935, Froggatt's warning, the Health Department ban and Lyons's overruling of it."
+    },
+    {
+      "citation": "'Sugar Advisory Board' and reports of the opening of the Meringa Sugar Experiment Station and the Brisbane sugar exhibit, *The Cane Growers' Quarterly Bulletin* (Brisbane: Bureau of Sugar Experiment Stations) 3, no. 2 (1 October 1935): 36, 48–49.",
+      "url": "https://archive.org/details/sim_cane-growers-quarterly-bulletin_1935-10-01_3_2",
+      "note": "Primary source. Records that the imported toads were breeding in captivity at Meringa, the first recorded instance, and describes the greyback grub as the major insect pest of Queensland canefields."
+    },
+    {
+      "citation": "'Review of Annual Report, Bureau of Sugar Experiment Stations,' *The Cane Growers' Quarterly Bulletin* (Brisbane: Bureau of Sugar Experiment Stations) 3, no. 3 (1 January 1936): 73–83.",
+      "url": "https://archive.org/details/sim_cane-growers-quarterly-bulletin_1936-01-01_3_3",
+      "note": "Primary source. The Bureau's report that white-arsenic trials against the greyback gave little benefit, that a colony of about one hundred toads arrived in June 1935, and that the Commonwealth had prohibited further distribution."
+    },
+    {
+      "citation": "A. F. Bell [A.F.B.], 'Giant American Toad,' *The Cane Growers' Quarterly Bulletin* (Brisbane: Bureau of Sugar Experiment Stations) 3, no. 4 (1 April 1936): 133.",
+      "url": "https://archive.org/details/sim_cane-growers-quarterly-bulletin_1936-04-01_3_4",
+      "note": "Primary source. Liberations north of Cardwell, requests from the Isis district, and the Federal Department of Health's ban pending study of the northern results."
+    },
+    {
+      "citation": "J. H. Buzacott [J.H.B.], 'How Frequently Do Giant Toads Produce Eggs?,' *The Cane Growers' Quarterly Bulletin* (Brisbane: Bureau of Sugar Experiment Stations) 4, no. 1 (1 July 1936): 25.",
+      "url": "https://archive.org/details/sim_cane-growers-quarterly-bulletin_1936-07-01_4_1",
+      "note": "Primary source. Egg counts at Meringa: 1,560,000 eggs laid and about 62,000 toadlets caught and distributed by mid-1936."
+    },
+    {
+      "citation": "A. F. Bell [A.F.B.], 'Removal of Ban on Release of Giant Toads,' *The Cane Growers' Quarterly Bulletin* (Brisbane: Bureau of Sugar Experiment Stations) 4, no. 2 (1 October 1936): 48.",
+      "url": "https://archive.org/details/sim_cane-growers-quarterly-bulletin_1936-10-01_4_2",
+      "note": "Primary source. Notice that the Director of the Federal Health Department had removed the ban imposed late in 1935."
+    },
+    {
+      "citation": "R. W. Mungomery, 'The Present Situation Regarding the Giant American Toad in Queensland,' *The Cane Growers' Quarterly Bulletin* (Brisbane: Bureau of Sugar Experiment Stations) 5, no. 1 (1 July 1937): 12. Paper presented to the Pests Boards Conference, Meringa, 13 May 1937.",
+      "url": "https://archive.org/details/sim_cane-growers-quarterly-bulletin_1937-07-01_5_1",
+      "note": "Primary source. How the Bureau got the ban lifted in September 1936 with diet data, the districts stocked afterwards, and Mungomery's statement that it was too early to judge the toad against the greyback."
+    },
+    {
+      "citation": "'Cane Pests Destruction Boards: Annual Conference,' *The Cane Growers' Quarterly Bulletin* (Brisbane: Bureau of Sugar Experiment Stations) 6, no. 1 (1 July 1938): 5–7.",
+      "url": "https://archive.org/details/sim_cane-growers-quarterly-bulletin_1938-07-01_6_1",
+      "note": "Primary source. Mungomery's rebuttal of press reports about the toad's poison and the conference's request that the State declare the toad a protected animal."
+    },
+    {
+      "citation": "'Annual Report of the Director for the Year Ended 30th June, 1939,' *The Cane Growers' Quarterly Bulletin* (Brisbane: Bureau of Sugar Experiment Stations) 7, no. 2 (1 October 1939): 101.",
+      "url": "https://archive.org/details/sim_cane-growers-quarterly-bulletin_1939-10-01_7_2",
+      "note": "Primary source. Report that toads left hot red-soil fields at beetle-flight time and that one toad's stomach held up to 15 frenchi beetles."
+    },
+    {
+      "citation": "Arthur F. Bell, 'Seventh Conference of Cane Pests Boards,' *The Cane Growers' Quarterly Bulletin* (Brisbane: Bureau of Sugar Experiment Stations) 9, no. 1 (1 July 1941): 19–23.",
+      "url": "https://archive.org/details/sim_cane-growers-quarterly-bulletin_1941-07-01_9_1",
+      "note": "Primary source. Summary of C. L. Richardson's dissection of 107 toads from Hambledon, which found few greyback beetles, and delegates' remarks on the decline of snakes and death adders that swallowed toads."
+    },
+    {
+      "citation": "R. W. Mungomery, 'The Use of \"Gammexane\" in Controlling \"White Grubs\" in Queensland Canefields,' *The Cane Growers' Quarterly Bulletin* (Brisbane: Bureau of Sugar Experiment Stations) 12, no. 1 (1 July 1948): 21–28.",
+      "url": "https://archive.org/details/sim_cane-growers-quarterly-bulletin_1948-07-01_12_1",
+      "note": "Primary source. The Bureau's adoption of benzene hexachloride against greyback grubs: more than 120 tons sold to growers in late 1947 and applied to about 2,700 acres."
+    },
+    {
+      "citation": "J. Covacevich and M. Archer, 'The Distribution of the Cane Toad, Bufo marinus, in Australia and Its Effects on Indigenous Vertebrates,' *Memoirs of the Queensland Museum* 17, no. 2 (1975): 305–310.",
+      "url": "https://archive.org/details/biostor-245712",
+      "note": "Queensland Museum study of the toad's releases, why it failed against greyback and frenchi beetles, its 1975 range, human-assisted spread, and deaths of native predators."
+    },
+    {
+      "citation": "Department of Sustainability, Environment, Water, Population and Communities, *Threat Abatement Plan for the Biological Effects, Including Lethal Toxic Ingestion, Caused by Cane Toads* (Canberra: Commonwealth of Australia, 2011).",
+      "url": "https://www.tweed.nsw.gov.au/files/assets/public/documents/environment/pest-animals-and-weeds/threat-abatement-plan-for-cane-toads.pdf",
+      "note": "Primary source. Commonwealth plan recording the 2005 key-threatening-process listing, spread rates, northern quoll local extinctions, the $11 million spent since 1986 on broad-scale control without success, and the judgment that the toad's value against beetles was never determined."
+    }
+  ]
+},
+  {
+  "id": "hangul-alphabet-joseon-korea",
+  "title": "Hangul in Joseon Korea",
+  "subtitle": "King Sejong announced a 28-letter alphabet in 1443 over the protest of Choe Malli and the Hall of Worthies; King Yeonsangun banned it in 1504, and it lived on in primers, women's petitions and novels until the Gabo reformers of 1894 to 1896 made it the national script.",
+  "category": "knowledge-and-communication",
+  "theme": "writing-print-and-post",
+  "scale": "national-government",
+  "reversibility": "hard-to-reverse",
+  "researchStatus": "research-backed-sources-linked",
+  "period": "1443-1896",
+  "periodStartYear": 1443,
+  "geography": "Joseon Korea, centred on the royal court at Hanseong (Seoul)",
+  "primaryLocation": {
+    "label": "Gyeongbokgung Palace, Hanseong (Seoul), Korea",
+    "latitude": 37.5796,
+    "longitude": 126.977,
+    "role": "Royal palace where Sejong's court made and promulgated the script and Yeonsangun's court banned it"
+  },
+  "relatedLocations": [
+    {
+      "label": "Chojeong mineral springs, Cheongju, Korea",
+      "latitude": 36.7166,
+      "longitude": 127.6097,
+      "role": "Sejong's planned retreat in 1444, where Choe Malli complained the king kept working on the script"
+    }
+  ],
+  "course": {
+    "predevelopment": "Before 1443, Korean officials wrote in literary Chinese, and clerks marked Korean grammar with idu, a method that borrowed Chinese characters for Korean endings and particles. Jeong Inji, minister of rites, wrote in 1446 that Seol Chong of Silla had begun idu and that government offices and commoners still used it, but that its borrowed characters were awkward and could not convey one part in ten thousand of ordinary speech.[3] In the twelfth lunar month of Sejong's 25th year (December 1443 to January 1444), the court annalists recorded that King Sejong had personally made 28 letters of eonmun ('vernacular script'). The letters were modelled on ancient seal characters, divided into initial, medial and final sounds that combined into syllables, and could write both Chinese words and Korean speech; the system was named Hunmin jeongeum, 'the correct sounds for instructing the people'.[1] On the 16th day of the second lunar month of 1444, Sejong set Choe Hang, Pak Paengnyeon, Sin Sukju, Yi Seollo and Yi Gae of the Hall of Worthies (Jiphyeonjeon), with Gang Hui-an, to translate the Chinese rhyme dictionary Gujin yunhui into eonmun, under the crown prince and Princes Suyang and Anpyeong.[2] Sejong's own preface of 1446 gave his reason: Korean speech differed from Chinese, so many ignorant people had things to say that they could never put in writing.[3]",
+    "takeOff": "Four days after the rhyme-book project began, on the 20th day of the second lunar month of 1444, Choe Malli, vice-director of the Hall of Worthies, and six colleagues memorialised against the script.[2] They argued that Korea served China faithfully and should follow Chinese usage; that only the Mongols, Tanguts, Jurchens, Japanese and Tibetans had scripts of their own, and these were barbarians; and that clerks who could rise by learning 27 letters would stop studying Neo-Confucian learning.[2] They complained that the court had trained a dozen clerks, changed the established rhyme books and gathered dozens of craftsmen to carve the letters without consulting the ministers, and that the king kept at it even on his trip to the Cheongju springs.[2] They rejected the claim that recording testimony in plain Korean would protect ignorant defendants, saying fair trials depended on the jailers.[2] Sejong answered that Seol Chong's idu had also been made for the people's convenience, and the annalist noted that Sejong had earlier told Jeong Changson that an eonmun translation of the Samgang haengsil, a book of exemplary loyal subjects, filial children and chaste women, would let 'foolish men and women' understand it.[2] He sent Choe Malli, Sin Seokjo, Kim Mun, Jeong Changson, Ha Wiji, Song Cheogeom and Jo Geun to the State Tribunal, released them the next day, and dismissed only Jeong Changson.[2]\n\nIn the ninth lunar month of 1446 the court recorded the completion of Hunmin jeongeum, with Sejong's preface and a postface by Jeong Inji naming the seven scholars who wrote its explanations and examples with him; Jeong claimed a clever man could learn it in a morning and a dull one in ten days.[3]",
+    "acceleration": "Sejong's court put the script to use within months. On the 10th day of the tenth lunar month of 1446 Sejong wrote out the offences of the censors in eonmun and had a eunuch show the paper to the State Tribunal and the Royal Secretariat.[3] In the eleventh month he set up an Eonmun Office to add material to the Yongbi poems praising the dynasty's founders.[3] On the 26th day of the twelfth month he ordered that candidates in the examinations for clerks be tested on Hunmin jeongeum, and that a candidate who could combine the letters correctly should pass even without understanding the meaning.[3] Prince Suyang, the future King Sejo, dated his preface to the Seokbo sangjeol, a life of the Buddha compiled from the sutras after memorial rites, to the 25th day of the seventh month of 1447; he wrote that he had translated it into jeongeum so that everyone could understand it and take refuge in the Three Jewels.[4]\n\nThe court turned against the script in 1504. On the 19th day of the seventh lunar month, anonymous letters written in eonmun, with names in Chinese characters, accused palace medical women of calling King Yeonsangun a tyrant.[5] The next day Yeonsangun ordered that eonmun no longer be taught or learned, that those who knew it stop using it, and that Seoul's five wards report everyone who could read it, with neighbours who kept silent punished.[5] On the 22nd he ordered users punished under the law against destroying royal decrees and eonmun-glossed books in officials' houses burned, exempting eonmun translations of Chinese-language texts.[5] Officials then made the five wards' eonmun readers write samples to compare their handwriting.[5] In the twelfth month the same king ordered the official Jo Gyehyeong to translate the calendar into eonmun.[5]",
+    "stabilization": "After 1504 eonmun lasted as a script for primers, letters, petitions and fiction, while literary Chinese stayed the language of government. In 1527 the interpreter Choe Sejin printed the eonmun alphabet at the front of his character primer Hunmong jahoe because, he wrote, people in remote towns mostly could not read eonmun; once they learned it, they could teach themselves Chinese characters without a teacher.[6] The historian Jisoo M. Kim found the earliest eonmun petition to the throne in 1509, from Cheolbi, a woman of the royal clan whom officials criticised for writing in the Korean script; King Gwanghaegun's officials debated accepting such petitions in 1610, and in late Joseon local governments accepted them although they were technically illegal.[7] Kim describes a diglossic order in which classical Chinese held the public realm and women, seldom taught classical Chinese, wrote mostly in vernacular Korean.[7] From the seventeenth century elite women and palace women copied long vernacular novels by hand, and Seoul's rental shops later lent out cheaper copies; Ch'oe Namseon recorded one rental library's catalogue in 1938 because he expected such shops to disappear.[8]\n\nThe Gabo reformers changed the state's script. On the 12th day of the seventh lunar month of 1894 the Deliberative Council's regulations for a new Examination Bureau listed kungmun, 'national script', first among the subjects of the general examination, ahead of Chinese.[9] Edict No. 86 of 1895, the Public Documents Ordinance, required laws and ordinances to take the national script as their base, with a Chinese translation attached or the two mixed.[10] On 7 April 1896 the Tongnip sinmun (The Independent) appeared entirely in the national script, spaced between words, so that 'high and low' could read it; its editors complained that Koreans studied only Chinese and few knew their own script well.[11]"
+  },
+  "questionsForPresent": [
+    "Choe Malli's group predicted that clerks who could advance with 27 letters would abandon classical learning; when a cheaper skill opens a career path, who decides whether the older credential still counts?[2]",
+    "Yeonsangun banned a script to find the author of anonymous letters, then used it for the calendar within months; what does it take for a state to suppress a writing technology that its own officials find useful?[5]",
+    "Eonmun petitions were technically illegal yet accepted by local governments; how long can an official language rule survive once officials quietly stop enforcing it?[7]"
+  ],
+  "caution": "The dates and events of 1443, 1444, 1446, 1504 and 1895 come from the Veritable Records (Sillok) of the Joseon court and are recorded in the lunar calendar; conversions to Western months are approximate.[1][2][3][5][10] The record credits Sejong personally with making the letters, and Jeong Inji named the scholars who wrote the explanations; the court annals are an official source written by the king's own historians.[1][3] Choe Malli's memorial objected both to the script and to the court's changes to the established rhyme books, so it is not only a protest against an alphabet.[2] The picture of women as the main users of eonmun in later Joseon rests on Jisoo M. Kim's study of petitions and Ksenia Chizhova's study of novel manuscripts, which are interpretations of surviving documents.[7][8]",
+  "uncertaintyNotes": "The sources used here do not show how many Koreans could read eonmun at any date, so the spread of reading cannot be measured.[6][11] The 1504 orders show what Yeonsangun commanded, not how far they were enforced outside Seoul, and his own calendar order shows the ban was not total even at court.[5] The edict of late 1894 that first made the national script the base of official documents could not be opened; the 1895 Public Documents Ordinance, which states the same rule, is cited instead.[10] Which titles of vernacular fiction were written or circulated first, and when rental shops began, is not settled by these sources.[8]",
+  "sources": [
+    {
+      "citation": "Sejong sillok (Veritable Records of King Sejong), Sejong 25th year, 12th month, 30th day (1443/44), entry 'Hunmin jeongeum is created,' in Joseon wangjo sillok, transcribed by Korean Wikisource.",
+      "url": "https://ko.wikisource.org/wiki/%EC%A1%B0%EC%84%A0%EC%99%95%EC%A1%B0%EC%8B%A4%EB%A1%9D/%EC%84%B8%EC%A2%85%EC%9E%A5%ED%97%8C%EB%8C%80%EC%99%95%EC%8B%A4%EB%A1%9D/25%EB%85%84",
+      "note": "Primary source. Court annal recording that Sejong personally made 28 eonmun letters, their seal-script model and initial-medial-final structure, and the name Hunmin jeongeum."
+    },
+    {
+      "citation": "Sejong sillok (Veritable Records of King Sejong), Sejong 26th year, 2nd month, 16th and 20th days (1444), entries on the eonmun translation of Gujin yunhui and the memorial of Choe Malli and others with the king's reply, in Joseon wangjo sillok, transcribed by Korean Wikisource.",
+      "url": "https://ko.wikisource.org/wiki/%EC%A1%B0%EC%84%A0%EC%99%95%EC%A1%B0%EC%8B%A4%EB%A1%9D/%EC%84%B8%EC%A2%85%EC%9E%A5%ED%97%8C%EB%8C%80%EC%99%95%EC%8B%A4%EB%A1%9D/26%EB%85%84",
+      "note": "Primary source. The rhyme-book translation team, the full text of Choe Malli's memorial, Sejong's reply on idu and the Samgang haengsil, and the arrest and release of seven scholars."
+    },
+    {
+      "citation": "Sejong sillok (Veritable Records of King Sejong), Sejong 28th year, 9th month (completion of Hunmin jeongeum, royal preface and postface of Jeong Inji), 10th month 10th day, 11th month 8th day, and 12th month 26th day (1446/47), in Joseon wangjo sillok, transcribed by Korean Wikisource.",
+      "url": "https://ko.wikisource.org/wiki/%EC%A1%B0%EC%84%A0%EC%99%95%EC%A1%B0%EC%8B%A4%EB%A1%9D/%EC%84%B8%EC%A2%85%EC%9E%A5%ED%97%8C%EB%8C%80%EC%99%95%EC%8B%A4%EB%A1%9D/28%EB%85%84",
+      "note": "Primary source. Sejong's preface and Jeong Inji's postface, Sejong's eonmun charge sheet against the censors, the Eonmun Office, and the order to test clerks on Hunmin jeongeum."
+    },
+    {
+      "citation": "Prince Suyang (later King Sejo), preface to Seokbo sangjeol (Detailed Records of the Life of the Buddha), dated Zhengtong 12th year, 7th month, 25th day (1447), transcribed by Korean Wikisource.",
+      "url": "https://ko.wikisource.org/wiki/%EC%84%9D%EB%B3%B4%EC%83%81%EC%A0%88/%EC%84%9C%EB%AC%B8",
+      "note": "Primary source. Suyang's statement that he compiled the life of the Buddha from the sutras after memorial rites and translated it into jeongeum so everyone could understand it."
+    },
+    {
+      "citation": "Yeonsangun ilgi (Daily Records of Yeonsangun), Yeonsangun 10th year, 7th month, 19th, 20th, 22nd, 23rd and 25th days, and 12th month, 10th day (1504), in Joseon wangjo sillok, transcribed by Korean Wikisource.",
+      "url": "https://ko.wikisource.org/wiki/%EC%A1%B0%EC%84%A0%EC%99%95%EC%A1%B0%EC%8B%A4%EB%A1%9D/%EC%97%B0%EC%82%B0%EA%B5%B0%EC%9D%BC%EA%B8%B0/10%EB%85%84",
+      "note": "Primary source. The anonymous eonmun letters, the ban on teaching and using eonmun, the burning of eonmun-glossed books, the handwriting tests, and the king's later order to translate the calendar into eonmun."
+    },
+    {
+      "citation": "Choe Sejin, Hunmong jahoe (Collection of Characters for Training the Unenlightened), 1527, 'Beomnye' (Explanatory notes), from the 1613 reprint held by Kyujanggak, transcribed by Korean Wikisource.",
+      "url": "https://ko.wikisource.org/wiki/%ED%9B%88%EB%AA%BD%EC%9E%90%ED%9A%8C/%E5%87%A1%E4%BE%8B",
+      "note": "Primary source. Choe Sejin's note that people in remote towns mostly could not read eonmun, and that he printed the alphabet first so readers could learn characters through it without a teacher."
+    },
+    {
+      "citation": "Jisoo M. Kim, 'Women's Legal Voice: Language, Power, and Gender Performativity in Late Chosŏn Korea,' Journal of Asian Studies 74, no. 3 (2015): 667-686, https://doi.org/10.1017/S002191181500056X.",
+      "url": "https://doi.org/10.1017/S002191181500056X",
+      "note": "Peer-reviewed article: the 1509 petition of Cheolbi, the 1610 debate under Gwanghaegun, the acceptance of technically illegal vernacular petitions by local governments, and the diglossic division of classical Chinese and vernacular Korean."
+    },
+    {
+      "citation": "Ksenia Chizhova, 'The Subject of Feelings: Emotion, Kinship, Fiction, and Women's Culture in Korea, Late 17th-Early 20th Centuries' (PhD diss., Columbia University, 2015), 4, 17, 101-103, https://doi.org/10.7916/D8DJ5P81.",
+      "url": "https://doi.org/10.7916/D8DJ5P81",
+      "note": "Doctoral dissertation on vernacular lineage novels: palace and elite women's manuscript copying from the seventeenth century, rental-shop copies, and Ch'oe Namseon's 1938 record of a Seoul rental library catalogue."
+    },
+    {
+      "citation": "Gwanbo (Official Gazette of Joseon), Gaeguk 503rd year, 7th month, 12th day (1894), memorial of the Deliberative Council (Gunguk gimucheo) with 'Regulations of the Examination Bureau,' transcribed by Korean Wikisource.",
+      "url": "https://ko.wikisource.org/wiki/%EA%B4%80%EB%B3%B4_%28%EC%A1%B0%EC%84%A0%29/1894%EB%85%84/7%EC%9B%94/12%EC%9D%BC/%EC%B4%88%EA%B8%B0",
+      "note": "Primary source. Regulations listing the national script (kungmun) first among the subjects of the general civil-service examination."
+    },
+    {
+      "citation": "Gojong sillok (Veritable Records of Emperor Gojong), Gojong 32nd year, 5th month, 8th day (1895), Edict No. 86, 'Public Documents Ordinance' (Gongmunsik), article 9, in Joseon wangjo sillok, transcribed by Korean Wikisource.",
+      "url": "https://ko.wikisource.org/w/index.php?curid=24463",
+      "note": "Primary source. Article 9 requiring laws and ordinances to take the national script as their base, with a Chinese translation attached or mixed script."
+    },
+    {
+      "citation": "Tongnip sinmun (The Independent), no. 1, 7 April 1896, editorial, transcribed by Korean Wikisource.",
+      "url": "https://ko.wikisource.org/wiki/%EB%8F%85%EB%A6%BD%EC%8B%A0%EB%AC%B8/1896%EB%85%84/4%EC%9B%94/7%EC%9D%BC",
+      "note": "Primary source. The newspaper's explanation that it printed only in the national script, spaced between words, so all classes could read it, and its complaint that few Koreans knew their own script well."
+    }
+  ]
+},
+  {
+  "id": "tongil-rice-green-revolution-korea",
+  "title": "Tongil Rice in South Korea",
+  "subtitle": "Park Chung-hee's government pushed farmers onto Tongil, a high-yielding rice bred from IRRI crosses, until it covered three-quarters of South Korea's paddies in 1978; after blast, a cold-year crop failure and Park's death, farmers returned to japonica rice and the state stopped buying Tongil in 1992.",
+  "category": "work-and-materials",
+  "theme": "farming-and-food-supply",
+  "scale": "national-government",
+  "reversibility": "easily-reversible",
+  "researchStatus": "research-backed-sources-linked",
+  "period": "1965-1992",
+  "periodStartYear": 1965,
+  "geography": "South Korea, with breeding and seed multiplication at the International Rice Research Institute in the Philippines",
+  "primaryLocation": {
+    "label": "Rural Development Administration, Suwon, South Korea",
+    "latitude": 37.27,
+    "longitude": 126.99,
+    "role": "Government agency that selected, tested and extended Tongil"
+  },
+  "relatedLocations": [
+    {
+      "label": "International Rice Research Institute, Los Baños, Philippines",
+      "latitude": 14.17,
+      "longitude": 121.25,
+      "role": "Where Heu Mun-hue made the IR667 crosses and where Korean seed was multiplied over the Korean winter"
+    },
+    {
+      "label": "Blue House, Seoul, South Korea",
+      "latitude": 37.587,
+      "longitude": 126.977,
+      "role": "Office of President Park Chung-hee, who ordered Tongil's promotion"
+    }
+  ],
+  "course": {
+    "predevelopment": "Until the 1970s Koreans used the phrase bori gogae, 'barley hump,' for May and June, when the last rice harvest had been eaten and the winter barley had not yet ripened.[1] South Korea's Rural Development Administration (RDA) first tried a high-yielding rice in 1965 with seed imported from Egypt; this 'miracle rice' went to farmers in 1967 and failed so badly that some could not save seed, and that autumn RDA researchers judged it unsuited to Korea.[1]\n\nAt the International Rice Research Institute (IRRI) in Los Baños, Philippines, Heu Mun-hue, a Seoul National University breeder who arrived as a visiting scientist in 1965, crossed the Japanese japonica variety Yukara with the indica variety Taichung Native 1 with Hank Beachell, head of IRRI's plant breeding division; in 1966 he crossed IR8 with that hybrid to make IR667.[2][1] Heu and RDA scientists advanced the progeny through a shuttle program between IRRI and Korea.[2] In October 1968 RDA breeders picked high-yielding plants from IR667 lines, and in 1971 three of them, Suwon 213, 213-1 and 214, were named Tongil.[1] Tongil was a semi-dwarf carrying the sd1 short-stature gene from its indica parents; a 2014 sequencing study found that 91.8 percent of its genome came from the indica parents and 7.9 percent from Yukara.[3]\n\nOn 31 December 1968 the RDA administrator briefed President Park Chung-hee, who promised 100 million won (about $300,000) on the spot for greenhouses and a growth cabinet.[1] Test plots yielded only 12 kg of seed in 1969, so RDA sent seed to IRRI to grow over the Korean winter: 4 kg sent in October 1969 came back as 600 kg in April 1970.[1]",
+    "takeOff": "In his January 1970 New Year press conference Park said South Korea could be self-sufficient in rice by 1976 if all growers adopted the new variety, together with new water sources, fertilizer, mechanization and paddy consolidation.[1] IRRI's 1971 annual report said Tongil had japonica-type grain and yielded 20 to 30 percent more than common Korean varieties, and that the 2,700 hectares grown for seed in 1971 could plant about a quarter of Korea's rice land in 1972.[4] At a tasting after a cabinet meeting on 5 February 1971, Park signed his sheet and rated Tongil 'good' for color and taste; most other participants, voting anonymously, marked it 'moderate' for color, stickiness and taste.[1] Food scientists reported in 1975 that cooked Tongil was harder than the japonica variety Jinheung and needed about 20 percent more water to reach the same softness.[5]\n\nIn 1971 RDA grew Tongil in 550 Joint Rice Cultivation Districts, groups of 15 to 20 farmers on well-irrigated land, where it averaged 5.0 tonnes per hectare against 3.37 for conventional rice.[1] In spring 1972 RDA hired 1,870 temporary extension workers, on top of 2,877 already employed, whose only job was to promote Tongil.[1] Farmers planted 187,471 hectares in 1972, but rain, floods, cold and wind ruined much of the crop; farmers blamed the variety, and the government paid 150 million won in compensation.[1] Most provincial agriculture directors opposed expanding Tongil, and in December 1972 the Ministry of Agriculture and Fishery announced that any official who recommended a specific variety would be punished.[1] Park reversed the ministry with a special order in late December 1972, but Tongil area still fell to 121,179 hectares in 1973.[1]",
+    "acceleration": "Tongil averaged 4.81 tonnes per hectare in 1973, 37 percent more than conventional rice, and its area grew from 180,900 hectares (15.2 percent of rice land) in 1974 to 929,004 hectares (75.5 percent) in 1978.[1] The government's purchase program paid the same price for Tongil as for better-tasting conventional rice and raised that price every year, so that real rice prices rose 5.7 percent a year between 1969 and 1979.[1] The government had removed the National Assembly's power to approve the purchase price in 1972.[1] From 1974 government prices stood above market prices, farmers asked the state to buy more, and Tongil made up more than 90 percent of government purchases through the 1970s and 1980s.[1]\n\nLocal officials and extension workers were given adoption targets, and their promotions depended on meeting them; in extreme cases they confiscated other seed, trampled paddies or pulled up conventional rice already planted.[1] Tongil growers got first call on credit, extension visits and the officials, soldiers and students sent to help at planting, about four million people in 1975.[1] The number of growers given yield prizes rose from 4,525 in 1973 to 29,985 in 1974, and because officials' promotions depended on their provinces' yields, statistical fraud was frequent.[1] By 1976 RDA had released about a dozen Tongil-type varieties, such as Yushin and Milyang 23, bred for better grain quality, shattering resistance and pest resistance.[1]\n\nRice production rose from 3.9 million tonnes in 1970 to 5.97 million in 1977, when Tongil averaged 5.53 tonnes per hectare.[1] The government announced that South Korea had reached self-sufficiency in rice in 1977.[3]",
+    "stabilization": "In 1978 rice blast, a fungal disease, struck about 156,000 hectares, 17 percent of paddy fields, and two Tongil-type varieties, Nopoong and Naekyung, accounted for 75 percent of the damaged area.[1] Officials under-reported the damage, more than 150 of them were punished, and the agriculture minister resigned.[1] Park Chung-hee was assassinated on 26 October 1979.[6] In 1980 blast and a cold summer cut production to 3.53 million tonnes, 36 percent below 1979, because Tongil's indica parentage left it with little cold tolerance.[1][2] South Korea imported more than two million tonnes of grain in 1981, and Tongil area fell from 604,100 hectares in 1980 to 321,300.[1]\n\nPark's successors held down rice prices to fight inflation, and in 1981 the government put 17 conventional varieties on its recommended list of 37, where before 1981 it had recommended none.[1] Consumers came to see 'government rice' as poor, because most of what the state released was Tongil stored for two years or more.[1] Tongil's yield lead over conventional rice fell to about 15 percent in the 1980s, partly because conventional growers adopted methods developed for Tongil.[1] The National Assembly regained the power to approve purchase prices in 1988; in 1989 the government began buying Tongil separately at a lower price, and in 1992 it stopped buying Tongil altogether.[1] After 1992 Tongil was grown only at experiment stations.[1] South Korea's rice harvest stayed between about 5.2 and 5.6 million tonnes in most years after the late 1970s, and in 1988 passed the 1977 record.[1]"
+  },
+  "questionsForPresent": [
+    "When a government pays the same price for a high-yielding crop as for a preferred one, how long can that subsidy hold farmers once consumers reject the product?[1]",
+    "Should a national food-security program put three-quarters of a country's fields under a single family of varieties, as South Korea did with Tongil before the 1978 blast outbreak?[1]",
+    "When officials' promotions depend on reported yields, how can anyone know what a technology actually produced?[1]"
+  ],
+  "caution": "The breeding history (the Yukara, Taichung Native 1 and IR8 crosses at IRRI), the area, production, yield and price series, and the 1992 end of government purchases are documented in IRRI and Korean government records summarized by Kim and Sumner.[1][2][4] The genome composition comes from a 2014 sequencing study.[3] How much of the 1970s production rise was due to Tongil rather than to irrigation, fertilizer and higher prices is interpretation; Park himself tied self-sufficiency to all of these together.[1] The accounts of officials pulling up conventional rice rest on a 2003 Korean newspaper report cited by Kim and Sumner, not on official records.[1]",
+  "uncertaintyNotes": "Sources give different years for Tongil's start: it was named in 1971, tested on farms in 1971, and planted widely from 1972, while one IRRI account gives 1973.[1][2][4] The same IRRI account says the pedigree selections were made at IRRI, where the narrative follows Kim and Sumner in placing the selection with RDA breeders in October 1968, and it dates Tongil's disappearance to 1993.[1][2] The year of self-sufficiency is given as 1976 by Kim and Sumner and as 1977, the year the government announced it, by Kim and colleagues.[1][3] Kim and Sumner date Park's assassination to October 1980, but Jimmy Carter's condolence letter of 27 October 1979 fixes it in 1979.[1][6] Yield figures from the 1970s may be inflated, since Kim and Sumner record frequent statistical fraud tied to officials' promotions.[1] The sources reached for this case do not measure how much of Tongil's decline came from farmers' and consumers' dislike of its taste rather than from the 1980 harvest failure and the change in price policy.[1]",
+  "sources": [
+    {
+      "citation": "Kim Yun-shik and Daniel A. Sumner, 'Green Revolution in the 1970s in Korea: From Introduction to Disappearance of High-Yielding Rice Variety (Tong-il),' *Journal of Rural Development* 29, no. 4 (2006): 111–136.",
+      "url": "https://doi.org/10.22004/ag.econ.288414",
+      "note": "Main history of Tongil's breeding, extension, purchase-price policy, coercion, 1978 blast, 1980 harvest failure and 1992 end of purchases, with area, yield, production and price tables drawn from Ministry of Agriculture statistics and National Assembly minutes."
+    },
+    {
+      "citation": "Jena, 'Mun Hue Heu: Father of the Korean Green Revolution,' *Rice Today* (International Rice Research Institute), 7 January 2011.",
+      "url": "https://ricetoday.irri.org/mun-hue-heu-father-of-the-korean-green-revolution/",
+      "note": "IRRI account of Heu Mun-hue's 1965 and 1966 crosses with Hank Beachell, the IRRI-RDA shuttle breeding, and Tongil's lack of cold tolerance."
+    },
+    {
+      "citation": "Backki Kim, Dong-Gwan Kim, Gileung Lee, et al., 'Defining the Genome Structure of ‘Tongil’ Rice, an Important Cultivar in the Korean “Green Revolution”,' *Rice* 7 (2014): article 22.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4883996/",
+      "note": "Supports Tongil's three-way indica/japonica parentage, its sd1 semi-dwarf gene, its 91.8 percent indica genome, and the government's 1977 announcement of self-sufficiency."
+    },
+    {
+      "citation": "International Rice Research Institute, *Annual Report 1971*, Director's introduction, excerpted in 'In Retrospect: IRRI Annual Report 1971,' *Rice Today*, 4 June 2020.",
+      "url": "https://ricetoday.irri.org/in-retrospect-irri-annual-report-1971/",
+      "note": "Primary source. IRRI's 1971 statement that Korea named IR667-98 Tongil, that it yielded 20 to 30 percent more than common Korean varieties, and that 2,700 hectares were grown for seed in 1971."
+    },
+    {
+      "citation": "J.-S. Hwangbo, K.-Y. Lee, D.-H. Chung and S.-R. Lee, 'Cooking and Eating Qualities of Tongil (Indica Type) and Jinheung (Japonica Type) Rice Varieties,' *Korean Journal of Food Science and Technology* 7, no. 4 (1975): 212–220.",
+      "url": "https://koreascience.kr/article/JAKO197503041849050.page",
+      "note": "Primary source. Contemporary laboratory comparison showing cooked Tongil was harder than Jinheung and needed about 20 percent more water to match its softness."
+    },
+    {
+      "citation": "Jimmy Carter, 'Republic of Korea Letter to Acting President Choi Kyu Ha Following the Death of President Park Chung Hee,' 27 October 1979, The American Presidency Project, ed. Gerhard Peters and John T. Woolley.",
+      "url": "https://presidency.ucsb.edu/node/248387",
+      "note": "Primary source. Dates Park Chung-hee's death; the editors' note gives the assassination as 26 October 1979."
+    }
+  ]
+},
+  {
+  "id": "wusong-railway-qing-china",
+  "title": "The Woosung railway",
+  "subtitle": "Jardine Matheson opened a narrow-gauge railway from Shanghai toward Wusong in 1876 without Qing sanction; Li Hongzhang's negotiators bought it for 285,000 taels, and Shen Baozhen closed it in October 1877 and shipped it to Taiwan.",
+  "category": "work-and-materials",
+  "theme": "transport",
+  "scale": "city-regional-authority",
+  "reversibility": "reversible-with-cost",
+  "researchStatus": "research-backed-sources-linked",
+  "period": "1875-1877 (successor line 1898)",
+  "periodStartYear": 1875,
+  "geography": "Shanghai to Wusong, Jiangsu province, Qing China, with the plant later shipped to Taiwan",
+  "primaryLocation": {
+    "label": "Shanghai terminus, north of the Hongkou settlement, Shanghai",
+    "latitude": 31.252,
+    "longitude": 121.482,
+    "role": "Southern terminus of the line"
+  },
+  "relatedLocations": [
+    {
+      "label": "Jiangwan (Kungwan), Shanghai",
+      "latitude": 31.3,
+      "longitude": 121.486,
+      "role": "Principal intermediate station; end of the first section opened in June 1876"
+    },
+    {
+      "label": "Wusong, Shanghai",
+      "latitude": 31.378,
+      "longitude": 121.503,
+      "role": "Northern terminus at the mouth of the Huangpu River"
+    },
+    {
+      "label": "Nanjing",
+      "latitude": 32.06,
+      "longitude": 118.796,
+      "role": "Seat of the Liangjiang governor-general Shen Baozhen"
+    },
+    {
+      "label": "Taiwan prefectural city (Tainan) and Anping",
+      "latitude": 22.997,
+      "longitude": 120.2,
+      "role": "Where the dismantled rails and rolling stock were landed and stored"
+    },
+    {
+      "label": "Ipswich, England",
+      "latitude": 52.056,
+      "longitude": 1.148,
+      "role": "Works of Ransomes & Rapier, builders of the Pioneer locomotive"
+    }
+  ],
+  "course": {
+    "predevelopment": "Jardine, Matheson & Co. and other Shanghai merchants bought a strip of land about 9 miles long from Shanghai to Wusong, at the mouth of the Huangpu River. They had no power of compulsory purchase, and the land and the graves on it used up most of their funds.[1] The consuls Alabaster and Bradford had applied to the Shanghai circuit intendant (daotai) for the leases as land for an ordinary road, and the daotai of the day granted them on that basis.[4] The promoters formed the Woosung Road Company to build \"a road, tramroad, or railroad, as opportunity might offer.\"[1]\n\nIn 1875 Richard Christopher Rapier, a partner in Ransomes & Rapier of Ipswich, sent Jardine Matheson an estimate for a small railway. His firm had already built an engine of about 30 hundredweight, later named the Pioneer, for the first opening in China.[1] The contractor John Dixon agreed to take much of his payment in shares, and the materials left Britain in October 1875.[1] The gauge was set at 2 feet 6 inches to save money, although everyone concerned preferred 4 feet 8½ inches for China; rails weighed 26 pounds a yard, and ballast came by boat from about 70 miles away.[1]\n\nEarlier foreign railway schemes in China had failed. Rapier blamed local officials who would not sanction the works and a central government that would not overrule its viceroys.[1] Qing officials had debated railway policy in 1866-67 and objected that railways would help foreign armies, disturb feng shui and destroy livelihoods.[16]",
+    "takeOff": "Track laying began in January 1876, and the Pioneer began running on 14 February, and by March it was hauling ballast trucks.[1][3] The Shanghai daotai, Feng Junguang, protested, and the matter went to Beijing. The agents promised to stop running the engine while he promised not to interfere; in March they restarted it, accusing officials of intimidating workmen and pressing former owners to ask for their land back.[2] Shen Baozhen, governor-general at Nanjing, was reported angry that local officials had not reported the land purchases, and he demanded the return of two plots.[2]\n\nIn a despatch to the British consul Medhurst, Feng argued that no treaty let foreigners buy land in the interior for a railway, that the leases had been granted for a carriage road, that the works were damaging roads and watercourses, and that article 8 of the later treaty China made through Anson Burlingame reserved railway building to the emperor, who had issued no edict.[4] By May the Qing government's main concern was reported to be its \"sovereign rights,\" and the two sides were negotiating.[5]\n\nChinese visitors came to watch in thousands, from the settlements, the walled city and villages for miles around. On 29 March the road beside the line was almost impassable, and food sellers and peep-shows set up along the crowd.[3] Rapier counted as many as 10,000 visitors in a day.[1] He described the main Chinese objection to railways as fear of disturbing \"the spirits of the air and of the earth\";[1] Feng's written objections rested on treaty rights, land titles and damage to roads and watercourses.[4]",
+    "acceleration": "The company opened the first 4¼ miles, from Shanghai to the village of Jiangwan, on 30 June 1876 with a run for 164 invited guests in its six carriages,[6] and opened them to paying passengers on 3 July.[1] Trains ran seven times each way a day and covered 9 miles in 35 minutes. Fares were one dollar first class, half a dollar second and a sixth of a dollar third, and about 80 of every 83 passengers rode third class.[1] Trains averaged about 100 passengers and often carried more than 300; station-masters, drivers and guards were English, while booking clerks, firemen and platelayers were Chinese.[1]\n\nIn August 1876 a train struck and killed a Chinese man, apparently a soldier, who was walking between the rails toward the engine; the driver had blown the whistle and braked.[7] Rapier later called the death a suicide.[1] Britain and China were then in dispute over the murder of a Briton named Margary, and Rapier wrote that the dispute gave Chinese officials a grievance to press over the railway and that Li Hongzhang proposed that China buy it.[1] Li sent Sheng Xuanhuai and Zhu Qizhao to Shanghai to meet Feng and Mayers, the Chinese secretary sent by the British minister Thomas Wade. On 24 October 1876 (Guangxu 2, ninth month, eighth day) they agreed that China would buy the line outright, paying in three instalments over a year, after which the land, cars and equipment would pass to Chinese control.[9] The agreement let the company run only passenger trains in the meantime and required compensation for the man killed.[8] The accounts were examined in December and the price set at 285,000 taels.[13][9] The full line to Wusong, finished in August, opened on 1 December 1876.[1]",
+    "stabilization": "Through 1877 the company carried no freight, because Chinese officials objected that freight would require a customs station.[10] Rapier said the price, about £78,000, just covered the company's outlay.[1] The final instalment was paid on 20 October 1877. The Qing government took over the line, stopped traffic at once, laid up the engines and discharged the foreign staff. The two deputies sent to check the title deeds refused an engine and carriage and went along the line by jinriksha.[10]\n\nThe governor responsible for Taiwan, whom Rapier calls Ting Futai, had asked to start railway work on the island, and Shen ordered the rails and rolling stock shipped there, over protests from Guo Songtao, the Chinese minister in London, and from the British government.[1] No engineers went with the plant, and it was landed carelessly.[1] A correspondent in Taiwan wrote in March 1878 that it had lain in the mud at the port until the Commissioner of Customs and other Europeans protested; it was then moved under a shed, and the Pioneer was the only engine kept under cover.[11]\n\nAbout 40 of the company's roughly 80 shareholders had been Chinese.[1] In 1882 the Shanghai paper *Shenbao* lamented that the line, with fares of about 300 cash, had been built and then torn up, while railway plans for the Kaiping coal mines and Liu Mingchuan's memorial had still not been carried out, partly for their cost.[12] Liu's 1880 proposal had been dropped after Zhang Jiaxiang and Liu Xihong memorialized against it.[15] A Qing-built line on the same route held its opening ceremony in August 1898, and *Shenbao* noted that no one had taken up the Wusong route for more than twenty years.[13][14]"
+  },
+  "questionsForPresent": [
+    "When a foreign firm builds infrastructure first and seeks permission afterward, does popular use of it settle the question of who had the right to build it?[3][4]",
+    "If a government buys out a contested project, what does it owe the people who had started to rely on it?[10][12]",
+    "How much of a decision to scrap working infrastructure comes from principle, and how much from the lack of money to run or rebuild it?[16][17]"
+  ],
+  "caution": "The dates of construction, opening, purchase and handover, the price of 285,000 taels and the train service figures are established by Rapier's engineering paper, the Hong Kong newspapers and the Qing Veritable Records, which agree.[1][9][10] Most English-language primary sources come from the foreign community, whose newspapers favoured the railway and called the officials obstructive.[2][10][14] Shen Baozhen's motives are interpretation: Rapier said he resented being made to arrange the purchase,[1] David Pong framed the destruction as Confucian patriotism and argued that historians had dismissed the officials' stated reasons,[16] and Hsien-Chun Wang attributes it to the state's failure to raise capital to rebuild the line in Taiwan.[17] Rapier's statement that the man killed in August 1876 committed suicide is the company side's account.[1][7]",
+  "uncertaintyNotes": "The name of the man killed and the outcome of any inquest or trial of the driver were not found in an accessible source. Accounts of the plant in Taiwan differ: an 1878 letter says it was landed in the mud at the Taiwan port and then moved under a shed,[11] while a 1914 Chinese compilation says the locomotive was thrown into a lake at Takow.[15] The date track removal finished, total passenger numbers, and the degree to which the closure delayed later railway building were not settled from the sources consulted. Only the first page of Pong and the abstract of Wang could be read.[16][17]",
+  "sources": [
+    {
+      "citation": "Richard Christopher Rapier, \"Brief Account of the Woosung Railway\" (Paper No. 1631), *Minutes of Proceedings of the Institution of Civil Engineers* 59 (1880): 274-277.",
+      "url": "https://archive.org/details/minutesproceedi05forrgoog",
+      "note": "Primary source. Account by the Ransomes & Rapier partner who designed the line: land purchase, Woosung Road Company, 1875 estimate, Pioneer engine, gauge, rails, ballast, opening dates, train service, fares, staff, the death called a suicide, Margary dispute, Li Hongzhang's purchase proposal, price, shipment to Taiwan and shareholders."
+    },
+    {
+      "citation": "\"The Woosung Tramway,\" *China Mail* (Hong Kong), 28 March 1876.",
+      "url": "https://archive.org/details/NPCM18760328",
+      "note": "Primary source. Reports the daotai's protest, the agents' agreement to stop running the engine, its restart after officials pressed workmen and landowners, and the viceroy's anger over unreported land purchases."
+    },
+    {
+      "citation": "\"The Woosung Tramway,\" *China Mail* (Hong Kong), 3 April 1876, reprinting the Shanghai *News*.",
+      "url": "https://archive.org/details/NPCM18760403",
+      "note": "Primary source. Describes Chinese visitors arriving in thousands to see the Pioneer hauling ballast, with the road almost impassable on 29 March 1876."
+    },
+    {
+      "citation": "\"The Woosung Tramway,\" *China Mail* (Hong Kong), 12 April 1876, translating the despatch of the Shanghai daotai Feng Junguang to the British consul Medhurst.",
+      "url": "https://archive.org/details/NPCM18760412",
+      "note": "Primary source. Feng's objections: no treaty right, leases granted for an ordinary road, damage to roads and watercourses, and article 8 of the Burlingame treaty reserving railways to the emperor."
+    },
+    {
+      "citation": "Editorial on the Woosung Tramway negotiations, *China Mail* (Hong Kong), 8 May 1876.",
+      "url": "https://archive.org/details/NPCM18760508",
+      "note": "Primary source. Reports negotiations in progress and that the Chinese government's main anxiety was its 'sovereign rights.'"
+    },
+    {
+      "citation": "\"Opening of the Woosung Railway,\" *Hongkong Daily Press*, 15 July 1876, condensed from the *North-China Daily News*.",
+      "url": "https://archive.org/details/NPDP18760715",
+      "note": "Primary source. Opening on 30 June 1876 of 4¼ miles from Shanghai to Kungwan (Jiangwan) for 164 invited guests in the company's six carriages."
+    },
+    {
+      "citation": "Shanghai news report of a fatal accident on the Woosung line, *Hongkong Daily Press*, 12 August 1876, from a *North-China Daily News* correspondent.",
+      "url": "https://archive.org/details/NPDP18760812",
+      "note": "Primary source. A Chinese man, apparently a soldier, walking between the rails toward the engine was struck and killed although the whistle was blown and the brakes applied."
+    },
+    {
+      "citation": "Editorial on the Articles of Agreement relating to the Woosung railway, *Hongkong Daily Press*, 23 November 1876.",
+      "url": "https://archive.org/details/NPDP18761123",
+      "note": "Primary source. Summarizes the agreement between Mayers and the viceroy at Nanjing: price to be fixed after examination of accounts, passenger trains only under company management, compensation for the man killed."
+    },
+    {
+      "citation": "*Dezong Jing huangdi shilu* (Veritable Records of the Guangxu Emperor), juan 44, Guangxu 2, twelfth month (January 1877), memorial of Li Hongzhang and others on the Wusong railway. Transcription on Wikisource.",
+      "url": "https://zh.wikisource.org/wiki/%E5%BE%B7%E5%AE%97%E6%99%AF%E7%9A%87%E5%B8%9D%E5%AF%A6%E9%8C%84/%E5%8D%B744",
+      "note": "Primary source. Li Hongzhang's report that British merchants built the railway without leave, that Sheng Xuanhuai and Zhu Qizhao met Feng Junguang and Mayers, and that on Guangxu 2/9/8 China agreed to buy the line for 285,000 taels in three instalments over a year."
+    },
+    {
+      "citation": "Editorial on the transfer of the Woosung railway, *China Mail* (Hong Kong), 29 October 1877.",
+      "url": "https://archive.org/details/NPCM18771029",
+      "note": "Primary source. Final instalment paid 20 October 1877; line handed over and traffic stopped, engines laid up, foreign staff discharged; deputies travelled by jinriksha; no freight carried because officials objected to a customs station."
+    },
+    {
+      "citation": "\"The Woosung Rail and Plant,\" letter from Taiwan dated 28 March 1878, *China Mail* (Hong Kong), 24 June 1878.",
+      "url": "https://archive.org/details/NPCM18780624",
+      "note": "Primary source. The railway material had been landed in the mud at the Taiwan port, then moved under a shed after protests by the Commissioner of Customs and other Europeans; the Pioneer was the only engine under cover."
+    },
+    {
+      "citation": "Editorial on British and Indian railway mileage, *Shenbao* (Shanghai), 14 April 1882. Transcription on Wikisource; scan at Internet Archive item shenbao-1882.04-98.",
+      "url": "https://zh.wikisource.org/wiki/%E7%94%B3%E5%A0%B1/1882/04/14",
+      "note": "Primary source. Laments that the Shanghai railway was built and torn up, notes a fare of about 300 cash, and reports the Kaiping railway and Liu Mingchuan's proposal still not carried out, partly for cost."
+    },
+    {
+      "citation": "\"Songhu tielu luocheng ji\" (Record of the completion of the Songhu railway), *Shenbao* (Shanghai), 8 August 1898. Transcription on Wikisource; scan at Internet Archive item shenbao-1898.08-217.",
+      "url": "https://zh.wikisource.org/wiki/%E7%94%B3%E5%A0%B1/1898/08/08",
+      "note": "Primary source. Recounts the 1876 purchase (agreed on the eighth day of the ninth month, accounts settled on the 28th of the tenth month at 285,000 taels), notes no one took up the Wusong route for over twenty years, and describes the 1898 opening ceremony."
+    },
+    {
+      "citation": "C. E. Darwent, *Shanghai: A Handbook for Travellers and Residents* (Shanghai and Hong Kong: Kelly & Walsh, n.d. [after 1901]), 131-132.",
+      "url": "https://archive.org/details/cu31924023217825",
+      "note": "Period guidebook giving the foreign community's later account of the line and the opening of the new Woosung line in September 1898."
+    },
+    {
+      "citation": "Huang Hongshou, *Qingshi jishi benmo* (Shanghai, 1914), juan 63, \"Xingban tielu.\" Transcription on Wikisource.",
+      "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%B4%80%E4%BA%8B%E6%9C%AC%E6%9C%AB/%E5%8D%B7%E5%85%AD%E5%8D%81%E4%B8%89",
+      "note": "Early Republican compilation reporting that residents petitioned Shen Baozhen, that the locomotive was dumped in a lake at Takow, and that Liu Mingchuan's 1880 railway proposal was dropped after Zhang Jiaxiang and Liu Xihong opposed it."
+    },
+    {
+      "citation": "David Pong, \"Confucian Patriotism and the Destruction of the Woosung Railway, 1877,\" *Modern Asian Studies* 7, no. 3 (1973): 647-676.",
+      "url": "https://doi.org/10.1017/S0026749X00005333",
+      "note": "Peer-reviewed study; only the first page was accessible, which says Qing officials debated railway policy in 1866-67 on grounds of foreign military expansion, feng shui and livelihoods, and that historians had been slow to take those reasons seriously."
+    },
+    {
+      "citation": "Hsien-Chun Wang, \"Merchants, Mandarins, and the Railway: Institutional Failure and the Wusong Railway, 1874-1877,\" *International Journal of Asian Studies* 12, no. 1 (2015): 31-53.",
+      "url": "https://doi.org/10.1017/S1479591414000205",
+      "note": "Peer-reviewed study; abstract only: Shen Baozhen ordered the line removed to Taiwan, money to rebuild it was never provided, and the author attributes its destruction to the Qing state's failure to raise capital."
+    }
+  ]
+},
+  {
+  "id": "iodized-salt-goiter-united-states",
+  "title": "Iodized salt in the United States",
+  "subtitle": "David Murray Cowie's committee of the Michigan State Medical Society persuaded Michigan salt makers to add sodium iodide to table salt in March 1924, Morton Salt sold it nationally that autumn, and goiter fell across the Great Lakes 'goiter belt' without any law requiring it.",
+  "category": "the-body",
+  "theme": "public-health",
+  "scale": "national-government",
+  "reversibility": "reversible-with-cost",
+  "researchStatus": "research-backed-sources-linked",
+  "period": "1917-1950s",
+  "periodStartYear": 1917,
+  "geography": "Michigan, then the United States, with the first trial in Akron, Ohio",
+  "primaryLocation": {
+    "label": "Ann Arbor, Michigan",
+    "latitude": 42.28,
+    "longitude": -83.74,
+    "role": "Where Cowie taught at the University of Michigan and his committee first met in January 1923"
+  },
+  "relatedLocations": [
+    {
+      "label": "Akron, Ohio",
+      "latitude": 41.08,
+      "longitude": -81.52,
+      "role": "Where Marine and Kimball gave sodium iodide to schoolgirls from 1917"
+    },
+    {
+      "label": "Detroit, Michigan",
+      "latitude": 42.33,
+      "longitude": -83.05,
+      "role": "Where the committee met salt manufacturers in December 1923 and March 1924"
+    },
+    {
+      "label": "Midland, Michigan",
+      "latitude": 43.62,
+      "longitude": -84.25,
+      "role": "Dow Chemical plant where William J. Hale prepared the test batches of iodized salt"
+    },
+    {
+      "label": "Houghton County, Michigan",
+      "latitude": 47.12,
+      "longitude": -88.57,
+      "role": "Where 64.4 percent of schoolchildren examined in the 1924 state survey had goiter"
+    },
+    {
+      "label": "Chicago, Illinois",
+      "latitude": 41.88,
+      "longitude": -87.63,
+      "role": "Headquarters of the Morton Salt Company, which distributed iodized salt nationally from 1924"
+    }
+  ],
+  "course": {
+    "predevelopment": "In 1811 the French chemist Bernard Courtois found iodine in seaweed ash, and soon afterwards the Swiss physician J. F. Coindet reported that iodine shrank his patients' goiters.[1] In 1896 the German chemist Eugen Baumann found iodine in the thyroid gland.[1] Before the 1920s goiter was endemic around the Great Lakes, in the Appalachians and in the Northwest, the 'goiter belt,' where 26 to 70 percent of children had visible goiters.[1] Army examiners found goiter in more than 20,000 World War I draftees and concluded that it was a disease 'preeminently of the Great Lakes Basin and of the extreme Northwest.'[2] In Michigan the physician Simon Levin found enlarged thyroids in 30.3 percent of 583 draft registrants.[1]\n\nFrom 1917 David Marine and O. P. Kimball gave schoolgirls in Akron, Ohio, 2 grams of sodium iodide each spring and autumn. After thirty months, five of the 2,190 girls taking it had developed enlarged thyroids, against 495 of the 2,305 who did not take it.[3] They saw no case of exophthalmic goiter, and mild iodism in under 0.5 percent of the girls.[3] Reports from the Michigan Agricultural College found no trace of iodine in Michigan water.[4] Iodized salt already existed in small quantities: Eli Lilly sold 'Nu-salt' in one-pound cans for 25 cents, and the Colonial Salt Company of Ohio had considered an iodized salt for two years without settling on a method or a dose.[4]",
+    "takeOff": "At the Michigan State Medical Society's annual session in Flint in June 1922, David Murray Cowie, chairman of pediatrics at the University of Michigan, described his plan to add sodium iodide to table salt so that everyone in the state would get iodine; the society's new Pediatric Section made him chairman of an Advisory Committee to pursue it.[4][1] In July 1923 Cowie told Kimball he had first wanted a state law requiring iodine in salt, but lacked data on its effect on people prone to hyperthyroidism.[4] In September 1923 the society's House of Delegates adopted the committee's resolution that iodized salt was the most practical method and that 2 milligrams of sodium iodide a week was harmless.[4] Early in 1924 a state survey found goiter in 64.4 percent of 13,820 schoolchildren examined in Houghton County.[5]\n\nAt a meeting in Detroit on 11 December 1923, executives of Diamond Crystal and Inland Delray asked whether iodide would change the color of pork, spoil butter or hides, or raise the retail price, and said Jewish buyers wanted crude salt.[4] The secretary of the Salt Producers Association warned that iodizing only salt sold around the Great Lakes would nearly double its cost.[4] Cowie told Kimball not to say publicly that salt would be iodized, because 'a strong body of Christian Scientists' might object, and named 'the unenlightened medical man' as a main obstacle.[4] William J. Hale, a Dow Chemical chemist, found that 0.01 percent sodium iodide barely altered taste or color, and reported no effect on butter, meat or hides.[4] On 7 March 1924 the committee and the Michigan Salt Producers Association agreed on 0.01 percent, and the manufacturers promised the salt at slight extra cost.[4] The committee had dropped legislation in favor of creating demand through physicians and the press.[4][6]",
+    "acceleration": "The manufacturers would not wait for the society's endorsement. One company printed labels citing the society and booked advertisements in Detroit papers for 16 March 1924, and Cowie wrote that 'the salt is going to be put on the market whether we endorse it or not.'[4] On 15 March the society's Council voted 10 to 3 to let the committee certify the salt, on a label telling users to cook with it and not to take other iodine preparations without a physician's advice.[4] Iodized salt carrying the certificate went on the general Michigan market on 20 March 1924, at practically the price of ordinary table salt.[8] The next day in Lansing, the committee and the State Department of Health under commissioner R. M. Olin, which wanted 0.02 percent, agreed on 0.01 to 0.02 percent sodium or potassium iodide.[8][6] By May every wholesale grocer in Michigan could supply it.[6] By June the society's journal complained that others were claiming the credit and urging manufacturers to drop the committee's certificate from their packages.[7]\n\nThe Morton Salt Company, the largest salt producer in the country, began selling iodized salt nationally in the autumn of 1924, and by 1930 iodized salt outsold plain salt eight to one, according to economists drawing on Howard Markel's history.[13] No law required any of this; the manufacturers simply put the salt in grocery stores.[10][13] In 1925 a Michigan Department of Health survey of 1,853 families found 47 percent already using iodized salt, 36 percent saying they would, and 7 percent refusing.[9] The school commissioner of Houghton County reported that grocers there sold practically no other kind.[9] In 1926 Olin reported that a resurvey of Wexford County found 25 percent less goiter.[10]",
+    "stabilization": "The main objections came from thyroid physicians. In 1926 C. L. Hartsock condemned iodized salt in the Journal of the American Medical Association; Olin answered that a letter to every physician in Michigan had not turned up a single authentic case of harm.[10] By 1928 Kimball had reported 309 cases of iodine-induced hyperthyroidism at the Cleveland Clinic, Hartsock and Kimball had each reported cases they linked to iodized salt, and Arnold S. Jackson of Madison told Michigan doctors that Wisconsin had not permitted the salt method and gave schoolchildren weekly iodine tablets instead.[11] Kimball later wrote that goitre surgeons opposed the Michigan program until a survey four years after 1924 found no toxic goitre caused by iodized salt in the test counties, and that a 1936 follow-up led to a recommendation to standardize iodized salt at 0.01 percent iodine.[12]\n\nA 1948 bill to require iodized salt in every state was defeated, and iodization in the United States has stayed voluntary; 70 to 76 percent of households have used only iodized salt since the 1950s.[1] Most salt Americans eat now comes in processed foods, which mostly use non-iodized salt.[1] Using World War I and World War II military records, James Feyrer, Dimitra Politi and David Weil estimated that iodization raised IQ by about one standard deviation in the quarter of the population most deficient in iodine, enough to account for about a decade of the American rise in IQ scores.[15] They also found a large rise in thyroid-related deaths among older people in deficient areas after national adoption.[15] Achyuta Adhvaryu and colleagues estimated that people exposed in the womb in high-deficiency states later earned 11 percent more and worked more, with young women gaining most.[14]"
+  },
+  "questionsForPresent": [
+    "Michigan's doctors chose voluntary sale by private companies over a state law, and the United States never mandated iodized salt. When a voluntary fortification reaches most but not all households, who is left out, and who should notice?",
+    "The cognitive gains and the excess thyroid deaths among older adults were measured decades later. How should a public health measure that adds a nutrient to everyone's food weigh small risks to a few against large benefits to many, when neither is yet measured?",
+    "Most salt Americans eat now comes in processed foods that use non-iodized salt. When eating habits move away from the vehicle a fortification relies on, whose job is it to follow them?"
+  ],
+  "caution": "The committee's minutes and correspondence, the Michigan health surveys, the Akron trial figures and the World War I draft findings come from records published at the time. The national spread through Morton and the 1930 sales ratio are taken from economists' summaries of Howard Markel's 1987 history, which could not be opened directly. The estimates of IQ, income and thyroid deaths are statistical inferences from cohort comparisons and are cited only from the published abstracts. Whether the decline in goiter was caused by iodized salt alone, rather than also by wider diets, rests on these studies and on Kimball's later account.",
+  "uncertaintyNotes": "Cowie's October 1924 report to the House of Delegates says certified iodized salt was on the general market on 20 March 1924; later accounts, including the Nutrients review and the economists' working paper used here, give 1 May 1924, perhaps the date of wide grocery distribution. The size of the goiter decline in Michigan after the first Wexford resurvey is not given here, because the 1952 thirty-year study by Brush and Altland and Kimball's 1937 paper could not be opened. Morton Salt's own records were not consulted, so the timing and extent of its national campaign rest on secondary summaries. The number of hyperthyroidism cases actually caused by iodized salt, as opposed to other iodine preparations, is not settled by the sources checked.",
+  "sources": [
+    {
+      "citation": "Angela M. Leung, Lewis E. Braverman and Elizabeth N. Pearce, 'History of U.S. Iodine Fortification and Supplementation,' *Nutrients* 4, no. 11 (2012): 1740–1746.",
+      "url": "https://doi.org/10.3390/nu4111740",
+      "note": "Peer-reviewed review supporting the discovery of iodine, Coindet and Baumann, the goiter belt and its child goiter rates, Levin's draft figures, Cowie's post, the defeated 1948 bill, household use since the 1950s, and non-iodized salt in processed foods."
+    },
+    {
+      "citation": "Albert G. Love and Charles B. Davenport, *Defects Found in Drafted Men: Statistical Information Compiled from the Draft Records* (Washington, DC: Government Printing Office, 1919), 82–83.",
+      "url": "https://archive.org/details/defectsfoundind00davegoog",
+      "note": "Primary source. Army report that goiter was found in over 20,000 draftees and was concentrated in the Great Lakes Basin and the extreme Northwest."
+    },
+    {
+      "citation": "David Marine and O. P. Kimball, 'Prevention of Simple Goiter in Man: Fourth Paper,' *Archives of Internal Medicine* 25, no. 6 (1920): 661–672.",
+      "url": "https://doi.org/10.1001/archinte.1920.00090350088005",
+      "note": "Primary source. The Akron trial dose and results (5 of 2,190 treated girls and 495 of 2,305 untreated girls developed enlarged thyroids) and the absence of exophthalmic goiter."
+    },
+    {
+      "citation": "Advisory Committee of the Pediatric Section, Michigan State Medical Society, 'Iodized Salt: Report of the Committee of the Pediatric Section,' Journal of the Michigan State Medical Society 23 (April 1924): 173–182.",
+      "url": "https://archive.org/details/journalofmichiga23unse",
+      "note": "Primary source. Committee minutes and correspondence, 1922–1924: Cowie's plan, the resolutions, the salt makers' objections, Hale's tests, the 0.01 percent dose, the Council referendum and the approval certificate."
+    },
+    {
+      "citation": "Houghton County Medical Society, report of meeting of 4 March 1924, Journal of the Michigan State Medical Society 23 (April 1924): 190–191.",
+      "url": "https://archive.org/details/journalofmichiga23unse",
+      "note": "Primary source. The state goiter survey of four counties and the finding of goiter in 64.4 percent of 13,820 Houghton County schoolchildren."
+    },
+    {
+      "citation": "[D. Murray Cowie], 'Iodized Salt in the Prevention of Simple Endemic Goitre,' editorial, Journal of the Michigan State Medical Society 23 (May 1924): 219–220.",
+      "url": "https://archive.org/details/journalofmichiga23unse",
+      "note": "Primary source. Cowie's account of choosing demand over legislation, wholesale distribution, the dose, and the agreement with Olin on 0.01 to 0.02 percent."
+    },
+    {
+      "citation": "'Iodized Salt,' editorial, Journal of the Michigan State Medical Society 23 (June 1924): 268–269.",
+      "url": "https://archive.org/details/journalofmichiga23unse",
+      "note": "Primary source. The society's complaint that others were claiming credit and urging manufacturers to remove the committee's certificate."
+    },
+    {
+      "citation": "D. M. Cowie, 'Advisory Committee, Pediatric Section,' report to the House of Delegates, in 'Official Minutes of 104th Annual Meeting,' Journal of the Michigan State Medical Society 23 (October 1924): 424–425.",
+      "url": "https://archive.org/details/journalofmichiga23unse",
+      "note": "Primary source. The salt went on the general market on 20 March 1924 at practically the price of plain salt, and the 21 March agreement with the State Department of Health."
+    },
+    {
+      "citation": "Michigan Department of Health, 'A Survey to Determine the Extent of the Use of Iodized Salt,' Journal of the Michigan State Medical Society 24 (September 1925): 489–490.",
+      "url": "https://archive.org/details/journalofmichiga24unse",
+      "note": "Primary source. Survey of 1,853 families on iodized salt use and the Houghton County commissioner's report on grocers' stock."
+    },
+    {
+      "citation": "R. M. Olin to the Secretary-Editor, 7 June 1926, in 'Iodized Salt,' editorial, Journal of the Michigan State Medical Society 25 (July 1926): 352–353.",
+      "url": "https://archive.org/details/journalofmichiga25unse",
+      "note": "Primary source. Olin's reply to Hartsock's article, the 25 percent drop in goiter in Wexford County, and the absence of any Michigan law requiring iodized salt."
+    },
+    {
+      "citation": "Arnold S. Jackson, 'Iodin in Hyperthyroidism,' Journal of the Michigan State Medical Society 27 (October 1928): 645–651.",
+      "url": "https://archive.org/details/journalofmichiga27unse",
+      "note": "Primary source. Kimball's 309 cases of induced hyperthyroidism, Hartsock's warnings, and Wisconsin's choice of school iodine tablets over iodized salt."
+    },
+    {
+      "citation": "O. P. Kimball, 'History of the Prevention of Endemic Goitre,' *Bulletin of the World Health Organization* 9, no. 2 (1953): 241–248 (abstract).",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2542098/",
+      "note": "Kimball's later account, cited from its abstract only, of goitre surgeons' opposition, the survey that ended it, and the 1936 recommendation of 0.01 percent iodine."
+    },
+    {
+      "citation": "Achyuta Adhvaryu, Steven Bednar, Teresa Molina, Quynh Nguyen and Anant Nyshadham, 'Salt Iodization and the Enfranchisement of the American Worker,' working paper, NBER conference paper, 2 April 2015, 1–2, 9.",
+      "url": "https://conference.nber.org/conf_papers/f80767/f80767.pdf",
+      "note": "Economists' working paper supporting Morton's national distribution from autumn 1924, the eight-to-one sales ratio by 1930 (citing Markel), and the absence of a mandate."
+    },
+    {
+      "citation": "Achyuta Adhvaryu, Steven Bednar, Teresa Molina, Quynh Nguyen and Anant Nyshadham, 'When It Rains It Pours: The Long-Run Economic Impacts of Salt Iodization in the United States,' *Review of Economics and Statistics* 102, no. 2 (2020): 395–407 (abstract).",
+      "url": "https://doi.org/10.1162/rest_a_00822",
+      "note": "Published abstract supporting the estimated 11 percent income gain and higher work among cohorts exposed in the womb, driven mostly by young women."
+    },
+    {
+      "citation": "James Feyrer, Dimitra Politi and David N. Weil, 'The Cognitive Effects of Micronutrient Deficiency: Evidence from Salt Iodization in the United States,' *Journal of the European Economic Association* 15, no. 2 (2017): 355–387 (abstract).",
+      "url": "https://doi.org/10.1093/jeea/jvw002",
+      "note": "Published abstract supporting the estimated one-standard-deviation IQ gain in the most deficient quarter, its share of the Flynn effect, and the rise in thyroid deaths among the old."
+    }
+  ]
+},
+  {
+  "id": "shipping-container-us-ports",
+  "title": "The shipping container in American ports",
+  "subtitle": "Malcom McLean's Pan-Atlantic line sailed 58 truck bodies from Port Newark in 1956, and within fifteen years container terminals at Port Elizabeth and Oakland had replaced the Manhattan and San Francisco piers while the longshore unions bargained guaranteed income in exchange for smaller gangs.",
+  "category": "work-and-materials",
+  "theme": "transport",
+  "scale": "international-transnational-network",
+  "reversibility": "hard-to-reverse",
+  "researchStatus": "research-backed-sources-linked",
+  "period": "1956-1982",
+  "periodStartYear": 1956,
+  "geography": "Port of New York and New Jersey (Port Newark, Port Elizabeth) and San Francisco Bay (Oakland), United States, then ports worldwide",
+  "primaryLocation": {
+    "label": "Port Newark, New Jersey, United States",
+    "latitude": 40.6895,
+    "longitude": -74.1495,
+    "role": "Departure point of the Ideal X on April 26, 1956, and early base of Pan-Atlantic and Sea-Land"
+  },
+  "relatedLocations": [
+    {
+      "label": "Port Elizabeth, New Jersey, United States",
+      "latitude": 40.672,
+      "longitude": -74.158,
+      "role": "Site of Sea-Land's $19 million container terminal opened in 1962"
+    },
+    {
+      "label": "Port of Houston, Texas, United States",
+      "latitude": 29.735,
+      "longitude": -95.265,
+      "role": "Destination of the Ideal X in 1956"
+    },
+    {
+      "label": "Port of Oakland, California, United States",
+      "latitude": 37.799,
+      "longitude": -122.31,
+      "role": "Container port that took Bay Area cargo from San Francisco's piers after 1962"
+    },
+    {
+      "label": "San Francisco waterfront, California, United States",
+      "latitude": 37.7955,
+      "longitude": -122.3937,
+      "role": "Finger piers that could not carry container cranes; Matson's 1958 service began here"
+    },
+    {
+      "label": "Manhattan waterfront, New York, United States",
+      "latitude": 40.742,
+      "longitude": -74.01,
+      "role": "Break-bulk piers for which New York City studied and rejected a container terminal in 1971"
+    },
+    {
+      "label": "Cam Ranh Bay, Vietnam",
+      "latitude": 11.9,
+      "longitude": 109.2,
+      "role": "Port served by Sea-Land container ships under military contract from October 1967"
+    }
+  ],
+  "course": {
+    "predevelopment": "Malcom McLean, who ran a trucking firm in North Carolina, brought bales of export cotton to New York harbor in Thanksgiving week of 1937 and waited days while longshoremen loaded a ship bound for Istanbul. McLean usually placed the pier in Hoboken; the historian Brian Cudahy argues it was more likely Exchange Place in Jersey City.[2] Break-bulk cargo was hoisted aboard in small lots and stowed by hand, and a cargo ship could spend as much time in port as at sea.[2] In a 1960 estimate by the American Association of Port Authorities, port costs made up $1,163 of the $2,386 it cost to ship a truckload of medicine from Chicago to Nancy, France.[10]\n\nMcLean is often called the father of containerization, but he did not invent the shipping box. The U.S. Army bought its first experimental CONEX steel boxes in 1947 and 10,000 more in 1955, and Matson Navigation handled small containers before McLean began; Mark Rosenstein credits McLean with the scale and integration of his system rather than the box itself.[4][5] On August 26, 1954, McLean filed a patent for a tanker carrying a raised platform above its deck for general freight, including containers sized to hold a truck trailer.[1] In early 1955 he bought the Pan-Atlantic Steamship Company of Mobile, Alabama, a subsidiary of the Waterman Steamship Company, and then Waterman itself.[2]",
+    "takeOff": "On April 26, 1956, Pan-Atlantic's converted T-2 tanker Ideal X left Berth 24 at Port Newark, New Jersey, for Houston with 58 trailer bodies, detached from their wheels, locked to a spar deck. Six days later in Houston the boxes were lifted onto fresh chassis and driven to customers with no handling by longshoremen.[2] On October 4, 1957, Pan-Atlantic's Gateway City, a rebuilt C-2 freighter, sailed from Port Newark, rebuilt to stack containers in below-deck racks and able to carry 226 of them.[2] Keith Tantlinger applied in 1958 for a patent, later assigned to Sea-Land, on boxes locked together through openings in their corner sockets.[3] Matson's Hawaiian Merchant left San Francisco on August 31, 1958, with 20 containers on deck.[5] McLean opened a Puerto Rico service in 1958 and in 1960 renamed his line Sea-Land Service.[2]\n\nThe two longshore unions answered differently. In New York, the International Longshoremen's Association (ILA) won a 1959 agreement keeping standard gang sizes and requiring ILA members to load and unload containers at the pier.[7] An arbitration board ruled in November 1960 that employers must pay a royalty on each ton of containerized cargo into a fund to compensate ILA members for lost work.[7] On the West Coast, the International Longshoremen's and Warehousemen's Union (ILWU) signed the Mechanization and Modernization Agreement with the Pacific Maritime Association on October 18, 1960. Employers paid $29 million over five and a half years to guarantee minimum weekly earnings, fund early retirement and bar layoffs caused by automation; in return they were relieved of limits on sling loads, multiple handling and gang size, and could install laborsaving machinery free of union opposition.[6]",
+    "acceleration": "In 1962 Sea-Land opened a service through the Panama Canal from a new $19 million terminal at Port Elizabeth, New Jersey. Its Elizabethport reached Oakland that September, and McLean stated in the Port of Oakland's newsletter that his containers had cut handling costs from about $24 a ton to $4.[5][2] In New York, employers proposed in 1962 to cut the standard 20-man gang to 8 to 16 men, and a board of inquiry appointed by President Kennedy found the two sides deadlocked over gang size.[7] On October 1, 1964, 60,000 ILA members struck Atlantic and Gulf ports. The four-year contract New York longshoremen accepted on January 28, 1965, cut gangs to 18 men in April 1966 and 17 in October 1967, and guaranteed eligible workers 1,600 hours of work or pay a year.[7]\n\nIn April 1966 Sea-Land's Fairland sailed from Port Newark for Europe's Channel ports; until then Holland America, Cunard and other European lines had treated containers as fit only for domestic niche trades.[2] By 1970, standards adopted by the American National Standards Institute and the International Organization for Standardization set containers 8 feet wide and 8 feet high in lengths up to 40 feet, though Sea-Land kept its 35-foot boxes.[4][2] Under a Military Sea Transportation Service contract, Sea-Land began container service to Da Nang on July 10, 1967, and to Cam Ranh Bay on October 18, 1967, with ships of 662 containers sailing from San Francisco and arriving every 15 days.[4] San Francisco's finger piers on pilings could not carry cranes or provide storage yards, so Matson moved its containers to Alameda and then Oakland.[5] The Port of Oakland reported that its 1969 container traffic exceeded 3 million tons and claimed the second-largest container volume of any port in the world.[5]",
+    "stabilization": "The ILA struck again on October 1, 1968; a board of inquiry named containerization one of the two issues blocking a contract. The New York strike, the longest in the port's history, ended on February 14, 1969, with the guaranteed annual income raised to 2,080 hours' pay and a revised container clause meant to protect smaller Atlantic and Gulf ports from losing work to New York.[7] On the West Coast, an agreement of August 15, 1969, required that containers other than factory loads be packed and unpacked by ILWU members at container freight stations on or near the docks. The ILWU's strike of 1971 and 1972, which closed Pacific Coast ports for 134 days, turned on whether ILWU members or Teamster warehouse workers would do that work; the mechanization fund was discontinued in July 1971.[11]\n\nIn 1971 consultants hired by New York City concluded that a container terminal on Manhattan would cost the city $1.8 million a year more than it earned, that a terminal needed at least 60 acres, and that by 1972 the port's container berths would exceed traffic two to one.[8] The economist Marc Levinson argues that cheap container freight let factories leave New York and contributed heavily to the collapse of the city's industrial base between 1967 and 1975.[9] Busan and Seattle rose among the world's ports, and new container ports were built at Felixstowe in England.[10] McLean sold control of Sea-Land to R.J. Reynolds in 1969. The eight 33-knot SL-7 container ships Sea-Land took in 1972 became too costly to run after the 1973 oil crisis and were sold to the U.S. Navy in 1981 and 1982.[2]"
+  },
+  "questionsForPresent": [
+    "When a union trades work rules for income guarantees, as the ILA and ILWU did in the 1960s, who protects the workers who enter the trade after the deal is signed?",
+    "New York City studied a Manhattan container terminal after the cargo had already moved to New Jersey. How can a city judge early whether a new freight technology will need land it does not have?",
+    "Containers moved packing work from the pier to inland warehouses, and the West Coast unions spent years fighting the Teamsters over it. Where does automated logistics move work today, and who claims it?"
+  ],
+  "caution": "The voyage dates, ship capacities, patent filings, contract terms, strike dates and the 1971 New York study figures come from patents, Bureau of Labor Statistics chronologies, a 1970 Defense Department review and the study itself, and are well established.[1][3][4][6][7][8] McLean's $24 and $4 per-ton handling costs are his own promotional claim to the Port of Oakland, reported through a master's thesis.[5] Oakland's ranking as second in world container volume in 1969 is the port's own claim.[5] The link between containerization and the loss of New York City's manufacturing is an argument by Marc Levinson, not a measured result, and Levinson himself writes that the container's effect on the world economy is impossible to quantify.[9][10]",
+  "uncertaintyNotes": "Cudahy's article gives the Ideal X load as 58 trailers in its narrative and 56 in its summary; this case uses 58.[2] Rosenstein dates the renaming of Pan-Atlantic as Sea-Land to 1959, Cudahy to 1960; Rosenstein also starts the Vietnam service in June 1967 from Oakland to Da Nang, against the July and October 1967 dates in the Defense Department review.[2][4][5] How much break-bulk handling actually cost per ton before 1956 is uncertain, since Levinson notes that comparable freight-cost data for the 1950s do not exist.[10] The sources used here do not give a count of longshore jobs lost in New York or San Francisco, nor the shares of the decline in each port's work caused by containers rather than by other changes in trade. The exact dates and texts of the ISO container standards are not covered by an opened primary source; the Defense Department review dates national and international standards to 1965 and describes them as they stood in 1970.[4]",
+  "sources": [
+    {
+      "citation": "Malcolm P. McLean, \"Apparatus for Shipping Freight,\" U.S. Patent 2,853,968, filed August 26, 1954, issued September 30, 1958.",
+      "url": "https://patents.google.com/patent/US2853968A/en",
+      "note": "Primary source. McLean's patent for a tanker carrying a raised platform above its weather deck for general freight, including uniform containers sized to hold a truck trailer."
+    },
+    {
+      "citation": "Brian J. Cudahy, \"The Containership Revolution: Malcom McLean's 1956 Innovation Goes Global,\" *TR News* 246 (September–October 2006): 5–9. Washington, DC: Transportation Research Board.",
+      "url": "https://web.archive.org/web/2016/http://onlinepubs.trb.org/onlinepubs/trnews/trnews246.pdf",
+      "note": "Maritime historian's account of McLean's 1937 experience, Pan-Atlantic, the Ideal X and Gateway City voyages, Matson and Grace Line, the 1966 Fairland crossing, Sea-Land's sale to R.J. Reynolds and the SL-7 ships."
+    },
+    {
+      "citation": "Keith W. Tantlinger, \"Freight Containers Adapted to Be Stacked,\" U.S. Patent 3,085,707, filed January 4, 1962 (division of application filed April 8, 1958), issued April 16, 1963, assigned to Sea-Land Service Inc.",
+      "url": "https://patents.google.com/patent/US3085707A/en",
+      "note": "Primary source. Tantlinger's patent, assigned to Sea-Land, for stacked boxes locked together by lugs inserted through openings in corner sockets."
+    },
+    {
+      "citation": "U.S. Department of Defense, Joint Logistics Review Board, *Logistic Support in the Vietnam Era*, Monograph 7: *Containerization* (Washington, DC, December 15, 1970), DTIC AD877965.",
+      "url": "https://web.archive.org/web/2015id_/http://www.dtic.mil/dtic/tr/fulltext/u2/877965.pdf",
+      "note": "Primary source. Defense Department review describing the Army's CONEX boxes, Pan-Atlantic's 1956 spar-deck tankers, Matson's 1958 conversions, container standards, and Sea-Land's 1967 contract service to Da Nang and Cam Ranh Bay."
+    },
+    {
+      "citation": "Mark Rosenstein, \"The Rise of Maritime Containerization in the Port of Oakland, 1950 to 1970\" (MA thesis, Gallatin School of Individualized Study, New York University, 2000).",
+      "url": "https://apparent-wind.com/mbr/maritime-writings/thesis.pdf",
+      "note": "Master's thesis drawing on Port of Oakland newsletters and Matson records; supports Matson's 1958 service, the San Francisco finger piers, Sea-Land's 1962 arrival in Oakland and McLean's quoted cost figures, and Oakland's 1969 container volume."
+    },
+    {
+      "citation": "U.S. Bureau of Labor Statistics, *Wage Chronology: Pacific Longshore Industry, 1934–65*, Bulletin 1491 (Washington, DC, 1966).",
+      "url": "https://fraser.stlouisfed.org/files/docs/publications/bls/bls_1491_1966.pdf",
+      "note": "Primary source. Government record of the October 18, 1960 Mechanization and Modernization agreement between the ILWU and the Pacific Maritime Association, its $29 million fund and the work rules employers gave up."
+    },
+    {
+      "citation": "U.S. Bureau of Labor Statistics, *Wage Chronology: North Atlantic Longshoremen, 1934–71*, Bulletin 1736 (Washington, DC, 1972).",
+      "url": "https://fraser.stlouisfed.org/files/docs/publications/bls/bls_1736_1972.pdf",
+      "note": "Primary source. Government record of ILA bargaining over containers: the 1959 gang-size agreement, the 1960 container royalty, the 1962, 1964 and 1968–69 disputes, gang-size cuts and the guaranteed annual income."
+    },
+    {
+      "citation": "Harbridge House, Inc., *Manhattan Container Facility Feasibility Study*, prepared for the City of New York Economic Development Administration, Department of Ports and Terminals (Boston, March 1, 1971).",
+      "url": "https://archive.org/details/manhattancontain00harb",
+      "note": "Primary source. Consultants' report to New York City concluding that a container terminal on Manhattan was not economically feasible, with site and capacity figures."
+    },
+    {
+      "citation": "Marc Levinson, \"Container Shipping and the Decline of New York, 1955–1975,\" *Business History Review* 80, no. 1 (2006): 49–80.",
+      "url": "https://doi.org/10.1017/S0007680500080983",
+      "note": "Abstract only: argues that container shipping let manufacturing leave urban centres and was a major contributor to the collapse of New York City's industrial base between 1967 and 1975."
+    },
+    {
+      "citation": "Marc Levinson, \"Container Shipping and the Economy: Stimulating Trade and Transformations Worldwide,\" *TR News* 246 (September–October 2006): 10–12 (excerpted from *The Box*, Princeton University Press, 2006).",
+      "url": "https://web.archive.org/web/2016/http://onlinepubs.trb.org/onlinepubs/trnews/trnews246.pdf",
+      "note": "Economist's summary of pre-container port costs (including a 1960 American Association of Port Authorities estimate), 1961 freight costs, and the rise of new container ports."
+    },
+    {
+      "citation": "U.S. Bureau of Labor Statistics, *Wage Chronology: Pacific Longshore Workers, August 1969 to July 1975*, supplement to Bulletin 1568 (Washington, DC, 1974).",
+      "url": "https://fraser.stlouisfed.org/files/docs/publications/bls/bls_1568_1968sup.pdf",
+      "note": "Primary source. Government record of the 1969 rule that containers other than factory loads be stuffed and stripped by ILWU labor, the 134-day 1971–72 strike over whether ILWU or Teamster labor would do that work, and the end of the Mechanization and Modernization Fund in 1971."
+    }
+  ]
+},
+  {
+  "id": "railways-british-india",
+  "title": "Railways in British India",
+  "subtitle": "British companies with a 5 percent guarantee from Indian revenues, and then the Government of India, laid 67,247 km of track between 1853 and 1930, while Dadabhai Naoroji, Romesh Dutt and Gandhi argued the lines served Britain first.",
+  "category": "work-and-materials",
+  "theme": "transport",
+  "scale": "national-government",
+  "reversibility": "effectively-irreversible",
+  "researchStatus": "research-backed-sources-linked",
+  "period": "1853-1930",
+  "periodStartYear": 1853,
+  "geography": "British India (present-day India, Pakistan and Bangladesh), with company boards and the India Office in London",
+  "primaryLocation": {
+    "label": "Bombay (Mumbai), India",
+    "latitude": 18.94,
+    "longitude": 72.835,
+    "role": "Terminus of the first passenger line, to Thana, opened in 1853"
+  },
+  "relatedLocations": [
+    {
+      "label": "Thana (Thane), India",
+      "latitude": 19.19,
+      "longitude": 72.97,
+      "role": "Other end of the first 20-mile passenger line"
+    },
+    {
+      "label": "Calcutta (Kolkata), India",
+      "latitude": 22.57,
+      "longitude": 88.36,
+      "role": "Seat of the Government of India and start of the first trunk line toward Delhi"
+    },
+    {
+      "label": "Madras (Chennai), India",
+      "latitude": 13.08,
+      "longitude": 80.27,
+      "role": "Port from which a line opened in 1856"
+    },
+    {
+      "label": "London, England",
+      "latitude": 51.507,
+      "longitude": -0.128,
+      "role": "Seat of the Secretary of State for India and the railway company boards"
+    }
+  ],
+  "course": {
+    "predevelopment": "Before the railways, pack bullocks carried most of India's inland trade on dirt roads, covering no more than 30 km a day.[3] Carriage cost from 6d. to 1s. per ton per mile, and cotton from Nagpur and Amraoti reached Mirzapur, 500 miles away, on oxen carrying 160 lb each at about seven miles a day.[1] Railways for India were discussed as early as 1832.[3] The first promoters were mercantile firms in London and Manchester with Indian trading interests, who expected railways to bring raw cotton to the ports and carry British cloth inland; neither they nor the East India Company expected much passenger traffic.[2]\n\nOn 20 April 1853 the Governor-General, Lord Dalhousie, sent the Company's Court of Directors a minute urging 'a speedy and wide introduction of railway communication throughout the length and breadth of India.'[1] A railway network, he wrote, would let the Government 'bring the main bulk of its military strength to bear upon any given point in as many days as it would now require months.'[3] He also cited England's call for Indian cotton and the market for British manufactures.[1] He proposed trunk lines from Calcutta to Delhi and the North-West Frontier, from Bombay towards Delhi, and from Madras to the west coast, built by private companies under Government supervision, and argued that even if they did not pay, their benefits would make 'the payment of guaranteed interest' a burden the Company could bear.[1] The Court concurred in August 1853.[1] The first passenger line, 20 miles from the port of Bombay to Thana, opened in 1853; lines from Calcutta and Madras followed in 1854 and 1856.[2]",
+    "takeOff": "Ten companies incorporated in Britain built the first trunk lines under contracts with the Secretary of State for India.[2] The Government of India chose routes and gauge, gave the land free, and guaranteed 5 percent a year on the companies' capital at a fixed exchange rate of 1s. 10d. to the rupee; when net earnings fell short, Indian revenues paid the difference.[2] More than 90 percent of the shareholders were British.[2] Construction cost almost £20,000 a mile against an estimate of £12,000, and net earnings were 0.22 percent of outlay in 1854 and 3 percent in 1869.[1][2] By 1868 about £78 million had been spent, some 40 percent of it in England; in 1863 the Government paid more than £1.5 million out of revenue on guaranteed interest, and the fixed exchange rate cost it a further £3.6 million up to 1868-69.[1] The 1857 rebellion strengthened the military case for the lines.[3]\n\nPassenger journeys rose from about 535,000 to more than 2.7 million in the first five years and reached 16 million in 1869, and freight grew from 4 percent of earnings in 1853-54 to nearly 66 percent.[1]\n\nThe first critics of the guarantee were officials. S. Laing, finance member of the Viceroy's council, said it left 'no adequate motive' to restrain outlay.[2] In 1869 the Secretary of State forgave three companies' past guarantee debts over the Government of India's protests, and Governor-General Sir John Lawrence concluded that no capital could be raised 'otherwise than under a guarantee of interest'; the Government then began building lines with borrowed money.[2] Dadabhai Naoroji, who wanted railways built, told the Bombay branch of the East India Association in 1876 that because European staff were paid from the loans and the interest went abroad, railways left 'hardly any benefit at all to India itself.'[4]",
+    "acceleration": "The Government built its own lines in the 1870s, many on the cheaper metre gauge, until depression, the famine of 1877 and the Afghan War of 1878 strained its finances; in 1879 the Secretary of State ended state construction.[2] The Famine Commission recommended rapid railway extension, and the Southern Mahratta and Bengal Nagpur lines were built partly to protect against famine.[2] Sir Arthur Cotton had proposed in 1878 to suspend nearly all railway schemes and spend £10 million a year on irrigation instead, and the Famine Commission's 1880 report gave irrigation 'the first place' among protections against drought.[5]\n\nRoute mileage rose from 9,308 in 1880 to 24,752 in 1900, an average of 7.5 percent a year.[2] From 1880 the Government bought out the original companies as their contracts reached 25 or 50 years, starting with four-fifths of the East Indian's shares, and kept company boards to run most lines under guarantees cut to 3 to 4 percent.[2] By 1900 the metre gauge made up 41 percent of the network.[2] Real freight charges fell to 21 percent of their 1884 level by 1919, and fares to 43 percent.[2]\n\nThe nationalist historian Romesh Dutt wrote in 1904 that new lines 'were pushed on vigorously beyond the urgent needs of India' because English manufacturers, merchants and members of Parliament pressed for them, while 'none cares for irrigation.'[5] He blamed railway building by guaranteed companies and the state, with the Afghan wars, for the rise in India's public debt from £139 million in 1877 to £224 million in 1900.[5] Gandhi argued in Hind Swaraj, written in 1908, that without railways 'the English could not have such a hold on India,' that trains carried plague, and that they let grain be sent out to 'the dearest markets' and so made famines more frequent.[6]",
+    "stabilization": "In 1905 the railways were taken out of the Public Works Department and placed under a new Railway Board.[2] By 1916 railways supplied almost 37 percent of the Government of India's gross revenue.[2] Repairs were postponed through the First World War.[2] In 1921 the committee chaired by Sir William Acworth reported that net earnings had not fallen below 4 percent in 45 years, yet the Government had 'persistently pursued' a policy 'of starving the development of Indian Railways.'[7] Witnesses described crowded third-class carriages; a Punjab agriculture director said 'practically free fights' broke out between passengers at the carriage doors.[7] The committee agreed that management should move from London to India, but split five to five between direct state management, backed by Acworth, and companies domiciled in India.[7] The Government separated the railway budget from the general budget, took over the East Indian in 1925, and took over the other company lines as their contracts expired, finishing by independence.[2] By 1930, 67,247 km of track were open, the fourth-largest network in the world.[3]\n\nEuropeans were 8 percent of railway employees in 1869 and just over 2 percent in 1939, but held most senior posts; the Government began promoting more Indians only in the 1920s.[2] Using district records for 1870 to 1930, Dave Donaldson found that a railway connection cut trade costs, narrowed price gaps between districts, and raised real agricultural income per acre by about 16 percent, while over 40,000 km of lines planned but never built showed no such effect.[3] Burgess and Donaldson found that rainfall shocks no longer caused famine in districts once the railway reached them.[2] Andrabi and Kuehlwein's grain price study credits railways with only about a fifth of the 60 percent fall in price dispersion between the 1860s and 1900s.[2]"
+  },
+  "questionsForPresent": [
+    "When a government guarantees private investors a fixed return on infrastructure, how can it keep the builders' costs down without scaring off the capital?[2]",
+    "If a network raises average incomes in the districts it reaches, as Donaldson's estimates suggest, how should that be weighed against critics who asked who owned it, who was paid from it, and what other works it crowded out?[3][4][5]",
+    "Who should decide where a national network goes when the lenders, the government and the users live in different countries?[2][7]"
+  ],
+  "caution": "The terms of the guarantee contracts, the opening dates, route mileages, the 1869 and 1879 policy changes, the buyouts and the 1925 takeover of the East Indian are documented in official records and agreed across the sources.[1][2] The financial figures for the 1850s and 1860s come from Sanyal's 1930 summary of official reports, read here from a scanned text.[1] How much of the network was built for military rather than commercial reasons is disputed: Donaldson ranks military motives first, while Bogart and Chaudhary argue commercial viability came first until the Afghan War of 1878.[2][3] The 16 percent income gain is a statistical estimate from one dataset, and Andrabi and Kuehlwein's grain price study finds a much smaller effect of railways on market integration.[2][3] Naoroji, Dutt and Gandhi were writing political arguments, and their texts are cited for what they argued, not as measures of the railways' effects.[4][5][6]",
+  "uncertaintyNotes": "The sources do not settle whether railways made famines worse by moving grain out of drought districts, as Gandhi argued, or ended them, as Burgess and Donaldson's district estimates suggest; Bogart and Chaudhary note that other researchers find the extensions of the 1880s and 1890s failed to prevent the famines of the 1890s and 1900s.[2][6] The long-run cost of the mixed broad, metre and narrow gauges is not measured.[2] Whether the guarantee was needed to attract capital to India at all, as Lawrence concluded in 1869, or mainly enriched British shareholders, as nationalist critics argued, remains a matter of interpretation.[2][4] The exact day of the first train in 1853 was not confirmed in an opened source and is left out.",
+  "sources": [
+    {
+      "citation": "Nalinaksha Sanyal, *Development of Indian Railways* (Calcutta: University of Calcutta, 1930), 2, 21-23, 43-44.",
+      "url": "https://archive.org/details/indian-railways-sanyal",
+      "note": "Scholarly history drawing on official papers: pre-railway carriage costs, quotations from Dalhousie's minute of 20 April 1853 and its proposed trunk lines, the Court's concurrence in August 1853, passenger and freight growth to 1869, net earnings as a share of outlay, capital spent to 1868 and guarantee and exchange losses."
+    },
+    {
+      "citation": "Dan Bogart and Latika Chaudhary, \"Railways in Colonial India: An Economic Achievement?\" (working paper, May 2012), later published in *A New Economic History of Colonial India*, ed. Latika Chaudhary, Bishnupriya Gupta, Tirthankar Roy, and Anand V. Swamy (London: Routledge, 2016).",
+      "url": "https://sites.socsci.uci.edu/~dbogart/railwaysahievjune2012.pdf",
+      "note": "Scholarly survey: promoters, first lines, guarantee contract terms, costs, the 1869 deal and Lawrence's view, state construction in the 1870s and its end in 1879, buyouts from 1880, route mileage, gauges, Railway Board, Acworth Committee outcome and 1925 takeover, European employment, falling rates, railway share of revenue, and the market-integration and famine literature."
+    },
+    {
+      "citation": "Dave Donaldson, \"Railroads of the Raj: Estimating the Impact of Transportation Infrastructure,\" *American Economic Review* 108, no. 4-5 (2018): 899-934, https://doi.org/10.1257/aer.20101199.",
+      "url": "https://dspace.mit.edu/server/api/core/bitstreams/8382702c-9903-4ff4-9303-5af04c6e3307/content",
+      "note": "Peer-reviewed study (open-access copy at MIT): bullock and rail speeds, the 1832 proposals, the military passage of Dalhousie's minute, 67,247 km by 1930, and district estimates that railways cut trade costs and price gaps and raised real agricultural income by 16 percent, with unbuilt placebo lines showing no effect."
+    },
+    {
+      "citation": "Dadabhai Naoroji, *Poverty and Un-British Rule in India* (London: Swan Sonnenschein, 1901), 54-55, 193-195.",
+      "url": "https://archive.org/details/povertyunbritish00naoruoft",
+      "note": "Primary source. Naoroji's 1876 paper to the Bombay branch of the East India Association and later letter arguing that payments to Europeans and interest abroad left India 'hardly any benefit' from railway loans."
+    },
+    {
+      "citation": "Romesh Dutt, *India in the Victorian Age: An Economic History of the People* (London: Kegan Paul, Trench, Trübner, 1904), xv, 545-546.",
+      "url": "https://archive.org/details/indiainvictorian00duttuoft",
+      "note": "Primary source. Dutt's nationalist critique, quoting Cotton's 1878 proposal and the 1880 Famine Commission on irrigation, arguing railways were pushed beyond India's needs and blaming them in part for the growth of public debt from 1877 to 1900."
+    },
+    {
+      "citation": "M. K. Gandhi, *Hind Swaraj, or Indian Home Rule* (Madras: G. A. Natesan, 1921; written 1908), ch. 9, 33-36.",
+      "url": "https://archive.org/details/hindswarajorindi00ganduoft",
+      "note": "Primary source. Gandhi's chapter on railways arguing they secured British rule, spread plague and drew grain to the dearest markets."
+    },
+    {
+      "citation": "East India (Railway Committee, 1920-21), *Report of the Committee Appointed by the Secretary of State for India to Enquire into the Administration and Working of Indian Railways*, vol. 1 (London: HMSO for the India Office, 1921), paras. 63-67 and summary of evidence taken at Lahore.",
+      "url": "https://archive.org/details/in.ernet.dli.2015.102278",
+      "note": "Primary source. The Acworth Committee's report: net earnings not below 4 percent for 45 years, the charge of 'starving' railway development, evidence on overcrowded third-class carriages, and the five-five split between state management and Indian-domiciled companies."
+    }
+  ]
+},
+  {
+  "id": "ir8-rice-philippines",
+  "title": "IR8 rice in the Philippines",
+  "subtitle": "IRRI breeders at Los Baños released the semi-dwarf rice IR8 in 1966, and the Marcos government spread it and its successors with seed drives and, from 1973, the Masagana 99 credit program, which brought brief self-sufficiency and a decade of unpaid loans.",
+  "category": "work-and-materials",
+  "theme": "farming-and-food-supply",
+  "scale": "national-government",
+  "reversibility": "hard-to-reverse",
+  "researchStatus": "research-backed-sources-linked",
+  "period": "1960-1985",
+  "periodStartYear": 1960,
+  "geography": "Los Baños, Laguna, and the rice provinces of the Philippines, especially Central Luzon",
+  "primaryLocation": {
+    "label": "International Rice Research Institute, Los Baños, Laguna, Philippines",
+    "latitude": 14.1676,
+    "longitude": 121.2556,
+    "role": "Where IR8 was bred, tested and first distributed"
+  },
+  "relatedLocations": [
+    {
+      "label": "Laguna province, Philippines",
+      "latitude": 14.27,
+      "longitude": 121.41,
+      "role": "Earliest mass adoption: 52 percent of rice farmers grew IR8 by December 1967; hit by the 1973 brown planthopper outbreak"
+    },
+    {
+      "label": "Calamba, Laguna, Philippines",
+      "latitude": 14.2117,
+      "longitude": 121.1653,
+      "role": "Farm trial where IR8 yielded 10,474 kg/ha in 1968"
+    },
+    {
+      "label": "Central Luzon, Philippines",
+      "latitude": 15.48,
+      "longitude": 120.97,
+      "role": "Rice bowl flooded in 1972; site of IRRI's Loop Survey of farms from 1966"
+    },
+    {
+      "label": "Bulacan, Philippines",
+      "latitude": 14.84,
+      "longitude": 120.81,
+      "role": "1971-72 trials that gave Masagana 99 its name; lowest loan repayment in a 1977 study"
+    },
+    {
+      "label": "Malacañang Palace, Manila, Philippines",
+      "latitude": 14.5944,
+      "longitude": 120.9942,
+      "role": "Seat of the Marcos government that ran the rice programs"
+    }
+  ],
+  "course": {
+    "predevelopment": "In 1960 the Rockefeller and Ford foundations founded the International Rice Research Institute (IRRI) at Los Baños, in Laguna province, and Robert Chandler, its first director, set its staff to breed a higher-yielding rice.[1][3] The tall rice varieties of tropical Asia had long, weak stems; given fertilizer, they grew heavier and fell over (\"lodged\") before harvest.[1] The FAO's International Rice Commission, founded in 1949, ran an indica-japonica crossing project at Cuttack in India whose shorter selections, such as ADT 27 and Mahsuri, spread on the Indian subcontinent in the 1960s; American breeders who irradiated tall rices for a short mutant got mostly sterile plants.[1] Peter Jennings, a plant pathologist the Rockefeller Foundation had sent to study rice in 1957, toured Asia in 1960 with Sterling Wortman and saw in India the short Taiwanese variety Taichung Native 1, which yielded well but fell to disease and insects.[1] He became head of IRRI's varietal improvement department in 1961.[1] In late 1962 he made 38 crosses; the eighth paired Dee-geo-woo-gen (DGWG), a short variety from Taiwan, with Peta, a tall, vigorous Indonesian variety.[1][2] In 1963 he found that shortness in the second generation was inherited through a single recessive gene, later named sd-1, and in 1964 Henry Beachell selected the line IR8-288-3 from that cross.[1][2]\n\nThe Philippines then grew too little rice for its own people. Rice shortages produced public-market queues (\"pila\") in the 1950s; President Carlos Garcia lost the 1961 election and Diosdado Macapagal lost in 1965 in part over rice-price spikes, despite Macapagal's large rice imports in 1964–65.[4] State trading in rice had run since the National Rice and Corn Corporation was set up in 1936, followed by the Rice and Corn Administration in the 1950s and 1960s.[4]",
+    "takeOff": "In the 1966 dry season the IRRI agronomist S. K. De Datta harvested IR8-288-3 at an average of 9.4 tons per hectare, with a peak of 10.3, when Philippine farms averaged about 1 ton.[1] President Ferdinand Marcos flew to IRRI by helicopter on 3 June 1966, saw the short plant beside tall Peta, and ordered its seed multiplied as fast as possible, aiming at rice self-sufficiency in his first term.[1] The Philippine press called it \"miracle rice\" on 12 June, and Lyndon Johnson inspected it on 26 October.[2] In the second half of 1966, 2,359 farmers from 48 of the country's 56 provinces came to IRRI for seed.[1] IRRI's seed committee named the line IR8 on 14 November and announced it on 28 November 1966.[1][2]\n\nIRRI estimated that Filipino farmers grew more than 200,000 hectares of IR8 in the 1967 main season, and that 52 percent of Laguna's rice farmers grew it by December 1967.[5] By 1968 the country had more than one million acres under IRRI varieties.[6] Marcos credited his Rice Self-Sufficiency Program for his party's success in the 1967 local elections.[4]\n\nThe grain was IR8's weakness. It was bold and chalky, which spoiled its look as polished rice, broke in milling, and hardened as it cooled; one young Filipina told Beachell she disliked it because \"it scratches my throat.\"[1] Beachell said the seed committee released it anyway because \"enough rice was more important than grain quality.\"[1] Later varieties answered the complaint: the Department of Agriculture and Natural Resources recommended IR20 for nationwide planting in 1970, and IRRI reported that IR22 fetched top prices.[7]",
+    "acceleration": "High-yielding varieties covered 34 percent of Philippine rice land in 1969 and 44 percent by July–September 1970.[7] Then the new rices ran into disease. In 1971 the Philippines had the worst outbreak of tungro virus on record; IRRI reported that IR5, IR8 and IR22 were sometimes heavily damaged while IR20 resisted.[8] Weather, pests and the great Central Luzon flood of 1972 cut rice output by 17 percent.[4] In July 1972 a typhoon flooded about 200,000 hectares of Central Luzon riceland and wrecked the livelihoods of some 100,000 small farm families; drought followed, and the 1972–73 harvest fell to 104.8 million cavans of 44 kilograms.[9] Marcos declared martial law on 21 September 1972.[9]\n\nAgriculture Secretary Arturo Tanco took up a plan from Peter Smith of Shell Chemical, Inocencio Bolo of the University of the Philippines College of Agriculture and Vernon Ross of IRRI, who claimed from 1971–72 trials in Bulacan and Nueva Ecija that a package of seed, fertilizer and chemicals could yield 99 cavans per hectare.[9] Marcos launched Masagana 99 (\"bountiful 99\") on 21 May 1973, aiming at 600,000 hectares and about 400,000 small farmers in 43 provinces.[9] Rural banks, the Philippine National Bank and the Agricultural Credit Administration lent without collateral against a technician's farm plan, paying the input share in coupons redeemable at local dealers.[9][10] In January 1974 the Central Bank began rediscounting this paper at full face value for 1 percent a year.[10] More than 3,000 field technicians and a radio campaign, produced with the J. Walter Thompson agency, carried the method to farmers.[9][11] In 1973 a brown planthopper and grassy stunt outbreak, the country's first serious one, hit Laguna hardest and cost an estimated 150,000 tons of rice, worth about US$20 million.[11]",
+    "stabilization": "Masagana 99 is usually credited with raising yields enough to make the country self-sufficient, and official figures showed self-sufficiency in crop year 1975–76 and exports from 1977 until 1985.[9] Kenneth Smith, the USAID adviser who designed its monitoring system, found that the 99-cavan target was never reached on average; reported yields peaked at 84.3 cavans and ran about 44 percent above independent surveys, and the extra 400,000 hectares planted by 1976 did more at the margin than higher yields.[9] He also found no link between provincial yields and the amount of credit or technician contact.[9]\n\nThe loans went bad. Reported repayment fell from 94 percent in the first phase to 74–78 percent by the fifth and sixth, figures Smith judged inflated by rescheduling and write-offs; the government jailed some delinquents, including a barangay captain.[9] A 1977 study of Central Luzon borrowers found repayment of 21 percent in Bulacan and 49 percent in Tarlac.[12] Rural banks had lent P1,440.7 million under the program by the end of 1976.[10] The director of the National Crop Protection Center reported that dealers and rural banks sometimes pressed farmers to buy insecticide before they needed it.[11] The Philippines was again a net rice importer by 1984.[4]\n\nOn the Central Luzon farms IRRI surveyed, yields roughly doubled from 2 to 4 tons per hectare within about a decade, and nitrogen use rose from almost nothing to 100 kilograms per hectare; around 1980 farmers cut insecticide sprays from about five per crop to two.[13] Rice, about 70 percent of these households' income in the 1960s and 1970s, was under 20 percent by the 2000s.[13] In 2020 Carlos Dominguez, agriculture secretary in the late 1980s, told the Senate that the government had to rescue about 800 rural banks.[14]"
+  },
+  "questionsForPresent": [
+    "IRRI released IR8 knowing its grain was poor because the country was short of rice. When a new crop or medicine fixes the main problem and brings a known defect with it, who should decide whether to release it now or wait?[1]",
+    "Masagana 99's monitoring data overstated yields by about 44 percent, yet officials used those figures for publicity. How can governments judge farm programs when the people reporting results are paid for good results?[9]",
+    "The Philippines exported rice from 1977 and imported it again from the mid-1980s. Can a country hold on to food self-sufficiency, and is it worth the cost?[4][9]"
+  ],
+  "caution": "The breeding story, dates of release and the 1967–70 adoption figures rest on IRRI's own reports and on retrospective articles in IRRI's magazine, written by former staff; they are reliable on dates and names but present IRRI favorably.[1][2][5][6][7] The claim that the Philippines reached self-sufficiency during Marcos's first term comes from IRRI's account and is not confirmed by an independent production series here.[1] Masagana 99's success rests on government data that Smith showed were inflated, and his conclusion that area expansion, not yields, achieved self-sufficiency is his interpretation of two conflicting data series.[9] The figure of about 800 rescued rural banks is a 2020 statement by a former official reported by a fact-checker, not a bank-by-bank count.[14]",
+  "uncertaintyNotes": "Repayment figures conflict: Smith's monitoring data show 74–94 percent by phase,[9] a 1977 thesis found 21–49 percent in four Central Luzon provinces,[12] and an IFPRI study of 1988 cited by VERA Files puts repayment at P3.12 billion of P3.82 billion lent.[14] The sources disagree on when the Philippines turned net importer again: Smith says 1985 and calls those imports political,[9] Intal and Garcia say 1984.[4] FAO data cited by VERA Files show the country imported more rice than it exported over 1973–1986 as a whole.[14] The sources here do not settle how much of the later pesticide dependence, rural bank failures and smallholder debt came from IR8 itself, from Masagana 99's credit design, or from the martial-law government's management.",
+  "sources": [
+    {
+      "citation": "Tom Hargrove and W. Ronnie Coffman, \"Breeding History,\" *Rice Today* 5, no. 4 (October–December 2006): 34–39, reprinted in *Rice Today Special Supplement: Rice That Changed the World, Celebrating 50 Years of IR8* (Los Baños: International Rice Research Institute, November 2016), 6–10.",
+      "url": "http://books.irri.org/RT_Supplement-IR8.pdf",
+      "note": "Account by a former IRRI editor and a former IRRI breeder, quoting Chandler, Beachell and De Datta, of IRRI's founding, the 1962 crosses, the 1966 yield trials, Marcos's visit, the seed rush of 1966 and IR8's grain-quality defects."
+    },
+    {
+      "citation": "International Rice Research Institute, \"Rice That Changed the World: Celebrating 50 Years of IR8\" (timeline), and Gene Hettel, \"IR8: A Rice Variety for the Ages,\" in *Rice Today Special Supplement: Rice That Changed the World* (Los Baños: IRRI, November 2016), 1–5.",
+      "url": "http://books.irri.org/RT_Supplement-IR8.pdf",
+      "note": "IRRI's dated timeline of IR8's breeding, naming and release in 1962–1967, including the first press use of \"miracle rice\" on 12 June 1966 and Lyndon Johnson's visit on 26 October 1966."
+    },
+    {
+      "citation": "Dana G. Dalrymple, \"The Development and Adoption of High-Yielding Varieties of Wheat and Rice in Developing Countries\" (invited paper, annual meeting of the American Agricultural Economics Association, Ames, Iowa, August 1985).",
+      "url": "https://ageconsearch.umn.edu/record/278578/files/aaea-1985-050.pdf",
+      "note": "USDA economist's survey: the Rockefeller and Ford foundations established IRRI in 1960, and the Philippines held 7.0 percent of developing countries' high-yielding rice area in 1982–83."
+    },
+    {
+      "citation": "Ponciano S. Intal Jr. and Marissa C. Garcia, \"Rice and Philippine Politics,\" PIDS Discussion Paper Series No. 2005-13 (Makati: Philippine Institute for Development Studies, July 2005).",
+      "url": "https://pidswebs.pids.gov.ph/CDN/PUBLICATIONS/pidsdps0513.pdf",
+      "note": "Economists' history of rice and elections in the Philippines: rice queues and prices before 1966, the 1967 and 1969 elections, the 1971–72 crisis, and the return to net imports by 1984."
+    },
+    {
+      "citation": "International Rice Research Institute, \"In Retrospect: IRRI Annual Report 1967,\" *Rice Today*, 13 April 2020 (excerpts from IRRI, *Annual Report 1967*).",
+      "url": "https://ricetoday.irri.org/in-retrospect-irri-annual-report-1967/",
+      "note": "Primary source (as excerpted): IRRI's 1967 estimates of more than 200,000 hectares of IR8 in the Philippine main crop, 52 percent adoption in Laguna by December 1967, and P58.2 million in added farm profit."
+    },
+    {
+      "citation": "International Rice Research Institute, \"In Retrospect: IRRI Annual Report 1968,\" *Rice Today*, 27 April 2020 (excerpts from IRRI, *Annual Report 1968*).",
+      "url": "https://ricetoday.irri.org/in-retrospect-irri-annual-report-1968/",
+      "note": "Primary source (as excerpted): IRRI's 1968 report that the Philippines grew more than one million acres of Institute varieties and that IR8 yielded 10,474 kg/ha on a farm trial at Calamba."
+    },
+    {
+      "citation": "International Rice Research Institute, \"In Retrospect: IRRI Annual Report 1970,\" *Rice Today*, 25 May 2020 (excerpts from IRRI, *Annual Report 1970*).",
+      "url": "https://ricetoday.irri.org/in-retrospect-irri-annual-report-1970/",
+      "note": "Primary source (as excerpted): high-yielding varieties on 34 percent of Philippine rice land in 1969 and 44 percent in July–September 1970, IR20 recommended nationwide, IR22's grain quality, and carbofuran's 1971 market launch."
+    },
+    {
+      "citation": "International Rice Research Institute, \"In Retrospect: IRRI Annual Report 1971,\" *Rice Today*, 4 June 2020 (excerpts from IRRI, *Annual Report 1971*).",
+      "url": "https://ricetoday.irri.org/in-retrospect-irri-annual-report-1971/",
+      "note": "Primary source (as excerpted): the 1971 tungro outbreak in the Philippines, the worst on record, with IR5, IR8 and IR22 sometimes heavily damaged and IR20 resistant."
+    },
+    {
+      "citation": "Kenneth F. Smith, \"Palay, Policy and Public Administration: The 'Masagana 99' Program Revisited,\" *Philippine Journal of Public Administration* 33, no. 1 (January 1989): 69–96.",
+      "url": "https://www.pssc.org.ph/wp-content/pssc-archives/Philippine%20Journal%20of%20Public%20Administration/1989/Num%201/08_Palay,%20Policy%20and%20Public%20Administration.pdf",
+      "note": "Evaluation by the USAID adviser who designed Masagana 99's monitoring system: the 1972 floods, the program's origin, targets, credit, repayment rates, yields, self-sufficiency in 1976, exports from 1977, and the finding that added rice area mattered more than yields."
+    },
+    {
+      "citation": "C. S. Sarmago, \"The Philippine Rural Banking System\" (PhD diss., Michigan State University, 1978).",
+      "url": "https://d.lib.msu.edu/etd/41963/OBJ/download",
+      "note": "Dissertation on rural banks: Masagana 99's supervised credit paid out in input coupons, the Central Bank's January 1974 rediscount change, and P1,440.7 million lent through rural banks by end-1976."
+    },
+    {
+      "citation": "Fernando F. Sanchez, \"Insect Pest Management in Rice in the Philippines,\" in *Proceedings of a Symposium on Tropical Agriculture Researches*, Tropical Agriculture Research Series no. 14 (Tsukuba: Tropical Agriculture Research Center, Japan, 1980), 35–38.",
+      "url": "https://www.jircas.go.jp/sites/default/files/publication/tars/tars14-_35-38.pdf",
+      "note": "Primary source: the director of the Philippine National Crop Protection Center on pests under high-yielding varieties, the 1973 brown planthopper and grassy stunt outbreak, Masagana 99's loans and technicians, and its insecticide recommendations."
+    },
+    {
+      "citation": "Domingo E. Cigaral, \"Short-Term Agricultural Credit Repayment in Central Luzon\" (MS thesis, University of the Philippines Los Baños, 1977), abstract in SEARCA Abstracts of Theses and Dissertations.",
+      "url": "https://searca.org/pubs/abstracts-theses-dissertations/database/view?absid=798",
+      "note": "Thesis abstract only: Masagana 99 repayment rates of 21 percent in Bulacan to 49 percent in Tarlac, with crop failure the reason most borrowers gave."
+    },
+    {
+      "citation": "Piedad Moya, Kei Kajisa, Randolph Barker, Samarendu Mohanty, Fe Gascon and Mary Rose San Valentin, \"50 Years of Tracking Farming Changes in the Philippine Rice Granary,\" in *Rice Today Special Supplement: Rice That Changed the World* (Los Baños: IRRI, November 2016), 28–31.",
+      "url": "http://books.irri.org/RT_Supplement-IR8.pdf",
+      "note": "Findings of IRRI's Central Luzon Loop Survey of about 100 farms, 1966–2012: yields, nitrogen and insecticide use, irrigation, and sources of household income."
+    },
+    {
+      "citation": "VERA Files, \"Fact Check: Marcos Omits Crucial Context on Masagana 99,\" *VERA Files*, 23 June 2023.",
+      "url": "https://verafiles.org/articles/vera-files-fact-check-marcos-omits-crucial-context-on-masagana-99",
+      "note": "Contemporaneous fact-check of President Ferdinand Marcos Jr.'s 2023 praise of Masagana 99, reporting Carlos Dominguez's 2020 Senate testimony on about 800 rescued rural banks, IFPRI's 1988 repayment figures and FAO trade data for 1973–1986."
+    }
+  ]
+},
+  {
+  "id": "indigo-planting-bengal-blue-mutiny",
+  "title": "Indigo Planting in Lower Bengal",
+  "subtitle": "European planters made Bengal the world's indigo supplier on cash advances to peasants, until ryots in Nadia and Jessore refused to sow in 1859-60 and the Indigo Commission and Lieutenant Governor J. P. Grant declined to compel them.",
+  "category": "work-and-materials",
+  "theme": "farming-and-food-supply",
+  "scale": "city-regional-authority",
+  "reversibility": "reversible-with-cost",
+  "researchStatus": "research-backed-sources-linked",
+  "period": "1779-1861",
+  "periodStartYear": 1779,
+  "geography": "Lower Bengal, chiefly the districts of Nadia, Jessore, Barasat, Pabna and Murshidabad, with Calcutta as the seat of government and the planters' associations",
+  "primaryLocation": {
+    "label": "Krishnanagar (Kishnaghur), Nadia district, Bengal",
+    "latitude": 23.4,
+    "longitude": 88.5,
+    "role": "Headquarters of the Nadia district and division, centre of the 1859-60 refusals; the Indigo Commission sat here in July 1860"
+  },
+  "relatedLocations": [
+    {
+      "label": "Calcutta (Kolkata)",
+      "latitude": 22.57,
+      "longitude": 88.36,
+      "role": "Seat of the Government of Bengal, where the Indigo Commission held most sittings and James Long was tried in 1861"
+    },
+    {
+      "label": "Chaugacha, Jessore district",
+      "latitude": 23.25,
+      "longitude": 89.02,
+      "role": "Villages where Bishnucharan and Digambar Biswas led armed resistance to the Kathgara concern in 1859"
+    },
+    {
+      "label": "Barasat",
+      "latitude": 22.72,
+      "longitude": 88.48,
+      "role": "District where magistrate Ashley Eden's notice and the Kalaroa perwannah were issued"
+    },
+    {
+      "label": "Aurangabad, Murshidabad district",
+      "latitude": 24.6,
+      "longitude": 88.03,
+      "role": "Subdivision where about 3,000 ryots marched on the factory in February 1860"
+    },
+    {
+      "label": "Dhaka (Dacca)",
+      "latitude": 23.81,
+      "longitude": 90.41,
+      "role": "Where the Bengali play Nil Darpan was first printed in 1860"
+    },
+    {
+      "label": "Muzaffarpur, Tirhut, Bihar",
+      "latitude": 26.12,
+      "longitude": 85.39,
+      "role": "Centre of the Bihar indigo districts where planting continued after it collapsed in Lower Bengal"
+    }
+  ],
+  "course": {
+    "predevelopment": "Indigo is a blue dye got by steeping the leaves of the indigo plant in vats and oxidising the liquor.[11] After the East India Company's first century of trade, Britain took most of its indigo from planters in the West Indies and the southern American colonies.[1] Around 1747 most Jamaican planters gave up the crop, and after the American colonies broke away the East India Company's Court of Directors set out to make Bengal the supplier.[1] In 1779-80 the Court contracted with a planter in Bengal to buy indigo at prices meant to encourage growing, and signed more such contracts until 1788.[1] Those contracts lost heavily, so in 1788 the Court stopped buying for at least three years and opened the trade to its own servants, partly because indigo gave them 'a mode of remitting their fortunes to Europe' that was legal.[1] The Company then lent planters money secured on their indigo, resumed purchases in 1807, and by 1836 described India as the chief source of indigo for the rest of the world.[1]\n\nEuropean planters in Bengal built factories with vats and got most of the plant from ryots, the peasant cultivators. Each October or November the factory advanced a ryot two rupees for every beegah (about a third of an acre) he agreed to sow, and in summer it credited him four to eight bundles of plant to the rupee, measured with a six-foot chain. Seed, stamp duty and carting were debited to him, and an unpaid balance passed to the next year's account.[4] Regulation VI of 1823 gave anyone who advanced seed or money a lien on the crop, and Regulation V of 1830 made a ryot's breach of an indigo contract punishable by imprisonment until Act X of 1836 repealed that clause.[4]",
+    "takeOff": "Through the 1840s and 1850s indigo concerns in Nadia, Jessore, Pabna and Barasat grew to a large scale: some sowed 10,000 to 12,000 beegahs through ryots, and the Mulnath concern managed by R. T. Larmour of the Bengal Indigo Company was estimated able to sow more than 25,000.[4] Planters took leases and putnis (permanent sub-tenures) of zemindars' estates so that they could press the tenants as landlords; the Indigo Commission later reported the planters' own argument that without a zemindar's rights a planter could not compel indigo to be grown at all.[4] Planters described themselves as clearing jungle, lending without interest, and holding courts of 'summary and substantial justice' for their ryots.[4]\n\nOfficials heard the ryots' complaints well before the revolt. In April 1854 A. Sconce, the judge of Nadia, wrote that a native landholder shrank from indigo 'as they do from fire in the dry prairies of America' and asked for a commission of inquiry.[2] F. J. Halliday, the Lieutenant Governor of Bengal, answered in a minute of 5 June 1854 that it was 'quite certain that no commission need be appointed.'[2] The ryots' case, as the Commission later summarised it, was that the crop was profitless to them, that debts to the factory passed to sons and grandsons, and that factory servants seized cattle and ploughs, burned houses and kidnapped men who resisted.[4]",
+    "acceleration": "In August 1859 Hem Chunder Kur, deputy magistrate of Kalaroa, issued a perwannah (an order to his police) that was read by beat of drum in the bazars; Larmour told the Commissioner of Nadia on 28 January 1860 that its only object was to stop ryots sowing.[3] Bhattacharya dates the first mass refusals to early 1859 and connects them with a vernacular notice by Ashley Eden, magistrate of Barasat, telling ryots they were free to choose whether to grow indigo.[7] He places the earliest outbreaks at Chaugacha and Kathgara in Jessore, Kalaroa in Barasat and Aurangabad in Murshidabad.[7] The revolt is often described as non-violent, by Jogesh Chandra Bagal and R. C. Majumdar among others, but villagers fought planters' lathials (hired club-men) at Ballavpur, the Biswas brothers of Chaugacha raised their own force against the planter William White in September 1859, and over 3,000 ryots marched on the Aurangabad concern's factory in February 1860.[7]\n\nThe Government of Bengal under J. P. Grant answered the Indigo Planters' Association's petition with a notification of 14 March 1860 telling ryots to honour contracts, detachments of military police in Nadia, and nearly 600 troops sent by rail toward Murshidabad.[3] Act XI of 1860, passed on 31 March, let magistrates enforce indigo contracts summarily for that season only and set up a commission of inquiry.[4][7] Its five members, under W. S. Seton-Karr, sat from 18 May to 4 August 1860 and examined 134 witnesses, 77 of them ryots.[4] In Krishnanagar jail they found about 60 men held under the Act, mostly for breach of contract, and asked eight why they had chosen prison over sowing.[4] In September Grant steamed for fourteen hours along the Kumar and Kaliganga rivers past banks 'literally lined with crowds of villagers' asking for an order freeing them from indigo.[6]",
+    "stabilization": "The Commission reported on 27 August 1860 that relations between planter and ryot 'are not satisfactory,' that planters were not acquitted of kidnapping and illegal confinement, and that the majority opposed renewing Act XI or any summary law; W. F. Fergusson, a Calcutta indigo merchant, did not sign.[4][5] Grant wrote on 17 September that ryots south of the Ganges would not sow whatever the government did.[6] On 22 September the Government of India approved his notification that ryots could not be made to grow indigo without their consent, and Act XI lapsed on 4 October 1860.[6] For the 1861 season the Bengal Indigo Company sowed 9,000 beegahs against 76,000 the year before, and several concerns in the Nadia division were nearly closed.[5] On 4 March 1861 the planters' deputation told the Governor General that indigo in most Lower Bengal concerns was past any help the government could give, and that ryots were now refusing rent.[5]\n\nDinabandhu Mitra's Bengali play Nil Darpan, printed in Dacca in September 1860, reached Seton-Karr through James Long of the Church Missionary Society, and an English translation by an unnamed Bengali was printed in 500 copies, 202 of them sent out under the Bengal Office frank.[9] Walter Brett of the Englishman, backed by the Landholders' and Commercial Association, prosecuted Long for libel in the Calcutta Supreme Court in July 1861.[8] Long was sentenced to one month's imprisonment and a fine of 1,000 rupees.[9] The planters published Brahmins and Pariahs in London, accusing Grant of destroying British settlers' capital.[10] Planting carried on in Bihar: by 1898 the planters' research was done in Champaran and Tirhut factories, and their chemist warned of synthetic indigo, which reached the market in 1897 and was almost universal in dyeing after the First World War.[11][12]"
+  },
+  "questionsForPresent": [
+    "When a buyer advances cash to a grower against a future crop, at what point does contract farming become compulsion, and who is placed to see it first: courts, local officials, or the growers themselves?[4]",
+    "Act XI of 1860 enforced the contracts for one season while an inquiry ran. When governments use a temporary emergency law to keep a disputed system running, does that buy time for reform or harden the conflict?[3][7]",
+    "Nil Darpan reached officials in London because a government secretary circulated it. What role should states play in spreading accounts of conditions they are themselves responsible for?[9]"
+  ],
+  "caution": "The East India Company's role in founding the trade, the contract and advance system, the laws of 1823, 1830, 1836 and 1860, the Commission's procedure and findings, the 1861 sowing figures and the outcome of Long's trial are documented in government papers and the trial report.[1][4][5][8][9] The scale and frequency of planter violence are disputed: the Commission's summary of the ryots' case and Grant's minutes are hostile to the planters, while the planters' memorials and Brahmins and Pariahs accuse officials of inciting the ryots.[4][6][10] Whether the revolt was mainly passive refusal or armed resistance is a matter of interpretation; Bhattacharya argues against the older view that it was non-violent.[7] The role of the Kalaroa perwannah and Eden's notice in starting the refusals was alleged by planters and is weighed differently by historians.[3][7]",
+  "uncertaintyNotes": "The number of ryots who took part is not settled: Grant wrote of 'tens of thousands' on the riverbanks, and Bhattacharya speaks of nearly five million indigo peasants in lower Bengal, a figure whose basis this case could not check.[6][7] The exact date the refusals began is unclear: Bhattacharya places the first refusals in February-March 1859, while the government papers show the crisis peaking in the sowing season of early 1860.[3][7] The identity of the 1861 English translator was withheld at the time; later editions attribute the translation to Michael Madhusudan Dutt.[8][9] This case did not open Blair Kling's The Blue Mutiny (1966), the standard monograph, and relies on Bhattacharya for its findings.[7] How fast indigo acreage fell across all of Lower Bengal after 1861, rather than in the concerns named, is not shown in the sources used.[5]",
+  "sources": [
+    {
+      "citation": "East India Company, Reports and Documents Connected with the Proceedings of the East-India Company in Regard to the Culture and Manufacture of Cotton-Wool, Raw Silk, and Indigo in India (London: J. L. Cox and Sons, 1836), 'Report on Indigo,' iii-vi, and Extract Letter from the Court of Directors to the Governor-General in Council, Bengal, 11 April 1785, 3.",
+      "url": "https://archive.org/details/b29331584",
+      "note": "Primary source. The Company's own account of how its Court of Directors contracted for Bengal indigo from 1779-80, opened the trade to its servants in 1788, financed it with advances, and saw India become the chief world supplier."
+    },
+    {
+      "citation": "A. Sconce, Judge of Nuddea, letter and note to the Secretary to the Government of Bengal, Kishnaghur, 20 April 1854, and Minute by the Lieutenant Governor of Bengal [F. J. Halliday], 5 June 1854, in East India (Indigo Commission): Return to an Address of the Honourable the House of Commons, dated 15 February 1861 (London: House of Commons, 1861), Selections from the Records of the Government of Bengal, No. 1, 3-7.",
+      "url": "https://archive.org/details/in.ernet.dli.2015.195656",
+      "note": "Primary source. Sconce's 1854 call for a commission of inquiry into indigo planting in Nadia and Halliday's refusal."
+    },
+    {
+      "citation": "Papers Relating to Indigo Cultivation in Bengal (Preliminary to the Appointment of the Commission), 1854-1860, in East India (Indigo Commission): Return to an Address of the Honourable the House of Commons, dated 15 February 1861 (London: House of Commons, 1861): R. T. Larmour to the Commissioner of Nuddea, Mulnath, 28 January 1860; A. R. Young to the Commissioner of Nuddea, No. 926, 14 March 1860, with the Lieutenant Governor's notification; and Government of Bengal narrative of March 1860 on the planters' petition, 243-245; A. R. Young to the Commissioner of Nuddea, No. 1500, 7 April 1860.",
+      "url": "https://archive.org/details/in.ernet.dli.2015.195656",
+      "note": "Primary source. Larmour's complaint about the Kalaroa deputy magistrate's perwannah, the 14 March 1860 notification, the planters' petition for a summary law, and the police and troop deployments in Nadia and Murshidabad."
+    },
+    {
+      "citation": "W. S. Seton-Karr, R. Temple, J. Sale and C. M. Chatterjee, Report of the Indigo Commission Appointed under Act XI of 1860, with the Minutes of Evidence Taken before Them, and Appendix (Calcutta, 27 August 1860), reprinted in East India (Indigo): Return to an Address of the Honourable the House of Commons, dated 15 May 1861 (London: House of Commons, 1861).",
+      "url": "https://archive.org/details/india.history.resource.109570",
+      "note": "Primary source. The Commission's procedure, its 134 witnesses, its description of ryotti cultivation and advances, the indigo laws of 1823, 1830 and 1836, the damages paid under Act XI, and its findings of 27 August 1860."
+    },
+    {
+      "citation": "E. H. Lushington, Officiating Commissioner of the Nuddea Division, to the Secretary to the Government of Bengal, No. 2, 19 February 1861, and 'Report of an Interview between the Governor General and a Deputation of the Indigo Planters' Association at Calcutta on the 4th of March 1861,' in East India (Indigo): Copy of Further Papers and Correspondence Relative to the Disputes between the Indigo Planters and Ryots of Lower Bengal (London: House of Commons, 1861).",
+      "url": "https://archive.org/details/india.history.resource.109570",
+      "note": "Primary source. The fall in the Bengal Indigo Company's sowings for 1861, the closing of concerns, and the planters' own statement in March 1861 that indigo planting in Lower Bengal was past saving and that ryots were refusing rent."
+    },
+    {
+      "citation": "J. P. Grant, Lieutenant Governor of Bengal, Minute, 17 September 1860, and W. Grey, Secretary to the Government of India, to W. S. Seton-Karr, No. 1814, 22 September 1860, in Papers Relating to the Cultivation of Indigo in the Presidency of Bengal, 1860 (Calcutta: Bengal Military Orphan Press, 1860), 57-65, 116.",
+      "url": "https://archive.org/details/papersrelatingt00benggoog",
+      "note": "Primary source. Grant's account of the riverbank crowds in Nadia, Jessore and Pabna, the ryots' testimony he quoted, his proposed notification ending compulsion, and the Government of India's assent."
+    },
+    {
+      "citation": "Subhas Bhattacharya, 'The Indigo Revolt of Bengal,' Social Scientist 5, no. 12 (July 1977): 13-23.",
+      "url": "https://doi.org/10.2307/3516809",
+      "note": "Established secondary scholarship on the course of the revolt, Eden's notice, Act XI of 1860, the rent strike, the armed resistance led by the Biswases of Chaugacha and others, and the historians who called the revolt non-violent (pages 13-17 consulted)."
+    },
+    {
+      "citation": "'Trial of the Rev. James Long, of the Church Missionary Society, for Libel, Calcutta Supreme Court, 19th, 20th and 24th July, 1861,' reprinted in Dinabandhu Mitra, Nil Durpan, or The Indigo Planting Mirror, trans. attributed to Michael Madhusudan Dutt, ed. Sudhi Pradhan with Sailesh Sen Gupta (Calcutta: Eastern Trading Company, 1963), with the editor's note.",
+      "url": "https://archive.org/details/nildurpanorindig00dina",
+      "note": "Primary source (reprinted trial report), with the 1963 editor's note on the play's publication history and the Bomwetsch and Canning quotations; supports the account of the trial, the prosecutor and the parties behind the prosecution."
+    },
+    {
+      "citation": "W. S. Seton-Karr, 'Statement in Regard to the Nil Durpan,' 1861, and Landholders' and Commercial Association of British India, circular letter on the trial of the Rev. James Long, 1861, both reprinted in Dinabandhu Mitra, Nil Durpan, or The Indigo Planting Mirror, ed. Sudhi Pradhan (Calcutta: Eastern Trading Company, 1963), 176-193.",
+      "url": "https://archive.org/details/nildurpanorindig00dina",
+      "note": "Primary source. How Long brought the Bengali play to Seton-Karr, the translation and printing of 500 copies, the 202 copies sent out under the Bengal Office frank, and Long's sentence."
+    },
+    {
+      "citation": "Indigo Planters of Bengal, Brahmins and Pariahs: An Appeal by the Indigo Manufacturers of Bengal to the British Government, Parliament, and People, for Protection against the Lieut.-Governor of Bengal (London: James Ridgway, 1861).",
+      "url": "https://archive.org/details/brahminspariahsa00londrich",
+      "note": "Primary source. The planters' public appeal in London against J. P. Grant."
+    },
+    {
+      "citation": "Christopher Rawson, Report on the Cultivation and Manufacture of Indigo in Bengal (for the Indigo Defence Association, Limited) (London: William Byles and Sons, 1899), 1-2, 40-41.",
+      "url": "https://archive.org/details/reportoncultiva00rawsgoog",
+      "note": "Primary source. By 1898 the indigo industry's research centred on Behar (Tirhut and Champaran) factories, and the chemist commissioned by the planters warned of competition from synthetic indigo."
+    },
+    {
+      "citation": "Prakash Kumar, Indigo Plantations and Science in Colonial India (Cambridge: Cambridge University Press, 2012).",
+      "url": "https://doi.org/10.1017/CBO9781139150910",
+      "note": "Established secondary scholarship; cited only for what the publisher's description states: synthetic indigo arrived in 1897 and was almost universal in textile dyeing after the First World War."
+    }
+  ]
+},
+  {
+  "id": "household-responsibility-system-china",
+  "title": "The Household Responsibility System in Chinese Farming",
+  "subtitle": "Anhui farmers in Feixi and Xiaogang contracted collective land to households in late 1978, Wan Li and Zhao Ziyang tolerated the experiments, and by 1984 nearly all of China's production teams had followed.",
+  "category": "work-and-materials",
+  "theme": "farming-and-food-supply",
+  "scale": "national-government",
+  "reversibility": "hard-to-reverse",
+  "researchStatus": "research-backed-sources-linked",
+  "period": "1978-1993",
+  "periodStartYear": 1978,
+  "geography": "Fengyang and Feixi counties, Anhui Province, then rural China",
+  "primaryLocation": {
+    "label": "Xiaogang village, Fengyang County, Anhui, China",
+    "latitude": 32.8,
+    "longitude": 117.7,
+    "role": "Production team whose 18 households signed a secret household contract in December 1978"
+  },
+  "relatedLocations": [
+    {
+      "label": "Feixi County, Anhui, China",
+      "latitude": 31.7,
+      "longitude": 117.16,
+      "role": "County where most teams adopted household contracting in 1979"
+    },
+    {
+      "label": "Beijing, China",
+      "latitude": 39.9,
+      "longitude": 116.4,
+      "role": "Seat of the Central Committee, which issued Document No. 75 in 1980 and the No. 1 Documents of 1982 to 1984"
+    },
+    {
+      "label": "Sichuan Province, China",
+      "latitude": 30.66,
+      "longitude": 104.06,
+      "role": "Province led by Zhao Ziyang, one of the first to tolerate household contracting"
+    }
+  ],
+  "course": {
+    "predevelopment": "From the late 1950s Chinese farm families belonged to people's communes, which were divided into brigades and then into production teams of about 20 to 30 neighbouring households. The team was the basic unit of production and accounting: its leader allocated collectively owned land and tools, members earned work points, and at the end of the year the team paid out net income first by basic needs and then by work points.[1] After the famine that followed the Great Leap Forward, many villages, especially in Anhui Province, handed land back to individual households and production recovered, but the Party banned the practice as capitalist and punished those responsible.[1] Contracting output to households (baochan daohu) rose and was suppressed several times between the 1950s and the 1970s; contracting both output and distribution to households (baogan daohu) was almost new.[3]\n\nBy 1978 grain output per person had never averaged much above 300 kilograms, 250 million of China's 800 million peasants were poor, and the country imported grain.[2] Du Runsheng, later head of the Central Committee's rural policy office, recalled that when he first proposed household contracting, colleagues told him that backing a system Mao had opposed meant abandoning Mao's principles.[2] The rural regulations of the Third Plenum in December 1978 said that household contracting and dividing the land to farm alone were not allowed.[3] Xiaogang, a production team in Fengyang County, Anhui, was known locally as a village that relied on resold state grain to eat, on loans to farm, and on relief to live.[4]",
+    "takeOff": "Toward the end of 1978 a few production teams in Feixi County and Chuxian Prefecture, Anhui, both areas often hit by flood and drought, began contracting land, other resources and output quotas to individual households, first in secret and later with the blessing of local officials.[1] In December 1978 the 18 households of Xiaogang team, in Chuxian's Fengyang County, put their red fingerprints on a contract that divided the fields among households; each household promised to deliver its yearly quota and public grain and to stop asking the state for money or grain. That night the team's land, oxen and tools were shared out by head count.[4] By the official account, Xiaogang harvested 133,000 jin of grain in 1979, as much as its total for 1955 to 1970, and repaid an 800-yuan state loan.[4] The county kept Xiaogang's case out of its reports through 1979, and Wan Li, Anhui's Party first secretary, read about it only in January 1980, then visited.[3]\n\nOpposition came from Beijing. On 15 March 1979 the *People's Daily* printed on its front page a letter from Zhang Hao of Gansu, with an editor's note, demanding that teams that had split into work groups correct the error; the paper's rural editor later said the note was written on instructions from the National Agricultural Commission.[3] At a meeting of seven farming provinces in Beijing that spring, five rejected Anhui's approach, and Party chairman Hua Guofeng backed the collective while allowing isolated mountain households to contract.[2] Wan Li in Anhui, Zhao Ziyang in Sichuan and Zhou Hui in Inner Mongolia tolerated the experiments, and a saying went: 'If you want rice, look for Wan Li; if you want grain, look for Ziyang.'[3]",
+    "acceleration": "By the end of 1979, 10 percent of Anhui's nearly 380,000 production teams contracted to households and another 39.8 percent to groups.[3] On 31 May 1980 Deng Xiaoping told Hu Qiaomu and Deng Liqun that most teams in Feixi had adopted household contracting and most in Fengyang had adopted 'da baogan', and that fears for the collective economy were unnecessary.[5][3] Many accounts read Deng's 'da baogan' as an endorsement of Xiaogang, but the historian Zhang Xuebing shows that in Fengyang the term then meant contracting to groups, which 3,098 of the county's 3,710 teams had adopted in 1979, while Xiaogang's household contract was still hidden.[3]\n\nA meeting of provincial first secretaries in September 1980 produced Document No. 75, which allowed household contracting in the poorest teams, those with income below 40 yuan per person, covering about a fifth of the rural population.[3][2] Richer regions took it up as eagerly as poor ones.[1] The share of production teams on household contracts rose from 1.02 percent at the end of 1979 to 14.4 percent in 1980, 45.1 percent in 1981, 80.4 percent in 1982 and 97.9 percent in 1983.[1] The Central Committee's No. 1 Document of 1 January 1982 noted that over 90 percent of teams had some responsibility system and declared household contracting a form of the socialist collective economy, with public ownership of land 'unchanging for a long time'.[6] Du Runsheng recalled that this phrase reassured peasants in Guangdong who feared 'relaxation in the first year, tightening in the second, eating the words in the third'.[2] The 1983 No. 1 Document called the contract system a great creation of China's peasants and ordered communes' government functions separated from their economic ones.[6] Labour days spent per acre of wheat fell from 154.8 in 1980 to 100.2 in 1983.[1]",
+    "stabilization": "The 1984 No. 1 Document set land contracts at generally 15 years or more and allowed land to be gathered in the hands of skilled farmers.[6] By the end of 1984, 98.9 percent of teams had switched.[1] Grain output rose from 304.75 million tons in 1978 to 407.3 million tons in 1984, and the net value of farm output grew 7.73 percent a year over the period.[7] China became a net grain exporter in 1985 for the first time in a quarter century.[7] The state had also raised procurement prices in 1979, the basic quota price by 20 percent.[7] Justin Yifu Lin estimated that the household system accounted for about half of output growth from 1978 to 1984.[1][8] John McMillan and co-authors credited it with 78 percent of productivity growth over the same years; Chris Bramall and Xu Zhun disputed such estimates, and Shengmin Sun and Qiang Chen found a larger positive effect once the timing of adoption was treated as endogenous.[9]\n\nThe state did not foresee the cost of its own price promises. Because it had to buy all above-quota grain at the premium price, food subsidies rose from 5.6 billion yuan in 1978 to 32.1 billion yuan in 1984, 21 percent of the state budget, and there was not enough storage for the harvest.[7] In 1985 the state replaced quota procurement with contracts; grain output fell 6.9 percent that year and did not regain the 1984 level until 1989.[7] Farmers moved labour into fruit, fish and township enterprises.[7] In 1993 the Party extended land contracts by a further 30 years.[4][2]"
+  },
+  "questionsForPresent": [
+    "When farmers break a rule and officials look away, what decides whether the breach is punished, as in the early 1960s, or turned into national policy, as after 1980?[1][3]",
+    "If a one-time change in incentives produces a burst of output, as China's grain harvests did from 1978 to 1984, what should a government expect once the burst is over?[7][9]",
+    "Can land use rights that are long but temporary, 15 years in 1984 and 30 more in 1993, give farmers the security that ownership would?[6][2]"
+  ],
+  "caution": "The adoption figures, the texts of Document No. 75 and the No. 1 Documents, and Deng Xiaoping's May 1980 remarks are established from official records.[1][5][6] The details of the Xiaogang contract, its signing and its first harvest come from the Party's commemorative account in the *People's Daily* and from memoirs of the officials involved, and the Party has made Xiaogang the symbolic origin of the reform.[4][3] Other villages contracted to households earlier: Lin reports a Guizhou village that had done so secretly for more than ten years, and Du Runsheng names Yongjia County in Zhejiang alongside Fengyang.[1][2] How much of the 1978 to 1984 growth came from the household system rather than higher prices, more fertilizer and irrigation built under the collectives is an interpretation and is still argued.[9]",
+  "uncertaintyNotes": "The exact night of the Xiaogang meeting and the wording of the contract rest on later accounts; the version displayed in the village museum is an enlarged copy.[4] Whether Deng's 'da baogan' in May 1980 referred to group or household contracting is Zhang Xuebing's reading of the documents.[3] Lin's estimate of the household system's share of growth depends on how adoption is dated in each province; Xu Zhun found the effect lost statistical significance when adoption was lagged a year, and Sun and Chen found it larger when weather shocks were used as instruments.[9] Provincial adoption figures may have been under-reported at first and over-reported later as the political line shifted.[9]",
+  "sources": [
+    {
+      "citation": "Justin Yifu Lin, \"The Household Responsibility System in China's Rural Reform,\" in *Agriculture and Governments in an Interdependent World: Proceedings of the Twentieth International Conference of Agricultural Economists, Buenos Aires, 24-31 August 1988*, ed. Allen Maunder and Alberto Valdés (Aldershot: Dartmouth, for the International Association of Agricultural Economists, 1989), 453-462.",
+      "url": "https://ageconsearch.umn.edu/record/183138",
+      "note": "Scholarly paper describing the commune and team system, the post-famine household farming in Anhui, the late-1978 start in Feixi and Chuxian, adoption rates by year from 1.02 percent in 1979 to 98.9 percent in 1984, labour days per acre, a Guizhou village's secret earlier contracting, and the estimate that about half of 1980-83 output growth came from the new system."
+    },
+    {
+      "citation": "Du Runsheng, *The Course of China's Rural Reform* (Washington, DC: International Food Policy Research Institute, 2006), https://doi.org/10.2499/chrroc52.",
+      "url": "https://nsd.pku.edu.cn/attachments/78304484854c46f4b276dc95ef501465.pdf",
+      "note": "Primary source. Memoir by the official who drafted the 1982-86 No. 1 Documents, covering pre-reform grain shortages, the 1979 seven-province meeting and Hua Guofeng's position, Document No. 75, the 1982 document's 'unchanging for a long time' wording, and Jiang Zemin's 30-year extension of contracts."
+    },
+    {
+      "citation": "Zhang Xuebing (张学兵), \"Deng Xiaoping 'guanyu nongcun zhengce wenti' tanhua de jidian yanjiu\" (邓小平“关于农村政策问题”谈话的几点研究, Notes on Deng Xiaoping's talk 'On Questions of Rural Policy'), *Zhonggong dangshi yanjiu* (中共党史研究), republished by Aisixiang, 28 August 2019.",
+      "url": "https://www.aisixiang.com/data/117936.html",
+      "note": "Peer-reviewed Party-history article documenting the 1978 ban, the March 1979 People's Daily letter, Anhui's end-1979 adoption shares, the roles of Wan Li, Zhao Ziyang and Zhou Hui, Xiaogang's secrecy until January 1980, the September 1980 policy for the poorest teams, and the argument that Deng's 'da baogan' meant contracting to groups."
+    },
+    {
+      "citation": "Zhu Sixiong, Gao Yuncai, and Chang Qin, \"Xiaogang cun da baogan lakai le woguo nongcun gaige xumu\" (小岗村大包干拉开了我国农村改革序幕, Xiaogang's da baogan opened China's rural reform), *Renmin ribao* (People's Daily), 17 March 2021, 5.",
+      "url": "https://cpc.people.com.cn/n1/2021/0317/c64387-32053236.html",
+      "note": "The Communist Party newspaper's commemorative account of Xiaogang: December 1978 signing by 18 households, the contract wording, the division of land, oxen and tools, the 1979 harvest and loan repayment, and the 1993 30-year extension of contracts."
+    },
+    {
+      "citation": "Deng Xiaoping, \"Guanyu nongcun zhengce wenti\" (关于农村政策问题, On Questions of Rural Policy), talk with central staff, 31 May 1980, in *Deng Xiaoping wenxuan* (Selected Works of Deng Xiaoping), vol. 2 (Beijing: Renmin chubanshe, 1994), published online by Qiushi, 31 July 2019.",
+      "url": "https://www.qstheory.cn/books/2019-07/31/c_1119484755_44.htm",
+      "note": "Primary source. Deng's statement that most teams in Feixi had adopted household contracting and most in Fengyang da baogan, and that fears for the collective economy were unnecessary."
+    },
+    {
+      "citation": "Central Committee of the Communist Party of China, No. 1 Documents of 1982 (\"Quanguo nongcun gongzuo huiyi jiyao,\" December 1981), 1983 (\"Dangqian nongcun jingji zhengce de ruogan wenti,\" 31 December 1982) and 1984 (\"Guanyu yijiubasi nian nongcun gongzuo de tongzhi,\" 1 January 1984), in Chon Hyung-jin, ed., *Zhongyang yi hao wenjian (yuanwen)* [Central No. 1 Documents, original texts] (Seoul: Korea Rural Economic Institute, 2013), 1-35.",
+      "url": "https://repository.krei.re.kr/bitstream/2018.oak/20453/1/%ec%a4%91%ec%95%99%201%ed%98%b8%20%eb%ac%b8%ea%b1%b4%28%ec%9b%90%eb%ac%b8%29.pdf",
+      "note": "Primary source. Chinese texts of the 1982 document (over 90 percent of teams with responsibility systems; household contracting a form of the socialist collective economy), the 1983 document (the contract system a great creation of the peasants; separating government from communes) and the 1984 document (contracts of 15 years or more)."
+    },
+    {
+      "citation": "Justin Yifu Lin, \"Agricultural Development and Reform in China\" (paper prepared for the 41st Annual Conference of the Australian Agricultural and Resource Economics Society, Gold Coast, Queensland, January 1997; dated December 1996), AgEcon Search.",
+      "url": "https://ageconsearch.umn.edu/record/135409",
+      "note": "Scholarly paper giving 1978-84 growth rates, the 1979 procurement price increases, grain output by year, China's 1985 shift to net grain exporter, food subsidies rising to 32.1 billion yuan in 1984, the 1985 contract procurement and the grain stagnation to 1989."
+    },
+    {
+      "citation": "Justin Yifu Lin, \"Rural Reforms and Agricultural Growth in China,\" *American Economic Review* 82, no. 1 (1992): 34-51.",
+      "url": "https://ideas.repec.org/a/aea/aecrev/v82y1992i1p34-51.html",
+      "note": "Abstract record of the peer-reviewed article, stating that decollectivization accounted for about half of output growth from 1978 to 1984."
+    },
+    {
+      "citation": "Shengmin Sun and Qiang Chen, \"Measuring the Effects of Decollectivization on China's Agricultural Growth: A Panel GMM Approach, 1970-1987\" (working paper, Shandong University; hosted by the National School of Development, Peking University).",
+      "url": "https://nsd.pku.edu.cn/attachments/0b4b3d2018ce4d4faa834ad84b72fb7a.pdf",
+      "note": "Scholarly working paper reviewing the debate (McMillan et al.'s 78 percent, Bramall's and Xu's critiques of Lin), noting possible misreporting of adoption, and finding a larger HRS effect with weather instruments."
+    }
+  ]
+},
+  {
+  "id": "national-computer-network-ogas-ussr",
+  "title": "OGAS, the Soviet national computer network that was never built",
+  "subtitle": "From 1959 Anatolii Kitov and then Viktor Glushkov's Kiev Institute of Cybernetics proposed a nationwide network of computer centers to plan the Soviet economy, and the Central Statistical Administration, Gosplan and the branch ministries cut it down to hundreds of unconnected ministry and factory systems.",
+  "category": "knowledge-and-communication",
+  "theme": "computing-and-networks",
+  "scale": "national-government",
+  "reversibility": "reversible-with-cost",
+  "researchStatus": "research-backed-sources-linked",
+  "period": "1959–1989",
+  "periodStartYear": 1959,
+  "geography": "Soviet Union: proposals drafted in Moscow and at the Institute of Cybernetics in Kiev, decided in Moscow, with enterprise systems built in Lvov and elsewhere",
+  "primaryLocation": {
+    "label": "Institute of Cybernetics, Kiev, Ukrainian SSR",
+    "latitude": 50.3796,
+    "longitude": 30.4555,
+    "role": "Glushkov's institute, where the national network plans of 1963 to 1982 were drafted"
+  },
+  "relatedLocations": [
+    {
+      "label": "Moscow, RSFSR",
+      "latitude": 55.752,
+      "longitude": 37.6175,
+      "role": "Seat of the Council of Ministers, Gosplan, the Central Statistical Administration and the Politburo, which debated and scaled back the network"
+    },
+    {
+      "label": "Lvov Television Factory, Lvov, Ukrainian SSR",
+      "latitude": 49.8397,
+      "longitude": 24.0297,
+      "role": "Site of the Lvov system, the Institute of Cybernetics' model enterprise management system of the late 1960s"
+    },
+    {
+      "label": "Sary-Shagan Proving Ground, Kazakh SSR",
+      "latitude": 46.3833,
+      "longitude": 72.8667,
+      "role": "Test site of System A, a military computer network tested in March 1961"
+    }
+  ],
+  "course": {
+    "predevelopment": "Soviet planners in the 1950s assigned production quotas to every economic unit and redistributed output through a national plan that was revised continually, and Khrushchev's 1957 regional economic councils broke supply chains while the apparatus that managed industry almost tripled by 1963.[1] All the early Soviet computers were built for the military, and by 1961 the Moscow Institute of Precision Mechanics and Computer Technology had linked computers to remote radars in a missile-defense network, System A, tested at Sary-Shagan in Kazakhstan.[1] In October 1956 Isaak Bruk proposed to the Academy of Sciences a hierarchy of control machines to collect and process economic data, and in December 1957 the Academy told the political leadership in a confidential report that it wanted a computer center in every region.[1]\n\nIn January 1959 Engineer Colonel Anatolii Kitov, deputy head of the Ministry of Defense's Computation Center No. 1, wrote to Khrushchev proposing to computerize large factories and agencies, link them, and build a unified automated management system for the national economy.[1] A December 1959 Party and government resolution ordered computers for accounting, statistics and planning but left out the network.[1] Kitov then proposed a dual-use network of hidden military computer centers; a Ministry of Defense committee under Marshal Konstantin Rokossovsky rejected it, and Kitov was expelled from the Party, removed from his post and discharged from the Army.[1]",
+    "takeOff": "Aksel' Berg, Kitov and Aleksei Lyapunov argued in the Party journal Kommunist in September 1960 that a national network of computing centers could cut supply planning from three or four months to three days, at a time when nearly a million people processed supply documents by hand.[1] The Party Program adopted at the Twenty-Second Congress in October 1961 named cybernetics and computers among the tools for building communism.[1] In Washington the CIA set up a branch to study Soviet cybernetics, and in October 1962 Arthur Schlesinger Jr. warned in a memo to Robert Kennedy that if the United States kept neglecting cybernetics, 'we are finished.'[1]\n\nIn November 1962 Deputy Premier Aleksei Kosygin called Academy president Mstislav Keldysh and Viktor Glushkov, director of the Kiev Institute of Cybernetics, to his office, where Glushkov proposed a planning and management system built on a nationwide computer network.[1][7] Kosygin made Glushkov chairman of an interagency council on computing, and a joint resolution of May 1963 ordered central agencies to set up computer centers.[1] Glushkov visited more than 100 organizations in 1963, and his draft network linked 100 to 200 large centers in major cities to 20,000 smaller ones in agencies and enterprises, with a shared data bank open to any authorized terminal.[1] On Keldysh's advice, Glushkov moved a proposal to abolish paper money into a separate memo to the Central Committee, which the Party never supported.[1] In 1964 Glushkov and Nikolai Fedorenko of the Central Economic Mathematical Institute proposed collecting each enterprise's data once, in place of the four separate channels run by the planning, supply, statistical and financial agencies.[1] Liberal economists answered that the scheme would preserve centralized management, and Evsei Liberman said computers fed manipulated data would produce 'distorted results, though with great speed.'[1]",
+    "acceleration": "Glushkov submitted his formal proposal to the government in June 1964.[1] He put its cost at 20 billion rubles over 15 years and promised a return of 100 billion rubles to the budget.[1] In October 1964 Khrushchev was ousted, and in November the Presidium of the Council of Ministers heard objections from the agencies meant to run the system.[1] The Central Statistical Administration objected to direct access to a central data bank and, when given the plan to finish, turned it into an extension of its own statistics network; Gosplan, which saw resources flowing to a rival, then got the plan for revision.[1]\n\nIn 1965 Moscow restored the branch ministries, and a 1966 decree split the work, putting the Central Statistical Administration in charge of a national network of computer centers and letting each ministry build its own centers and enterprise systems.[1] In 1971 a RAND analyst reported that plans for the State Network of Computer Centers set in 1966 were still unformulated after years of argument over subordination.[3] Between 1966 and 1970 Soviet agencies built 414 management information systems with no connecting network.[1] The best known was the Lvov system, which the Institute of Cybernetics installed at the Lvov Television Factory on Minsk-22 computers; in a 1968 decision the Ukrainian Academy of Sciences told the institute to turn it into a standard system for mass-production plants.[3][4] Glushkov complained that peripherals broke down almost daily and called unreliable data transmission the basic obstacle to computer use.[3]\n\nIn the late 1960s, after the Soviet leadership learned of ARPANET, Glushkov proposed OGAS, a statewide system joining enterprise, ministry and regional systems, and argued it would manage only information flows, not the economy.[1] Shortly before the Twenty-Fourth Party Congress in 1971 the Politburo scaled the plan back to wider introduction of individual systems.[1]",
+    "stabilization": "The directives of the Twenty-Fourth Congress in April 1971 still named a statewide automated system for collecting and processing economic information, based on the State Network of Computer Centers and a unified communications network.[3] The ministries built their own centers instead: in 1971 to 1975 the number of management information systems grew almost sevenfold, on incompatible hardware and software, with no cross-agency network.[1] 'The Ministry of Metallurgy decides what to produce, and the Ministry of Supplies decides how to distribute it. Neither will yield its powers to anyone,' one official explained.[1] The Twenty-Fifth Congress in 1976 and the Twenty-Sixth in 1981 approved new versions of OGAS, and each time the work stopped at ministry level.[1] Glushkov died in Moscow on 30 January 1982.[7]\n\nSeparate networks for civil aviation, weather forecasting, banking and academic research were built in the 1970s.[1] The 1986–1990 Five-Year Plan again called for a national computer network with databases at all levels of the economy, but a 1989 National Defense University study, citing McHenry and Goodman, put the share of centrally controlled state enterprises with automated management systems at 7.5 percent and reported that plant managers, who doctored reports and hoarded supplies, resisted them.[5] Most of the branch networks collapsed with the Soviet Union, and Internet-type networks in the 1990s were built by commercial firms, not the state.[1] Peters dates the attempts from 1959 to 1989 and finds the effort abandoned by the time the Soviet Union fell apart.[2] The ministries gained computer centers that tightened their hold on their own enterprises and their own data.[1]"
+  },
+  "questionsForPresent": [
+    "When a shared data system would let one agency see what another collects, who should decide what it holds and who may read it?",
+    "Glushkov argued the network would work only if built whole and imposed from the top. Which large public information systems today depend on the same all-or-nothing bet?",
+    "Can a network meant to cut bureaucracy be built by the agencies it would make smaller?"
+  ],
+  "caution": "The sequence of proposals, decrees and dates from 1956 to 1981 comes from Gerovitch's archive-based article, which draws on Russian state archives, Kitov's papers and published conversations with Glushkov, and is well established.[1] The 1966 decree, the Lvov system and the 1971 directives are also confirmed by RAND reports written at the time from Soviet publications.[3][4] Why the network failed is interpretation. Gerovitch argues that bureaucratic rivalry over information, not poor telephone lines or peripherals, decided the outcome, while Western analysts such as Seymour Goodman in 1979 stressed the technical obstacles.[1] Peters argues that Soviet institutions competed like self-interested firms, while ARPANET benefited from well-managed state subsidy.[2] Conyngham, writing in 1980, treated OGAS as a technological alternative to the abandoned economic reforms of 1965.[6] The 1989 figure of 7.5 percent and the account of managers' resistance come from an American defense study and reflect Western assessments of Soviet sources.[5]",
+  "uncertaintyNotes": "The sources consulted here do not give the date of the Politburo decision that scaled back OGAS before the 1971 Congress or the positions taken by individual leaders and ministers.[1] They also disagree in emphasis on the 1971 outcome: Gerovitch says a draft that authorized the full project was retracted, while a RAND report of October 1971 reads the final directives as still calling for the statewide system.[1][3] The 20-billion-ruble cost and 100-billion-ruble return are Glushkov's own estimates as reported in Boris Malinovsky's history of Soviet computing, not audited figures.[1] Counts of management information systems (414 by 1970, a sevenfold rise by 1975) mix enterprise and ministry systems of very different size.[1]",
+  "sources": [
+    {
+      "citation": "Slava Gerovitch, 'InterNyet: Why the Soviet Union Did Not Build a Nationwide Computer Network,' *History and Technology* 24, no. 4 (2008): 335–350, https://doi.org/10.1080/07341510802044736.",
+      "url": "http://web.mit.edu/slava/homepage/articles/Gerovitch-InterNyet.pdf",
+      "note": "Peer-reviewed, archive-based history of Soviet national network proposals from Bruk and Kitov through Glushkov's OGAS, the agency disputes of 1964 to 1971, and the ministry systems of the 1970s."
+    },
+    {
+      "citation": "Benjamin Peters, *How Not to Network a Nation: The Uneasy History of the Soviet Internet* (Cambridge, MA: MIT Press, 2016), https://doi.org/10.7551/mitpress/9780262034180.001.0001.",
+      "url": "https://doi.org/10.7551/mitpress/9780262034180.001.0001",
+      "note": "University press monograph, cited only from its publisher's abstract, for the 1959 to 1989 span of the attempts, their abandonment, and Peters's argument about institutional competition."
+    },
+    {
+      "citation": "Boris Doncov, *Soviet Cybernetics Technology: XII. Time-Sharing in the Soviet Union*, Report R-522-PR (Santa Monica, CA: RAND Corporation for the United States Air Force, October 1971), ERIC ED056698.",
+      "url": "https://archive.org/details/ERIC_ED056698",
+      "note": "Primary source. Contemporary RAND analysis of Soviet publications on the stalled State Network of Computer Centers, the Lvov system, data-transmission problems, and the 1971 Party Congress directives."
+    },
+    {
+      "citation": "Dorothy McDonald and Wade B. Holland, eds., *Soviet Cybernetics: Recent News Items* 3, no. 3, RM-6000/3-PR (Santa Monica, CA: RAND Corporation, March 1969), 51–53, translating 'On the Development of Research on Creating and Introducing into the National Economy an Automated System to Control a Mass Production Enterprise (the Lvov System),' *Dopovidi Akademii nauk Ukrains'koi RSR*, Series A, no. 10 (1968): 960.",
+      "url": "https://archive.org/details/DTIC_AD0687079",
+      "note": "Primary source. Translation of the Ukrainian Academy of Sciences' 1968 decision on the Lvov system, with RAND commentary on its installation at the Lvov Television Factory on a Minsk-22 computer."
+    },
+    {
+      "citation": "David A. Wellman, *A Chip in the Curtain: Computer Technology in the Soviet Union* (Washington, DC: National Defense University Press, 1989), 68–69, 138.",
+      "url": "https://archive.org/details/DTIC_ADA259360",
+      "note": "Primary source. Contemporary US defense assessment reporting the 1986–1990 plan's call for a national computer network and, citing McHenry and Goodman (1986), the 7.5 percent of state enterprises with automated management systems."
+    },
+    {
+      "citation": "William J. Conyngham, 'Technology and Decision Making: Some Aspects of the Development of OGAS,' *Slavic Review* 39, no. 3 (1980): 426–445, https://doi.org/10.2307/2497163.",
+      "url": "https://doi.org/10.2307/2497163",
+      "note": "Peer-reviewed article, cited from its publisher's extract only, for its reading of OGAS as a technological alternative and successor to the 1965 economic reforms."
+    },
+    {
+      "citation": "Lubomyr Onyshkevych, 'Hlushkov, Viktor,' in *Encyclopedia of Ukraine*, vol. 2 (Toronto: University of Toronto Press, 1988), online edition, Canadian Institute of Ukrainian Studies.",
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CH%5CL%5CHlushkovViktor.htm",
+      "note": "Scholarly national encyclopedia entry for Glushkov's directorship of the Kiev Computing Center from 1957 and the Institute of Cybernetics from 1962, his work on computer-assisted planning, and his death in Moscow on 30 January 1982."
+    }
+  ]
+},
+  {
+  "id": "motion-pictures-nickelodeon-audiences",
+  "title": "Motion pictures and the nickelodeon",
+  "subtitle": "Storefront five-cent theaters spread through American cities from 1905, drawing working-class and immigrant crowds, until mayors, police, reformers and finally the Supreme Court put films under licensing and censorship.",
+  "category": "knowledge-and-communication",
+  "theme": "signals-sound-and-broadcast",
+  "scale": "national-government",
+  "reversibility": "hard-to-reverse",
+  "researchStatus": "research-backed-sources-linked",
+  "period": "1888-1915",
+  "periodStartYear": 1888,
+  "geography": "United States cities, chiefly Pittsburgh, New York and Chicago, with the Ohio censorship case decided in Washington",
+  "primaryLocation": {
+    "label": "Smithfield Street, Pittsburgh, Pennsylvania",
+    "latitude": 40.4406,
+    "longitude": -79.9978,
+    "role": "Site of Harry Davis and John P. Harris's film-only storefront theater, opened June 1905"
+  },
+  "relatedLocations": [
+    {
+      "label": "Manhattan, New York City",
+      "latitude": 40.758,
+      "longitude": -73.9855,
+      "role": "Largest concentration of nickelodeons; McClellan's 1908 license revocation; Board of Censorship founded 1909; Strand Theater opened 1914"
+    },
+    {
+      "label": "Chicago, Illinois",
+      "latitude": 41.8781,
+      "longitude": -87.6298,
+      "role": "Police censorship from 1907 and the permit ordinance upheld in Block v. Chicago (1909)"
+    },
+    {
+      "label": "Columbus, Ohio",
+      "latitude": 39.9612,
+      "longitude": -82.9988,
+      "role": "Seat of the Ohio Industrial Commission, whose film censor board was upheld in Mutual Film v. Ohio (1915)"
+    },
+    {
+      "label": "West Orange, New Jersey",
+      "latitude": 40.7987,
+      "longitude": -74.239,
+      "role": "Edison laboratory where the Kinetoscope was developed"
+    },
+    {
+      "label": "Leeds, England",
+      "latitude": 53.8008,
+      "longitude": -1.5491,
+      "role": "Where Louis Le Prince filmed the Roundhay Garden scene in 1888"
+    }
+  ],
+  "course": {
+    "predevelopment": "On 14 October 1888 Louis Le Prince filmed his family in his in-laws' garden in Leeds with a single-lens camera he had built there; the Science Museum Group calls the Roundhay Garden scene the oldest surviving film.[1] Le Prince lacked the money and laboratories of Thomas Edison and the Lumière brothers and did not live to exploit the camera commercially.[1]\n\nIn West Orange, New Jersey, Edison and his assistant W. K. L. Dickson had a motion-picture camera and a peephole viewer, the Kinetoscope, working by 1892, with Dickson supplying most of the photographic skill.[3] Edison filed his patent for the viewer on August 24, 1891, and it was granted on March 14, 1893.[2] The machines were shown in public in 1893, and Edison films were exhibited commercially from 1894.[3] Edison's first projector, the Vitascope, was designed by C. Francis Jenkins and Thomas Armat, and the Edison Papers say Edison played almost no role in projector technology.[3] Joseph Medill Patterson still told Saturday Evening Post readers in 1907 that Edison 'is said to have contributed most' to the machine.[6]\n\nBefore 1905 projected films were usually one act on a vaudeville bill.[5][6] Patterson wrote that pictures served as 'chasers' in vaudeville houses for several years and that films of the 1897 Corbett-Fitzsimmons prize fight drew large crowds around the country.[6] In New York a full theatrical license cost $500 a year.[5][6]",
+    "takeOff": "In June 1905 Harry Davis, a Pittsburgh theater owner, and his manager John P. Harris opened a storefront theater on Smithfield Street that showed nothing but films, beginning with a program of 500 feet of film and no music.[4] Within two months they spent $7,000 on a new front, and by November 1907 the Davis firm ran fifteen houses in Pittsburgh, Philadelphia, Cleveland, Rochester, Buffalo and other cities.[4] Moving Picture World credited the Smithfield Street house as the first theater in America devoted only to moving pictures.[4]\n\nOperators copied the format by fitting out vacant stores. Patterson described a typical nickelodeon in 1907 as a former pawnshop or cigar store about 25 feet wide and 70 feet deep, with 199 kitchen chairs, giving twelve to eighteen shows a day for five cents.[6] Holding seats to 199 let owners take an amusement license instead of the $500 theatrical license.[6] New York's Board of Aldermen classed the shows as 'common shows,' licensed for $25 in the first year; Manhattan issued 300 such licenses in a year, 200 of them to nickelodeons.[5] Defenders told the aldermen the shows gave the poor harmless and educational diversion.[5]\n\nOpponents were active by 1907. Anthony Comstock and New York Police Commissioner Bingham called the five-cent theaters demoralizing and a menace to the young, citing children admitted alone, pickpockets working in the dark, and proprietors accused of luring girls.[5] In Chicago in spring 1907, Mayor Busse and Police Chief Shippy ordered ten detectives to censor five-cent theaters and destroy films of a 'morbid or criminal nature.'[7] At a City Club meeting on May 2, 1907, Jane Addams of Hull House moved that the theaters be supervised rather than suppressed, and the meeting agreed.[7]",
+    "acceleration": "Patterson counted between four and five thousand nickelodeons in late 1907, where three years earlier there had been none, and estimated more than two million admissions a day, a third of them children.[6] He reckoned weekly running costs at $175 to $200, so each house needed about 4,000 admissions a week to break even.[6] Currie reported in August 1907 that Manhattan was licensing about one new show a day, put New York's daily audience between a 'conservative' 200,000 and the showmen's half million, and quoted saloon-keepers complaining that the shows hurt their trade.[5] Chicago police counted 116 five-cent theaters in the city by June 1907.[8]\n\nPatterson found that foreign-born patrons outnumbered English speakers in mixed city districts because pantomime needed no English, and that young women aged sixteen to thirty were rarely present.[6] Audiences wanted stories: one exhibitor told him trick films and single scenes had given way to melodramas and comedies, and manufacturers paid $5 to $25 for usable plots.[6] Film exchanges rented reels to exhibitors rather than selling them, and by 1907 some exchanges were buying theaters of their own.[6][15]\n\nCity governments answered with permits. Chicago's ordinance of November 4, 1907 required every film to get a permit from the chief of police, who refused The James Boys and Night Riders; the Illinois Supreme Court upheld the ordinance on February 19, 1909, saying cheap admission drew children and 'those of limited means.'[9] In New York, after clergymen testified at a hearing, Mayor George McClellan annulled every moving-picture license on December 24, 1908.[10] Exhibitors organized within hours and won a temporary injunction, and Justice Blackmar then barred the city from closing 500 theaters because the order punished 'the innocent' with 'the guilty.'[10][11]",
+    "stabilization": "Exhibitors and reformers then built a private censor. By March 1909 the People's Institute's John Collier chaired the executive committee of a Board of Censorship whose governing board, led by Rev. George William Knox, drew members from the Federation of Churches, the Woman's Municipal League and other civic groups.[13] Collier wrote on March 10, 1909 that the Motion Picture Patents Company and the independent manufacturers had agreed to submit films.[12] By 1915 the National Board of Censorship described itself as a body funded by voluntary contributions working to improve the moral quality of films.[15]\n\nStates wanted their own boards. Ohio's act of April 16, 1913 created a board that could approve only films of a 'moral, educational, or amusing and harmless character.'[15] The Mutual Film Corporation, which sold about $300,000 of prints a year in Ohio, sued.[15] On February 23, 1915 the Supreme Court, in an opinion by Justice McKenna, held that exhibiting films was 'a business, pure and simple,' not part of the press, and that films were 'capable of evil.'[15] The Court ruled under the Ohio Constitution, because the First Amendment did not yet bind the states, and brought films under it only in 1952.[16] The National Board of Review of Motion Pictures, a New York body opposed to any legal film censorship, later fought Virginia's state censor board.[19]\n\nThe Strand, with more than 3,000 seats at 47th Street and Broadway, was scheduled to open on April 11, 1914 under S. L. Rothapfel's management, with tickets from 10 to 50 cents.[14] Historians still dispute how working-class the nickelodeon audience was; studies note growing middle-class attendance and reform pressure that came before the picture palaces.[17][18] Concern shifted from the theaters to children and what was on screen, which led to 1920s research on media effects.[17]"
+  },
+  "questionsForPresent": [
+    "When a cheap new medium draws an audience that reformers see as vulnerable, such as children and immigrants in 1907, who should decide what it may show, and should that body be public or private?[9][13][15]",
+    "The Supreme Court treated films as 'a business, pure and simple' in 1915 and reversed itself in 1952; how should courts classify a new medium before its uses are settled?[15][16]",
+    "Nickelodeon owners kept to 199 seats to avoid a theater license; how far do licensing thresholds decide the size and shape of new businesses?[6]"
+  ],
+  "caution": "The dates of the Pittsburgh opening, the Chicago ordinance, McClellan's order, the Board of Censorship's membership, the Ohio statute and the two Supreme Court decisions come from court records and trade-press reports written at the time.[4][9][10][13][15][16] The national counts of nickelodeons and daily attendance in 1907 are journalists' estimates; Patterson derived his from one film renter's figures for average costs.[5][6] Moving Picture World's claim that the Davis house was the first film-only theater in America is the trade paper's, printed in a puff piece about the Davis firm.[4] Who made up the nickelodeon audience is disputed among historians, and the interpretive sentences on that debate rest on chapter abstracts, not full texts.[17][18]",
+  "uncertaintyNotes": "Patterson's and Currie's descriptions of audiences by nationality, age and sex are impressions from visits, not counts.[5][6] Historians disagree over how far middle-class patrons attended before 1910 and how much New York findings apply elsewhere.[17][18] Moving Picture World suggested that a vaudeville actors' organization stood behind the clergy's 1908 campaign in New York, but offered no evidence beyond timing.[10] The sources opened here do not document when the National Board of Censorship became the National Board of Review, or which other states had censor boards by 1915, which the Mutual opinion mentions without naming.[15][19]",
+  "sources": [
+    {
+      "citation": "Science Museum Group, \"Single-lens Cine Camera by Louis Le Prince,\" object no. 1931-4, National Science and Media Museum, Bradford, collection record.",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co18634/single-lens-cine-camera-by-louis-le-prince",
+      "note": "Supports Le Prince's 1888 Leeds camera, the Roundhay Garden scene filmed on 14 October 1888, and his lack of the backing Edison and the Lumières had."
+    },
+    {
+      "citation": "Thomas A. Edison, \"Apparatus for Exhibiting Photographs of Moving Objects,\" U.S. Patent 493,426, filed August 24, 1891, issued March 14, 1893.",
+      "url": "https://patents.google.com/patent/US493426A/en",
+      "note": "Primary source. Supports the filing and grant dates of Edison's patent for the Kinetoscope viewer."
+    },
+    {
+      "citation": "Thomas A. Edison Papers, \"Motion Pictures,\" Rutgers, The State University of New Jersey, n.d.",
+      "url": "https://edison.rutgers.edu/life-of-edison/inventions?view=article&id=536:motion-pictures&catid=91:inventions",
+      "note": "Supports Edison and Dickson's camera and Kinetoscope by 1892, public showing in 1893, commercial exhibition in 1894, the Jenkins and Armat projector, and Edison's exit from film in 1918."
+    },
+    {
+      "citation": "\"The First Nickelodeon in the States,\" *Moving Picture World* 1, no. 39 (November 30, 1907): 629.",
+      "url": "https://archive.org/details/MPW01-1907-11",
+      "note": "Primary source. Supports Davis and Harris's June 1905 Smithfield Street theater, its 500-foot first program, and Davis's chain of fifteen houses by 1907."
+    },
+    {
+      "citation": "Barton W. Currie, \"The Nickel Madness,\" *Harper's Weekly* 51, no. 2644 (August 24, 1907): 1246-1247.",
+      "url": "https://archive.org/details/sim_harpers-weekly_1907-08-24_51_2644",
+      "note": "Primary source. Supports Manhattan license numbers and fees, attendance estimates, audience composition, Comstock and Bingham's attacks, and saloon-keepers' complaints in 1907."
+    },
+    {
+      "citation": "Joseph Medill Patterson, \"The Nickelodeons: The Poor Man's Elementary Course in the Drama,\" *Saturday Evening Post* 180, no. 21 (November 23, 1907): 10-11.",
+      "url": "https://archive.org/details/sim_saturday-evening-post_1907-11-23_180_21",
+      "note": "Primary source. Supports the national count of 4,000 to 5,000 nickelodeons, daily attendance estimates, operating costs, the 199-seat licensing rule, audience composition, and early consolidation."
+    },
+    {
+      "citation": "\"Public Opinion as a Moral Censor\" and Chicago news item, *Moving Picture World* 1, no. 10 (May 11, 1907): 147, 152.",
+      "url": "https://archive.org/details/movingpicturewor00worl",
+      "note": "Primary source. Supports Mayor Busse and Chief Shippy's police censorship order and Jane Addams's May 2, 1907 resolution to regulate rather than suppress five-cent theaters."
+    },
+    {
+      "citation": "Chicago news items on Hull House and police regulation, *Moving Picture World* 1, no. 13 (June 1, 1907): 198.",
+      "url": "https://archive.org/details/movingpicturewor00worl",
+      "note": "Primary source. Supports Addams's plan for a five-cent theater at Hull House and Lieutenant McDonald's count of 116 five-cent theaters in Chicago."
+    },
+    {
+      "citation": "*Block v. City of Chicago*, 239 Ill. 251, 87 N.E. 1011 (Ill. 1909).",
+      "url": "https://static.case.law/ill/239/cases/0251-01.json",
+      "note": "Primary source. Supports the terms of Chicago's November 1907 police-permit ordinance, the refusal of permits for The James Boys and Night Riders, and the court's view of nickelodeon audiences."
+    },
+    {
+      "citation": "\"Christmas Present by Mayor McClellan to the Exhibitors of Greater New York,\" editorial, *Moving Picture World* 4, no. 1 (January 2, 1909): 1.",
+      "url": "https://archive.org/details/moviwor04chal",
+      "note": "Primary source. Supports McClellan's Christmas Eve 1908 order annulling every moving-picture license, the clergy's role at the hearing, and exhibitors' injunction and organizing."
+    },
+    {
+      "citation": "\"Mayor McClellan's Action Declared Illegal,\" *Moving Picture World* 4, no. 2 (January 9, 1909): 32.",
+      "url": "https://archive.org/details/moviwor04chal",
+      "note": "Primary source. Supports Justice Blackmar's injunction against closing 500 theaters, the city's fire-risk argument, and the Sunday-opening dispute."
+    },
+    {
+      "citation": "\"Exhibitors' Association of New York,\" with letter of John Collier dated March 10, 1909, *Moving Picture World* 4, no. 11 (March 13, 1909): 300-301.",
+      "url": "https://archive.org/details/moviwor04chal",
+      "note": "Primary source. Supports the Censorship Board's agreement with the Motion Picture Patents Company and independent manufacturers, and the aldermen's proposed license fee."
+    },
+    {
+      "citation": "\"The Board of Censorship,\" *Moving Picture World* 4, no. 12 (March 20, 1909): 339.",
+      "url": "https://archive.org/details/moviwor04chal",
+      "note": "Primary source. Supports the membership of the Board of Censorship's governing board and executive committee in March 1909."
+    },
+    {
+      "citation": "W. Stephen Bush, \"Opening of the Strand,\" *Moving Picture World* 20, no. 3 (April 18, 1914): 371.",
+      "url": "https://archive.org/details/movingpicturewor20newy",
+      "note": "Primary source. Supports the Strand Theater's opening date, location, seating, architect, management, opening feature and ticket prices."
+    },
+    {
+      "citation": "*Mutual Film Corp. v. Industrial Commission of Ohio*, 236 U.S. 230 (1915).",
+      "url": "https://www.law.cornell.edu/supremecourt/text/236/230",
+      "note": "Primary source. Supports the Ohio censorship act of April 16, 1913, Mutual's Ohio business, the National Board's affidavit, and the Court's February 23, 1915 holding."
+    },
+    {
+      "citation": "*Joseph Burstyn, Inc. v. Wilson*, 343 U.S. 495 (1952).",
+      "url": "https://www.law.cornell.edu/supremecourt/text/343/495",
+      "note": "Primary source. Supports that Mutual was decided under the Ohio Constitution and that the Court brought films under the First Amendment in 1952."
+    },
+    {
+      "citation": "Richard Butsch, \"The Celluloid Stage: Nickelodeon Audiences,\" in *The Making of American Audiences: From Stage to Television, 1750-1990* (Cambridge: Cambridge University Press, 2000), 139-157.",
+      "url": "https://doi.org/10.1017/CBO9780511619717.011",
+      "note": "Supports, from the chapter abstract only, contemporaries' conflicting portrayals of nickelodeon audiences, the shift of concern to children and screen content, and growing middle-class attendance."
+    },
+    {
+      "citation": "Judith Thissen, \"Beyond the Nickelodeon: Cinemagoing, Everyday Life and Identity Politics,\" in *Audiences: Defining and Researching Screen Entertainment Reception*, ed. Ian Christie (Amsterdam: Amsterdam University Press, 2012), 45-65.",
+      "url": "https://doi.org/10.1017/9789048515059.004",
+      "note": "Supports, from the chapter summary only, cinema's status as a mass medium by 1910 and the historians' debate over working-class versus middle-class audiences."
+    },
+    {
+      "citation": "Jennifer Fronc, \"Local Public Opinion: The National Board of Review of Motion Pictures and the Fight against Film Censorship in Virginia, 1916-1922,\" *Journal of American Studies* 47, no. 3 (2013): 719-742.",
+      "url": "https://doi.org/10.1017/S0021875812001375",
+      "note": "Supports, from the abstract only, the National Board of Review's opposition to legal film censorship and its fight against Virginia's state censor board."
+    }
+  ]
+},
+  {
+  "id": "induction-motor-factory-unit-drive",
+  "title": "Electric motor drive in American factories",
+  "subtitle": "Tesla's 1888 alternating-current motor and earlier direct-current motors first drove old line shafts in groups; only in the 1920s did manufacturers build single-story plants with a motor on each machine, and factory productivity jumped.",
+  "category": "work-and-materials",
+  "theme": "factories-and-machines",
+  "scale": "national-government",
+  "reversibility": "effectively-irreversible",
+  "researchStatus": "research-backed-sources-linked",
+  "period": "1887-1929",
+  "periodStartYear": 1887,
+  "geography": "United States manufacturing, chiefly the Middle Atlantic and Great Lakes states",
+  "primaryLocation": {
+    "label": "Middle Atlantic and East North Central manufacturing states",
+    "latitude": 41.0,
+    "longitude": -80.0,
+    "role": "The two census divisions that used more than half of all factory power in 1919"
+  },
+  "relatedLocations": [
+    {
+      "label": "New York City",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "role": "Where Tesla presented his alternating-current motors to the American Institute of Electrical Engineers in May 1888"
+    },
+    {
+      "label": "Pittsburgh, Pennsylvania",
+      "latitude": 40.44,
+      "longitude": -80.0,
+      "role": "Where Tesla and Albert Schmid reported tests of motors up to 10 horsepower in 1889"
+    },
+    {
+      "label": "Columbia, South Carolina",
+      "latitude": 34.0,
+      "longitude": -81.05,
+      "role": "Columbia Mills, an early textile mill run wholly by electric motors, opened in June 1894"
+    }
+  ],
+  "course": {
+    "predevelopment": "In 1869 the Census Office counted 2,346,142 horsepower of power equipment in American manufacturing establishments, all of it from two kinds of prime mover: steam engines and water wheels.[4] The engine turned a main shaft, and belts carried power to further lines of shafting and countershafts above the machines. The electrical engineer Louis Bell wrote that a single building usually had three belts and two long shafts between engine and machine, and that friction in shafting commonly consumed 30 to 50 percent of the engine's output, sometimes 75 to 80 percent.[5] Running one small machine in a far corner of the shop meant turning a whole long shaft.[5]\n\nElectric motors were already at work before Tesla's design: in 1887 Thomas Commerford Martin and Joseph Wetzler, writing from *The Electrical World*, reported that several thousand electric motors were already working across the United States, while street railways took most of the attention.[3]\n\nNikola Tesla applied in October 1887 for patents on a motor fed by alternating currents in separate circuits, which shifted the magnetic poles progressively around the machine and needed no commutator; US Patent 382,280, granted on 1 May 1888, claims this method.[1] Tesla showed two small motors to the American Institute of Electrical Engineers in New York in May 1888, and Professor Anthony, who had tested them, reported efficiencies of about 50 and 60 percent.[2] In 1889 Tesla and Albert Schmid reported tests in Pittsburgh of motors up to 10 horsepower at nearly 90 percent efficiency.[2] The alternating-current lighting circuits then built in the United States ran at high frequencies that did not suit the motors, so they had to be redesigned to run on the circuits that already existed.[2]",
+    "takeOff": "The Westinghouse company showed commercial motors of the Tesla system at the Chicago World's Fair in 1893, beside Tesla's own exhibit of rotating-field apparatus.[2]\n\nColumbia Mills in Columbia, South Carolina, believed to be the first textile mill in the United States run by electricity, adopted motors to solve a siting problem.[6] Charles K. Oliver and the engineer Steven Greene of Lockwood, Greene and Company put the mill on a bluff about 600 feet from the Columbia Canal, found it hard to carry power mechanically across the canal, and, encouraged by Sidney B. Paine of General Electric, chose electric transmission; the mill began work on 11 June 1894.[6] Two 500-kilowatt generators at the water-power station sent current at 550 volts to three-phase motors of 65 horsepower each, hung from the ceiling, each driving several short countershafts.[5] This was group drive: one motor turned a short section of shafting for a cluster of machines.[5][10]\n\nAdvocates of electric drive promised to save fuel. Bell argued that motors could do a factory's work with half the steam power needed through shafts and belts, and that lower running costs more than paid for the dearer installation.[5] The 1899 census was the first to count rented electric power separately and found 182,562 horsepower of it.[9]\n\nMost manufacturers held back. The economic historians Paul David and Gavin Wright attribute the slow adoption before the 1920s mainly to the unprofitability of scrapping serviceable mills built around steam and water power; where motors went in, they were often added to the existing shafting.[10] A 1913 handbook from the journal *Machinery* reported that factory owners who had put a separate motor on every machine found it \"a very expensive installation\" and were returning to group drive for light machine-shop work.[8]",
+    "acceleration": "Electric drive spread fastest between 1909 and 1929. The 1939 census, adjusting earlier counts to comparable industries, reported 475,342 horsepower of electric motors in factories in 1899, 4,582,689 in 1909, 15,611,705 in 1919, and 33,844,131 in 1929.[4] Capacity of motors run on purchased current rose from 8,965,406 horsepower in 1919 to 21,793,762 in 1929, while the horsepower of factory steam engines fell from 13,346,169 to 9,157,755.[4] In 1919 steam still supplied 57.7 percent of primary power, but in foundries and machine shops purchased electricity was already the main source.[9] David and Wright put electricity's share of factory power at just over half in 1919 and nearly 80 percent in 1929, helped by utilities that escaped town regulation and by holding companies that financed regional networks.[10]\n\nFor machine shops, the consulting engineer Charles Day wrote in 1911 that motor makers had pushed motor drive just as high-speed tool steel demanded more power and finer speed control, and that most shops needed a mix of individual and group drive, with new machines bought with their own motors.[7] His worked example for choosing a drive weighed building cost and how much a shaft would block the natural light at the machine.[7] The 1913 *Machinery* handbook advised motors on large planers and punches so they could stand under cranes and be placed to suit the routing of the work.[8] In printing, Warren Devine found that unit drive raised productivity further and let small plants mechanize.[12]\n\nDavid and Wright tie the 1920s surge to new plants built around unit drive, with single-story linear layouts, lighter buildings without overhead shafting, and departments that could be changed without stopping the whole plant.[10] Real industrial wages were 50 to 70 percent higher after 1920 than a decade earlier, after war and then legislation cut off mass immigration.[10]",
+    "stabilization": "In the 1920s manufacturers building new plants switched from group drive to unit drive.[10] After three decades in which manufacturing output grew by less than 1 percent a year relative to inputs of capital and labor, total factor productivity in manufacturing grew by more than 5 percent a year between 1919 and 1929, by David and Wright's measure.[10] The ratio of capital to output fell in fifteen of seventeen major industry groups during the 1920s, after rising in every group in 1899 to 1909.[10] Devine concluded that electricity's main effect was not saving energy but letting industry get more output per unit of capital and labor.[11]\n\nTextile mills, which had started with Columbia's ceiling-hung group motors, drew about two-thirds of their horsepower from electric motors by 1923.[6] By 1939 factories held 45,291,319 horsepower of electric motors against 21,239,195 horsepower of prime movers, and the number of steam engines in manufacturing had fallen from 148,001 in 1909 to 42,538.[4] Electric utilities gained a market: factories bought 36.4 billion kilowatt-hours in 1929 and 45.0 billion in 1939.[4]\n\nDavid and Wright argue that the gains came from electricity combined with dearer labor, new hiring standards and lower turnover, not from the motor alone.[10] In 1990 Paul David used the delay between the dynamo and the factory productivity surge to explain why computers had not yet raised measured productivity.[13][10] David and Wright later warned that the resemblance between the two diffusion curves might be coincidence and did not predict when, or whether, computing would produce a similar surge.[10]"
+  },
+  "questionsForPresent": [
+    "Columbia Mills adopted electric motors to solve a site problem, and most factories first bolted motors onto old shafting. When a new technology is first fitted into an existing layout, how would a manager know whether disappointing results come from the technology or from the layout?",
+    "David and Wright credit the 1920s productivity jump partly to higher wages after immigration was restricted. How much of the payoff from a new general-purpose technology depends on conditions, such as labor costs, that its makers do not control?",
+    "If the dynamo-computer analogy may rest on a statistical coincidence, as David and Wright warn, what evidence would show that a present-day technology is in a slow reorganization phase rather than simply delivering small gains?"
+  ],
+  "caution": "The horsepower figures come from the federal census of manufactures and are established, though the 1939 report adjusted earlier totals to drop industries no longer counted, so they differ slightly from the figures first published for 1919.[4][9] The productivity figures and the link between unit drive, single-story plants and the 1920s surge are the interpretation of David and Wright and of Devine, widely accepted in economic history but built on estimates.[10][11] The weight David and Wright give to wages and immigration restriction, against technology, is their argument.[10]",
+  "uncertaintyNotes": "The census counted motor horsepower but did not separate group drive from unit drive or alternating-current induction motors from direct-current motors, so the timing of the switch to unit drive is inferred, not measured.[4] The 1913 *Machinery* handbook reports that machine shops still preferred 230-volt direct current for variable-speed tools, so many factory motors in this period were not Tesla-type induction motors.[8] Bell's claim that motors could halve steam use came from an advocate of electric transmission and describes favorable cases.[5] The record used here does not show how the change affected millwrights, engine tenders or other workers whose jobs depended on shafting and steam plants.",
+  "sources": [
+    {
+      "citation": "Nikola Tesla, \"Electrical Transmission of Power,\" US Patent 382,280, filed March 9, 1888 (division of application filed October 12, 1887), issued May 1, 1888.",
+      "url": "https://patents.google.com/patent/US382280A/en",
+      "note": "Primary source. Tesla's claim to a commutator-free motor driven by alternating currents in independent circuits that shift the magnetic poles progressively, with filing and grant dates."
+    },
+    {
+      "citation": "Thomas Commerford Martin, *The Inventions, Researches and Writings of Nikola Tesla, with Special Reference to His Work in Polyphase Currents and High Potential Lighting* (New York: The Electrical Engineer, 1894), 5–9, 477–479.",
+      "url": "https://archive.org/details/inventionsresear00martiala",
+      "note": "Primary source. Tesla's May 1888 AIEE paper, Anthony's efficiency figures, the 1889 Pittsburgh tests with Albert Schmid, the high-frequency obstacle, and the Westinghouse exhibit of Tesla-system motors at the 1893 World's Fair."
+    },
+    {
+      "citation": "Thomas Commerford Martin and Joseph Wetzler, *The Electric Motor and Its Applications* (New York: W. J. Johnston, 1887), preface.",
+      "url": "https://archive.org/details/electricmotoran00wetzgoog",
+      "note": "Primary source. Report that several thousand electric motors were in operation in the United States by 1887, alongside electric street railways."
+    },
+    {
+      "citation": "US Bureau of the Census, *Sixteenth Census of the United States: 1940. Manufactures: 1939. Power Equipment and Energy Consumption* (Washington, DC: Government Printing Office, 1942), 1, 3.",
+      "url": "https://archive.org/details/sixteenthcensuso1940unse_11",
+      "note": "Primary source. 1869 and 1939 totals of factory horsepower and kinds of prime mover, and Table 1's adjusted series for 1899 to 1939 of electric motor horsepower, purchased-current motors, steam engines, prime movers and purchased kilowatt-hours."
+    },
+    {
+      "citation": "Louis Bell, *Electric Power Transmission: A Practical Treatise for Practical Men*, 5th ed. (New York: McGraw Publishing Co., 1907), 65–67.",
+      "url": "https://archive.org/details/electricpowertra00bellrich",
+      "note": "Primary source. Bell's figures on power lost in factory shafting, his claim that motors could halve steam use, and his description of the Columbia, South Carolina, three-phase mill plant with ceiling-hung 65-horsepower motors driving short countershafts."
+    },
+    {
+      "citation": "US Department of the Interior, Heritage Conservation and Recreation Service, \"Columbia Mills Building,\" National Register of Historic Places Inventory–Nomination Form, Richland County, South Carolina (South Carolina Department of Archives and History, c. 1982).",
+      "url": "http://www.nationalregister.sc.gov/richland/S10817740067/S10817740067.pdf",
+      "note": "Government record drawing on the 1893–1894 company records and *The State* newspaper: the mill's founders, its siting 600 feet from the canal, Sidney B. Paine's role, the start of work on 11 June 1894, ceiling-mounted motors, and the share of textile horsepower from electric motors by 1923."
+    },
+    {
+      "citation": "Charles Day, *Industrial Plants: Their Arrangement and Construction* (New York: The Engineering Magazine, 1911), 183, 192–193, 199, 209.",
+      "url": "https://archive.org/details/cu31924004686782",
+      "note": "Primary source. A consulting engineer's account of motor makers' promotion of motor drive, the mix of individual and group drive, natural light and building cost as factors in choosing a drive, and buying new machines with their own motors."
+    },
+    {
+      "citation": "*Electric Motor Drive for Machine Tools, with a Chapter on Wiring for Motor-Driven Machinery*, Machinery's Reference Book No. 115 (New York: The Industrial Press, 1913), 3, 6, 25, 28–29; the group-drive section is from Harry C. Spillman, *Machinery*, June 1913.",
+      "url": "https://archive.org/details/electricmotordri00newyrich",
+      "note": "Primary source. Owners' retreat from individual to group drive on grounds of cost, the preference for 230-volt direct current in machine shops, and motor drive for machines placed under cranes and along the routing of work."
+    },
+    {
+      "citation": "US Bureau of the Census, *Fourteenth Census of the United States Taken in the Year 1920*, vol. 8, *Manufactures, 1919: General Report and Analytical Tables* (Washington, DC: Government Printing Office, 1923), 121.",
+      "url": "https://www2.census.gov/library/publications/decennial/1920/volume-8/06229683v8ch4.pdf",
+      "note": "Primary source. First census counts of electric motor horsepower (1889) and rented electric power (182,562 horsepower in 1899), steam's 57.7 percent share of primary power in 1919, and purchased electricity as the main power in foundries and machine shops."
+    },
+    {
+      "citation": "Paul A. David and Gavin Wright, \"General Purpose Technologies and Surges in Productivity: Historical Reflections on the Future of the ICT Revolution,\" University of Oxford Discussion Papers in Economic and Social History, no. 31 (September 1999), 3, 6–8, 15, 19.",
+      "url": "https://www.nuffield.ox.ac.uk/economics/history/paper31/a4.pdf",
+      "note": "Scholarly analysis of the post-1919 productivity surge in US manufacturing, the persistence of group drive, the layout and capital savings of unit drive, the role of wages, utilities and immigration restriction, and the limits of the dynamo-computer analogy."
+    },
+    {
+      "citation": "Warren D. Devine Jr., \"From Shafts to Wires: Historical Perspective on Electrification,\" *Journal of Economic History* 43, no. 2 (1983): 347–372, abstract.",
+      "url": "https://doi.org/10.1017/S0022050700029673",
+      "note": "Peer-reviewed article; cited only for its abstract's conclusion that electrification's main effect was greater output per unit of capital and labor rather than energy saving."
+    },
+    {
+      "citation": "Warren D. Devine Jr., *Technological Change and Electrification in the Printing Industry, 1880–1930*, ORAU/IEA-84-8(M) (Oak Ridge, TN: Institute for Energy Analysis, Oak Ridge Associated Universities, 1985), abstract.",
+      "url": "https://www.osti.gov/biblio/6017748",
+      "note": "Research report, cited from its OSTI abstract for printing as an early electrified industry in which unit drive raised productivity and electric power let small plants mechanize."
+    },
+    {
+      "citation": "Paul A. David, \"The Dynamo and the Computer: An Historical Perspective on the Modern Productivity Paradox,\" *American Economic Review* 80, no. 2 (1990): 355–361.",
+      "url": "https://econpapers.repec.org/article/aeaaecrev/v_3a80_3ay_3a1990_3ai_3a2_3ap_3a355-61.htm",
+      "note": "Catalogue record of the paper in which David compared factory electrification with the slow productivity payoff from computers; cited for its title and publication only."
+    }
+  ]
+},
 ];
 
 export function getAllCases(): Case[] {

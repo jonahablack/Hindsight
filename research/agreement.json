@@ -1,0 +1,493 @@
+{
+  "cases": 27,
+  "variables": {
+    "caseStructure": {
+      "bothCoded": 11,
+      "codabilitySplit": 0,
+      "kappa": 0.725
+    },
+    "inventionYear": {
+      "bothCoded": 21,
+      "codabilitySplit": 2,
+      "exact": 0.762,
+      "within5": 0.857
+    },
+    "firstUseYear": {
+      "bothCoded": 23,
+      "codabilitySplit": 2,
+      "exact": 0.783,
+      "within5": 0.913
+    },
+    "takeOffYear": {
+      "bothCoded": 27,
+      "codabilitySplit": 0,
+      "exact": 0.778,
+      "within5": 0.889
+    },
+    "accelerationYear": {
+      "bothCoded": 16,
+      "codabilitySplit": 1,
+      "exact": 0.688,
+      "within5": 0.812
+    },
+    "stabilizationYear": {
+      "bothCoded": 16,
+      "codabilitySplit": 1,
+      "exact": 0.75,
+      "within5": 0.875
+    },
+    "datePrecision": {
+      "bothCoded": 27,
+      "codabilitySplit": 0,
+      "kappa": 0.739
+    },
+    "multipleDiscovery": {
+      "bothCoded": 6,
+      "codabilitySplit": 3,
+      "kappa": 1.0
+    },
+    "independentInventors": {
+      "bothCoded": 13,
+      "codabilitySplit": 0,
+      "exact": 0.923,
+      "within5": 1.0
+    },
+    "priorAttempts": {
+      "bothCoded": 11,
+      "codabilitySplit": 3,
+      "weightedKappa": 0.621
+    },
+    "scientificPrincipleYear": {
+      "bothCoded": 3,
+      "codabilitySplit": 1,
+      "exact": 1.0,
+      "within5": 1.0
+    },
+    "recombination": {
+      "bothCoded": 20,
+      "codabilitySplit": 4,
+      "weightedKappa": 0.649
+    },
+    "enablingConditions": {
+      "bothCoded": 6,
+      "codabilitySplit": 4,
+      "meanJaccard": 0.708
+    },
+    "innovationDrivers": {
+      "bothCoded": 17,
+      "codabilitySplit": 3,
+      "meanJaccard": 0.902
+    },
+    "inventorBackground": {
+      "bothCoded": 10,
+      "codabilitySplit": 0,
+      "kappa": 0.853
+    },
+    "userInnovation": {
+      "bothCoded": 16,
+      "codabilitySplit": 4,
+      "kappa": 0.667
+    },
+    "fundingSource": {
+      "bothCoded": 7,
+      "codabilitySplit": 1,
+      "kappa": 0.806
+    },
+    "knowledgeChannels": {
+      "bothCoded": 13,
+      "codabilitySplit": 2,
+      "meanJaccard": 0.859
+    },
+    "continuedImprovement": {
+      "bothCoded": 23,
+      "codabilitySplit": 3,
+      "weightedKappa": 0.861
+    },
+    "pervasiveness": {
+      "bothCoded": 27,
+      "codabilitySplit": 0,
+      "weightedKappa": 0.836
+    },
+    "spawnedInnovations": {
+      "bothCoded": 12,
+      "codabilitySplit": 6,
+      "weightedKappa": 0.455
+    },
+    "adopterUnit": {
+      "bothCoded": 26,
+      "codabilitySplit": 0,
+      "kappa": 0.849
+    },
+    "novelty": {
+      "bothCoded": 27,
+      "codabilitySplit": 0,
+      "weightedKappa": 0.774
+    },
+    "infrastructureDependence": {
+      "bothCoded": 27,
+      "codabilitySplit": 0,
+      "weightedKappa": 0.896
+    },
+    "adoptionCost": {
+      "bothCoded": 25,
+      "codabilitySplit": 0,
+      "weightedKappa": 0.858
+    },
+    "trialability": {
+      "bothCoded": 27,
+      "codabilitySplit": 0,
+      "weightedKappa": 0.841
+    },
+    "networkEffects": {
+      "bothCoded": 27,
+      "codabilitySplit": 0,
+      "kappa": 0.899
+    },
+    "standardRequired": {
+      "bothCoded": 27,
+      "codabilitySplit": 0,
+      "kappa": 0.886
+    },
+    "laborEffectType": {
+      "bothCoded": 27,
+      "codabilitySplit": 0,
+      "kappa": 0.74
+    },
+    "knowledgeBase": {
+      "bothCoded": 27,
+      "codabilitySplit": 0,
+      "weightedKappa": 0.933
+    },
+    "relativeAdvantage": {
+      "bothCoded": 27,
+      "codabilitySplit": 0,
+      "weightedKappa": 0.926
+    },
+    "compatibility": {
+      "bothCoded": 27,
+      "codabilitySplit": 0,
+      "weightedKappa": 0.902
+    },
+    "complexity": {
+      "bothCoded": 27,
+      "codabilitySplit": 0,
+      "weightedKappa": 0.573
+    },
+    "observability": {
+      "bothCoded": 27,
+      "codabilitySplit": 0,
+      "weightedKappa": 0.87
+    },
+    "originatorType": {
+      "bothCoded": 25,
+      "codabilitySplit": 0,
+      "kappa": 0.925
+    },
+    "originRegion": {
+      "bothCoded": 26,
+      "codabilitySplit": 0,
+      "kappa": 0.951
+    },
+    "regimeAtOrigin": {
+      "bothCoded": 23,
+      "codabilitySplit": 1,
+      "kappa": 0.946
+    },
+    "statePromotionAtOrigin": {
+      "bothCoded": 10,
+      "codabilitySplit": 1,
+      "kappa": 1.0
+    },
+    "legalProtection": {
+      "bothCoded": 8,
+      "codabilitySplit": 3,
+      "kappa": 1.0
+    },
+    "arrivalMode": {
+      "bothCoded": 1,
+      "codabilitySplit": 0,
+      "kappa": null
+    },
+    "transferMode": {
+      "bothCoded": 5,
+      "codabilitySplit": 4,
+      "kappa": 0.5
+    },
+    "transitionPathway": {
+      "bothCoded": 18,
+      "codabilitySplit": 4,
+      "kappa": 0.614
+    },
+    "landscapePressures": {
+      "bothCoded": 13,
+      "codabilitySplit": 6,
+      "meanJaccard": 0.923
+    },
+    "cpcClasses": {
+      "bothCoded": 26,
+      "codabilitySplit": 0,
+      "meanJaccard": 0.821
+    },
+    "isicAdopting": {
+      "bothCoded": 24,
+      "codabilitySplit": 2,
+      "meanJaccard": 0.876
+    },
+    "isicDisplaced": {
+      "bothCoded": 15,
+      "codabilitySplit": 6,
+      "meanJaccard": 0.967
+    },
+    "hiscoDisplaced": {
+      "bothCoded": 15,
+      "codabilitySplit": 5,
+      "meanJaccard": 1.0
+    },
+    "hiscoCreated": {
+      "bothCoded": 8,
+      "codabilitySplit": 4,
+      "meanJaccard": 0.812
+    },
+    "wikidataTechnology": {
+      "bothCoded": 27,
+      "codabilitySplit": 0,
+      "kappa": 0.962
+    },
+    "countryOfOrigin": {
+      "bothCoded": 26,
+      "codabilitySplit": 0,
+      "kappa": 0.958
+    },
+    "countryOfCase": {
+      "bothCoded": 27,
+      "codabilitySplit": 0,
+      "meanJaccard": 0.986
+    },
+    "oppositionPresent": {
+      "bothCoded": 18,
+      "codabilitySplit": 3,
+      "kappa": 1.0
+    },
+    "oppositionIntensity": {
+      "bothCoded": 18,
+      "codabilitySplit": 3,
+      "weightedKappa": 0.813
+    },
+    "opponents": {
+      "bothCoded": 16,
+      "codabilitySplit": 5,
+      "meanJaccard": 0.87
+    },
+    "oppositionGrounds": {
+      "bothCoded": 16,
+      "codabilitySplit": 4,
+      "meanJaccard": 0.87
+    },
+    "oppositionOutcome": {
+      "bothCoded": 15,
+      "codabilitySplit": 1,
+      "kappa": 0.608
+    },
+    "oppositionVindicated": {
+      "bothCoded": 10,
+      "codabilitySplit": 1,
+      "weightedKappa": 0.625
+    },
+    "oppositionForms": {
+      "bothCoded": 18,
+      "codabilitySplit": 3,
+      "meanJaccard": 0.944
+    },
+    "moralFoundations": {
+      "bothCoded": 16,
+      "codabilitySplit": 4,
+      "meanJaccard": 0.823
+    },
+    "advocates": {
+      "bothCoded": 22,
+      "codabilitySplit": 0,
+      "meanJaccard": 0.767
+    },
+    "stateStanceAtTakeOff": {
+      "bothCoded": 15,
+      "codabilitySplit": 2,
+      "weightedKappa": 0.948
+    },
+    "militaryRole": {
+      "bothCoded": 13,
+      "codabilitySplit": 2,
+      "kappa": 1.0
+    },
+    "stateStandardSetting": {
+      "bothCoded": 16,
+      "codabilitySplit": 3,
+      "kappa": 1.0
+    },
+    "publicProvision": {
+      "bothCoded": 16,
+      "codabilitySplit": 2,
+      "kappa": 1.0
+    },
+    "stateInstruments": {
+      "bothCoded": 19,
+      "codabilitySplit": 1,
+      "meanJaccard": 0.956
+    },
+    "technologySpecificLaw": {
+      "bothCoded": 19,
+      "codabilitySplit": 1,
+      "kappa": 0.872
+    },
+    "taxedOrLicensed": {
+      "bothCoded": 15,
+      "codabilitySplit": 2,
+      "kappa": 0.857
+    },
+    "displacedTechnology": {
+      "bothCoded": 17,
+      "codabilitySplit": 5,
+      "kappa": 1.0
+    },
+    "incumbentPersisted": {
+      "bothCoded": 9,
+      "codabilitySplit": 3,
+      "kappa": 1.0
+    },
+    "crossBorderLagYears": {
+      "bothCoded": 3,
+      "codabilitySplit": 3,
+      "exact": 1.0,
+      "within5": 1.0
+    },
+    "reversal": {
+      "bothCoded": 25,
+      "codabilitySplit": 1,
+      "kappa": 1.0
+    },
+    "effectIncumbentEmployment": {
+      "bothCoded": 3,
+      "codabilitySplit": 0,
+      "weightedKappa": 0.0
+    },
+    "effectWages": {
+      "bothCoded": 0,
+      "codabilitySplit": 0,
+      "weightedKappa": null
+    },
+    "effectConsumerAccess": {
+      "bothCoded": 8,
+      "codabilitySplit": 2,
+      "weightedKappa": 1.0
+    },
+    "effectInequality": {
+      "bothCoded": 0,
+      "codabilitySplit": 2,
+      "weightedKappa": null
+    },
+    "gainsDistribution": {
+      "bothCoded": 4,
+      "codabilitySplit": 6,
+      "weightedKappa": 1.0
+    },
+    "effectProductivity": {
+      "bothCoded": 4,
+      "codabilitySplit": 2,
+      "weightedKappa": 0.6
+    },
+    "effectPrices": {
+      "bothCoded": 5,
+      "codabilitySplit": 2,
+      "weightedKappa": 1.0
+    },
+    "effectMarketConcentration": {
+      "bothCoded": 2,
+      "codabilitySplit": 2,
+      "weightedKappa": 1.0
+    },
+    "effectNewIndustries": {
+      "bothCoded": 12,
+      "codabilitySplit": 4,
+      "weightedKappa": 1.0
+    },
+    "effectStateCapacity": {
+      "bothCoded": 8,
+      "codabilitySplit": 1,
+      "weightedKappa": 0.636
+    },
+    "effectPowerCentralization": {
+      "bothCoded": 1,
+      "codabilitySplit": 2,
+      "weightedKappa": null
+    },
+    "effectPoliticalParticipation": {
+      "bothCoded": 1,
+      "codabilitySplit": 2,
+      "weightedKappa": null
+    },
+    "newPoliticalActors": {
+      "bothCoded": 4,
+      "codabilitySplit": 2,
+      "kappa": 1.0
+    },
+    "effectHealth": {
+      "bothCoded": 13,
+      "codabilitySplit": 0,
+      "weightedKappa": 0.789
+    },
+    "effectEnvironment": {
+      "bothCoded": 4,
+      "codabilitySplit": 2,
+      "weightedKappa": 0.0
+    },
+    "effectUrbanization": {
+      "bothCoded": 3,
+      "codabilitySplit": 0,
+      "weightedKappa": 1.0
+    },
+    "effectGenderRoles": {
+      "bothCoded": 1,
+      "codabilitySplit": 1,
+      "weightedKappa": null
+    },
+    "effectSocialMobility": {
+      "bothCoded": 1,
+      "codabilitySplit": 0,
+      "weightedKappa": null
+    },
+    "effectLaborConditions": {
+      "bothCoded": 1,
+      "codabilitySplit": 1,
+      "weightedKappa": null
+    },
+    "effectEducationLiteracy": {
+      "bothCoded": 3,
+      "codabilitySplit": 0,
+      "weightedKappa": 1.0
+    },
+    "effectInformationAccess": {
+      "bothCoded": 3,
+      "codabilitySplit": 1,
+      "weightedKappa": 0.0
+    },
+    "effectTraditionalAuthority": {
+      "bothCoded": 4,
+      "codabilitySplit": 0,
+      "weightedKappa": 1.0
+    },
+    "culturalDomains": {
+      "bothCoded": 13,
+      "codabilitySplit": 0,
+      "meanJaccard": 0.904
+    },
+    "culturalHomogenization": {
+      "bothCoded": 4,
+      "codabilitySplit": 2,
+      "weightedKappa": 1.0
+    },
+    "unforeseenConsequence": {
+      "bothCoded": 14,
+      "codabilitySplit": 6,
+      "kappa": 0.759
+    }
+  }
+}
