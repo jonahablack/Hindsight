@@ -138,7 +138,7 @@ export default function ResearchPage() {
             innovations spread, including cost to adopt, ease of trying it and need for a shared standard.
           </p>
           <p className="mt-3 border-l-2 border-accent pl-4 text-lg text-ink">
-            Are there a few basic kinds of technology, and were the ones people fought over a different kind?
+            Were the technologies people opposed costlier, more complex or more dependent on other people adopting them than the ones nobody opposed?
           </p>
         </section>
 
