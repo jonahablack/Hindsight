@@ -107,9 +107,8 @@ export default function ResearchPage() {
     <div className="mx-auto max-w-3xl px-5 py-10 sm:px-8 sm:py-14">
       <h1 className="font-serif-display text-4xl font-semibold leading-tight text-ink sm:text-5xl">Research</h1>
       <p className="mt-4 border-b border-border-strong pb-8 text-xl leading-relaxed text-ink-muted">
-        Each case in the archive is also coded on the same {nVariables} variables, from when it was invented to who
-        opposed it and what it changed. That makes the archive a dataset as well as a set of stories. This page
-        works through one small example of what the data can be used for.
+        Each case is coded on the same {nVariables} variables, such as the year of invention, who opposed it and
+        what it cost one adopter, so the cases can be compared statistically. This page runs one such comparison.
       </p>
 
       <div className="mt-10 flex flex-col gap-9 leading-relaxed text-ink-muted">
@@ -119,8 +118,8 @@ export default function ResearchPage() {
             Coders read each case and its sources and record values such as the year of invention, whether the
             state funded it, who objected and on what grounds, and how much the technology cost one adopter. Each
             value cites the source it rests on, and a value the sources do not settle is left blank rather than
-            guessed. A random quarter of the cases are coded twice by coders working separately, to check that the
-            rules give the same answer in different hands. {r.nCasesCoded} cases are coded so far, set in{" "}
+            guessed. A random quarter of the cases are coded twice by coders working separately, to measure how
+            often two coders reach the same value. {r.nCasesCoded} cases are coded so far, set in{" "}
             {countries.size} present-day countries and running from Mesopotamian cuneiform to the shipping
             container.
           </p>
@@ -131,14 +130,12 @@ export default function ResearchPage() {
           <p className="mt-2">
             Factor analysis asks whether many measurements are really a few. If cost, complexity and need for
             infrastructure tend to rise and fall together across cases, they may all be signs of one underlying
-            property, and the analysis finds that property and shows how strongly each measurement tracks it. It
-            is a standard first step with a new dataset, because it shows which variables carry separate
-            information and which repeat each other.
+            property. The analysis estimates such properties, called factors, and how strongly each measurement
+            tracks each one.
           </p>
           <p className="mt-3">
             Coders rate every technology on twelve traits, most of them from Everett Rogers&apos;s study of how
-            innovations spread: cost to adopt, ease of trying it, need for a shared standard, and so on. The
-            example asks a simple question of these traits:
+            innovations spread, including cost to adopt, ease of trying it and need for a shared standard.
           </p>
           <p className="mt-3 border-l-2 border-accent pl-4 text-lg text-ink">
             Are there a few basic kinds of technology, and were the ones people fought over a different kind?
@@ -148,15 +145,14 @@ export default function ResearchPage() {
         <section>
           <h2 className={H2}>The result</h2>
           <p className="mt-2">
-            The twelve traits reduce to two dimensions that hold up when the analysis is repeated on resampled
-            data.{" "}
-            {r.nCasesUsed} cases have all twelve traits coded.
+            {r.nCasesUsed} cases have all twelve traits coded. In them the traits reduce to two factors that come
+            out the same when the analysis is repeated on resampled data.
           </p>
           <div className="mt-6">
             <LoadingChart rows={rows} factors={FACTORS} />
             <p className="mt-2 text-sm text-ink-faint">
-              How strongly each trait tracks each dimension, with 95% intervals from 1,000 resamples. Dark marks are
-              the traits that clearly belong to the dimension.
+              How strongly each trait tracks each factor, with 95% intervals from 1,000 resamples. Dark marks: traits
+              with a loading of at least 0.4 whose interval excludes zero.
             </p>
           </div>
           <p className="mt-5">
@@ -175,42 +171,38 @@ export default function ResearchPage() {
         </section>
 
         <section>
-          <h2 className={H2}>What it shows</h2>
+          <h2 className={H2}>Findings</h2>
           <ul className="mt-2 list-disc space-y-2 pl-5">
             <li>
-              Twelve traits carry about two dimensions&apos; worth of information. Analyses that use them can start
-              from heaviness and coordination instead of twelve overlapping variables.
+              Later analyses can use the two factor scores in place of the traits that load on them.
             </li>
             <li>
-              The two dimensions are independent (correlation {num(scoreCorr)}). Alphabets, Braille and the metric
-              system needed coordination but cost little; {list(heavyLone)} were heavy but needed no coordination;
-              canals and railways were both.
+              Heaviness and coordination are uncorrelated ({num(scoreCorr)}). Braille and the metric system score
+              high on coordination and low on heaviness, {list(heavyLone)} the reverse, and the canal and Indian
+              railway cases high on both.
             </li>
             <li>
-              Novelty, the science base, clear advantage and fit with existing practice belong to neither dimension.
-              A technology&apos;s newness, for instance, tells nothing about how heavy it was.
+              Novelty, the science base, clear advantage and fit with existing practice load on neither factor.
             </li>
             <li>
               Opposed technologies were not detectably heavier or more coordination-dependent than unopposed ones
               (average heaviness {num(c1.meanOpposed)} against {num(c1.meanUnopposed)}; a gap this size arises by
-              chance {pct(c1.permutationP)} of the time). Neither dimension predicts how quickly a technology found
-              its first adopters. Opposition, on this evidence, depended on something other than what kind of
-              technology it was.
+              chance {pct(c1.permutationP)} of the time). Neither factor predicts how quickly a technology found
+              its first adopters.
             </li>
           </ul>
           <p className="mt-4">
-            The last point is the weakest. Only {r.opposition.nUnopposed} cases record no opposition, against{" "}
+            The opposition result is the weakest. Only {r.opposition.nUnopposed} cases record no opposition, against{" "}
             {r.opposition.nOpposed} that record some, because the archive began as a collection of contested
             adoptions. The traits are coders&apos; judgments on short scales, the sample leans toward Europe and North
-            America, and {r.nCasesUsed} cases is small for this method. The result will be rerun as more cases are
-            coded.
+            America, and {r.nCasesUsed} cases is a small sample for factor analysis. The analysis will be rerun
+            as more cases are coded.
           </p>
         </section>
 
         <section>
           <h2 className={H2}>Other studies the data supports</h2>
-          <p className="mt-2">Factor analysis is one method. The same codings can answer other kinds of question:</p>
-          <ul className="mt-3 list-disc space-y-2 pl-5">
+          <ul className="mt-2 list-disc space-y-2 pl-5">
             <li>
               <span className="font-semibold text-ink">Timing.</span> Cases date invention, first use and the phases
               of adoption where the sources allow, so survival analysis can ask what shortened the wait between invention and
