@@ -6782,13 +6782,13 @@ export const cases: Case[] = [
   {
   "id": "hypodermic-syringe-pravaz-wood",
   "title": "The Hypodermic Syringe",
-  "subtitle": "Two doctors, in Scotland and France, gave medicine a way straight into the body, and the precision that made it powerful also made addiction easier to sustain.",
+  "subtitle": "In 1853 a Lyon physician built a screw-driven syringe to clot blood in arteries, and an Edinburgh physician used a similar syringe to inject morphine under the skin.",
   "category": "the-body",
   "theme": "medicine-and-surgery",
   "scale": "international-transnational-network",
   "reversibility": "effectively-irreversible",
   "researchStatus": "research-backed-sources-linked",
-  "period": "1853-1870s",
+  "period": "1853-1868",
   "periodStartYear": 1853,
   "geography": "Scotland and France, later worldwide",
   "primaryLocation": {
@@ -6802,7 +6802,7 @@ export const cases: Case[] = [
       "label": "Lyon, France",
       "latitude": 45.764,
       "longitude": 4.8357,
-      "role": "Where Charles Gabriel Pravaz independently developed his own hypodermic syringe in 1853."
+      "role": "Where Charles Gabriel Pravaz tested his screw-piston syringe on a sheep and horses at the veterinary school, reported to the Académie des sciences in January 1853."
     }
   ],
   "course": {
@@ -6858,7 +6858,7 @@ export const cases: Case[] = [
   {
   "id": "bessemer-steel-process",
   "title": "The Bessemer Process",
-  "subtitle": "A public announcement that made steel cheap almost failed for good over an impurity nobody had thought to check for.",
+  "subtitle": "Henry Bessemer's 1856 air-blown converter failed at every licensee's works because their pig iron held phosphorus, and made cheap steel only from low-phosphorus iron until Sidney Gilchrist Thomas's 1877 basic lining.",
   "category": "work-and-materials",
   "theme": "materials-and-chemistry",
   "scale": "civilizational-long-horizon",
@@ -6871,20 +6871,20 @@ export const cases: Case[] = [
     "label": "Sheffield, England, United Kingdom",
     "latitude": 53.3811,
     "longitude": -1.4701,
-    "role": "Center of Bessemer's steelworks and the wider British steel industry that adopted his process."
+    "role": "Henry Bessemer & Co. built its steelworks here in 1858 after Sheffield's steelmakers refused licences; the works was in operation by April 1859."
   },
   "relatedLocations": [
     {
       "label": "Cheltenham, England, United Kingdom",
       "latitude": 51.8994,
       "longitude": -2.0783,
-      "role": "Site of Bessemer's 1856 public announcement of the process to the British Association."
+      "role": "Bessemer read his paper on the process to the Mechanical Section of the British Association here in August 1856."
     },
     {
       "label": "Pittsburgh, Pennsylvania, United States",
       "latitude": 40.4406,
       "longitude": -79.9959,
-      "role": "Became a major center of American Bessemer steel production."
+      "role": "Carnegie Brothers' Edgar Thomson Steel Works at Bessemer station, Allegheny County, made its first blow here on 25 August 1875."
     }
   ],
   "course": {
@@ -6925,33 +6925,33 @@ export const cases: Case[] = [
   {
   "id": "celluloid-first-synthetic-plastic",
   "title": "Celluloid, the First Synthetic Plastic",
-  "subtitle": "A substitute for ivory that its own inventor could not make reliably became, in another man's hands, a material that occasionally exploded at the billiard table.",
+  "subtitle": "Alexander Parkes's Parkesine, offered in 1862 as a cheap replacement for ivory and tortoiseshell, failed commercially by 1868; in Albany, John and Isaiah Hyatt patented celluloid in 1870 and built a factory for it in Newark.",
   "category": "work-and-materials",
   "theme": "materials-and-chemistry",
   "scale": "international-transnational-network",
   "reversibility": "hard-to-reverse",
   "researchStatus": "research-backed-sources-linked",
-  "period": "1856-1870s",
-  "periodStartYear": 1856,
+  "period": "1855-1870s",
+  "periodStartYear": 1855,
   "geography": "England, later United States",
   "primaryLocation": {
     "label": "Birmingham, England, United Kingdom",
     "latitude": 52.4862,
     "longitude": -1.8904,
-    "role": "Alexander Parkes's home city, where he developed Parkesine from 1856."
+    "role": "Alexander Parkes's home city, where he worked on Parkesine from his first patent in 1855."
   },
   "relatedLocations": [
     {
       "label": "Hackney Wick, London, England, United Kingdom",
       "latitude": 51.547,
       "longitude": -0.0253,
-      "role": "Site of the short-lived Parkesine Company factory, 1866-1868."
+      "role": "Where Parkesine was tested in 1865 and where Daniel Spill was based; the Parkesine Company (Limited) was wound up in 1868."
     },
     {
       "label": "Albany, New York, United States",
       "latitude": 42.6526,
       "longitude": -73.7562,
-      "role": "Home of John Wesley Hyatt's Celluloid Manufacturing Company, which made the material commercially viable."
+      "role": "Where John Wesley and Isaiah Hyatt developed celluloid and patented it in 1870, before moving the works to Newark, New Jersey, in 1872-73."
     }
   ],
   "course": {
@@ -7037,13 +7037,13 @@ export const cases: Case[] = [
       "label": "Leipzig, Germany",
       "latitude": 51.3397,
       "longitude": 12.3731,
-      "role": "Wilhelm Wundt's psychology laboratory, where researchers including James McKeen Cattell adapted the tachistoscope into a standard research tool."
+      "role": "Wilhelm Wundt's psychology laboratory, where James McKeen Cattell built a gravity chronometer in the 1880s that exposed printed words for timed reactions."
     },
     {
       "label": "Fort Lee, New Jersey, United States",
       "latitude": 40.8509,
       "longitude": -73.9701,
-      "role": "Site of James Vicary's fabricated 1957 subliminal advertising claim, made using a tachistoscope in a movie theater."
+      "role": "Where James Vicary said in 1957 that he had tested subliminal advertising with a tachistoscope in a movie theater, a claim he never documented."
     }
   ],
   "course": {
@@ -7099,7 +7099,7 @@ export const cases: Case[] = [
   {
   "id": "spectroscope-reading-starlight",
   "title": "The Spectroscope",
-  "subtitle": "A prism and a flame let chemists read the chemical fingerprints of light itself, including light from stars no one could ever touch.",
+  "subtitle": "In 1859 and 1860 Robert Bunsen and Gustav Kirchhoff in Heidelberg used a prism, a gas flame and two small telescopes to identify elements by their spectral lines, found two new metals, and detected sodium in the sun.",
   "category": "knowledge-and-communication",
   "theme": "instruments-and-images",
   "scale": "international-transnational-network",
@@ -7183,7 +7183,7 @@ export const cases: Case[] = [
   {
   "id": "gatling-gun-mechanized-fire",
   "title": "The Gatling Gun",
-  "subtitle": "A hand-cranked, multi-barreled gun promised to let one man do the work of a hundred, and slowly changed what an army needed to win a battle.",
+  "subtitle": "Richard Gatling's hand-cranked six-barrel gun, patented in Indianapolis in 1862, promised to let one man do the battle duty of a hundred; the U.S. Army ordered it only in 1866, after the Civil War had ended.",
   "category": "power-and-order",
   "theme": "war-and-weapons",
   "scale": "national-government",
@@ -7254,7 +7254,7 @@ export const cases: Case[] = [
   {
   "id": "foyn-harpoon-cannon-whaling",
   "title": "The Harpoon Cannon",
-  "subtitle": "A steam catcher boat and an exploding harpoon opened the fastest whales in the ocean to hunting, and set Norway on a path to dominate a global industry.",
+  "subtitle": "Svend Foyn's steam catcher and grenade harpoon let Norwegian whalers kill and land fin and blue whales off Finnmark from 1868, and Norwegian firms carried the method abroad from 1883.",
   "category": "work-and-materials",
   "theme": "farming-and-food-supply",
   "scale": "international-transnational-network",
@@ -7308,7 +7308,7 @@ export const cases: Case[] = [
   {
   "id": "barbed-wire-enclosing-the-plains",
   "title": "Barbed Wire",
-  "subtitle": "A cheap twist of wire and metal barbs let settlers fence the open American plains, closing a frontier that had never before been divided by property lines.",
+  "subtitle": "Joseph Glidden's 1874 patent for twisted wire with locked barbs gave settlers on the treeless Great Plains a cheap fence, and by 1880 makers were selling 80.5 million pounds of barbed wire a year.",
   "category": "work-and-materials",
   "theme": "farming-and-food-supply",
   "scale": "national-government",
@@ -7372,12 +7372,12 @@ export const cases: Case[] = [
   {
   "id": "mechanical-ice-machine-cold-trade",
   "title": "The Mechanical Ice Machine",
-  "subtitle": "A vapor-compression machine could make ice without winter or imported blocks, but persuading people to eat meat kept cold by a mechanism took longer than building it.",
+  "subtitle": "James Harrison's ether vapour-compression machines made ice in Geelong and Sydney from the late 1850s, but the frozen meat he shipped to London on the Norfolk in 1873 spoiled when its cargo tanks leaked.",
   "category": "work-and-materials",
   "theme": "farming-and-food-supply",
   "scale": "city-regional-authority",
   "reversibility": "hard-to-reverse",
-  "researchStatus": "research-backed-sources-linked",
+  "researchStatus": "prototype-verification-in-progress",
   "period": "1850s-1870s",
   "periodStartYear": 1854,
   "geography": "Geelong, Australia, with ambitions to connect Australian meat production to British markets",
@@ -7396,44 +7396,49 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "A vapor-compression refrigeration machine built by Scottish-Australian journalist and inventor James Harrison, who discovered the cooling effect while cleaning metal type with sulphuric ether and noticing the evaporating liquid chilled the metal.[1] He built a working ice-making machine on the Barwon River at Geelong in 1851 and had a commercial version running by 1854, later patented in Australia and Britain.[1]\n\nIt entered a world where ice for cooling food and drinks came from cutting and storing natural winter ice, an industry dependent on cold climates and slow, seasonal supply chains.[2] Breweries and meat packers in warmer regions like Australia had no reliable way to keep products cold outside the winter months.[1]",
-    "takeOff": "Harrison's machines were commercially successful supplying breweries and ice-works, and by 1861 a dozen of his refrigeration systems were operating.[1] He believed the same technology could preserve meat for the months-long sea voyage from Australia to Britain, opening a vast new export trade.[1]\n\nThe ambitious 1873 shipment of frozen meat from Australia to London, meant to prove the concept at commercial scale, failed when Harrison's cooling equipment broke down during the voyage and the cargo had to be thrown overboard.[1] Public and commercial skepticism about the safety and quality of meat preserved by mechanical rather than natural means compounded the setback.[3]",
-    "acceleration": "The 1873 Melbourne Exhibition gold medal, awarded despite the shipping failure earlier that year, marked a turning point where the underlying science of long-term meat freezing was publicly validated even though the commercial shipping problem remained unsolved.[1]\n\nTrust in mechanically preserved food had to be built gradually, through repeated demonstrations, before shippers, buyers, and everyday consumers would treat frozen meat as safe and desirable rather than suspect.[3] Harrison did win a gold medal at the 1873 Melbourne Exhibition for proving that meat kept frozen for months remained edible, an early step in that direction.[1]",
-    "stabilization": "Harrison's failed shipment could not foresee that within a decade or two, refrigerated shipping would succeed using improved technology, eventually creating a global trade in frozen meat between Australia, Argentina, New Zealand, and Britain that reshaped agricultural economies on multiple continents."
+    "predevelopment": "James Harrison, a Scottish-born journalist in Geelong, Victoria, experimented in the 1850s with evaporating ether to produce cold and patented a vapour-compression refrigeration cycle.[1][2] In 1850 he began work on an ice-making scheme, bought land at Rocky Point on the Barwon River, and built his first ice factory there for £1,000.[3] His first Geelong machine failed.[1] Norman Selfe, who later drew Harrison's machines for a Sydney engineering firm, recalled that faulty workmanship delayed Harrison for a year or two after he started in 1855.[4] The Encyclopedia of Australian Science dates the first manufacture of ice in Australia to Harrison's plant in 1854.[2] In London Harrison took out British patent No. 747 (28 March 1856), for producing cold by evaporating volatile liquids in a vacuum, and No. 2,362 (10 September 1857), for an ice-making apparatus with 100 ice moulds driven by a ten-horsepower engine.[3]\n\nBefore such machines, Sydney's ice came by ship from Boston, Massachusetts, and was kept in a large ice house on Circular Quay.[4] The other ways to make ice artificially were evaporating water from shallow trays, as in India, or chemical freezing mixtures such as ice or snow with common salt.[4]",
+    "takeOff": "In London in 1857 Harrison demonstrated a small ice-making machine that worked, and by 1858 a Harrison plant was cooling wort in a brewery.[1] Siebe Brothers, a foundry in Red Lion Court, Holborn, built a large machine for him, which went out to Hobson's Bay on the ship Tricolor when he returned to Australia.[3] On 3 August 1859 Harrison ordered two ether machines from P. N. Russell and Co. of Sydney, and in 1860 he and Russell formed the Sydney Ice Company.[4][2] Selfe recalled that by 1862 machine-made ice was on sale in Sydney and Melbourne and New South Wales had stopped importing Boston ice.[4] Gosney describes Harrison's ether machines as the only mechanical refrigeration systems in commercial use for a wide range of cooling work in the 1860s and early 1870s.[1]\n\nFrom about 1870 Harrison worked on refrigerating ships to export meat.[2] In July 1873 the steamer Norfolk left Sandridge Railway Pier, Melbourne, for London with 20 tons of his frozen mutton and beef.[3] The meat had been frozen on board in two tanks cooled with an ice-and-salt mixture; the tanks leaked, and when the Norfolk reached London in October the meat could not be sold.[3] Accounts often describe a breakdown of Harrison's freezing machinery at sea, but Critchell and Raymond's history of the trade records leaking ice-and-salt tanks.[3] The experiments and the lost cargo used up the profits of Harrison's newspaper and ruined him.[3]",
+    "acceleration": "Before the Norfolk sailed, Harrison tested long storage of frozen meat on land. At Melbourne around 1873 he exhibited his machine, froze sheep carcasses, sides of beef, poultry and fish with it, and served them at a public banquet six months later.[3] He won a gold medal at the 1873 Melbourne Exhibition for showing that meat kept frozen for months stayed edible.[2]\n\nOther inventors ran their own trials in the same years. In Sydney, T. S. Mort and E. D. Nicolle took out patents on absorption machines between 1861 and 1870, and Mort fitted the steamship Northam with a nitrate of ammonia machine.[4] In France, Charles Tellier and Carré were experimenting with frozen meat between 1868 and 1879.[3]",
+    "stabilization": "French and Scottish machines made the first successful voyages. The steamer Paraguay, fitted with a Carré ammonia machine, carried 5,500 frozen mutton carcasses from Argentina to Le Havre, arriving about May 1878.[3] The Strathleven, with a Bell-Coleman compressed-air machine, left Melbourne on 6 December 1879 and reached London on 2 February 1880 with 40 tons of beef and mutton frozen on board; the meat had cost 1½d. to 2d. per lb in Australia and sold at Smithfield Market for more than 4d. per lb.[3] The New Zealand Loan and Mercantile Agency's produce representative found the Strathleven meat sound but doubted how it would keep after thawing and whether it would lose flavour and juices.[3] In December 1881 the sailing ship Dunedin, fitted with Bell-Coleman machinery, began loading New Zealand's first frozen meat cargo at Port Chalmers.[3]"
   },
   "questionsForPresent": [
-    "Harrison proved his technology worked in principle at the very moment his practical demonstration of it failed.[1] How should a society judge a technology when the science checks out but the first real-world attempt does not?",
-    "What does it take for consumers to trust food, or any product, whose safety depends on an unfamiliar mechanical or automated process rather than a familiar, visible one?[3]"
+    "In 1873 Harrison won a gold medal for meat kept frozen for months on land, and in the same year his meat shipment on the Norfolk spoiled at sea.[2][3] How should a society judge a machine that works in a fixed plant but fails at the first attempt at the use its backers care most about?",
+    "In 1880 a London produce agent who found the Strathleven's frozen meat sound still doubted its flavour and keeping quality after thawing.[3] What evidence do buyers need before they trust food whose safety depends on a process they cannot see?"
   ],
-  "caution": "Sources describe Harrison's 1873 shipment failure with some variation in detail; this case reports the core, widely agreed fact that the equipment failed en route and the cargo was lost, without asserting a specific cause beyond mechanical failure.",
-  "uncertaintyNotes": "Some sources credit Ferdinand Carré or other contemporaneous inventors with parallel refrigeration advances in the same period; this case focuses specifically on Harrison's documented Australian work and does not claim he was the sole inventor of mechanical refrigeration.",
+  "caution": "The account of the Norfolk voyage here rests on Critchell and Raymond's 1912 history of the frozen meat trade; the Melbourne newspaper reports of October to December 1873 on the failure were not consulted. Sources give different dates for Harrison's first working machine: 1850 for his first ice factory (Critchell and Raymond), 1854 for the first ice made (Encyclopedia of Australian Science), 1855 for the start of work (Selfe), and 1857 for the first successful machine (Gosney).",
+  "uncertaintyNotes": "The story that Harrison discovered the cooling effect while cleaning type with ether was cut because no acceptable source for it was found. The claim that a dozen Harrison systems were running by 1861 was cut for the same reason. The statement that the Norfolk's cargo was thrown overboard was replaced with what Critchell and Raymond record: the meat was unsaleable when the ship reached London. The claim that public distrust of mechanically frozen meat added to the 1873 setback was cut; the only recorded doubts used here are those of the 1880 Strathleven inspection. The statement that the Melbourne gold medal came after the Norfolk failure was cut because the sources do not date the award against the voyage. Critchell and Raymond say a Bendigo brewery, Glasgow and Co., installed a Harrison refrigerator in 1851, which conflicts with Gosney's 1858 date for the first brewery plant; this account uses Gosney's date. Harrison was not the only inventor in the field: Selfe names Professor Twining of New Haven, who experimented with an ether compression machine at Cleveland, Ohio, about 1855 to 1857, and Critchell and Raymond, citing London Patent Office records, put Carré's British refrigeration patent four years after Harrison's. Gosney's 1993 paper is known here only from its catalogue abstract, and the volume and year of the Engineering Association of New South Wales proceedings containing Selfe's remarks could not be confirmed.",
   "sources": [
     {
-      "citation": "ABC News, \"James Harrison invented Australia's first ice-making machine, but is now forgotten\"",
-      "url": "https://www.abc.net.au/news/2022-04-01/james-harrison-the-inventor-of-the-ice-making-machine/100951092",
-      "note": "Overview of Harrison's invention, commercialization, and the failed 1873 meat shipment."
+      "citation": "W. B. Gosney, \"James Harrison and the Birth of Mechanical Refrigeration,\" Institute of Refrigeration, advance proof, 7 October 1993, 11 pp. Catalogue record and abstract in FRIDOC, International Institute of Refrigeration, record 1994-3937.",
+      "url": "https://iifiir.org/en/fridoc/james-harrison-and-the-birth-of-mechanical-refrigeration-99939",
+      "note": "Abstract supports Harrison's 1850s ether experiments and patented vapour-compression cycle, the failure of his first Geelong machine, the successful London demonstration of 1857, the brewery wort-cooling plant by 1858, and the commercial dominance of Harrison machines in the 1860s and early 1870s."
     },
     {
-      "citation": "Australian Dictionary of Biography, \"Harrison, James\"",
-      "url": "https://adb.anu.edu.au/biography/harrison-james-2165",
-      "note": "Biographical detail on the invention timeline and later career."
+      "citation": "G. J. McCarthy, \"Harrison, James (1816?–1893),\" Encyclopedia of Australian Science and Innovation, University of Melbourne, created 20 October 1993, last modified 4 July 2012.",
+      "url": "https://www.eoas.info/biogs/P000479b.htm",
+      "note": "Supports Harrison's Scottish birth and work as journalist and inventor, the first Australian manufacture of ice at his plant in 1854, the Sydney Ice Company formed with P. N. Russell in 1860, his work on refrigerating ships from about 1870, and the 1873 Melbourne Exhibition gold medal."
     },
     {
-      "citation": "Wikipedia, \"James Harrison (engineer)\"",
-      "url": "https://en.wikipedia.org/wiki/James_Harrison_(engineer)",
-      "note": "Summary of the ether-cooling discovery and patent history."
+      "citation": "James Troubridge Critchell and Joseph Raymond, A History of the Frozen Meat Trade: An Account of the Development and Present Day Methods of Preparation, Transport, and Marketing of Frozen and Chilled Meats, 2nd ed. (London: Constable, 1912), 22–24, 28–41, and appendix of British refrigeration patents.",
+      "url": "https://archive.org/details/historyoffrozenm00crituoft",
+      "note": "Supports the Rocky Point ice factory, Harrison's British patents of 1856 and 1857, the Siebe machine, the Melbourne frozen-meat banquet, the Norfolk voyage and leaking tanks, and the Paraguay, Strathleven and Dunedin shipments."
+    },
+    {
+      "citation": "Norman Selfe, remarks in the discussion on \"Mechanical Refrigeration,\" Minutes of Proceedings of the Engineering Association of New South Wales (Sydney, 1890s), 60–62.",
+      "url": "https://openjournals.library.sydney.edu.au/EANSW/article/view/3182/3730",
+      "note": "Primary source. Recollection by P. N. Russell and Co.'s former chief draughtsman of Harrison's 1855 start and early delays, the 1859 order for two machines, machine-made ice in Sydney and Melbourne by 1862 replacing Boston ice, earlier ice-making methods, and Mort and Nicolle's experiments."
     }
   ]
 },
   {
   "id": "nobel-dynamite-stabilized-power",
   "title": "Dynamite",
-  "subtitle": "Alfred Nobel found a way to make nitroglycerin safe enough to sell, unleashing a controllable explosive power that built infrastructure and, eventually, funded the prize named for the man who worried about his own legacy.",
+  "subtitle": "Alfred Nobel soaked nitroglycerin into kieselguhr, a porous earth, and sold the result as dynamite from 1867; his 1895 will turned the fortune it earned into the Nobel Prizes.",
   "category": "work-and-materials",
   "theme": "materials-and-chemistry",
   "scale": "international-transnational-network",
   "reversibility": "hard-to-reverse",
-  "researchStatus": "research-backed-sources-linked",
+  "researchStatus": "prototype-verification-in-progress",
   "period": "1867-onward",
   "periodStartYear": 1867,
   "geography": "Sweden, spreading rapidly through Europe and North America",
@@ -7445,34 +7450,34 @@ export const cases: Case[] = [
   },
   "relatedLocations": [],
   "course": {
-    "predevelopment": "A stabilized explosive made by mixing liquid nitroglycerin with kieselguhr, a porous silica-rich earth, absorbing the volatile liquid into a solid, shock-resistant material that could still be reliably detonated with heat or percussion.[1] Alfred Nobel patented the invention, which he named dynamite from the Greek word for power, in Great Britain in 1867 and the United States in 1868.[2]\n\nIt entered a construction and mining world still reliant on black powder, a far weaker explosive, or on raw nitroglycerin, a liquid so unstable that it could detonate from simple jostling during transport.[2] Nobel's own nitroglycerin factory had exploded in 1864, killing his younger brother Emil and several other workers, a disaster that drove his search for a safer form.[1][2]",
-    "takeOff": "Dynamite was roughly a thousand times more powerful than black powder yet safe enough to transport and handle reliably, making it immediately valuable for blasting through rock in the construction of roads, railways, tunnels, and canals worldwide.[2] Demand grew quickly once the product proved both powerful and controllable.[1]\n\nPublic anxiety about explosives lingered from the era of unstable raw nitroglycerin, and the same power that built infrastructure was quickly put to use in weapons and warfare, prompting the nickname \"merchant of death\" that first appeared, according to several accounts, in a premature obituary mistakenly published for Nobel instead of his brother.[2]",
-    "acceleration": "The mistaken 1888 obituary, published when a French newspaper confused Alfred Nobel's death with that of his brother and condemned him as a man who had grown rich by finding ways to kill people faster, is widely described as the moment that spurred Nobel to reconsider how he would be remembered, leading eventually to the Nobel Prizes.[2]\n\nMining, quarrying, and civil engineering practices reorganized around dynamite as the standard blasting explosive, and regulations around explosive storage and transport developed as the material spread into everyday industrial use across multiple countries.[2] Nobel himself, reportedly troubled by the destructive reputation attached to his invention, left the bulk of his fortune in his 1895 will to establish the Nobel Prizes.[1]",
-    "stabilization": "Nobel could not have fully anticipated that his invention would be remembered as much for the philanthropic legacy it funded as for the industrial and military power it unleashed, nor how thoroughly explosives derived from his stabilization method would be used in both world wars fought after his death."
+    "predevelopment": "Alfred Nobel had liquid nitroglycerin absorbed by kieselguhr, a porous clay made mostly of silicates that absorbs liquid readily, which made the explosive less dangerous and more practical to use.[1] He chose kieselguhr after trial blasts in German mines with other absorbents, including powdered charcoal, wood shavings, cement and brick dust.[1] His English patent for \"dynamite, or Nobel's safety powder\" is dated 7 May 1867, and his Swedish patent 19 September 1867.[1]\n\nBefore nitroglycerin, black powder was the only explosive in practical blasting use.[1] On 3 September 1864 the nitroglycerin workshop that Alfred and his father Immanuel ran at Heleneborg, near Stockholm, blew up and killed five people, among them Alfred's younger brother Emil.[1]",
+    "takeOff": "Alfred Nobel & Co. began delivering dynamite in large quantities to German mines at the start of 1867.[1] World output rose from 11 tons in 1867 to 1,350 tons in 1872.[1]\n\nA series of nitroglycerin explosions in the mid-1860s led France and Belgium to ban its manufacture and possession, Sweden to ban its transport by a royal decree of 24 July 1868, and most countries to forbid carrying it by rail.[1]",
+    "acceleration": "Ludvig Nobel, Alfred's older brother, died at Cannes on 12 April 1888.[1] Popular accounts say a French newspaper mistook this for Alfred's death and ran an obituary headed \"The merchant of death is dead,\" which drove him to found the prizes; Jonah Sachs, in a 2024 study, concludes that biographers fabricated this story.[2]\n\nOn 27 November 1895, at the Swedish Club in Paris, Nobel signed a will directing that the income from the residue of his estate be divided each year into five prizes, for physics, chemistry, physiology or medicine, literature, and work for peace between nations.[1]",
+    "stabilization": "Nobel died on 10 December 1896, and the executors named in his will, Ragnar Sohlman and Rudolf Lilljequist, took on the work of setting up the prize fund.[1]"
   },
   "questionsForPresent": [
-    "Nobel built a fortune from an invention whose destructive uses troubled him enough to redirect his estate toward prizes for peace and human achievement.[1][2] How often does an inventor's original intent, safer industrial blasting in Nobel's case, get overtaken by uses the inventor did not originally seek out?",
-    "Does reading an account of how you will be remembered, as the premature obituary reportedly did for Nobel, change how present-day inventors or institutions think about a powerful technology's dual uses?"
+    "Nobel patented dynamite for mining and spent his fortune on prizes that include one for peace.[1] When an inventor's money outlives the invention, which of the two do later generations remember?",
+    "The story of the \"merchant of death\" obituary is repeated far more often than it is checked.[2] How should a history of a technology treat an anecdote that cannot be traced to a source?"
   ],
-  "caution": "The premature obituary anecdote is widely repeated but its exact wording and precise causal role in motivating Nobel's will are debated among historians; this case presents it as a commonly cited account rather than a settled fact.",
-  "uncertaintyNotes": "Some sources describe the obituary as appearing in a French newspaper, others are less specific about which publication; this case does not assert a specific outlet given the inconsistency across summaries.",
+  "caution": "No copy of the 1888 \"merchant of death\" obituary has been produced, and Jonah Sachs argues that Nobel's biographers invented it; the case treats it as an unverified story.[2]",
+  "uncertaintyNotes": "The claims that dynamite was about a thousand times more powerful than black powder and that it went at once into roads, railways, tunnels and canals worldwide were cut, because no opened source supported them; the text now names German mines, which Schück and Sohlman document. The derivation of \"dynamite\" from the Greek word for power was cut because no acceptable source for it could be opened in this pass. The sentence about mining and civil engineering reorganising around dynamite and new storage rules was narrowed to the documented bans on nitroglycerin. The claim that Nobel was troubled by his invention's reputation was cut as unsourced. The earlier stabilization paragraph, which speculated about what Nobel could not have anticipated and about the world wars, was replaced with a sourced statement about his will's executors. Schück and Sohlman's biography was authorised by the Nobel Institute and written partly by Nobel's executor, so its account of Nobel's motives is not neutral; it is cited here for dates, events and the text of the will. Nobel's 1868 United States patent was dropped as a source, and with it the patent's claim that the powder burned without exploding when lit in the open; the patent dates now rest on Schück and Sohlman.",
   "sources": [
     {
-      "citation": "Science History Institute, \"Alfred Nobel\"",
-      "url": "https://www.sciencehistory.org/education/scientific-biographies/alfred-nobel/",
-      "note": "Biographical overview of the 1864 factory explosion and dynamite's development."
+      "citation": "Henrik Schück and Ragnar Sohlman, *The Life of Alfred Nobel*, trans. Brian and Beatrix Lunn (London: William Heinemann, 1929), 18, 46–47, 75–76, 82–84, 95–96, 101–103, 236–238, 241–242, 264.",
+      "url": "https://archive.org/details/TheLifeOfAlfredNobel",
+      "note": "Biography authorised by the Nobel Institute, co-written by Nobel's executor and reprinting the 1895 will; supports the 1864 Heleneborg explosion, black powder's earlier role, the choice of kieselguhr, the 7 May 1867 English patent, 1867 deliveries and 1867–1872 output, nitroglycerin bans, Ludvig's death in 1888, the will's terms, date, place and executors, and Nobel's death on 10 December 1896."
     },
     {
-      "citation": "Britannica, \"Alfred Nobel\"",
-      "url": "https://www.britannica.com/biography/Alfred-Nobel",
-      "note": "Patent dates, kieselguhr stabilization method, and the merchant of death nickname."
+      "citation": "Jonah Sachs, \"Between Research and Responsibility: The Invention of Dynamite,\" *Substantia* (2024).",
+      "url": "https://doi.org/10.36253/Substantia-2536",
+      "note": "Peer-reviewed article whose abstract states that the premature-obituary story about Nobel appears to have been fabricated by biographers."
     }
   ]
 },
   {
   "id": "antiseptic-surgery-american-resistance",
   "title": "Antiseptic Surgery Crosses the Atlantic",
-  "subtitle": "Joseph Lister's carbolic acid method cut wound infection in Britain, but American surgeons who trusted their own hands and eyes were slow to believe germs they could not see.",
+  "subtitle": "Joseph Lister's carbolic acid dressings cut amputation deaths in Glasgow; in 1876 Philadelphia's Samuel Gross dismissed them in print, while Boston's Henry Bigelow had been using them since 1874.",
   "category": "the-body",
   "theme": "medicine-and-surgery",
   "scale": "national-government",
@@ -7496,39 +7501,84 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "Joseph Lister's antiseptic surgical method, using carbolic acid on wounds, instruments, and surgical dressings, built on Louis Pasteur's germ theory, which Lister had encountered in 1865.[1] Lister performed his first antiseptic operation that August, and by 1869 had cut mortality in his surgical ward to 15 percent, down sharply from rates common before antiseptic technique.[1]\n\nIt entered a surgical culture on both sides of the Atlantic still largely organized around the idea that wound infection, called \"hospital gangrene\" or attributed to bad air, was an unavoidable hazard of surgery rather than something a surgeon's own practices might cause or prevent.[1][2] American surgery in particular had its own strong traditions and its own leading figures, unpersuaded that invisible organisms explained infection.",
-    "takeOff": "Lister's published results and his direct advocacy, including a lecture tour of American hospitals from Philadelphia to San Francisco, offered surgeons a concrete method, not just a theory, for reducing the deadly infections that followed even successful operations.[1]\n\nReception in the United States was openly hostile in places. Henry Jacob Bigelow, the influential head of surgery at Massachusetts General Hospital, banned Lister's antiseptic system in his wards, dismissed it as \"medical hocus pocus,\" and threatened to fire surgeons who used it anyway.[2] Prominent surgeon Samuel D. Gross likewise rejected the idea that germs caused infection, viewing Lister's elaborate protocols as needless complication rather than progress.[2]",
-    "acceleration": "Bigelow's personal reversal, following Lister's own visit and lecture during his American tour, and the subsequent institutional adoption of antiseptic technique at Massachusetts General Hospital marked the point where American resistance began to give way to acceptance.[2]\n\nIndividual, prominent skeptics had to be won over one at a time, often through personal contact rather than published evidence alone. Bigelow himself eventually reversed his position and became an antiseptic advocate, and with his endorsement Massachusetts General Hospital became the first American hospital to institutionally adopt carbolic acid as a surgical antiseptic.[2]",
-    "stabilization": "Surgeons resisting Lister's method could not see what a germ actually was, since it required trusting an invisible causal agent revealed only by Pasteur's laboratory work, not by anything a surgeon could observe directly on a patient or a soiled apron.[1] The visible badge of an experienced surgeon, a blood- and pus-stained operating coat, had to be recognized as a source of danger rather than a mark of expertise."
+    "predevelopment": "Joseph Lister's 1867 paper in The Lancet credited Louis Pasteur with showing that putrefaction is caused by minute living germs carried in the air, not by oxygen, and described dressing compound fractures with carbolic acid.[1] The first case it reported was James G., aged 11, admitted to Glasgow Royal Infirmary on 12 August 1865 with a compound fracture of the leg.[1] In 1870 Lister reported that deaths after amputation in his wards had fallen from 16 of 35 cases in 1864 and 1866 to 6 of 40 cases in 1867 to 1869, about 15 percent.[2]\n\nLister described his Glasgow wards before 1867 as some of the most unhealthy in the kingdom: of 12 upper-limb amputations there, six patients died, four of pyaemia and one of hospital gangrene.[2] In Philadelphia, Samuel D. Gross of Jefferson Medical College dressed wounds with lint soaked in olive oil, and Addinell Hewson used an \"earth dressing\"; Gross wrote in 1876 that these cleared clots and kept air out of a wound as well as Lister's carbolic acid did.[3]",
+    "takeOff": "In September 1876 Lister attended the International Medical Congress in Philadelphia, over which Gross presided. As president of its surgical section, Lister spent two and a half hours explaining his antiseptic system and another hour answering questions.[4] He then made a short trip west to see the Rocky Mountains, Salt Lake City and San Francisco, returned through Chicago, met Henry Jacob Bigelow and his students in Boston, and in New York opened an abscess before an audience of students and doctors, ending the trip about 12 October.[4]\n\nGross wrote in the centennial volume A Century of American Medicine (1876): \"Little, if any faith, is placed by any enlightened or experienced surgeon on this side of the Atlantic in the so-called carbolic acid treatment of Professor Lister.\"[3] In New York, Robert F. Weir of the New York and Roosevelt Hospitals wrote in late 1877 that American surgeons had only lately begun to try Lister's method. He gave four reasons for the delay: Lister kept changing its details, it was complicated and needed trained assistants, many trials had failed, and, weightiest, surgeons objected to how positively Lister stated the germ theory.[5]",
+    "acceleration": "At Massachusetts General Hospital in Boston, Bigelow's house surgeon H. H. A. Beach dressed two amputations by Lister's method in the autumn of 1865. Both did well, but so did patients with other dressings, and the method was dropped.[6][7] When J. Collins Warren came back from Europe about 1869 with a set of Lister's dressings and offered to use them at the hospital, he was \"coldly informed that the carbolic acid treatment had been discarded.\" Warren later wrote that the city's older surgeons regarded Lister's methods skeptically for most of a decade.[8]\n\nBigelow, Harvard's professor of surgery and a surgeon at Massachusetts General Hospital, began washing wounds in carbolic solution again in 1874, and in 1875 obtained Lister's atomizers and other apparatus from London.[6][7] In a lecture to Harvard's medical class in 1876 he said that after two years of trials in the hospital's wards he had \"accepted the new doctrine with most of its details,\" and he gave Lister the credit for the method.[6] His own chapter in the 1876 volume that carried Gross's dismissal recommended washing wounds with diluted carbolic acid.[9] A 2018 account by William C. Roberts, drawn from Lindsey Fitzharris's book The Butchering Art, says Bigelow banned Lister's system as \"medical hocus pocus,\" threatened to fire surgeons who used it, and came round only after Lister's 1876 visit;[10] Bigelow's own lecture dates his adoption of carbolic dressings to 1874, two years before he met Lister.[6]",
+    "stabilization": "Bigelow told his 1876 class that surgeons took up the antiseptic apparatus with distaste, because \"it flatters neither the vanity nor the scientific sense to exorcise an invisible enemy with something very like a censer,\" and he told them to act as if every particle visible in a sunbeam were noxious.[6] E. H. Bradford demonstrated antiseptic gauze dressing at a meeting of the Suffolk District Medical Society in September 1876, and Massachusetts General Hospital's clinical records for 1877 show the carbolic spray in occasional use, especially for amputations.[8] In 1881 William D. Hodges reported carbolic acid poisoning from dressings in the hospital's east wing, and Beach recommended phenyle (sulpho-naphthol) in its place.[11] Lister used his carbolic spray until 1887, by which time German surgeons had made scrubbing the rule, and abdominal surgery at Massachusetts General Hospital was safe from infection only after Ward E was built and aseptic technique was fully established there in 1888.[8]"
   },
   "questionsForPresent": [
-    "Bigelow's reversal came through personal contact with Lister rather than through reading published mortality statistics alone.[2] Why might direct persuasion from a person change an expert's mind when data by itself does not?",
-    "How long should a skeptical professional community reasonably take to accept a practice with demonstrated results, before that caution starts costing more lives than it saves?[1]"
+    "In 1876 Gross dismissed Lister's method in print, while Bigelow, writing in the same volume, recommended carbolic washes after two years of testing them on his own patients.[3][6][9] How much does testing a method on one's own patients weigh, compared with reading another surgeon's figures?",
+    "Weir gave as one reason for American delay that Lister kept changing the details of his method.[5] When a technique is still being revised by its inventor, how should practitioners decide when to adopt it?"
   ],
-  "caution": "This site already has a separate case on the broader emergence of germ theory and antisepsis through Semmelweis, Pasteur, and Lister together. This case intentionally narrows its focus to the specific, distinct story of American institutional resistance to Lister's method, centered on Bigelow and Massachusetts General Hospital, and should be read as a companion piece rather than a duplicate.",
-  "uncertaintyNotes": "The exact chronology and causal weight of Lister's American tour in changing Bigelow's mind varies somewhat between sources; the sequence here, that personal contact preceded Bigelow's reversal, follows the most detailed account found but should be treated as the general shape of events rather than a precisely dated sequence.",
+  "caution": "Much of the Boston evidence comes from people close to Bigelow or written long after the events: the 1894 memoir was compiled from tributes by his friends and colleagues, including Beach, and Warren wrote his account of the 1869 rejection in 1912.[7][8] Gross claimed to speak for every \"enlightened or experienced surgeon\" in America, but Bigelow's chapter in the same 1876 volume recommended carbolic washes.[3][9]",
+  "uncertaintyNotes": "The 15 percent figure is the death rate after amputation in Lister's Glasgow wards in 1867 to 1869 (6 of 40), not the mortality of his whole ward. No source used here gives the year Lister first read Pasteur, so the text says only that his 1867 paper credited Pasteur. Lister's trip west after the Philadelphia congress is described by his biographer Godlee as a sightseeing expedition; no record of lectures in San Francisco was found, so the text no longer calls it a lecture tour. The story that Bigelow banned Lister's system as \"medical hocus pocus\" and threatened to fire surgeons appears in Roberts (2018), who takes it from Fitzharris's popular book; no source from the 1860s or 1870s confirming it was found, though Warren's recollection confirms that the hospital had discarded carbolic treatment about 1869. The claim that Massachusetts General Hospital was the first American hospital to make institutional use of carbolic acid was cut: only Roberts states it, with no date or source. Warren's return is dated \"about two years\" after 1867 by Myers, so about 1869 is approximate. Bigelow's lecture is dated only to 1876, so it may have been given before or after Lister's October visit, but it describes trials that began in 1874. The statement that surgeons treated a blood-stained operating coat as a mark of expertise was cut because no source for it was found.",
   "sources": [
     {
-      "citation": "PMC (Baylor University Medical Center Proceedings), \"Facts and ideas from anywhere\"",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5914394/",
-      "note": "Detailed account of Bigelow's opposition, his reversal, and Massachusetts General Hospital's institutional adoption."
+      "citation": "Joseph Lister, \"On a New Method of Treating Compound Fracture, Abscess, etc., with Observations on the Conditions of Suppuration,\" The Lancet 89 (1867): 326, 357, 387, 507, and 90 (1867): 95; reprinted in The Collected Papers of Joseph, Baron Lister, vol. 2 (Oxford: Clarendon Press, 1909), 1-3.",
+      "url": "https://archive.org/details/collectedpaperso02listuoft",
+      "note": "Primary source. Lister's credit to Pasteur for showing that airborne germs cause putrefaction, his use of carbolic acid on compound fractures, and Case I, James G., aged 11, admitted to Glasgow Royal Infirmary on 12 August 1865."
     },
     {
-      "citation": "EBSCO Research Starters, \"Joseph Lister Performs First Antiseptic Surgical Operation\"",
-      "url": "https://www.ebsco.com/research-starters/history/joseph-lister-performs-first-antiseptic-surgical-operation/",
-      "note": "Overview of Lister's 1865 operation, germ theory connection, and mortality results."
+      "citation": "Joseph Lister, \"On the Effects of the Antiseptic System of Treatment upon the Salubrity of a Surgical Hospital,\" The Lancet 95 (1870): 4, 40; reprinted in The Collected Papers of Joseph, Baron Lister, vol. 2 (Oxford: Clarendon Press, 1909), 123-136.",
+      "url": "https://archive.org/details/collectedpaperso02listuoft",
+      "note": "Primary source. Lister's description of his Glasgow wards as among the most unhealthy in the kingdom and his amputation figures: 16 deaths in 35 cases before the antiseptic period, 6 in 40 during it, with six of twelve upper-limb amputees dying beforehand, four of pyaemia and one of hospital gangrene (pp. 128-130)."
+    },
+    {
+      "citation": "Samuel D. Gross, \"Surgery,\" in Edward H. Clarke et al., A Century of American Medicine, 1776-1876 (Philadelphia: Henry C. Lea, 1876), 213.",
+      "url": "https://archive.org/details/centuryofamerica00bill",
+      "note": "Primary source. Gross's statement that little if any faith was placed by American surgeons in Lister's carbolic acid treatment, and his preference for Hewson's earth dressing and his own olive-oil lint."
+    },
+    {
+      "citation": "Rickman John Godlee, Lord Lister, 2nd ed. (London: Macmillan, 1918), 390-393.",
+      "url": "https://archive.org/details/cu31924000265201",
+      "note": "Biography by Lister's nephew describing the September 1876 Philadelphia congress presided over by Gross, Lister's two-and-a-half-hour exposition as president of the surgical section (quoting the Boston Medical and Surgical Journal), his trip west, his meeting with Bigelow and his class in Boston, and the New York abscess operation, ending about 12 October."
+    },
+    {
+      "citation": "Robert F. Weir, On the Antiseptic Treatment of Wounds, and Its Results (New York: D. Appleton, 1878), 3; reprinted from the New York Medical Journal, December 1877 and January 1878.",
+      "url": "https://collections.nlm.nih.gov/ocr/nlm:nlmuid-101684527-bk",
+      "note": "Primary source. Weir's statement that American surgeons had only lately given practical attention to Lister's teaching, and his four reasons for their delay, the weightiest being the positiveness of Lister's germ theory."
+    },
+    {
+      "citation": "Henry J. Bigelow, \"The Modern Art of Promoting the Repair of Tissue,\" lecture to the medical class of Harvard University, 1876, Boston Medical and Surgical Journal, June 5, 1879; reprinted in Bigelow, Orthopedic Surgery and Other Medical Papers (Boston: Little, Brown, 1900), 326-332.",
+      "url": "https://archive.org/details/orthopedicsurger00bige",
+      "note": "Primary source. Bigelow's account of Beach's two Lister dressings in autumn 1865, his renewed carbolic trials from 1874, his acceptance of the doctrine after two years, his credit to Lister, the censer remark and the sunbeam instruction."
+    },
+    {
+      "citation": "A Memoir of Henry Jacob Bigelow (Boston: Little, Brown, 1894), 50-52.",
+      "url": "https://archive.org/details/amemoirhenryjac00unkngoog",
+      "note": "Memorial volume compiled from colleagues' tributes, stating that Beach applied the first Lister dressings used at Massachusetts General Hospital in autumn 1865 and that Bigelow obtained Lister's atomizers and apparatus from London in 1875."
+    },
+    {
+      "citation": "Grace Whiting Myers, History of the Massachusetts General Hospital, June, 1872, to December, 1900 (Boston: Griffith-Stillings Press, 1929), 37, 51-54.",
+      "url": "https://archive.org/details/historyofmassach0000grac_m6q5",
+      "note": "Institutional history by the hospital's librarian, quoting J. Collins Warren (Boston Evening Transcript, 13 March 1912) on the hospital's rejection of carbolic treatment and a decade of skepticism, Lister's use of the spray until 1887, Bradford's 1876 gauze demonstration, 1877 clinical records of the spray, and the 1888 establishment of asepsis after Ward E."
+    },
+    {
+      "citation": "Henry J. Bigelow, \"A History of the Discovery of Modern Anaesthesia,\" in Edward H. Clarke et al., A Century of American Medicine, 1776-1876 (Philadelphia: Henry C. Lea, 1876), 111.",
+      "url": "https://archive.org/details/centuryofamerica00bill",
+      "note": "Primary source. Bigelow's 1876 statement that a wound should be washed out with diluted carbolic acid and that the antiseptic method properly bears Lister's name."
+    },
+    {
+      "citation": "William C. Roberts, \"Facts and Ideas from Anywhere,\" Proceedings (Baylor University Medical Center) 31, no. 2 (2018): 257-267.",
+      "url": "https://doi.org/10.1080/08998280.2018.1441481",
+      "note": "Editorial essay, drawn from Fitzharris's The Butchering Art, that states Bigelow banned Lister's system as \"medical hocus pocus,\" threatened to fire surgeons who used it, and came round after Lister's 1876 visit; cited only for what it says."
+    },
+    {
+      "citation": "William D. Hodges, \"Massachusetts General Hospital: Surgical Cases, Antiseptic Treatment; Services of Drs. Bigelow, Hodges and Beach,\" reprinted from The Physician's Magazine 1, no. 3 (Philadelphia, 1886).",
+      "url": "https://archive.org/details/101660870.nlm.nih.gov",
+      "note": "Primary source. Hodges's summary of his 1881 Boston Medical and Surgical Journal report on antiseptic surgery in the hospital's east wing, which recognized carbolic acid poisoning from dressings and, with Beach's remarks, recommended phenyle (sulpho-naphthol) instead."
     }
   ]
 },
   {
   "id": "margaret-knight-paper-bag-machine",
   "title": "Margaret Knight's Paper Bag Machine",
-  "subtitle": "A machine that could fold and glue a flat-bottomed paper bag did the work of thirty people, but its inventor first had to win a legal fight to prove the design was hers at all.",
+  "subtitle": "Margaret Knight designed a machine that cut, folded and pasted flat-bottomed paper bags, then won a Patent Office interference case against Charles Annan, who had patented a bag machine first.",
   "category": "work-and-materials",
   "theme": "factories-and-machines",
   "scale": "local-institution",
   "reversibility": "hard-to-reverse",
-  "researchStatus": "research-backed-sources-linked",
+  "researchStatus": "prototype-verification-in-progress",
   "period": "1867-1871",
   "periodStartYear": 1867,
   "geography": "Springfield, Massachusetts, and Hartford, Connecticut, United States",
@@ -7536,7 +7586,7 @@ export const cases: Case[] = [
     "label": "Springfield, Massachusetts",
     "latitude": 42.1015,
     "longitude": -72.5898,
-    "role": "Where Margaret Knight developed her paper bag machine"
+    "role": "Where Margaret Knight worked at the Columbia Paper Bag Company and began designing her bag machine in 1867"
   },
   "relatedLocations": [
     {
@@ -7547,39 +7597,69 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "A machine, invented by Margaret Knight after she moved to Springfield, Massachusetts and took a job at the Columbia Paper Bag Company, that automatically cut, folded, and glued paper into a flat, square bottom, producing the familiar stand-up paper bag rather than the flimsy envelope-style bags then in common use.[1] She completed the working design in 1868 and had a working iron model built.[1][2]\n\nIt entered a packaging trade that relied on hand-folded, V-bottomed paper bags, which could not stand upright or hold bulk goods well, meaning shopkeepers had comparatively slow, labor-intensive means of bagging goods for customers.[1] It also entered a patent and business world in the 1860s and 1870s where women inventors faced open skepticism about their technical competence.[2]",
-    "takeOff": "One machine using Knight's design could do the folding and gluing work of about thirty people by hand, a dramatic gain in productivity for paper bag manufacturing.[1] The flat-bottomed bag itself proved far more useful for carrying goods than earlier designs.\n\nWhile Knight's iron working model was being built in a machine shop, a machinist named Charles Annan saw the design, copied it, and filed his own patent claim first.[2] In the resulting legal dispute, Annan argued in court that as a woman, Knight could not possibly understand the mechanical complexities of the machine she had herself invented, a claim the patent office ultimately rejected.[2]",
-    "acceleration": "The 1871 patent office ruling in Knight's favor, after the drawn-out dispute with Annan, secured her legal claim to the invention and let her and a business partner found the Eastern Paper Bag Company in Hartford, Connecticut to manufacture bags using her patented machines.[2]\n\nKnight had to assemble diaries, drawings, and witness testimony to prove she had conceived and developed the design herself, a costly and drawn-out legal process before the patent office ruled in her favor in 1871.[2] The episode is often cited as an early, documented instance of a woman successfully defending inventive credit against a male claimant in U.S. patent law.[2]",
-    "stabilization": "Contemporaries who dismissed the idea of a woman capably designing complex industrial machinery could not see that Knight would go on to patent multiple further inventions over her career, nor that flat-bottomed paper bags produced by her basic design would become a global standard still recognizable in stores today."
+    "predevelopment": "In 1867 Margaret Knight moved to Springfield, Massachusetts, and went to work at the Columbia Paper Bag Company, where folding and pasting bags was labor-intensive work.[1] She set out to build a machine that would fold and paste a bag in one process, and made paper and wooden models; her earliest drawing dates from February 1867.[1] Her patent specification, signed in Boston in November 1869, describes a machine that draws a paper tube off a roll over a wooden former, folds a flat \"satchel bottom\" in three steps, pastes it, and cuts each finished bag from the tube.[2]\n\nEarlier bag machines, such as the one Francis Wolle of Bethlehem, Pennsylvania, patented in 1852, folded a cut sheet of paper into a bag closed by a lapped seam along the bottom.[3] The U.S. Patent Office of the late 1860s required a working model with each application, so from July 1868 Knight hired several machinists to help build her patent model.[1]",
+    "takeOff": "Knight's application reached the Patent Office on February 28, 1870. On April 4 the office rejected it because other inventors had already patented some of its claims, several of them Charles F. Annan of Boston, whose bag-machine patent, assigned to B. S. Binney, was dated June 1, 1869.[1][4] Knight knew Annan from the machine shop where her patent model was finished, and he had filed his application on April 3, 1869, well after her first drawings.[1]\n\nOn April 7, 1870, Knight asked the Patent Office to declare an interference, the administrative trial the office held to decide which of two claimants had invented first.[1] Hearings began on June 3, 1870. Knight submitted depositions from witnesses who knew her work, her February 1867 drawing, wooden parts from early prototypes, photographs of the patent model, and flat-bottomed bags made on the machine during development.[1] Annan offered no proof of priority. The argument that Thomas W. Clarke filed for Binney questioned Knight's abilities, accused her of shopping for a machinist who had already built a similar model, and contended that her idea was not perfected until after Annan's.[1]",
+    "acceleration": "The Patent Office decided for Knight on June 25, 1870. Annan appealed on July 20, and on September 3, 1870, the Examiner in Chief gave Knight priority on all the disputed claims.[1] His decision excused the slow progress of her work by citing her \"inexperience in business\" and \"the embarrassments to which her sex subjected Miss Knight.\"[1] The office granted Knight patent 116,842 for the bag machine on July 11, 1871.[2]\n\nIn December 1872 The Woman's Journal reported that Knight was supervising the manufacture of a number of her machines at Chicopee, Massachusetts. The workmen there at first doubted her mechanical ability, and she won them over by working among them daily, catching mistakes and improving the plans.[5] Knight co-founded the Eastern Paper Bag Company in Hartford, Connecticut.[6]",
+    "stabilization": "Knight kept improving the machine. In October 1879, then living in Springfield, she received patent 220,925 for an improved paper-bag machine and assigned it to the Eastern Paper Bag Company.[7] Over her lifetime she received more than twenty patents for a wide range of inventions.[1]"
   },
   "questionsForPresent": [
-    "Knight had to produce personal records and testimony to prove she had invented something she had, in fact, invented, simply because a man claimed otherwise.[2] What kinds of documentation or process changes make it easier, or harder, for the true originator of an idea to get credit for it today?",
-    "How does a legal or institutional system decide, when two competing claims to the same invention appear at nearly the same time, who actually deserves credit?"
+    "Knight won priority with a dated drawing, prototype parts, sample bags and witness depositions.[1] Since 2013 the United States has awarded patents to the first inventor to file rather than the first to invent.[1] What records would help an inventor in Knight's position today?",
+    "When two people claim the same invention, should the patent go to whoever conceived it first or whoever filed first?"
   ],
-  "caution": "Margaret Knight is frequently described in popular sources as \"the first woman to receive a U.S. patent,\" but this claim is not accurate; women had received U.S. patents earlier in the 19th century. This case avoids repeating that specific claim and focuses on the documented Annan dispute instead.",
-  "uncertaintyNotes": "Patent numbers and exact dates for Knight's related paper-bag patents vary slightly across sources (some citing an 1870 paper-feeding patent and an 1871 patent for the bag machine itself); this case reports the 1871 resolution of the Annan dispute as the well-corroborated core event.",
+  "caution": "Popular sources often call Knight the first woman to receive a U.S. patent. Women received U.S. patents decades earlier: Hannah Wilkinson Slater in 1793 or Mary Dixon Kies in 1809, depending on the historian, and 72 U.S. patents were credited to women between 1790 and 1859.[8] Popular accounts also quote Annan as telling the court that a woman could not understand the machine; the National Archives summary of the case file records challenges to her abilities but does not quote that line.[1]",
+  "uncertaintyNotes": "The National Archives at Kansas City ties the interference to patent case file 109,224 and says patent 109,224, issued to Knight on November 15, 1870, awarded her the disputed claims; but printed patent 109,224 is a pneumatic paper-feeder whose specification Knight signed on August 29, 1870, while her bag machine is patent 116,842 of July 11, 1871, so which patent carried the disputed claims is unresolved.[1][9][2] The claim that one machine did the work of thirty people was cut because no primary or scholarly source for it was found. The claims that Knight kept diaries as evidence, that the case was costly, and that it is often cited as a landmark for women inventors were cut as unsourced. The claim that bags made to her basic design became a global standard was cut as unsourced. The Hartford location of the Eastern Paper Bag Company rests on a Lemelson-MIT profile; no period record of the company's founding was found.",
   "sources": [
     {
-      "citation": "Smithsonian Magazine, \"Meet the Female Inventor Behind Mass-Market Paper Bags\"",
-      "url": "https://www.smithsonianmag.com/smithsonian-institution/meet-female-inventor-behind-mass-market-paper-bags-180968469/",
-      "note": "Detailed account of the invention, the Annan patent dispute, and its resolution."
+      "citation": "National Archives at Kansas City, \"Hidden Treasures from the Stacks: Paper Bag Wars,\" newsletter, June 2021, 2–4, describing Margaret Knight v. Charles Annan, Patent Interference Case File no. 272 (National Archives Identifier 563063) and Patent Case File 109,224 (National Archives Identifier 302050), Record Group 241, Records of the Patent and Trademark Office.",
+      "url": "https://www.archives.gov/files/kansas-city/press/newsletter/2021-june.pdf",
+      "note": "Archivists' summary of the interference case file: Knight's 1867 move to Springfield and the Columbia Paper Bag Company, her models and machinists, the 1870 application, rejection, interference request, hearings, evidence, Annan's arguments, the June 25 and September 3, 1870 decisions with the Examiner in Chief's quoted words, the first-to-invent rule, and her more than twenty patents."
     },
     {
-      "citation": "National Inventors Hall of Fame, \"Margaret Knight\"",
-      "url": "https://www.invent.org/inductees/margaret-e-knight",
-      "note": "Biographical summary of the invention and its impact on paper bag manufacturing."
+      "citation": "Margarett E. Knight, \"Improvement in Paper-Bag Machines,\" U.S. Patent 116,842, issued July 11, 1871.",
+      "url": "https://patents.google.com/patent/US116842",
+      "note": "Primary source. Knight's bag-machine patent, with specification signed in Boston on November 9, 1869, describing how the machine forms, folds, pastes and cuts satchel-bottom bags from a paper tube."
     },
     {
-      "citation": "Wikipedia, \"Margaret E. Knight\"",
-      "url": "https://en.wikipedia.org/wiki/Margaret_E._Knight",
-      "note": "Overview of her career, patents, and the Eastern Paper Bag Company."
+      "citation": "Francis Wolle, \"Machine for Making Bags of Paper,\" U.S. Patent 9,355, issued October 26, 1852.",
+      "url": "https://patents.google.com/patent/US9355",
+      "note": "Primary source. An earlier bag machine that folds a cut sheet into a bag closed by a lapped bottom seam."
+    },
+    {
+      "citation": "Charles F. Annan, assignor to B. S. Binney, \"Improvement in Paper-Bag Machines,\" U.S. Patent 90,624, dated June 1, 1869.",
+      "url": "https://patents.google.com/patent/US90624",
+      "note": "Primary source. Annan's bag-machine patent, assigned to Binney, cited against Knight's application."
+    },
+    {
+      "citation": "\"A Lady in a Machine Shop,\" The Woman's Journal (Boston) 3, no. 51 (December 21, 1872): 403.",
+      "url": "https://archive.org/details/sim_the-womans-journal_1872-12-21_3_51",
+      "note": "Primary source. Reports that Knight was supervising the manufacture of her bag machines at Chicopee and that the workmen first doubted her mechanical ability."
+    },
+    {
+      "citation": "Lemelson-MIT Program, \"Margaret Knight,\" Massachusetts Institute of Technology, n.d.",
+      "url": "https://lemelson.mit.edu/resources/margaret-knight",
+      "note": "States that Knight co-founded the Eastern Paper Bag Company in Hartford, Connecticut."
+    },
+    {
+      "citation": "Margaret E. Knight, assignor to the Eastern Paper Bag Company, \"Improvement in Paper-Bag Machines,\" U.S. Patent 220,925, issued October 28, 1879.",
+      "url": "https://patents.google.com/patent/US220925",
+      "note": "Primary source. Knight's 1879 improved bag machine, filed from Springfield and assigned to the Eastern Paper Bag Company."
+    },
+    {
+      "citation": "U.S. Patent and Trademark Office, Office of the Chief Economist, Progress and Potential: A Profile of Women Inventors on U.S. Patents (Alexandria, VA: USPTO, 2019), 1.",
+      "url": "https://www.uspto.gov/sites/default/files/documents/Progress-and-Potential-2019.pdf",
+      "note": "Names Hannah Wilkinson Slater (1793) and Mary Dixon Kies (1809) among candidates for the first U.S. woman patentee and counts 72 patents credited to women from 1790 to 1859."
+    },
+    {
+      "citation": "Margaret E. Knight, \"Improvement in Paper-Feeding Machines,\" U.S. Patent 109,224, issued November 15, 1870.",
+      "url": "https://patents.google.com/patent/US109224",
+      "note": "Primary source. Shows that patent 109,224 is a pneumatic paper-feeder whose specification was signed August 29, 1870."
     }
   ]
 },
   {
   "id": "margarine-oleomargarine-dairy-backlash",
   "title": "Margarine and the dairy industry's backlash",
-  "subtitle": "A cheap butter substitute invented for Napoleon III's army fed nearly a century of tax law, color bans, and courtroom fights meant to keep it out of American kitchens.",
+  "subtitle": "American dairy farmers fought Hippolyte Mège-Mouriès's 1869 butter substitute, developed for the French navy and the poor, with taxes, color bans, and court cases from 1877 to 1967.",
   "category": "the-body",
   "theme": "food-drink-and-drugs",
   "scale": "national-government",
@@ -7592,7 +7672,7 @@ export const cases: Case[] = [
     "label": "Paris, France",
     "latitude": 48.8566,
     "longitude": 2.3522,
-    "role": "Where chemist Hippolyte Mège-Mouriès patented oleomargarine in 1869 for a Napoleon III-sponsored competition to find a cheap, stable fat for the military and the urban poor"
+    "role": "Where chemist Hippolyte Mège-Mouriès patented oleomargarine in 1869 after Napoleon III's government asked for a cheap butter substitute that would keep, for the navy and the poorer classes"
   },
   "relatedLocations": [
     {
@@ -7609,64 +7689,109 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "Oleomargarine, a butter substitute made from beef tallow churned with milk, patented in France in 1869 by chemist Hippolyte Mège-Mouriès after Napoleon III offered a prize for a cheap, stable fat that could feed the army and the urban poor.[1] It reached the United States by the early 1870s and could be made for far less than dairy butter.\n\nIt entered a dairy economy built around butter as both a kitchen staple and a major source of farm income, in a country where tens of thousands of small dairy farms depended on butter prices holding steady.[1][2]",
-    "takeOff": "Margarine's makers and sellers promoted it as a wholesome food that let working families eat something that looked, spread, and cooked like butter at a fraction of the price.\n\nAmerican dairy farmers organized quickly against the new product, arguing it was sold under false pretenses when colored yellow to resemble butter.[2][3] Their trade associations lobbied state legislatures and Congress for decades to tax margarine, require it to be sold uncolored or dyed an unappetizing pink, and in some proposals ban it outright.[3][4]",
-    "acceleration": "Federal color taxes were repealed in 1950, and states dropped their bans one by one over the following years. Wisconsin, the last holdout, did not legalize the sale of colored margarine until 1967, nearly a century after Mège-Mouriès patented the product.[3][4]\n\nCongress passed the Oleomargarine Act in 1886, taxing the product and requiring manufacturers to license and label it as margarine rather than butter.[2] By 1898, 32 of the 45 states had passed their own laws restricting or banning artificially colored margarine, forcing manufacturers to sell it white or ship a packet of yellow dye for the customer to mix in at home.[3][4]",
-    "stabilization": "Dairy advocates framed the fight as protecting consumers from a disguised product. What was less visible at the time was how much of the campaign functioned as economic protection for an established industry against a cheaper competitor, a pattern that would recur whenever a new food technology threatened an existing agricultural interest."
+    "predevelopment": "Hippolyte Mège-Mouriès, a French chemist, patented oleomargarine in France on July 15, 1869, after Napoleon III's government asked for a butter substitute that would cost much less than butter and keep without going rancid, for the navy and the poorer classes.[1][2] Mège-Mouriès made it from beef fat, which he melted at low heat and churned with milk.[1][4] He took out a US patent in December 1873, and by March 1880 thirteen American factories were licensed under his patents and sold the product far below the price of butter, according to Charles F. Chandler, president of New York's Board of Health.[1][3]\n\nSenator Warner Miller of New York told the Senate in 1886 that the dairy interest \"reaches into nearly every farmer's home from one end of the land to the other.\"[4]",
+    "takeOff": "In 1881 the Commercial Manufacturing Company of New York published letters from chemists and physicians calling oleomargarine pure and wholesome, and one, from Professor J. W. S. Arnold of the University of New York, called it \"a blessing for the poor.\"[1] In 1922 the Institute of Margarin Manufacturers was still calling it a wholesome food and \"an economic necessity.\"[13]\n\nDairy farmers called the product a fraud when it was colored yellow and sold as butter, and the National Dairymen's Association drafted the bill that became the federal oleomargarine law.[4] State legislatures passed the first oleomargarine laws between 1877 and 1884. Missouri, New York, Pennsylvania, Maine, Michigan, Minnesota, and Wisconsin banned its manufacture and sale outright, and New Hampshire, Vermont, and South Dakota required it to be colored pink.[5]",
+    "acceleration": "Congress passed the Oleomargarine Act on August 2, 1886, the first federal regulation of a domestic food. It taxed oleomargarine two cents a pound, charged manufacturers $600 a year, wholesalers $480, and retailers $48, and required sales in stamped, branded packages.[7][12] Because the federal tax treated oleomargarine as a lawful article of commerce, the Supreme Court struck down the states' outright bans in 1898, and in *Collins v. New Hampshire* that year it struck down New Hampshire's pink law because its effect was to prohibit sales.[5][6] By January 1901, the Senate Committee on Agriculture and Forestry reported, 32 states with four-fifths of the US population forbade the sale of margarine colored to resemble butter.[8] In 1902 Congress raised the federal tax on artificially colored oleomargarine to 10 cents a pound.[9]\n\nThe Margarine Act of March 16, 1950 repealed the federal oleomargarine taxes from July 1, 1950, but left state color laws in force.[10] Wisconsin, which had banned yellow margarine since 1895, became the last state to repeal its ban, in 1967.[11]",
+    "stabilization": "Dairy advocates said they were protecting consumers from a disguised product, and Miller listed fraud on the public first among his reasons. His third reason was to protect the dairy \"from unjust and fraudulent competition and consequent loss, if not absolute ruin.\"[4] In 1949 the Senate Finance Committee concluded that the 1886 tax \"was primarily designed to achieve certain regulatory effects in the field of competition between oleomargarine and butter.\"[9] Economic historian Ruth Dupré has used interest-group theory to explain why American and Canadian margarine laws were so severe.[12]"
   },
   "questionsForPresent": [
     "Dairy interests used safety and purity arguments to pursue what was substantially a fight over market share. How can a society tell the difference between a genuine safety concern and an economic interest dressed in safety language, in real time rather than in hindsight?",
     "The margarine fight was fought state by state and took nearly a century to resolve. What does that timeline suggest about how long an entrenched economic interest can slow an adjustment to a cheaper substitute, even one with no serious safety problem?"
   ],
-  "caution": "The 1869 invention, the 1886 federal Oleomargarine Act, and the state color laws including Wisconsin's ban lasting until 1967 are well documented. Some figures on the exact number of states with color laws at a given date vary slightly between sources.",
-  "uncertaintyNotes": "This is a prototype case built from the secondary sources below rather than from primary legislative records or dairy industry archives.",
+  "caution": "The 1869 French patent, the 1886 federal act, the 1898 Supreme Court ruling, the 1950 repeal and Wisconsin's 1967 repeal are documented in patents, statutes, court records and Senate reports. The count of 32 states with color laws comes from a 1901 Senate committee report written in support of a higher tax on colored margarine.",
+  "uncertaintyNotes": "The claim that tens of thousands of small dairy farms depended on butter prices was cut because no acceptable source gave a figure; Senator Miller's 1886 statement about the dairy interest replaces it. The count of 32 of 45 states with color laws is now dated January 1901, the date of the Senate report that gives it, rather than 1898. The statement that manufacturers shipped a packet of yellow dye with uncolored margarine was cut because no primary or scholarly source for it was opened. The closing claim that the margarine fight set a pattern for later food technologies was cut as unsourced. Sources disagree on the number of Mège-Mouriès's French patent (86480 or 86489), so the case gives only its date. Dupré's article was checked only at the abstract.",
   "sources": [
     {
-      "citation": "Smithsonian Magazine, \"The 1870s Dairy Lobby Turned Margarine Pink So People Would Buy Butter\"",
-      "url": "https://www.smithsonianmag.com/smart-news/1870s-dairy-lobby-turned-margarine-pink-so-people-would-buy-butter-180963328/",
-      "note": "Overview of the dairy lobby's color-law campaign."
+      "citation": "Félix Boudet, report to the Conseil d'hygiène of the Department of the Seine on M. Mège-Mouriès's artificial butter, trans. Fred. A. Hoadley, *The American Chemist* (April 1874), reprinted with letters from C. F. Chandler (March 27, 1880), J. W. S. Arnold (April 2, 1880) and others in Commercial Manufacturing Company, *A Brief History of the Mège Discovery: Oleomargarine Butter or Butterine* (New York: Commercial Manufacturing Company Consolidated, 1881).",
+      "url": "https://archive.org/details/briefhistoryofm00commrich",
+      "note": "Primary source. Boudet's report says Mège-Mouriès was asked to develop a cheap, keepable butter substitute for the navy and the poorer classes and made it from beef fat; Chandler's letter reports thirteen licensed US factories and a price far below butter's; Arnold calls oleomargarine 'a blessing for the poor.'"
     },
     {
-      "citation": "Science History Institute, \"Stomping the Margarine\"",
-      "url": "https://www.sciencehistory.org/collections/blog/stomping-the-margarine/",
-      "note": "History of margarine's invention and early American reception."
+      "citation": "Hagley Museum and Library, \"This week marks a milestone in food history ....\" Hagley Vault, July 15, 2024.",
+      "url": "https://hagley.org/node/3964",
+      "note": "Supports the July 15, 1869 French patent and the contest Napoleon III launched for a cheap butter substitute for his navy."
     },
     {
-      "citation": "Wikipedia, \"Margarine\"",
-      "url": "https://en.wikipedia.org/wiki/Margarine",
-      "note": "General background, invention date, and regulatory timeline."
+      "citation": "Hippolyte Mège, \"Improvement in Treating Animal Fats,\" US Patent 146,012, issued December 30, 1873.",
+      "url": "https://patents.google.com/patent/US146012A/en",
+      "note": "Primary source. Mège's US patent, filed November 1, 1873, for turning slaughterhouse fats and cream into butter."
     },
     {
-      "citation": "Bunk History, \"When the Government Decided the Spread on Your Toast Should Be Pink\"",
-      "url": "https://www.bunkhistory.org/resources/when-the-government-decided-the-spread-on-your-toast-should-be-pink-essay-zocalo-public-square",
-      "note": "Essay on state color laws and their long repeal timeline."
+      "citation": "Warner Miller, *Butter vs. Oleomargarine: Shall the Small Farmers of America Be Crushed Out by Fraud and Monopoly? A Speech by the Hon. Warner Miller, of New York, Chairman of the Committee on Agriculture and Forestry, in the United States Senate, Saturday, July 17, 1886* (Washington, 1886).",
+      "url": "https://archive.org/details/cu31924073898839",
+      "note": "Primary source. Miller says the National Dairymen's Association's committee drafted the 1886 bill, calls yellow-colored oleomargarine a fraud, and gives protecting the dairy from competition as one of his four reasons."
+    },
+    {
+      "citation": "Edward Wiest, *The Butter Industry in the United States: An Economic Study of Butter and Oleomargarine*, Studies in History, Economics and Public Law 69, no. 2 (New York: Columbia University Press, 1916), 241–243.",
+      "url": "https://archive.org/details/butterindustryin00wiesrich",
+      "note": "Supports the first state laws of 1877–1884, the outright bans in Missouri, New York, Pennsylvania, Maine, Michigan, Minnesota and Wisconsin, and the pink laws of New Hampshire, Vermont and South Dakota."
+    },
+    {
+      "citation": "*Collins v. New Hampshire*, 171 U.S. 30 (1898).",
+      "url": "https://www.law.cornell.edu/supremecourt/text/171/30",
+      "note": "Primary source. On May 23, 1898 the Supreme Court held New Hampshire's requirement that butter substitutes be pink to be a prohibition and struck it down."
+    },
+    {
+      "citation": "An Act Defining Butter, Also Imposing a Tax upon and Regulating the Manufacture, Sale, Importation, and Exportation of Oleomargarine, ch. 840, 24 Stat. 209 (August 2, 1886).",
+      "url": "https://www.govinfo.gov/link/statute/24/209",
+      "note": "Primary source. The 1886 act's definitions, special taxes of $600, $480 and $48, two-cent-per-pound tax, and stamped, branded packages."
+    },
+    {
+      "citation": "US Senate, Committee on Agriculture and Forestry, *Oleomargarine and Other Imitation Dairy Products, Etc.*, S. Rep. No. 2048, 56th Cong., 2d sess. (January 26, 1901), 1–2.",
+      "url": "https://archive.org/details/oleomargarineoth00unit",
+      "note": "Primary source. The committee reports that 32 states with four-fifths of the US population forbade the sale of oleomargarine colored to resemble butter."
+    },
+    {
+      "citation": "US Senate, Committee on Finance, *Repealing the Taxes on Oleomargarine*, S. Rep. No. 309, 81st Cong., 1st sess. (April 28, 1949), 1–2.",
+      "url": "https://www.finance.senate.gov/imo/media/doc/SRpt81-309.pdf",
+      "note": "Primary source. Summarizes the 1886 taxes, the 1902 10-cent tax on colored oleomargarine, and says the 1886 tax was 'primarily designed' to regulate competition between oleomargarine and butter."
+    },
+    {
+      "citation": "An Act to Regulate Oleomargarine, to Repeal Certain Taxes Relating to Oleomargarine, and for Other Purposes, ch. 61, Pub. L. No. 459, 64 Stat. 20 (March 16, 1950).",
+      "url": "https://www.govinfo.gov/link/statute/64/20",
+      "note": "Primary source. Repeals the federal oleomargarine taxes effective July 1, 1950, and leaves state color laws in force."
+    },
+    {
+      "citation": "Kat Latham, \"Oleo Wars,\" featured object record for Jelke Good Luck Oleomargarine Shipping Crate (Object ID 2012.223.1), Wisconsin Historical Society, March 1, 2026.",
+      "url": "https://wisconsinhistory.org/wishistory-stories-updates/jelke-good-luck-oleomargarine-shipping-crate-20122231",
+      "note": "Supports Wisconsin's 1895 ban on yellow margarine and its 1967 repeal, the last in the country."
+    },
+    {
+      "citation": "Ruth Dupré, \"'If It's Yellow, It Must Be Butter': Margarine Regulation in North America Since 1886,\" *Journal of Economic History* 59, no. 2 (1999): 353–371.",
+      "url": "https://doi.org/10.1017/S0022050700022865",
+      "note": "Abstract supports margarine as the first domestic food regulated by the US federal government and the use of interest-group theory to explain why its regulation was so severe."
+    },
+    {
+      "citation": "J. S. Abbott, *Oleomargarine: Its Purity, Wholesomeness and Economic Importance* (Washington, DC: Institute of Margarin Manufacturers, 1922).",
+      "url": "https://archive.org/details/oleomargarineits00abbo",
+      "note": "Primary source. The manufacturers' trade group calls oleomargarine a wholesome foodstuff and an economic necessity sold under 'most stringent and even unfair laws.'"
     }
   ]
 },
   {
   "id": "mccoy-automatic-lubricator-real-mccoy",
   "title": "Elijah McCoy's automatic lubricator",
-  "subtitle": "A formally trained Black engineer, shut out of engineering work by racial discrimination, patented a device that let locomotives oil themselves while running, and gave the language a new phrase for the genuine article.",
+  "subtitle": "Elijah McCoy, a Black mechanic trained in Edinburgh and kept out of engineering jobs by racial discrimination, patented in 1872 an oil cup that fed a locomotive's cylinders while the engine ran.",
   "category": "work-and-materials",
   "theme": "factories-and-machines",
   "scale": "international-transnational-network",
   "reversibility": "effectively-irreversible",
-  "researchStatus": "research-backed-sources-linked",
+  "researchStatus": "prototype-verification-in-progress",
   "period": "1872–1900",
   "periodStartYear": 1872,
   "geography": "Detroit and the Great Lakes region, then railroads and heavy machinery across North America",
   "primaryLocation": {
-    "label": "Detroit, Michigan",
-    "latitude": 42.3314,
-    "longitude": -83.0458,
-    "role": "Where McCoy worked as a fireman and oilman for the Michigan Central Railroad and patented his automatic lubricator in 1872"
+    "label": "Ypsilanti, Michigan",
+    "latitude": 42.2411,
+    "longitude": -83.613,
+    "role": "Where McCoy lived while working as a fireman and oiler for the Michigan Central Railroad, and the home address on his 1872 lubricator patent; he moved to Detroit afterward"
   },
   "relatedLocations": [
     {
       "label": "Colchester, Ontario, Canada",
       "latitude": 42.03,
       "longitude": -82.9,
-      "role": "Where McCoy was born in 1844 to parents who had escaped slavery in Kentucky via the Underground Railroad"
+      "role": "Where McCoy was born in 1843 or 1844 to parents who had escaped slavery in Kentucky via the Underground Railroad"
     },
     {
       "label": "Edinburgh, Scotland",
@@ -7676,49 +7801,64 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "A self-acting lubricating cup, patented by Elijah McCoy in 1872, that used steam pressure to feed oil continuously to a locomotive's moving parts while the engine ran, rather than requiring the engine to be stopped for manual oiling.[1][2]\n\nIt entered a railroad industry that depended on stopping trains at intervals to oil their engines by hand, losing time and money on every trip, inside a labor market where McCoy, trained as a mechanical engineer in Scotland, could only find work as a fireman and oilman because railroads would not hire a Black engineer for engineering work.[2][3]",
-    "takeOff": "McCoy's device promised railroads faster, cheaper operation by eliminating the routine stops needed for manual lubrication, letting locomotives and factory machinery run longer between service.[1]\n\nThere is little direct record of organized resistance to the lubricator itself. The resistance McCoy faced was structural rather than a rejection of his invention: racial discrimination kept him out of formal engineering roles for most of his career even as his device was adopted industry-wide, and a flood of cheaper imitation lubricators followed almost as soon as his version proved itself, competing on his own device's reputation rather than improving on it.[2][3]",
-    "acceleration": "By 1900, McCoy's automatic lubricator or a licensed version of it was standard equipment on almost all railroads in North America, and the phrase 'the real McCoy' had passed into general use to mean the genuine, trustworthy original rather than an imitation.[3][4]\n\nRailroads and other heavy-machinery operators built automatic lubrication into standard locomotive and engine design, and buyers had to learn to distinguish McCoy's patented device and its licensed versions from imitators, giving rise to requests for 'the real McCoy.'[3][4]",
-    "stabilization": "At the time, McCoy's lubricator looked like a narrow mechanical fix for one maintenance problem. It was less visible how completely automatic, continuous lubrication would become assumed practice across industrial machinery generally, or that McCoy, despite holding over 50 patents by the end of his life, would still be remembered first for this one device and the phrase it produced.[3][4]"
+    "predevelopment": "Elijah McCoy of Ypsilanti, Michigan, received U.S. Patent No. 129,843 for an \"Improvement in Lubricators for Steam-Engines\" on July 23, 1872. Steam pressure on a small piston lifted a valve and let oil pass from a cup into the cylinder, and a thumb-screw set the rate of flow.[1] The cup kept oil flowing to the engine without shutting it down.[2]\n\nOn the Michigan Central Railroad, firemen oiled moving parts by hand when trains were stopped.[5][6] McCoy had gone to Edinburgh, Scotland, at 15 to apprentice and study as a mechanical engineer. Back in Michigan, employers would not hire a Black man as an engineer, and the Michigan Central took him on as a fireman and oiler.[4][5][6]",
+    "takeOff": "McCoy's cup let a locomotive run without stopping to be oiled.[2][7] He assigned part of the 1872 patent to S. C. Hamlin of Ypsilanti, and over his career he sold many of his patent rights to others.[1][6]\n\nRacial discrimination had kept McCoy out of engineering work when he returned from Scotland. By 1882 he had settled in Detroit, where he worked as a mechanical consultant.[6]",
+    "acceleration": "McCoy's drip cup spread quickly through the railroad industry.[7] He kept refining it for about 40 years as steam-engine designs changed; the lubricator cup in the collection of The Henry Ford comes from improvements he patented in 1882.[3]\n\nThe National Park Service and other biographies say railroad engineers asked for \"the real McCoy\" by name to avoid inferior copies, and that the phrase came to mean the genuine article.[2][4] The phrase is older than the lubricator. A Scottish poem of 1856 refers to \"the real McKay,\" tied to a distilling company's slogan, and the Canadian Encyclopedia calls a link to McCoy unlikely.[7] The Detroit Historical Society calls the phrase's true origin unknown.[6]",
+    "stabilization": "McCoy's 1872 patent covered one part, an oil cup for a steam cylinder. By the end of his career he had registered more than 50 patents, including a lawn sprinkler and a portable ironing board.[3][6][7] He died at the Eloise infirmary in Michigan on October 10, 1929, having sold many of his patent rights.[6] Museum and government biographies of McCoy still lead with the 1872 lubricator and the phrase \"the real McCoy.\"[3][4]"
   },
   "questionsForPresent": [
-    "McCoy's invention was widely adopted while McCoy himself remained excluded from the engineering profession his invention belonged to. Where does that same gap, between a person's work being trusted and the person being credited or hired, show up today?",
-    "The phrase 'the real McCoy' emerged because imitators tried to profit from a name people had learned to trust. What does that history suggest about how a market eventually decides which version of a widely copied idea to actually trust?"
+    "The Michigan Central Railroad employed McCoy as a fireman and oiler although he had trained as a mechanical engineer in Edinburgh.[4][6] Where do employers today hire qualified people into lower-grade jobs, and what work goes undone as a result?",
+    "Biographies tie \"the real McCoy\" to engineers asking for McCoy's cup, but the phrase was in print in Scotland by 1856.[4][7] Which origin stories for present-day products or slogans survive because they are told often rather than because a record supports them?"
   ],
-  "caution": "McCoy's 1872 patent, his railroad work, and the wide industry adoption of his lubricator by 1900 are well documented. The precise origin and first use of the phrase 'the real McCoy' is disputed among etymologists and treated by most sources as a strong tradition rather than a documented certainty.",
-  "uncertaintyNotes": "This case is built from the secondary and institutional sources below. The phrase's popular link to McCoy specifically, as opposed to other candidate origins historians have proposed, is asserted by museums and inventor organizations but not settled beyond doubt.",
+  "caution": "McCoy's 1872 patent is in the patent record, and his training in Edinburgh and work as a Michigan Central fireman appear in museum, university, government and scholarly accounts, which differ on his birth year (1843 or 1844) and his patent count (more than 50 to almost 70). How far railroads had adopted the lubricator by 1900 rests here on secondary summaries. The phrase \"the real McCoy\" appears in Scottish usage as \"the real McKay\" before McCoy's first patent, and sources disagree on whether his device had any part in its spread.[2][6][7]",
+  "uncertaintyNotes": "The claim that McCoy's lubricator or a licensed version was standard on almost all North American railroads by 1900 rests on an 1899 Michigan Bureau of Labor report that could not be opened in this run, so the case now says only that the cup spread quickly through the railroad industry. The claim that a flood of cheaper imitation lubricators followed was cut, because the only source found for it is an inventors' hall of fame page that repeats the disputed origin story of the phrase. The claim that railroads and machinery makers built automatic lubrication into standard locomotive design was cut for lack of a source. The statement that discrimination kept McCoy out of engineering roles for most of his career was narrowed, because the Detroit Historical Society records him working as a mechanical consultant in Detroit from 1882. No source found records organized opposition to the lubricator itself, and the case makes no claim either way. The 1872 patent gives McCoy's home as Ypsilanti, not Detroit, and the primary location has been changed to match.",
   "sources": [
     {
-      "citation": "The Henry Ford, \"Elijah McCoy's Steam Engine Lubricator\"",
+      "citation": "Elijah McCoy, \"Improvement in Lubricators for Steam-Engines,\" U.S. Patent No. 129,843, issued July 23, 1872.",
+      "url": "https://patents.google.com/patent/US129843A/en",
+      "note": "Primary source. The patent shows McCoy's Ypsilanti residence, the partial assignment to S. C. Hamlin, the date, and the steam-operated valve and thumb-screw feed of the oil cup."
+    },
+    {
+      "citation": "Raymond Gavins, \"McCoy, Elijah J.,\" in *The Cambridge Guide to African American History* (Cambridge: Cambridge University Press, 2016), 181–182.",
+      "url": "https://doi.org/10.1017/CBO9781316216453.197",
+      "note": "Supports (from the publisher's visible summary) that the 1872 cup kept oil flowing without shutting the engine down, and shows the scholarly literature repeating the engineers' request for \"the real McCoy.\""
+    },
+    {
+      "citation": "The Henry Ford, \"Elijah McCoy's Steam Engine Lubricator,\" museum article, The Henry Ford, Dearborn, Michigan.",
       "url": "https://www.thehenryford.org/collections/explore/articles/elijah-mccoy-steam-engine-lubricator",
-      "note": "Museum account of the invention and its mechanism."
+      "note": "Museum account of McCoy's 40 years of refining the lubricator, the 1882 cup in its collection, and his at least 52 patents and design registrations."
     },
     {
-      "citation": "National Inventors Hall of Fame, \"Elijah McCoy\"",
-      "url": "https://www.invent.org/inductees/elijah-mccoy",
-      "note": "Biographical summary and patent record."
-    },
-    {
-      "citation": "National Park Service, \"Elijah McCoy\"",
+      "citation": "National Park Service, \"Elijah McCoy,\" U.S. Department of the Interior.",
       "url": "https://www.nps.gov/people/elijah-mccoy.htm",
-      "note": "Background on McCoy's life, training, and career obstacles."
+      "note": "Supports McCoy's Edinburgh training, his work as a Michigan Central fireman and oilman after racial prejudice blocked engineering work, and the widely told story that railroaders asked for \"the real McCoy\" by name."
     },
     {
-      "citation": "Encyclopedia.com, \"Elijah McCoy\"",
-      "url": "https://www.encyclopedia.com/people/history/historians-miscellaneous-biographies/elijah-mccoy",
-      "note": "Biographical overview and legacy summary."
+      "citation": "University of Edinburgh, \"Elijah McCoy (1844–1929),\" Alumni in History, University of Edinburgh Alumni Services.",
+      "url": "https://alumni.ed.ac.uk/services/notable-alumni/alumni-in-history/elijah-mccoy",
+      "note": "Supports that McCoy went to Scotland at 15 for an apprenticeship and mechanical engineering study, was blocked from engineering work by discrimination, and oiled railway axles by hand as a fireman and oiler."
+    },
+    {
+      "citation": "Detroit Historical Society, \"McCoy, Elijah,\" *Encyclopedia of Detroit*.",
+      "url": "https://detroithistorical.org/learn/encyclopedia-of-detroit/mccoy-elijah",
+      "note": "Supports McCoy's work for the Michigan Central oiling parts when trains stopped, his move to Detroit by 1882 as a mechanical consultant, his sale of patent rights, his 57 patents and later inventions, his death at Eloise on October 10, 1929, and that the phrase's true origin is unknown."
+    },
+    {
+      "citation": "Niko Block, \"Elijah McCoy,\" *The Canadian Encyclopedia* (Historica Canada, 2014; last edited May 2, 2022).",
+      "url": "https://www.thecanadianencyclopedia.ca/en/article/elijah-mccoy",
+      "note": "Reference source for McCoy's birth date (1843 or 1844), the quick spread of the drip cup through the railroad industry, his more than 50 patents, and the 1856 Scottish \"real McKay\" usage that makes a link to McCoy unlikely."
     }
   ]
 },
   {
   "id": "vaseline-chesebrough-petroleum-jelly",
   "title": "Vaseline and the marketing of petroleum jelly",
-  "subtitle": "A chemist who purified 'rod wax' from Pennsylvania oil rigs built a national market for petroleum jelly by burning and cutting his own skin in public and healing it in front of witnesses.",
+  "subtitle": "Robert Chesebrough patented a filtered petroleum residue as 'Vaseline' in 1872 and, according to later accounts, sold it by demonstrating it on injuries he gave himself.",
   "category": "the-body",
   "theme": "appearance-and-care",
   "scale": "individual-household",
   "reversibility": "easily-reversible",
-  "researchStatus": "research-backed-sources-linked",
+  "researchStatus": "prototype-verification-in-progress",
   "period": "1859–1880s",
   "periodStartYear": 1859,
   "geography": "Pennsylvania oil fields, then Brooklyn, New York, and eventually worldwide sale",
@@ -7726,48 +7866,58 @@ export const cases: Case[] = [
     "label": "Brooklyn, New York",
     "latitude": 40.6782,
     "longitude": -73.9442,
-    "role": "Where Robert Chesebrough opened his factory and began manufacturing and marketing Vaseline petroleum jelly starting around 1870"
+    "role": "Where later accounts place the laboratory in which Robert Chesebrough refined oil-well 'rod wax' into Vaseline"
   },
   "relatedLocations": [
     {
       "label": "Titusville, Pennsylvania",
       "latitude": 41.6284,
       "longitude": -79.6764,
-      "role": "Where Chesebrough visited the Pennsylvania oil fields in 1859 and observed drillers using leftover 'rod wax' to treat cuts and burns"
+      "role": "Where later accounts say Chesebrough saw oil workers rubbing 'rod wax' on cuts and burns in 1859"
     }
   ],
   "course": {
-    "predevelopment": "Vaseline, a purified and standardized form of petroleum jelly, developed by chemist Robert Chesebrough after roughly a decade refining the greasy 'rod wax' he had seen oil drillers rubbing on cuts and burns, and brought to market as a branded product starting around 1870.[1][2]\n\nIt entered a home and folk-medicine culture already full of salves, liniments, and patent remedies for cuts and burns, with no existing brand or scientific reputation attached to petroleum byproducts as a healing substance, and considerable public suspicion of anything tied to the new and somewhat disreputable oil industry.[1][3]",
-    "takeOff": "Chesebrough promoted Vaseline as a near-universal healing salve for cuts, burns, chapped skin, and other minor injuries, claiming it sped healing in a way ordinary salves did not.[2][3]\n\nInitial public interest was thin, and Chesebrough's early sales were poor enough that he took to the road himself, burning and cutting his own skin with acid or an open flame in front of live audiences, applying Vaseline, and pointing to his own past scars as proof it worked, since the medical establishment offered no confirmed evidence for the claims he was making.[2][3]",
-    "acceleration": "By 1874, four years after opening his factory, Chesebrough had registered the Vaseline trademark and was reportedly selling a jar a minute across the country, a pace that put the product in enough households that its reputation stopped depending on any single traveling demonstration.[2][3]\n\nChesebrough had to build both a factory and a personal demonstration circuit to create demand where none existed, handing out free samples and relying on word of mouth from people who tried it on ordinary household cuts and burns rather than on any medical endorsement.[2][3]",
-    "stabilization": "Audiences who watched Chesebrough burn and heal his own skin came away persuaded the product worked, without a rigorous account, from Chesebrough or anyone else, of why a petroleum byproduct would speed wound healing. Petroleum jelly's real value turned out to be sealing skin against moisture loss, a benefit compatible with the burn demonstrations without actually confirming the fast-healing claims that sold the audience."
+    "predevelopment": "Robert A. Chesebrough, born in London in 1837 to a New York merchant family, began manufacturing petroleum products in New York in 1858.[1] Later accounts say that in 1859 he visited the oil wells at Titusville, Pennsylvania, where workers rubbed 'rod wax,' a residue that collected on the drilling rods, on cuts and burns, and that he spent about eleven years refining it in a Brooklyn laboratory.[2][3] On June 4, 1872, he received US Patent 127,568 for a product he named 'Vaseline,' made by filtering the heavy residue left after distilling petroleum through bone-black; the patent listed its uses as a leather dressing, a machine lubricant, a hair pomade, and a cream for chapped hands.[4]\n\nChesebrough's company sold Vaseline against two existing remedies: crude petroleum, which settlers had bought as 'Seneca oil' for rheumatism, skin diseases, and coughs but which smelled foul, and the lard-based ointments of the US Pharmacopoeia, which turned rancid.[5][6]",
+    "takeOff": "The Chesebrough Manufacturing Company dated Vaseline's first public sale to 1871.[6] Its pamphlets recommended it for burns, scalds, wounds, chapped skin, and skin disease, and as an ointment base that would not go rancid.[5][6]\n\nAccording to the dermatologist E. Pender, druggists at first would not stock Vaseline, so Chesebrough demonstrated it on injuries he inflicted on himself and gave away free samples, and demand followed.[2]",
+    "acceleration": "The American Institute gave Vaseline a bronze medal in 1874, the Centennial Exhibition in Philadelphia gave it a Grand Medal in 1876, and the Paris Exposition gave it a silver medal in 1878.[5] In 1880 Chesebrough incorporated the business as the Chesebrough Manufacturing Company, with $500,000 in capital and himself as president.[1] By 1885 the company had offices in New York, London, Paris, and Montreal, and by 1895 a depot in Berlin as well.[6][1]\n\nLater accounts repeat a figure of one jar sold per minute but date it differently: Pender to 1874, the pharmacy historian Peter Homan to the late 1880s.[2][3]",
+    "stabilization": "In 1884 the company claimed that Vaseline was used in every hospital in the world and would 'prevent the slightest mark from a burn or bruise' if applied at once.[5]"
   },
   "questionsForPresent": [
-    "Vaseline's early sales rested on dramatic public self-demonstration rather than medical evidence, and the underlying healing claims were never strongly confirmed. What role does dramatic, persuasive demonstration still play in convincing people a new product or tool works, separate from evidence that it does what its demonstration suggests?",
-    "Petroleum jelly turned out to have a real but more modest benefit, sealing skin, than the fast-healing claims that built its market. Where else might a technology's actual value differ from the promise that first won public trust in it?"
+    "Chesebrough reportedly won his first customers by demonstrating Vaseline on his own injuries. How much weight do buyers today give a live demonstration compared with a controlled trial?",
+    "The 1872 patent described Vaseline as a pomade, leather dressing, lubricant, and hand cream; by 1884 the company sold it mainly as a remedy for burns and wounds. What decides which of a new product's possible uses becomes the one the public knows?"
   ],
-  "caution": "Chesebrough's 1859 observation of oil-rig 'rod wax,' his decade of refinement, the 1870 factory, and the self-demonstration marketing campaign are documented across multiple histories. A popular claim that Queen Victoria personally knighted Chesebrough is repeated in some accounts but is not treated as verified here.",
-  "uncertaintyNotes": "This is a prototype case built from the secondary and popular-history sources below rather than from Chesebrough Manufacturing Company's own archives. Petroleum jelly's efficacy for wound healing specifically, as opposed to moisture retention generally, remains only modestly supported by later research, which this case treats as an open rather than settled question.",
+  "caution": "Chesebrough's company pamphlets of 1884 and 1885 describe the discovery as filtration experiments on petroleum in the company's factory and do not mention Titusville, rod wax, or self-demonstrations; those details come from accounts published more than a century later.[2][3][5][6] Pender's 2021 abstract says Queen Victoria knighted Chesebrough in 1883, but Henry Hall's detailed 1895 biography and the company's 1884 London pamphlet do not mention a knighthood, and this case does not treat it as verified.[1][2][5]",
+  "uncertaintyNotes": "The Titusville visit, the rod wax story, and the self-demonstrations rest on two short modern accounts (a 2021 conference abstract and a 2009 pharmacy-history article), not on any source from Chesebrough's lifetime. The claim that he burned and cut himself with acid or an open flame and showed old scars was cut, because the sources reached say only that he demonstrated on self-inflicted injuries. The claim that he opened a factory in 1870 was replaced by the company's own date of 1871 for the first public sale, since no source reached confirms the 1870 factory. The claim that he had registered the Vaseline trademark by 1874 was cut; the 1872 patent names the product Vaseline, and the 1884 pamphlet says the name was then registered as a trademark worldwide. The claim that the public distrusted the oil industry was cut for lack of a source. The jar-a-minute figure is reported with both dates found, 1874 and the late 1880s, because the sources disagree. Hall's 1895 biography dates the patent to 1870; the patent itself is dated June 4, 1872. The earlier statement that petroleum jelly's benefit is only moisture sealing was cut, because no source opened in this pass tests it.",
   "sources": [
     {
-      "citation": "Wikipedia, \"Robert Chesebrough\"",
-      "url": "https://en.wikipedia.org/wiki/Robert_Chesebrough",
-      "note": "Biographical overview and product history."
+      "citation": "Henry Hall, ed., \"Robert Augustus Chesebrough,\" in *America's Successful Men of Affairs: An Encyclopedia of Contemporaneous Biography*, vol. 1, *The City of New York* (New York: New York Tribune, 1895), 137–140.",
+      "url": "https://archive.org/details/cu31924072688090/page/137/mode/1up",
+      "note": "Primary source. Contemporary biography giving Chesebrough's 1837 London birth, his start in petroleum manufacturing in 1858, the 1880 incorporation with $500,000 capital, and branch offices including Berlin; it mentions no knighthood."
     },
     {
-      "citation": "British Journal of Dermatology, \"Mr Chesebrough's Wonder Jelly! A history of petrolatum and the skin\"",
-      "url": "https://onlinelibrary.wiley.com/doi/10.1111/bjd.20340",
-      "note": "Academic history of petrolatum's development and dermatological use."
+      "citation": "E. Pender, \"H07: Mr Chesebrough's Wonder Jelly! A History of Petrolatum and the Skin,\" *British Journal of Dermatology* 185, suppl. 1 (2021): 163–164, https://doi.org/10.1111/bjd.20340.",
+      "url": "https://academic.oup.com/bjd/article/185/S1/163/6599646",
+      "note": "Conference abstract giving the 1859 Titusville rod wax story, the eleven years of refining in Brooklyn, the self-demonstrations and free samples, the jar-a-minute figure dated to 1874, and the knighthood claim."
     },
     {
-      "citation": "Journal of the American Academy of Dermatology, \"The power of grease\"",
-      "url": "https://www.jaad.org/article/S0190-9622(11)01375-2/fulltext",
-      "note": "Medical-history account of petroleum jelly's discovery and marketing."
+      "citation": "Peter G. Homan, \"Vaseline: From Trademark Word to English Noun,\" *Pharmacy History Australia* 5, no. 37 (November 2009): 34.",
+      "url": "https://www.psa.org.au/wp-content/uploads/flipbook/13/files/basic-html/page34.html",
+      "note": "Pharmacy-history article describing oil workers using rod wax on cuts and burns and dating the jar-a-minute sales figure to the late 1880s."
     },
     {
-      "citation": "Wikipedia, \"Chesebrough Manufacturing Company\"",
-      "url": "https://en.wikipedia.org/wiki/Chesebrough_Manufacturing_Company",
-      "note": "History of the company and its products."
+      "citation": "Robert A. Chesebrough, \"Improvement in Products from Petroleum,\" US Patent 127,568, issued June 4, 1872.",
+      "url": "https://patents.google.com/patent/US127568A/en",
+      "note": "Primary source. The patent naming Vaseline, describing its manufacture by filtering petroleum residuum through bone-black, and listing its uses."
+    },
+    {
+      "citation": "Chesebrough Manufacturing Company, *Petroleum: Its Origin, Uses, and Future Development; A Highly Interesting Sketch* (London: Chesebrough Manufacturing Co., 1884), 1–6.",
+      "url": "https://archive.org/details/b30470213",
+      "note": "Primary source. The company's own account of Seneca oil, Chesebrough's filtration experiments, the Vaseline trademark, hospital and household uses, and its medals of 1874–1882."
+    },
+    {
+      "citation": "Chesebrough Manufacturing Company, *Vaseline: Its History, Uses and Therapeutical Value; Also, as a Base in Officinal (U.S.P.) and Other Formulas* (New York: Chesebrough Manufacturing Company, 1885), 1–4.",
+      "url": "https://archive.org/details/101221815.nlm.nih.gov",
+      "note": "Primary source. Company pamphlet dating Vaseline's public introduction to 1871, describing it as a non-rancid ointment base for wounds and burns, and listing its New York, London, Paris, and Montreal offices."
     }
   ]
 },

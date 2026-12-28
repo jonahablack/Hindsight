@@ -6177,6 +6177,862 @@
       "Whether the technology's original purpose is known only from modern reconstruction of archaeological finds."
     ]
   },
+  "barbed-wire-enclosing-the-plains": {
+    "codebookVersion": "0.2.4",
+    "coder": "A",
+    "variables": {
+      "caseStructure": {
+        "value": "single-transition",
+        "confidence": "high",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "The narrative follows Glidden's barbed wire from DeKalb, Illinois into use on the US plains, chiefly Texas."
+      },
+      "inventionYear": {
+        "value": 1873,
+        "confidence": "high",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Glidden filed his patent application on October 27, 1873 (patent); Webb p. 298 says he made his first barbed wire in 1873. Ten earlier spiked or barbed fence patents (Dabb 1867 onward) are prior attempts: the company history Webb quotes calls Glidden's the first practical form."
+      },
+      "firstUseYear": {
+        "value": 1874,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Webb p. 298: Glidden 'sold the first piece in 1874'; the sales table (p. 309) records 10,000 pounds made and sold in 1874."
+      },
+      "takeOffYear": {
+        "value": 1874,
+        "confidence": "medium",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "First sales in 1874 (Webb pp. 298, 309); railroads and ranchers were early customers (Dingus). Cattlemen's opposition 'at first' is undated in the narrative."
+      },
+      "accelerationYear": {
+        "value": 1876,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Sales of all barbed wire rose from 10,000 pounds in 1874 to 2,840,000 in 1876 and 80,500,000 in 1880 (Webb p. 309); 1876 is the first dated evidence of rapid growth in use. Setting: US plains market, Texas foremost."
+      },
+      "stabilizationYear": {
+        "value": 1884,
+        "confidence": "low",
+        "sources": [
+          6,
+          2
+        ],
+        "note": "By fall 1883 fences stood (and were cut) in more than half of Texas counties, and the January 1884 special session made fence cutting a felony and required gates where fences crossed public roads, treating wire fencing as an established, regulated practice in Texas; the narrative's stabilization paragraph gives no date."
+      },
+      "datePrecision": {
+        "value": "exact",
+        "confidence": "high",
+        "sources": [
+          1,
+          2,
+          6
+        ],
+        "note": "All coded years are documented to the year or day."
+      },
+      "multipleDiscovery": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Jacob Haish of DeKalb filed his own barbed-wire application on June 17, 1874, which stayed in conflict with Glidden's at the Patent Office for years; Webb pp. 306–307 accepts Haish's claim to an independent conception. The narrative tells Haish only as a rival claim (rule 19)."
+      },
+      "independentInventors": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Glidden and Jacob Haish (application June 17, 1874), the only rival the narrative describes; the ten earlier patents are counted as prior attempts."
+      },
+      "priorAttempts": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Ten earlier US patents covered barbed or spiked fences, starting with A. Dabb of Elizabethport, NJ, April 2, 1867 (Webb p. 300 n. 3); the company history called Glidden's the first practical form, so the earlier ones met the goal only in part. All were in the US."
+      },
+      "scientificPrincipleYear": {
+        "value": null,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Craft device of wire and barbs; no source names a scientific principle."
+      },
+      "recombination": {
+        "value": 2,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "Glidden combined existing elements (smooth fence wire, wire barbs, twisting two strands as Kelly had suggested in 1868, Webb p. 301) so that the twist locks each barb; no new principle."
+      },
+      "enablingConditions": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "Webb p. 296 says only that barbed wire would have been impossible without the Industrial Revolution; no source names a specific prior condition in the codebook's list."
+      },
+      "innovationDrivers": {
+        "value": [
+          "demand-pull",
+          "input-cost"
+        ],
+        "confidence": "medium",
+        "sources": [
+          1,
+          2,
+          4
+        ],
+        "note": "Glidden's patent aims to stop cattle breaking through wire fences; Webb pp. 281–296 and the National Archives guide describe the need for fencing on the treeless plains where lumber was scarce and wooden fences costly."
+      },
+      "inventorBackground": {
+        "value": "craft-practitioner",
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "Glidden was a DeKalb farmer (Webb p. 298) who built his own fences; Webb p. 296 says barbed wire was invented by practical farmers facing the need to restrain stock. No value names a farmer-user exactly."
+      },
+      "userInnovation": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Glidden, a farmer and fence user, made the first wire himself in his kitchen and barn (Webb pp. 304–306); Webb p. 296 says it was invented by practical farmers who needed it."
+      },
+      "fundingSource": {
+        "value": "personal",
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Glidden made the first wire on his own farm with a farm hand, a grindstone and a coffee mill adapted by a blacksmith (Webb pp. 304–306); the Ellwood partnership came after, in 1874."
+      },
+      "knowledgeChannels": {
+        "value": [
+          "trade-fair-exhibition"
+        ],
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "Ellwood's account (Webb p. 299) says Glidden got the idea from H. M. Rose's spiked wooden strip exhibited at the 1873 DeKalb county fair; Webb also gives a competing story (barbs to protect Mrs. Glidden's flower beds)."
+      },
+      "continuedImprovement": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "The narrative does not narrate improvement after first use; Webb's Putnam machine and price falls are events the narrative does not narrate (rule 4)."
+      },
+      "pervasiveness": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "It served one function, enclosing land and restraining livestock, for farms, ranches and railroads."
+      },
+      "spawnedInnovations": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "No case source surveys later inventions it made possible; post-Glidden barbed-wire patents (Webb p. 302) are rival versions."
+      },
+      "adopterUnit": {
+        "value": "farm",
+        "confidence": "medium",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "Ranchers and farmers fenced their land (Dingus; Webb pp. 313–316); railroads were also early customers (Dingus)."
+      },
+      "novelty": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "A new kind of fence for the existing task of keeping stock in or out."
+      },
+      "infrastructureDependence": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Users bought factory-made wire from manufacturers and dealers (Webb pp. 307–311)."
+      },
+      "adoptionCost": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "Dingus says it cost little in treeless country; Webb p. 307 gives 18 cents a pound, about 20 cents a rod, so one farm could fence its land."
+      },
+      "trialability": {
+        "value": 2,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "A buyer could fence one field or pasture with a few spools and stop there; Webb p. 311 describes a merchant fencing one roadside lot to prove it."
+      },
+      "networkEffects": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "A fence works for its owner whatever neighbours use."
+      },
+      "standardRequired": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "No common standard was needed for a fence to work."
+      },
+      "laborEffectType": {
+        "value": "augments",
+        "confidence": "low",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "Farmers and ranchers could fence more land faster and cheaper than with rails ('went up easily', Dingus); no source says the wire was used in place of a group of workers. The end of the long drive is coded in effectIncumbentEmployment."
+      },
+      "knowledgeBase": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Developed by trial and error with a grindstone and coffee mill (Webb pp. 304–306)."
+      },
+      "relativeAdvantage": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "Ranchers valued it for low cost, durability and easy erection (Dingus); sales grew from 10,000 to 80.5 million pounds in six years (Webb p. 309); cattlemen at first opposed it."
+      },
+      "compatibility": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Fit farmers' need to fence crops but conflicted with cattlemen's open-range practice (Webb pp. 282, 313)."
+      },
+      "complexity": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          3,
+          2
+        ],
+        "note": "Dingus: easy to install; Webb p. 312 n.: stretched with a wagon wheel and stapled to posts."
+      },
+      "observability": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Fences stood across open country and along public roads; a Texas merchant's roadside fence drew crowds (Webb p. 311)."
+      },
+      "originatorType": {
+        "value": "independent-individual",
+        "confidence": "high",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Joseph F. Glidden, a DeKalb farmer, working alone with a farm hand."
+      },
+      "originRegion": {
+        "value": "north-america",
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "DeKalb, Illinois (patent); English Wikipedia 'Joseph Glidden' places him in DeKalb, Illinois, USA, and 'United States' says the country is primarily located in North America."
+      },
+      "regimeAtOrigin": {
+        "value": "republic-representative",
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "English Wikipedia 'United States' (opened): 'a federal republic', with a constitutional republic of separated branches; the patent places the invention in Illinois in 1873."
+      },
+      "statePromotionAtOrigin": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "Webb pp. 298–306 describes the origin in detail (farm, kitchen, barn, patent applications) and reports no prize, grant or commission; the patent is not promotion (rule 10)."
+      },
+      "legalProtection": {
+        "value": "patent",
+        "confidence": "high",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "US Patent 157,124, granted November 24, 1874; Haish's interfering application kept the claims in conflict for years (rule 12)."
+      },
+      "arrivalMode": {
+        "value": null,
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "Invented in the case's place (DeKalb, Illinois, USA)."
+      },
+      "transferMode": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "The narrative does not narrate the wire leaving the United States (rule 8)."
+      },
+      "transitionPathway": {
+        "value": "reconfiguration",
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "Wire was first added to existing ranching and farming, then changed ranching from within: it ended the long drive and made fenced stock farming with blooded stock the main occupation (Webb pp. 313–314); cattlemen adapted rather than disappeared."
+      },
+      "landscapePressures": {
+        "value": [
+          "demographic-change"
+        ],
+        "confidence": "low",
+        "sources": [
+          2,
+          5
+        ],
+        "note": "Webb p. 281 ties the fencing need to the West 'filling up at a rapid rate' in the 1870s under the Homestead Act's offer of land to settlers."
+      },
+      "cpcClasses": {
+        "value": [
+          "E04H"
+        ],
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "E04H 'Buildings or like structures for particular purposes; swimming or splash baths or pools; masts; fencing; tents or canopies, in general'; group E04H 17/04 'characterised by the use of specially adapted wire, e.g. barbed wire', E04H 17/045 'Barbed wire or toothed strip' (USPTO CPC schedule)."
+      },
+      "isicAdopting": {
+        "value": [
+          "01",
+          "49"
+        ],
+        "confidence": "medium",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "01 'Crop and animal production, hunting and related service activities' (farmers and ranchers); 49 'Land transport and transport via pipelines' (railroads as early customers, Dingus). Titles from the UNSD ISIC Rev. 4 structure file."
+      },
+      "isicDisplaced": {
+        "value": [
+          "01"
+        ],
+        "confidence": "low",
+        "sources": [
+          2,
+          4
+        ],
+        "note": "01 'Crop and animal production, hunting and related service activities' (UNSD ISIC Rev. 4): the displaced practices, open-range ranching and farm-built wooden fences, belonged to the adopting industry."
+      },
+      "hiscoDisplaced": {
+        "value": [],
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "laborEffectType is augments, so no occupation is coded as displaced (rule 9)."
+      },
+      "hiscoCreated": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "With augments, empty only if a source describes the workforce; the narrative says stock farming replaced open-range ranching but does not describe a new occupation distinct from stock raisers, so not coded."
+      },
+      "wikidataTechnology": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          1
+        ],
+        "note": "Lookup failed: Wikidata search returned 'Search is currently too busy'; per the fetch rule no other Wikidata URL was tried."
+      },
+      "countryOfOrigin": {
+        "value": "USA",
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "DeKalb, Illinois."
+      },
+      "countryOfCase": {
+        "value": [
+          "USA"
+        ],
+        "confidence": "high",
+        "sources": [
+          2,
+          6
+        ],
+        "note": "Illinois origin and spread across the US plains, Texas, Wyoming and New Mexico."
+      },
+      "oppositionPresent": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          2,
+          6
+        ],
+        "note": "Cattlemen opposed the wire at first, and cowmen cut fences across Texas and elsewhere."
+      },
+      "oppositionIntensity": {
+        "value": 4,
+        "confidence": "high",
+        "sources": [
+          6,
+          2
+        ],
+        "note": "Fence cutting in more than half of Texas counties by fall 1883, about $20 million in damage (Texas State Library)."
+      },
+      "opponents": {
+        "value": [
+          "incumbent-producers"
+        ],
+        "confidence": "low",
+        "sources": [
+          2,
+          6
+        ],
+        "note": "Coordinator recode: the fence cutters were open-range cattlemen and small cowmen, producers under the incumbent grazing system; the codebook has no stockmen or pastoralists value, and farmers-peasants is defined as cultivators. The objectors were cattlemen and small cowmen owning 15 to 200 head (Webb p. 313; Aten 1888), stock raisers objecting as users of open grass; no value names stockmen exactly."
+      },
+      "oppositionGrounds": {
+        "value": [
+          "livelihood"
+        ],
+        "confidence": "medium",
+        "sources": [
+          6,
+          2
+        ],
+        "note": "Texas State Library: cowmen wrecked fences 'to get access to grass and water for their herds'; Aten: small cowmen who hated anybody who would fence land."
+      },
+      "oppositionOutcome": {
+        "value": "restricted",
+        "confidence": "low",
+        "sources": [
+          6,
+          2
+        ],
+        "note": "The 1884 Texas laws, in force to the end of the case, ordered fences off public land and others' land and required gates on public roads, while making cutting a felony; Webb p. 316 says the cutters lost the fight and fencing went on."
+      },
+      "oppositionVindicated": {
+        "value": 2,
+        "confidence": "low",
+        "sources": [
+          2,
+          3,
+          4
+        ],
+        "note": "The cowmen's loss of open grass came about: the open range ended (Webb p. 313; National Archives), and Dingus says small ranchers lost access to water and grazing land."
+      },
+      "oppositionForms": {
+        "value": [
+          "machine-breaking"
+        ],
+        "confidence": "high",
+        "sources": [
+          6,
+          2
+        ],
+        "note": "Fence cutting and pasture burning destroyed the wire fences. At least three people died as ranchers defended their property (Texas State Library), which is not violence by the opponents."
+      },
+      "moralFoundations": {
+        "value": [],
+        "confidence": "low",
+        "sources": [
+          6,
+          2
+        ],
+        "note": "The recorded reasons are access to grass and water and hatred of fencing; none appeals to a moral foundation."
+      },
+      "advocates": {
+        "value": [
+          "inventor-entrepreneurs",
+          "incumbent-producers"
+        ],
+        "confidence": "medium",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "Glidden with partner Ellwood promoted and sold the wire; sales agents Sanborn and Warner advertised it in the Galveston News for the manufacturer (Webb p. 295)."
+      },
+      "stateStanceAtTakeOff": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "From 1874 to 1875 the only state action was the patent grant; wire fencing was permitted. The 1884 Texas laws fall after acceleration."
+      },
+      "militaryRole": {
+        "value": "none",
+        "confidence": "low",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "Sources name ranchers, farmers and railroads as users; no case source reports military use or a war in the US in 1874–1884."
+      },
+      "stateStandardSetting": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          6
+        ],
+        "note": "The 1884 Texas law required fence owners to provide and maintain gates where fences crossed public roads."
+      },
+      "publicProvision": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          6
+        ],
+        "note": "Sources describe Texas state action (laws, Rangers) and no public ownership of fences."
+      },
+      "stateInstruments": {
+        "value": [
+          "authority"
+        ],
+        "confidence": "high",
+        "sources": [
+          1,
+          6
+        ],
+        "note": "Patent grant; 1884 Texas laws criminalizing fence cutting and regulating where fences could stand."
+      },
+      "technologySpecificLaw": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          6,
+          2
+        ],
+        "note": "The 1884 Texas acts governed fences generally (fence cutting a felony, fences off public land, gates on public roads); the Texas State Library ties them to ranches 'fenced in with barbed wire'. Webb p. 316 says other Western states passed similar laws."
+      },
+      "taxedOrLicensed": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          6
+        ],
+        "note": "No source reports a tax or licence specific to barbed wire."
+      },
+      "displacedTechnology": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          2,
+          4
+        ],
+        "note": "It replaced costly wooden fences and the open range (National Archives; Webb p. 313)."
+      },
+      "incumbentPersisted": {
+        "value": null,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "The narrative ends in 1888, less than 25 years after take-off in 1874."
+      },
+      "crossBorderLagYears": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "No use abroad is narrated."
+      },
+      "reversal": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          2,
+          4
+        ],
+        "note": "Fencing spread and became permanent; no abandonment reported."
+      },
+      "effectProductivity": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "Blooded stock in fenced pastures is reported but no source gives output per worker or input."
+      },
+      "effectPrices": {
+        "value": -2,
+        "confidence": "medium",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "Webb p. 295: it let men fence field, farm and ranch at less expense than they could earlier have fenced any one of them; Dingus: it cost little in treeless country."
+      },
+      "effectIncumbentEmployment": {
+        "value": -2,
+        "confidence": "medium",
+        "sources": [
+          2,
+          4
+        ],
+        "note": "Webb p. 313 and the National Archives say barbed wire ended the long drive and the open range; stock farming replaced open-range ranching as the main occupation."
+      },
+      "effectWages": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "No source reports wages."
+      },
+      "effectConsumerAccess": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Wire sold rose from 10,000 pounds in 1874 to 80.5 million in 1880, and Webb p. 317 says cheap fencing let homesteaders fence the Prairie Plains."
+      },
+      "effectMarketConcentration": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "The narrative does not narrate consolidation of the wire or cattle markets."
+      },
+      "effectNewIndustries": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "A barbed-wire manufacturing industry grew to 80.5 million pounds a year by 1880 (Webb p. 309) and 'to the proportions of big business' (p. 296)."
+      },
+      "effectInequality": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          3,
+          2
+        ],
+        "note": "Dingus: large operations could afford fencing more easily than small ranchers, who lost access to water and grazing; Webb p. 316: fence men enclosed land they did not own and forced small men out."
+      },
+      "gainsDistribution": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          2,
+          3,
+          4
+        ],
+        "note": "Farmers, ranchers who fenced and the manufacturers gained; small cowmen and nomadic Native Americans lost."
+      },
+      "effectStateCapacity": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          6
+        ],
+        "note": "No source ties a change in state capacity to the wire itself; the Rangers and laws were a response (rule 15)."
+      },
+      "effectPowerCentralization": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "No source addresses it."
+      },
+      "effectPoliticalParticipation": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "No source addresses it."
+      },
+      "newPoliticalActors": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          2,
+          6
+        ],
+        "note": "Fence-cutting bands are described, but no source describes an organized political group formed over the wire."
+      },
+      "effectHealth": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          6
+        ],
+        "note": "The three deaths came in the fence-cutting conflict, a response to the technology (rule 15); no source reports human injury from the wire itself in the narrative."
+      },
+      "effectLaborConditions": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "No source addresses it."
+      },
+      "effectUrbanization": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "No source addresses it."
+      },
+      "effectGenderRoles": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "No source addresses it."
+      },
+      "effectSocialMobility": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "No source addresses it."
+      },
+      "effectEducationLiteracy": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "No source addresses it."
+      },
+      "effectEnvironment": {
+        "value": -1,
+        "confidence": "low",
+        "sources": [
+          4
+        ],
+        "note": "The National Archives guide says fenced land pushed more herders onto public lands, which became overgrazed."
+      },
+      "effectInformationAccess": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "No source addresses it."
+      },
+      "effectTraditionalAuthority": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          4
+        ],
+        "note": "No source addresses it."
+      },
+      "culturalDomains": {
+        "value": [
+          "everyday-habits"
+        ],
+        "confidence": "low",
+        "sources": [
+          4
+        ],
+        "note": "The National Archives guide says the wire radically altered the living patterns of nomadic Native Americans."
+      },
+      "culturalHomogenization": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "No source addresses it."
+      },
+      "unforeseenConsequence": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "No source records what contemporaries expected the wire to do; the narrative cut a claim about what settlers could not anticipate."
+      }
+    },
+    "candidates": [
+      "Whether a large firm outside the origin region bought up the inventors' patents and built a near-monopoly (Washburn & Moen) during diffusion.",
+      "Whether a public land-distribution policy (the Homestead Act) created the demand that the technology met.",
+      "Whether opposition targeted the technology's users (fence owners) rather than its makers or the state.",
+      "Whether the technology reallocated access to a common resource (open grass and water) to private owners.",
+      "Whether a drought or other natural shock intensified opposition after take-off (Texas drought of 1883).",
+      "Whether makers demonstrated the technology publicly in the target market to overcome dealer scepticism (Sanborn's San Antonio demonstration fence).",
+      "Whether the technology harmed animals (stock torn on the wire), as distinct from people or ecosystems.",
+      "Whether the technology's spread depended on a companion technology (the windmill, the railroad)."
+    ]
+  },
   "beriberi-diet-reform-japanese-navy": {
     "codebookVersion": "0.2.4",
     "coder": "A",
@@ -7016,6 +7872,819 @@
       "Whether war casualties attributable to non-adoption were recorded (army beriberi deaths 1894–95 and 1904–05).",
       "Whether the first version was redesigned because end users refused it (bread replaced by barley-rice).",
       "Whether a promoter of a rival remedy was disciplined by the opposing institution (Tsuzuki's discharge in 1910)."
+    ]
+  },
+  "bessemer-steel-process": {
+    "codebookVersion": "0.2.4",
+    "coder": "A",
+    "variables": {
+      "caseStructure": {
+        "value": "multi-setting-connected",
+        "confidence": "medium",
+        "sources": [
+          1,
+          2,
+          3
+        ],
+        "note": "The narrative moves from Bessemer's London announcement and British licensees (1856) to Göransson in Sweden (1858) and to the United States (1866-1890), places linked by the spread of the same converter process under licence and patent."
+      },
+      "inventionYear": {
+        "value": 1856,
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Bessemer's British Association paper of August 1856 describes a working converter blowing air through molten pig iron (Blaenavon iron) in London; Bishop dates his first experiments to 1854 and an air-blast crucible patent to October 1855, so a working version may be slightly earlier."
+      },
+      "firstUseYear": {
+        "value": 1856,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Within a month of the Times report (August 1856) ironmasters bought licences worth £27,000 and erected converters at Galloway's, Dowlais, Butterley and Govan; all these trials failed on phosphoric pig iron. First successful use by someone other than Bessemer: Göransson in Sweden, 18 July 1858 [2][3]."
+      },
+      "takeOffYear": {
+        "value": 1856,
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "First users: licensees erected converters in 1856 (connected system counted as one setting); press denunciation followed the failed trials."
+      },
+      "accelerationYear": {
+        "value": 1866,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "Connected system, US (where the narrative ends): Swank says the 1866 consolidation of the Kelly, Bessemer and Mushet patents was followed by a large fall in fees and 'thenceforward the business of making Bessemer steel was rapidly extended'; ingot output rose from 3,000 net tons (1867) to 120,108 (1872). In Britain the autobiography says the process was 'speedily adopted' after the 1859 Sheffield works, undated."
+      },
+      "stabilizationYear": {
+        "value": 1890,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "Connected system, US: by 1890 steel rails were 80.4 per cent of American track and virtually all rails laid in the previous decade were Bessemer steel (Swank, from Poor's Manual for 1891). Routine use may date from the 1880s; 1890 is the first dated evidence. Period field says 1856-1870s: mismatch."
+      },
+      "datePrecision": {
+        "value": "exact",
+        "confidence": "high",
+        "sources": [
+          1,
+          2,
+          3
+        ],
+        "note": "All coded years are dated events in the sources."
+      },
+      "multipleDiscovery": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          2,
+          3,
+          4
+        ],
+        "note": "William Kelly of Eddyville, Kentucky, claimed air-blowing of molten iron from 1847 and won priority over Bessemer from the US Patent Office on 13 April 1857 (US Patent 17,628); Bishop doubts Kelly got beyond experiments. Martien, also in Bishop, is not narrated and is not counted."
+      },
+      "independentInventors": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          2,
+          3,
+          4
+        ],
+        "note": "Bessemer and Kelly, the only rival line the narrative describes (rule 4)."
+      },
+      "priorAttempts": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "The narrative describes no earlier device or failed attempt at the same goal; the sources report some (Fairbairn's scrap-in-cupola method and Bessemer's own 1855 reverberatory and crucible air-blast patents in [1][2], Heath's 1839 manganese process in [2]) that the narrative does not narrate, so null under rule 4."
+      },
+      "scientificPrincipleYear": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No case source dates a published scientific principle (oxidation of carbon and silicon by air) behind the process."
+      },
+      "recombination": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "A new element, an air blast forced through molten pig iron to heat it by burning its carbon, joined to existing parts (blowing engines, firebrick-lined vessels, pig iron from blast furnaces)."
+      },
+      "enablingConditions": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Sources stress that the process worked only on low-phosphorus pig iron (Blaenavon, Swedish, Workington hematite), but none says a condition in the codebook's list had to exist before the invention; licence money funded later development, not the first working version."
+      },
+      "innovationDrivers": {
+        "value": [
+          "war-crisis",
+          "demand-pull"
+        ],
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Bishop and Bessemer say the Crimean War interest in ordnance led Bessemer, after Vincennes trials in December 1854 showed cast-iron guns too weak, to seek a better gun metal; Bishop also describes an 'emergent demand' for cheap steel that crucible methods could not meet."
+      },
+      "inventorBackground": {
+        "value": "outsider-other-field",
+        "confidence": "high",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Bessemer was a London inventor with 'no background in the iron trade' (Bishop: 'a man who was not an ironmaster'); his fortune came from bronze powder."
+      },
+      "userInnovation": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Bessemer developed the process to patent and license to ironmasters, not for his own production; his Sheffield works came after development."
+      },
+      "fundingSource": {
+        "value": "personal",
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Bessemer says he spent two years and a great deal of his own money on the invention before the 1856 paper; after it, licence fees from ironmasters and his partner Longsdon funded the work on phosphorus."
+      },
+      "knowledgeChannels": {
+        "value": [
+          "learned-society-academy",
+          "publication",
+          "firm-workshop",
+          "migration-travel"
+        ],
+        "confidence": "medium",
+        "sources": [
+          1,
+          2,
+          3
+        ],
+        "note": "The process reached other makers through the British Association paper and the Times printing (1856); the Sheffield works was opened to intending licensees for inspection; Göransson visited Sheffield in 1858 and Holley visited England in 1863."
+      },
+      "continuedImprovement": {
+        "value": 2,
+        "confidence": "high",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "Göransson's wider tuyeres and lower blast (1858), Mushet's spiegeleisen, Thomas's basic lining (1877) and American plant improvements; Swank reports steel rail prices falling to under one-sixth of their 1867 level."
+      },
+      "pervasiveness": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "The process served one function, refining pig iron into malleable iron or steel; its output went into rails, tools and miscellaneous forms, which are sectors using one function."
+      },
+      "spawnedInnovations": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source surveys inventions the process made possible; improvements to the converter (Fritz blooming mill, Thomas process) are continuedImprovement, and the steel-ship and skyscraper claim was cut from the narrative."
+      },
+      "adopterUnit": {
+        "value": "workshop-firm",
+        "confidence": "high",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Ironworks and steel firms (Dowlais, Govan, Göransson's firm, Carnegie Brothers) decided to adopt."
+      },
+      "novelty": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "A new method for an existing task, making malleable iron and steel; a case for 3 exists, since Bishop says crucible methods' small quantities kept steel out of uses needing large masses."
+      },
+      "infrastructureDependence": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Depended on specialist suppliers of low-phosphorus pig iron (Swedish, hematite) and suitable converter linings; Swank notes US makers' difficulty getting suitable pig iron and lining materials."
+      },
+      "adoptionCost": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "A licence cost a works £10,000 (Govan) and a plant needed converters, blowing engines and cranes: a firm's capital."
+      },
+      "trialability": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Licensees put up small fixed converters as trials and abandoned them after failure: costly but possible."
+      },
+      "networkEffects": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Each works' gain did not depend on others adopting."
+      },
+      "standardRequired": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Worked without any shared standard among users."
+      },
+      "laborEffectType": {
+        "value": "replaces-skilled",
+        "confidence": "low",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "The converter did in 30 minutes what puddlers (whose work Bessemer calls skilled and strenuous) did in batches; no source counts workers replaced."
+      },
+      "knowledgeBase": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Bessemer reasoned from the burning of carbon by air, then used chemists' analyses (Dr Henry, Riley, Percy) to find the phosphorus; tuyere and lining fixes were trial and error."
+      },
+      "relativeAdvantage": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          1
+        ],
+        "note": "In 1856 ironmasters paid £27,000 for licences and Ebbw Vale offered £50,000 for the patents (judged overwhelming), but after the 1856-57 failures the press and Sheffield judged it doubtful; coded between."
+      },
+      "compatibility": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Failed on the ordinary phosphoric pig iron and siliceous linings ironmasters used; Bessemer says ironmasters would never have dreamed of becoming cast-steel makers."
+      },
+      "complexity": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          1,
+          2,
+          3
+        ],
+        "note": "Needed chemical analysis of pig iron, tuyere and blast adjustment and skilled workmen; Swank says lack of skilled workmen was severely felt in the US."
+      },
+      "observability": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Galloway's workmen used Bessemer steel for two months without noticing a difference; the valued benefit, lower cost, showed only when buyers compared prices."
+      },
+      "originatorType": {
+        "value": "independent-individual",
+        "confidence": "high",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Henry Bessemer, a private inventor working at his own London works."
+      },
+      "originRegion": {
+        "value": "western-europe",
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "London, England; the English Wikipedia article 'Western Europe' (opened) lists the United Kingdom in Western Europe under the CIA and EuroVoc schemes."
+      },
+      "regimeAtOrigin": {
+        "value": "constitutional-monarchy",
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "England in 1856; the English Wikipedia article 'United Kingdom of Great Britain and Ireland' (opened) gives its government as 'Unitary parliamentary constitutional monarchy', 1801-1922."
+      },
+      "statePromotionAtOrigin": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Napoleon III verbally encouraged Bessemer's study of gun metals and paid for his 1854 projectiles; no grant, prize or commission for the converter is recorded."
+      },
+      "legalProtection": {
+        "value": "patent",
+        "confidence": "high",
+        "sources": [
+          1,
+          2,
+          3
+        ],
+        "note": "Bessemer held British patents and licensed them; in the US the Patent Office gave Kelly priority in April 1857 (patent dispute, rule 12), and Kelly, Bessemer and Mushet patents were pooled in 1866."
+      },
+      "arrivalMode": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Invented in the case's place (London)."
+      },
+      "transferMode": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "countryOfCase covers the UK, Sweden and the US, where the narrative narrates adoption; the only later use abroad it mentions is the Thomas-Gilchrist process in France, Germany, Austria, Belgium and Russia by 1892, with no date or mode of first use. Sweden received it by licensing (Göransson bought part of the Swedish patent in 1857)."
+      },
+      "transitionPathway": {
+        "value": "reconfiguration",
+        "confidence": "medium",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Converters were first added to existing ironworks and iron rail mills (Swank's list repeatedly says 'Added to an iron rail mill') and then changed the system from within until steel rails were 80 per cent of US track by 1890."
+      },
+      "landscapePressures": {
+        "value": [],
+        "confidence": "low",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Sources describe the 1856 setting (ironmasters, Sheffield crucible trade) and name no outside event shaping take-off; the Crimean War shaped the invention, not its adoption."
+      },
+      "cpcClasses": {
+        "value": [
+          "C21C"
+        ],
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "C21C: 'Processing of pig-iron, e.g. refining, manufacture of wrought-iron or steel; treatment in molten state of ferrous alloys' (group C21C 5/28 'Manufacture of steel in the converter'), USPTO CPC schedule."
+      },
+      "isicAdopting": {
+        "value": [
+          "24"
+        ],
+        "confidence": "high",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "ISIC Rev. 4 division 24 'Manufacture of basic metals' (class 2410 'Manufacture of basic iron and steel'): ironworks and steelworks adopted it."
+      },
+      "isicDisplaced": {
+        "value": [
+          "24"
+        ],
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Puddled wrought iron and cementation/crucible steel belonged to the same division 24 'Manufacture of basic metals'."
+      },
+      "hiscoDisplaced": {
+        "value": [
+          "721",
+          "723"
+        ],
+        "confidence": "low",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Puddlers: 721 'Metal Smelting, Converting or Refining Furnacemen' (72190 Other ... Refining Furnaceman); crucible steel melters: 723 'Metal Melters and Reheaters'. 721 is also in hiscoCreated (shared unit group). No source counts workers displaced."
+      },
+      "hiscoCreated": {
+        "value": [
+          "721"
+        ],
+        "confidence": "medium",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Converter operators: 721 'Metal Smelting, Converting or Refining Furnacemen' (72150 Bessemer Furnaceman (Steel Converting)); also listed in hiscoDisplaced. Swank notes the US shortage of skilled Bessemer workmen."
+      },
+      "wikidataTechnology": {
+        "value": "Q334055",
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "Wikidata Q334055, label 'Bessemer process', description 'steel production method'."
+      },
+      "countryOfOrigin": {
+        "value": "GBR",
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "London, England."
+      },
+      "countryOfCase": {
+        "value": [
+          "GBR",
+          "SWE",
+          "USA"
+        ],
+        "confidence": "high",
+        "sources": [
+          1,
+          2,
+          3
+        ],
+        "note": "Britain (licensees, Sheffield works), Sweden (Göransson) and the United States (patent pool, works, rails)."
+      },
+      "oppositionPresent": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "After the licensees' trials failed, papers carried letters and leaders 'denouncing the whole scheme'; one called it 'a brilliant meteor'; Sheffield steelmakers laughed at the 'absurd notion' and none would take a licence."
+      },
+      "oppositionIntensity": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "Criticism in print; no petition, campaign or ban recorded."
+      },
+      "opponents": {
+        "value": [
+          "intellectuals-press",
+          "incumbent-producers"
+        ],
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Newspapers and correspondents; Sheffield steel manufacturers, who refused licences (narrated) out of 'prejudice and incredulity' (Bessemer)."
+      },
+      "oppositionGrounds": {
+        "value": [
+          "doubt-it-works"
+        ],
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "The press called it 'the dream of a wild enthusiast'; Sheffield thought making cast steel from pig iron in 20-30 minutes absurd. Bishop infers fears for capital in puddling furnaces and for jobs, an interest not attributed as a stated reason."
+      },
+      "oppositionOutcome": {
+        "value": "delayed",
+        "confidence": "low",
+        "sources": [
+          1
+        ],
+        "note": "Bessemer says that after 1858 no ironmaster or steelmaker would adopt the process because they remembered the 1856 failure ('the cry of Wolf'), so he built his own Sheffield works."
+      },
+      "oppositionVindicated": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "The claim that the process had died out was not borne out: Swedish iron converted and US Bessemer rails reached 19.5 million tons by 1890; it did fail on phosphoric iron until 1877, a partial vindication."
+      },
+      "oppositionForms": {
+        "value": [
+          "publication-speech"
+        ],
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "Newspaper letters and leaders."
+      },
+      "moralFoundations": {
+        "value": [],
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "The objections were doubts that it worked, not moral appeals."
+      },
+      "advocates": {
+        "value": [
+          "inventor-entrepreneurs",
+          "investors"
+        ],
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Bessemer promoted his own process; his partners Longsdon, Allen and the Galloways built the Sheffield works to undersell the crucible makers and opened it to intending licensees."
+      },
+      "stateStanceAtTakeOff": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "From 1856 to 1866 sources record only patent actions (British patents; the 1857 US priority decision for Kelly), neither aiding nor limiting adoption."
+      },
+      "militaryRole": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Bishop mentions the US Civil War, fought in a case country within 1856-1890, without saying whether the process was used in it (war test); steel guns would in any case be goods made with it (rule 11)."
+      },
+      "stateStandardSetting": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "Sources describe state action only as patent grants and the 1857 priority decision; no standard recorded."
+      },
+      "publicProvision": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "No government works recorded."
+      },
+      "stateInstruments": {
+        "value": [],
+        "confidence": "low",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "State's part described only as patent grants and a priority decision, recorded under legalProtection; no other instrument."
+      },
+      "technologySpecificLaw": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "No law naming the process recorded."
+      },
+      "taxedOrLicensed": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "Only private patent licences, not state licences."
+      },
+      "displacedTechnology": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          1,
+          2,
+          3
+        ],
+        "note": "Replaced puddled wrought iron and cementation/crucible steel; in the US steel rails superseded iron rails."
+      },
+      "incumbentPersisted": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "Iron rails still made up 19.6 per cent of US track in 1890, 34 years after take-off (Poor's Manual via Swank), though iron mileage halved in the 1880s."
+      },
+      "crossBorderLagYears": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "See transferMode: no dated first use outside GBR, SWE and USA in the narrative."
+      },
+      "reversal": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "Bessemer output rose steadily to 1890; no abandonment recorded."
+      },
+      "effectIncumbentEmployment": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source reports employment of puddlers or crucible steelmakers."
+      },
+      "effectWages": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source reports wages."
+      },
+      "effectConsumerAccess": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Steel went from a luxury for cutlery and edge tools to US rail output of 19.5 million tons 1867-1890 at under one-sixth the 1867 price."
+      },
+      "effectInequality": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Bishop notes Bessemer alone of the claimants made money, but no source assesses the gap between gainers and losers."
+      },
+      "gainsDistribution": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Bessemer's partners made 81 times their capital, while steel rail prices fell to under one-sixth, spreading gains to railways."
+      },
+      "effectProductivity": {
+        "value": 2,
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "3-5 tons converted in 30-35 minutes against 4½ hundredweight in two hours in a puddling furnace."
+      },
+      "effectPrices": {
+        "value": -2,
+        "confidence": "high",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Swank: steel rails sold at less than one-sixth their 1867 price; Bessemer sold Sheffield steel £10-15 a ton under crucible makers."
+      },
+      "effectMarketConcentration": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No case-source passage in the cited ranges measures producer shares."
+      },
+      "effectNewIndustries": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "A US Bessemer steel industry producing 4.1 million net tons of ingots in 1890 from nothing in 1864."
+      },
+      "effectStateCapacity": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Not addressed."
+      },
+      "effectPowerCentralization": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Not addressed."
+      },
+      "effectPoliticalParticipation": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Not addressed."
+      },
+      "newPoliticalActors": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No group formed because of the process is recorded; the Iron and Steel Association predates it."
+      },
+      "effectHealth": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Not addressed."
+      },
+      "effectEnvironment": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Not addressed."
+      },
+      "effectUrbanization": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Not addressed."
+      },
+      "effectGenderRoles": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Not addressed."
+      },
+      "effectSocialMobility": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Not addressed."
+      },
+      "effectLaborConditions": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source reports a change in work conditions; Bessemer mentions puddling's demands only as background."
+      },
+      "effectEducationLiteracy": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Not addressed."
+      },
+      "effectInformationAccess": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Not addressed."
+      },
+      "effectTraditionalAuthority": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Not addressed."
+      },
+      "culturalDomains": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source says the process changed a cultural domain."
+      },
+      "culturalHomogenization": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Not addressed."
+      },
+      "unforeseenConsequence": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Bessemer recorded expecting steel to replace iron in rails, ships and bridges, and the realized effect in the narrative (steel rails) matched; the phosphorus failure was unforeseen but is a failure, not an effect."
+      }
+    },
+    "candidates": [
+      "Whether the first public demonstration or launch failed for a technical reason unknown at the time (here, phosphorus in ordinary pig iron).",
+      "Whether the inventor's first trials succeeded only because of an unrecognised property of local inputs (Blaenavon low-phosphorus iron, clay linings).",
+      "Whether early licensees abandoned the technology after failure, leaving the inventor to finance its rescue.",
+      "Whether incumbents' refusal to license led the inventor to enter the market as a producer to undersell them.",
+      "Whether complementary patents held by rival parties had to be pooled before adoption could proceed (the 1866 US Kelly-Bessemer-Mushet pool).",
+      "Whether the technology worked fully only after improvements by foreign licensees (Göransson in Sweden).",
+      "Whether the technology was conceived for a military purpose but adopted mainly in civilian industry.",
+      "Whether a priority dispute over the patent delayed introduction in one country (Swank on the 1857 Kelly decision)."
     ]
   },
   "blood-transfusion-childbirth-hemorrhage": {
@@ -22606,6 +24275,785 @@
       "Whether the developers later petitioned the state for compensation for their losses."
     ]
   },
+  "foyn-harpoon-cannon-whaling": {
+    "codebookVersion": "0.2.4",
+    "coder": "A",
+    "variables": {
+      "caseStructure": {
+        "value": "multi-setting-connected",
+        "confidence": "medium",
+        "sources": [
+          1,
+          3,
+          4
+        ],
+        "note": "The caution says the case covers first industrial use off Finnmark and the spread by Norwegian firms to Iceland (1883), the Faroes (1894) and Newfoundland (1896-98), places linked by the technology's own spread; the spread abroad is narrated only briefly."
+      },
+      "inventionYear": {
+        "value": 1868,
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Rule 8: the first working version taking fin whales is the 1868 season, 'the first usable result' (30 whales, with Esmark's line-tension firing method); Spes & Fides with its bow cannon (1863) and the 1864 season (3 whales) met the goal only in part and are prior attempts; Juel (source 3) dates the invention 'about 1860'."
+      },
+      "firstUseYear": {
+        "value": 1881,
+        "confidence": "medium",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Rule 8: Foyn's own company was the only operator until the monopoly expired in 1881, when four new companies started (three in Tønsberg, one in Sandefjord); Juel's table has a second company from 1877 and SNL a rival Tønsberg firm at Jarfjord in 1878, neither narrated."
+      },
+      "takeOffYear": {
+        "value": 1881,
+        "confidence": "medium",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "First users other than the originator: four new companies after the monopoly expired in 1881; no opponents are narrated. Setting: Norwegian whaling off Finnmark (the connected system's core); Foyn's own seasons 1864-1880 are originator operations."
+      },
+      "accelerationYear": {
+        "value": 1883,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "By 1883, 14 companies ran 23 steamers off Finnmark, up from Foyn's single company with two steamers until 1877 (Juel 1884); setting Finnmark. The 1881 entry of four companies is an earlier alternative."
+      },
+      "stabilizationYear": {
+        "value": 1884,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "Juel's report dated Bergen 22 September 1884 describes the Finnmark fishery as an established industry with uniform steamers, guns and grenade harpoons and calls Foyn its creator; setting Finnmark."
+      },
+      "datePrecision": {
+        "value": "exact",
+        "confidence": "high",
+        "sources": [
+          1,
+          2,
+          3
+        ],
+        "note": "All coded years are single dated events."
+      },
+      "multipleDiscovery": {
+        "value": null,
+        "confidence": null,
+        "sources": [
+          1
+        ],
+        "note": "The narrative names no rival inventor; SNL (source 1) names possible predecessors (Erik Eriksen of Hammerfest, Jacob N. Walsøe, A. C. Dahl) whose influence it calls unresolved, a kind of event the narrative does not narrate, so null rather than 0 (rule 4)."
+      },
+      "independentInventors": {
+        "value": null,
+        "confidence": null,
+        "sources": [
+          1
+        ],
+        "note": "No rival inventor narrated; SNL's possible predecessors are outside the case (rule 4)."
+      },
+      "priorAttempts": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Foyn's own 1864 voyage (three whales and a share in a fourth) and the following four seasons of trial and error met the goal only in part before the 1868 breakthrough (Eriksen: 'ingen suksess')."
+      },
+      "scientificPrincipleYear": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Craft-engineering combination of cannon, explosive harpoon, steam winch and line accumulator; no source names a scientific principle."
+      },
+      "recombination": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          1,
+          2,
+          4
+        ],
+        "note": "Sanger and Dickinson and the 1873 patent's five elements describe a system combining existing parts: a steam catcher, a bow cannon with recoil buffers, an explosive grenade harpoon with Esmark's fuse, a steam winch and an elastic accumulator."
+      },
+      "enablingConditions": {
+        "value": null,
+        "confidence": null,
+        "sources": [
+          2
+        ],
+        "note": "No source says what had to exist first for the invention; Eriksen cites Johnsen on Vestfold's seamen and capital, but as reasons Vestfold led the later industry, not conditions for the invention."
+      },
+      "innovationDrivers": {
+        "value": [
+          "demand-pull"
+        ],
+        "confidence": "low",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Foyn, a sealing skipper, set out in 1864 to catch the fin whales off Finnmark that open-boat whalers could not take; sources describe a commercial catch aim but no explicit market statement."
+      },
+      "inventorBackground": {
+        "value": "craft-practitioner",
+        "confidence": "high",
+        "sources": [
+          1,
+          4
+        ],
+        "note": "Foyn was a ship's master and sealing skipper (Sanger: 'originally a Norwegian sealer'), working in the trade."
+      },
+      "userInnovation": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Foyn designed Spes & Fides and the hunting method for his own whaling operations (rule 9: a firm developing a process for its own operations)."
+      },
+      "fundingSource": {
+        "value": null,
+        "confidence": null,
+        "sources": [
+          1
+        ],
+        "note": "SNL does not say how Spes & Fides or the trials were financed; Foyn's earlier sealing ventures used local part-owners' capital."
+      },
+      "knowledgeChannels": {
+        "value": null,
+        "confidence": null,
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Esmark, the parish priest, showed Foyn his fuse method in person; no listed channel fits a personal consultation, and guns came from Germany, Finspång and Næs (Eriksen) as purchases."
+      },
+      "continuedImprovement": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "After 1868 the grenade harpoon took its final form, replacing separate grenades and harpoons, and the 1873 patented system and Juel's 1884 steel muzzle-loaders with the acid-fused harpoon show steady refinement; no figures on performance or cost."
+      },
+      "pervasiveness": {
+        "value": 0,
+        "confidence": "high",
+        "sources": [
+          1,
+          3,
+          4
+        ],
+        "note": "One function: catching and retrieving large whales."
+      },
+      "spawnedInnovations": {
+        "value": null,
+        "confidence": null,
+        "sources": [
+          2
+        ],
+        "note": "Eriksen describes later whaling-gun refinements (triggers, recoil brakes, breech-loaders), which are continuedImprovement, not new technologies; no source names further inventions."
+      },
+      "adopterUnit": {
+        "value": "workshop-firm",
+        "confidence": "high",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Whaling companies (Foyn's company, then 14 companies by 1883) adopted it."
+      },
+      "novelty": {
+        "value": 3,
+        "confidence": "high",
+        "sources": [
+          1,
+          4
+        ],
+        "note": "Fin whales had been impossible to take in open water; Sanger: 'All cetaceans, consequently, now could be hunted commercially.'"
+      },
+      "infrastructureDependence": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Catchers were built by a shipyard (Nylands mekaniske Verksted) and cannons bought from makers in Germany, Finspång and Næs; it needs specialist suppliers but no shared network."
+      },
+      "adoptionCost": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Each unit of use was a company running iron screw steamers with crews and a land station for flensing and boiling down."
+      },
+      "trialability": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "A firm could start with a single steamer, as Foyn did, but that still meant a purpose-built vessel, gun and station."
+      },
+      "networkEffects": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "Each company's catch did not gain from others adopting; more catchers competed for the same stocks."
+      },
+      "standardRequired": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "Each catcher worked with its own gun and harpoon; no common standard was needed."
+      },
+      "laborEffectType": {
+        "value": "new-tasks-only",
+        "confidence": "medium",
+        "sources": [
+          1,
+          4
+        ],
+        "note": "It opened the hunt for fin and blue whales, which had been impossible to take, so the work of the catchers and stations was new; no source says it replaced a group of workers off Finnmark."
+      },
+      "knowledgeBase": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Four seasons of trial and error (Foyn's diary shows a hard search for a working prototype) combined with Esmark's chemical impact fuse; Esmark was an amateur chemist."
+      },
+      "relativeAdvantage": {
+        "value": 2,
+        "confidence": "low",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Once the monopoly expired in 1881, four companies entered at once and 14 companies ran 23 steamers by 1883; no contemporary judgement of advantage is quoted, so read from the rush of entry."
+      },
+      "compatibility": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Adopters were Vestfold seafaring and sealing firms used to ships and guns, but the catcher, grenade harpoon, winch and land station were new equipment and practice."
+      },
+      "complexity": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "Juel describes a specialist gunner aiming between the ribs near the spine from 20 to 40 m, and the loading and fusing of the harpoon; catchers carried engineers."
+      },
+      "observability": {
+        "value": 2,
+        "confidence": "low",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Whales were towed ashore to land stations near Vadsø where they were flensed and boiled down, so catches were seen by non-adopters on the coast."
+      },
+      "originatorType": {
+        "value": "independent-individual",
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Svend Foyn developed the system with the help of the priest Esmark; no firm or state body is named as developer."
+      },
+      "originRegion": {
+        "value": "northern-central-europe",
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "Tønsberg/Finnmark, Norway; Scandinavia per English Wikipedia 'Union between Sweden and Norway' (opened), matching the archive's coding of Denmark."
+      },
+      "regimeAtOrigin": {
+        "value": "constitutional-monarchy",
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "English Wikipedia 'Union between Sweden and Norway' (opened): Norway kept its own constitution and Storting under the Swedish-Norwegian king, listed as constitutional monarchies."
+      },
+      "statePromotionAtOrigin": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Sources describe the origin (Foyn's design, trials, Esmark's fuse) and report no grant, prize or commission; the 1873 grant was a patent (rule 10), recorded in legalProtection."
+      },
+      "legalProtection": {
+        "value": "patent",
+        "confidence": "high",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "In 1873 Foyn received a patent on his whaling method that in practice gave him a ten-year exclusive right off the Finnmark coast; SNL reports a lawsuit against a rival Jarfjord company lost in Trondhjem's appeal court (not narrated)."
+      },
+      "arrivalMode": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Invented in the case's place (Norway)."
+      },
+      "transferMode": {
+        "value": null,
+        "confidence": null,
+        "sources": [
+          1
+        ],
+        "note": "Iceland, the Faroes and Newfoundland are settings of this connected case; the narrative's 'northern and southern waters' gives no dated first use outside countryOfCase."
+      },
+      "transitionPathway": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No incumbent system existed off Finnmark for fin and blue whales: the technology opened a new hunt rather than substituting for or reconfiguring an existing regime, so no Geels-Schot pathway fits."
+      },
+      "landscapePressures": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source describes outside events (war, crisis, epidemic) at take-off in 1881."
+      },
+      "cpcClasses": {
+        "value": [
+          "F41F",
+          "F42B",
+          "B63B"
+        ],
+        "confidence": "medium",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "USPTO CPC schedule: F41F 'APPARATUS FOR LAUNCHING PROJECTILES OR MISSILES FROM BARRELS, e.g. CANNONS; LAUNCHERS FOR ROCKETS OR TORPEDOES; HARPOON GUNS' (F41F 1/00 '...Harpoon guns'); F42B 'EXPLOSIVE CHARGES, e.g. FOR BLASTING, FIREWORKS, AMMUNITION' (F42B 30/14 'Harpoons'); B63B 'SHIPS OR OTHER WATERBORNE VESSELS; EQUIPMENT FOR SHIPPING' (B63B 35/22 'Whale catchers; Whale factory vessels')."
+      },
+      "isicAdopting": {
+        "value": [
+          "03",
+          "10"
+        ],
+        "confidence": "medium",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "ISIC Rev. 4 (UNSD structure file): 03 'Fishing and aquaculture' for the whaling companies' catch (consistent with the archive's coding of whaling as 03), and 10 'Manufacture of food products' (1040 'Manufacture of vegetable and animal oils and fats') for the land stations where whales were flensed and boiled down."
+      },
+      "isicDisplaced": {
+        "value": [],
+        "confidence": "low",
+        "sources": [
+          1,
+          4
+        ],
+        "note": "displacedTechnology is 0: the catchers took species no one had hunted off Finnmark."
+      },
+      "hiscoDisplaced": {
+        "value": [],
+        "confidence": "medium",
+        "sources": [
+          1,
+          4
+        ],
+        "note": "laborEffectType is new-tasks-only; nothing displaced."
+      },
+      "hiscoCreated": {
+        "value": [
+          "649",
+          "779"
+        ],
+        "confidence": "medium",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "HISCO 649 'Fishermen, Hunters and Related Workers Not Elsewhere Classified' (64940 'Whale Hunter') for the crews and gunners of 23 steamers by 1883; 779 'Food and Beverage Processors Not Elsewhere Classified' (77920 'Oil Presser (Edible Oils)') for land-station workers who flensed and boiled down whales (low)."
+      },
+      "wikidataTechnology": {
+        "value": "Q18348505",
+        "confidence": "high",
+        "sources": [
+          2
+        ],
+        "note": "Wikidata Q18348505, label 'harpoon cannon' (nb 'hvalkanon'), description 'whaling implement'; checked via the Wikidata API."
+      },
+      "countryOfOrigin": {
+        "value": "NOR",
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "Spes & Fides built in Christiania; trials off Finnmark, Norway."
+      },
+      "countryOfCase": {
+        "value": [
+          "NOR",
+          "ISL",
+          "FRO",
+          "CAN"
+        ],
+        "confidence": "medium",
+        "sources": [
+          1,
+          3,
+          4
+        ],
+        "note": "Finnmark (Norway), and the spread the caution includes: Iceland (1883), the Faroe Islands (1894), Newfoundland, now Canada (1896-98)."
+      },
+      "oppositionPresent": {
+        "value": null,
+        "confidence": null,
+        "sources": [
+          1
+        ],
+        "note": "The narrative narrates no objection; SNL (source 1) reports objections from Vadsø (smell of the stations) and Tønsberg (profit-sharing), an event the narrative does not narrate, so null rather than 0 (rule 4)."
+      },
+      "oppositionIntensity": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "oppositionPresent is null (rule 9)."
+      },
+      "opponents": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "oppositionPresent is null (rule 9)."
+      },
+      "oppositionGrounds": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "oppositionPresent is null (rule 9)."
+      },
+      "oppositionOutcome": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "oppositionPresent is null (rule 9)."
+      },
+      "oppositionVindicated": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "oppositionPresent is null (rule 9)."
+      },
+      "oppositionForms": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "oppositionPresent is null (rule 9)."
+      },
+      "moralFoundations": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "oppositionPresent is null (rule 9)."
+      },
+      "advocates": {
+        "value": null,
+        "confidence": null,
+        "sources": [
+          3
+        ],
+        "note": "No source in the narrative records anyone urging adoption; Juel's praise of Foyn as creator of the fishery is credit, not promotion."
+      },
+      "stateStanceAtTakeOff": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Window 1881-1882: the patent monopoly had expired in 1881 and new companies entered freely; no state aid or limit reported. Before take-off the 1873 patent gave Foyn exclusive rights (a patent, not a stance)."
+      },
+      "militaryRole": {
+        "value": "none",
+        "confidence": "medium",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Sources describe the users (whaling companies, crews, gunners) in detail and none is military; no war in the case's places is mentioned."
+      },
+      "stateStandardSetting": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "The only state action described is the 1873 patent grant; no standard reported."
+      },
+      "publicProvision": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Only private companies operated; state action described is limited to the patent."
+      },
+      "stateInstruments": {
+        "value": [
+          "authority"
+        ],
+        "confidence": "low",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "The 1873 patent conferred an enforceable ten-year exclusive right to whale with the method off Finnmark; no other instrument reported."
+      },
+      "technologySpecificLaw": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "No law or decree naming the technology is reported; the 1873 grant was a patent."
+      },
+      "taxedOrLicensed": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "No tax or state licence reported; the patent is not a state licence."
+      },
+      "displacedTechnology": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          1,
+          4
+        ],
+        "note": "Source 1 describes the earlier practice (open rowing boats) but says fin whales had been impossible to take in open water, so the catchers opened a new hunt off Finnmark rather than replacing one."
+      },
+      "incumbentPersisted": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Nothing displaced."
+      },
+      "crossBorderLagYears": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "transferMode null: no dated use outside countryOfCase narrated."
+      },
+      "reversal": {
+        "value": null,
+        "confidence": null,
+        "sources": [
+          1
+        ],
+        "note": "The narrative says the hunt was stopped after stocks neared extinction, but undated and, per the caution, outside the case (IWC era)."
+      },
+      "effectProductivity": {
+        "value": null,
+        "confidence": null,
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Sources report rising catches (3 whales in 1864, 30 in 1868) but no output per worker against a prior method, since the hunt was new."
+      },
+      "effectPrices": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source reports oil prices."
+      },
+      "effectIncumbentEmployment": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Nothing displaced."
+      },
+      "effectWages": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source reports earnings of crews."
+      },
+      "effectConsumerAccess": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source reports output reaching consumers."
+      },
+      "effectMarketConcentration": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Market structure narrated only through the patent monopoly and its expiry, a state response (rule 15)."
+      },
+      "effectInequality": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Foyn's wealth is reported by SNL but not narrated, and no gap is assessed."
+      },
+      "gainsDistribution": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source assesses who gained."
+      },
+      "effectStateCapacity": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Not addressed."
+      },
+      "effectPowerCentralization": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Not addressed."
+      },
+      "effectPoliticalParticipation": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Not addressed."
+      },
+      "newPoliticalActors": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No organized group narrated."
+      },
+      "effectHealth": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Not addressed in the narrative; Eriksen's gun accidents are undated and later."
+      },
+      "effectUrbanization": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Not addressed."
+      },
+      "effectGenderRoles": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Not addressed."
+      },
+      "effectSocialMobility": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Not addressed."
+      },
+      "effectLaborConditions": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Not addressed for the case period."
+      },
+      "effectEducationLiteracy": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Not addressed."
+      },
+      "effectInformationAccess": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Not addressed."
+      },
+      "effectTraditionalAuthority": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Not addressed."
+      },
+      "culturalDomains": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source says it changed a cultural domain."
+      },
+      "culturalHomogenization": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Not addressed."
+      },
+      "effectNewIndustries": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "SNL: whaling became a major industry; by 1883, 14 companies ran 23 steamers and land stations off Finnmark, and Juel calls Foyn creator of the Norwegian whale fishery in Finnmark."
+      },
+      "effectEnvironment": {
+        "value": -2,
+        "confidence": "high",
+        "sources": [
+          1,
+          4
+        ],
+        "note": "Foyn's methods brought whale stocks dangerously close to extinction (source 1); overhunting off Finnmark quickly forced Norwegian firms abroad (source 4)."
+      },
+      "unforeseenConsequence": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source records what contemporaries expected; the narrative's claim that Foyn could not foresee depletion was cut as unsourced."
+      }
+    },
+    "candidates": [
+      "Whether depletion of the resource the technology exploited drove the industry to new territories within two decades.",
+      "Whether a patent on a method conferred a de facto regional monopoly over a common-pool natural resource.",
+      "Whether a collaborator from an unrelated profession (a parish priest and amateur chemist) supplied the decisive component.",
+      "Whether the originator's own commercial operations ran for many years before any other firm adopted, because of exclusive rights.",
+      "Whether processing stations drew local nuisance complaints (smell) distinct from objections to the technology's use.",
+      "Whether the technology's output was a common-pool stock whose exhaustion was the main limit on adoption."
+    ]
+  },
   "franklin-stove-circulating-fireplace": {
     "codebookVersion": "0.2.4",
     "coder": "A",
@@ -23415,6 +25863,846 @@
       "Whether a foreign party copied the published design and obtained a patent abroad that the originator did not contest.",
       "Whether a later simplified version that dropped the originator's distinguishing feature displaced the original design within the case period.",
       "Whether the originator also wrote the main contemporary source on the technology's reception (self-reported evidence of adoption and benefits)."
+    ]
+  },
+  "gatling-gun-mechanized-fire": {
+    "codebookVersion": "0.2.4",
+    "coder": "A",
+    "variables": {
+      "caseStructure": {
+        "value": "single-transition",
+        "confidence": "high",
+        "sources": [
+          3
+        ],
+        "note": "The narrative follows the Gatling gun from Indianapolis in 1862 to U.S. Army adoption in 1866; foreign production by 1872 and Maxim's gun are told only as sequels."
+      },
+      "inventionYear": {
+        "value": 1862,
+        "confidence": "high",
+        "sources": [
+          1,
+          2,
+          3
+        ],
+        "note": "Gatling built the first gun in Indianapolis in 1862 (Greeley, Norton) and received U.S. Patent 36,836 on November 4, 1862."
+      },
+      "firstUseYear": {
+        "value": 1863,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "After the May and July 1863 Navy Yard trials Dahlgren let fleet commanders order the gun and a few were supplied; Norton gives no delivery date and Butler's dozen are undated, so 1863 is the first year of use by someone other than Gatling."
+      },
+      "takeOffYear": {
+        "value": 1863,
+        "confidence": "medium",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "First users: Navy fleet commanders authorised to order the gun after the 1863 Navy Yard trials; the Ordnance Department's rebuffs (Stern) are undated, so they do not set an earlier year."
+      },
+      "accelerationYear": {
+        "value": 1866,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "On August 24, 1866, the government ordered 100 guns (50 one-inch, 50 smaller), against the few guns in service during the war."
+      },
+      "stabilizationYear": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          3,
+          5
+        ],
+        "note": "The stabilization paragraph gives improved rates of fire (1872) and Maxim's gun (1884-85), not evidence that the Gatling became routine in the U.S. forces; the 1866 official adoption (Smithsonian 'adopted by the U.S. Army by 1866') was a first large order, not shown to be routine use."
+      },
+      "datePrecision": {
+        "value": "exact",
+        "confidence": "high",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Years come from the dated patent, trial reports and the 1866 order."
+      },
+      "multipleDiscovery": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          4
+        ],
+        "note": "The narrative names no rival inventor of a similar gun; Stern reports other Civil War rapid-fire guns (the 'coffee-mill' Union Repeating Gun, Williams's Confederate one-pounder, Whitcomb's 1863 patent) that the narrative does not narrate, so null (rule 4). Maxim's 1884 recoil-operated gun is a later, different mechanism."
+      },
+      "independentInventors": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          4
+        ],
+        "note": "Rival devices appear only in Stern, not in the narrative (rule 4)."
+      },
+      "priorAttempts": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          4
+        ],
+        "note": "The narrative narrates no earlier attempt; Stern reports the 'coffee-mill' gun used and returned by Geary's regiment in 1862, Puckle's 1718 patent and Whitcomb's 1863 design, which the narrative does not narrate, so null rather than 0."
+      },
+      "scientificPrincipleYear": {
+        "value": null,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "A mechanical gun built from cams, cocking ring and crank; no scientific principle is involved."
+      },
+      "recombination": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "The patent joins a new element, revolving locks cocked and released by an inclined ring as the barrels turn, to existing rifle barrels, percussion-capped chambers, a hopper and a crank; Greeley says no other gun had barrels, breech and locks revolving together."
+      },
+      "enablingConditions": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "No source says what had to exist before Gatling could build the gun; Norton links slow Navy supply to Gatling's inability to make guns in quantity, a condition of supply, not of invention."
+      },
+      "innovationDrivers": {
+        "value": [
+          "war-crisis"
+        ],
+        "confidence": "high",
+        "sources": [
+          4
+        ],
+        "note": "Gatling's 1877 letter says watching troops leave and the sick and dead return early in the war led him to seek a gun letting one man do the battle duty of a hundred; the saving of soldiers is part of the same war motive."
+      },
+      "inventorBackground": {
+        "value": "outsider-other-field",
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Greeley says Gatling had invented sowing machines, a steam plough and a compressed-air power method, taught school and clerked, and took a course of medical study without intending to practise; no training in arms-making is given."
+      },
+      "userInnovation": {
+        "value": 0,
+        "confidence": "high",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Gatling made the gun and offered it to the Army and Navy; the users did not design it."
+      },
+      "fundingSource": {
+        "value": "personal",
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "Norton says the Cincinnati fire subjected Gatling 'to very severe pecuniary loss' and that he then had twelve guns made at another establishment; no investor, patron or state money is named."
+      },
+      "knowledgeChannels": {
+        "value": [
+          "public-demonstration"
+        ],
+        "confidence": "low",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "Gatling fired the gun repeatedly before thousands in Indianapolis in 1862 and before army officers in Cincinnati; Greeley and Norton also say he published full descriptions with diagrams, which the narrative does not narrate."
+      },
+      "continuedImprovement": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "About 200 shots a minute in 1862, an improved lock and cam patented in 1865, one-inch calibre guns with metallic cartridges by 1866, and 400 shots a minute for improved guns by 1872 (Greeley), a doubling."
+      },
+      "pervasiveness": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "One function, delivering rapid small-arms fire; flank defence, river steamers and bridges (Wright, Baylor) are settings for that function."
+      },
+      "spawnedInnovations": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          2,
+          6
+        ],
+        "note": "No source says the Gatling made later inventions possible; Maxim's recoil-operated gun is told as a successor, not as derived from it, and Greeley's claim that the mitrailleuse derived from the Gatling is not narrated."
+      },
+      "adopterUnit": {
+        "value": "state-military",
+        "confidence": "high",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "The Navy, Army commanders and the U.S. Army (1866 order of 100) adopted it; the take-off adopters include commanders buying with private funds (Stern)."
+      },
+      "novelty": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "A new device for an existing task, delivering small-arms and canister fire, compared in trial with the 24-pounder flank-defence howitzer."
+      },
+      "infrastructureDependence": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "It fired special loaded chambers (1862) and later metallic cartridges, for which Frankford Arsenal built special machinery (Norton); ammunition and guns came from specialist makers."
+      },
+      "adoptionCost": {
+        "value": 2,
+        "confidence": "low",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "A gun with carriage and limber (Norton gives 224 lb for the gun alone) was bought by the state, though some commanders bought them with private funds (Stern), within a wealthy individual's means."
+      },
+      "trialability": {
+        "value": 2,
+        "confidence": "low",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "The Navy, Ordnance Bureau and Army tested single guns repeatedly in 1863-66 and commanders bought a dozen, so a force could try it without full commitment."
+      },
+      "networkEffects": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Each gun worked alone; no user gained from others adopting."
+      },
+      "standardRequired": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Worked with its own ammunition; no common standard among users was needed."
+      },
+      "laborEffectType": {
+        "value": "augments",
+        "confidence": "medium",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "Wright saw 'a heavy fire of small arms with very few men' and Baylor recorded 80-100 rounds a minute from one crank; no source says it was used in place of a group of soldiers."
+      },
+      "knowledgeBase": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "Developed by mechanical design and repeated trial; Norton says Gatling spent ten years 'experimenting upon it'."
+      },
+      "relativeAdvantage": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "Trial officers praised it (Wright 'much merit', Skerrett 'very effective arm at short range', Baylor 80-100 rounds a minute against four from the howitzer), but the Ordnance Department repeatedly turned it away during the war."
+      },
+      "compatibility": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "Reports say it was 'mounted as other field-pieces, with limber attached' and that 'the common soldier can keep it in order as readily as he can his musket'."
+      },
+      "complexity": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "Greeley calls its operation 'very simple': one man feeds the hopper, another turns the crank; reports call its mechanism simple and hard to put out of order."
+      },
+      "observability": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "It was fired before thousands in Indianapolis in 1862 and the press reported the trials (Greeley)."
+      },
+      "originatorType": {
+        "value": "independent-individual",
+        "confidence": "high",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Richard Gatling, a private inventor in Indianapolis."
+      },
+      "originRegion": {
+        "value": "north-america",
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "Indianapolis, Indiana, United States (patent); English Wikipedia 'Indiana in the American Civil War' (opened) places Indiana in the U.S. Midwest."
+      },
+      "regimeAtOrigin": {
+        "value": "republic-representative",
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "United States in 1862: English Wikipedia 'Union (American Civil War)' (opened) describes the federal government under elected President Lincoln, a Congress and contested 1862 elections."
+      },
+      "statePromotionAtOrigin": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "Sources describe the development: Gatling built and demonstrated it at his own cost; Governor Morton's committee examined it and Morton recommended it in December 1862, which is endorsement, not a prize, grant or commission."
+      },
+      "legalProtection": {
+        "value": "patent",
+        "confidence": "high",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "U.S. Patent 36,836 (1862), improvement patent May 9, 1865 (Greeley, Norton)."
+      },
+      "arrivalMode": {
+        "value": null,
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "Invented in the case's place."
+      },
+      "transferMode": {
+        "value": "trade-in-goods",
+        "confidence": "low",
+        "sources": [
+          2,
+          4
+        ],
+        "note": "By 1872 guns were built at Hartford for Russia and sold to foreign governments after 1866 (Stern); guns built at Vienna and Newcastle may have been licensed, but no source states the terms or which came first."
+      },
+      "transitionPathway": {
+        "value": "reconfiguration",
+        "confidence": "low",
+        "sources": [
+          3,
+          5
+        ],
+        "note": "The gun was added to existing U.S. armament alongside howitzers and rifles; the narrative cut claims that it reshaped tactics, so change from within is thinly shown."
+      },
+      "landscapePressures": {
+        "value": [
+          "war"
+        ],
+        "confidence": "high",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "The Civil War shaped take-off: Gatling's motive, commanders' purchases and use against Confederate attacks near Richmond."
+      },
+      "cpcClasses": {
+        "value": [
+          "F41F",
+          "F41A"
+        ],
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "CPC F41F 'Apparatus for launching projectiles or missiles from barrels, e.g. cannons...' (group F41F 1/10 'Revolving-cannon guns, i.e. multibarrel guns with the barrels and their respective breeches mounted on a rotor'); F41A 'Functional features or details common to both smallarms and ordnance...' (F41A 9/35 'Feeding multibarrel guns'), USPTO CPC pages opened."
+      },
+      "isicAdopting": {
+        "value": [
+          "84"
+        ],
+        "confidence": "high",
+        "sources": [
+          3
+        ],
+        "note": "ISIC Rev. 4 division 84 'Public administration and defence; compulsory social security' (title confirmed from final codings of other cases; UNSD page returned an error): the U.S. Navy and Army adopted it."
+      },
+      "isicDisplaced": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "displacedTechnology is null."
+      },
+      "hiscoDisplaced": {
+        "value": [],
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "laborEffectType is augments, so nothing was displaced (rule 9)."
+      },
+      "hiscoCreated": {
+        "value": [],
+        "confidence": "low",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "Sources describe the crew (two men to work the gun, three in the Navy report), soldiers and sailors already in service; no new occupation is reported."
+      },
+      "wikidataTechnology": {
+        "value": "Q272975",
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "Wikidata Q272975, label 'Gatling gun', '1860s multi-barrel rapid-fire gun of Richard Gatling, or its 1880s-1890s variants'."
+      },
+      "countryOfOrigin": {
+        "value": "USA",
+        "confidence": "high",
+        "sources": [
+          1
+        ],
+        "note": "Indianapolis, Indiana."
+      },
+      "countryOfCase": {
+        "value": [
+          "USA"
+        ],
+        "confidence": "high",
+        "sources": [
+          3
+        ],
+        "note": "Development, trials and adoption in the United States; foreign production by 1872 is a sequel."
+      },
+      "oppositionPresent": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          4
+        ],
+        "note": "Stern says Gatling 'had been constantly rebuffed by the Army Ordnance Department' and that the Ordnance Department was so slow to accept it that it never became important in the war."
+      },
+      "oppositionIntensity": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          4
+        ],
+        "note": "Refusal by Ordnance officials to adopt it; no ban or restriction was sought, so the lowest level."
+      },
+      "opponents": {
+        "value": [
+          "state-officials"
+        ],
+        "confidence": "high",
+        "sources": [
+          4
+        ],
+        "note": "The Army Ordnance Department."
+      },
+      "oppositionGrounds": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          4
+        ],
+        "note": "No source records the Ordnance Department's reasons; Stern's account of Gatling's Copperhead membership concerns the man, the narrative does not narrate it, and the jamming claim was cut as unsourced."
+      },
+      "oppositionOutcome": {
+        "value": "delayed",
+        "confidence": "medium",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "Stern ties the gun's minor Civil War role to its slow acceptance by Ordnance; the Army ordered it only in August 1866."
+      },
+      "oppositionVindicated": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          4
+        ],
+        "note": "No grounds recorded, so nothing to assess."
+      },
+      "oppositionForms": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          4
+        ],
+        "note": "The rebuffs were administrative refusals; no listed form (speech, petition, ban) is described."
+      },
+      "moralFoundations": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          4
+        ],
+        "note": "Grounds not recorded."
+      },
+      "advocates": {
+        "value": [
+          "inventor-entrepreneurs",
+          "state-officials"
+        ],
+        "confidence": "high",
+        "sources": [
+          2,
+          3,
+          4
+        ],
+        "note": "Gatling demonstrated it publicly and wrote to Lincoln (Stern); Governor Morton recommended it to the War Department (December 1862) and General Wright to the Chief of Ordnance (March 1863)."
+      },
+      "stateStanceAtTakeOff": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "From 1863 to the 1866 order the Navy let fleet commanders order the gun (procurement); the Army Ordnance Department rebuffed it (0) and tested an improved model in 1865."
+      },
+      "militaryRole": {
+        "value": "major-military-adoption",
+        "confidence": "high",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "The Navy, Army commanders and the U.S. Army were its adopters; Gatling was a private inventor, so not military-origin."
+      },
+      "stateStandardSetting": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "State trials and orders are described; the 1866 order named calibres for one purchase but no binding standard for the gun was set."
+      },
+      "publicProvision": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "The armed forces used it as a weapon; nothing was provided for public use."
+      },
+      "stateInstruments": {
+        "value": [
+          "information",
+          "treasure",
+          "organization"
+        ],
+        "confidence": "high",
+        "sources": [
+          3
+        ],
+        "note": "Information: official trials and reports (Navy Yard 1863, Washington Arsenal 1865, Frankford and Fort Monroe 1866); treasure: Navy orders and the 1866 order of 100 guns; organization: the Army and Navy fielded the guns."
+      },
+      "technologySpecificLaw": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "State action is described (trials, orders); no law naming the gun is reported."
+      },
+      "taxedOrLicensed": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "No tax or state licence is reported."
+      },
+      "displacedTechnology": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "Baylor judged it superior to the 24-pounder flank-defence howitzer in trial, but no source says it replaced the howitzer or any other weapon in service."
+      },
+      "incumbentPersisted": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "Nothing displaced is recorded."
+      },
+      "crossBorderLagYears": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          2
+        ],
+        "note": "Foreign production is dated only 'by 1872'; the first use abroad is not dated."
+      },
+      "reversal": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          4
+        ],
+        "note": "The narrative does not narrate abandonment of the Gatling; Stern's 1911 obsolescence is outside the case."
+      },
+      "effectIncumbentEmployment": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "No source addresses it."
+      },
+      "effectWages": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "No source addresses it."
+      },
+      "effectConsumerAccess": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "Military weapon; no output reached consumers."
+      },
+      "effectInequality": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "No source addresses it."
+      },
+      "gainsDistribution": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "No source addresses it."
+      },
+      "effectProductivity": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "Baylor's 1866 trial: 80-100 rounds (1,300-1,600 projectiles) a minute from one gun against four rounds (193-700 projectiles) from the howitzer, with one man turning the crank; trial rates, not battlefield rates."
+      },
+      "effectPrices": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "No source addresses it."
+      },
+      "effectMarketConcentration": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "No source addresses it."
+      },
+      "effectNewIndustries": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          2,
+          3
+        ],
+        "note": "Guns were made by existing firms (Miles Greenwood, Cooper, Colt); no source says a new trade or industry arose."
+      },
+      "effectStateCapacity": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          3,
+          5
+        ],
+        "note": "Norton says guns 'were used effectively in repelling rebel attacks' near Richmond; the Smithsonian says it saw little action in the war."
+      },
+      "effectPowerCentralization": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "No source addresses it."
+      },
+      "effectPoliticalParticipation": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "No source addresses it."
+      },
+      "newPoliticalActors": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "No source addresses it."
+      },
+      "effectHealth": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "Gatling hoped it would cut deaths from disease; no source reports casualties or health effects of the Gatling within the case."
+      },
+      "effectEnvironment": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "No source addresses it."
+      },
+      "effectUrbanization": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "No source addresses it."
+      },
+      "effectGenderRoles": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "No source addresses it."
+      },
+      "effectSocialMobility": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "No source addresses it."
+      },
+      "effectLaborConditions": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "No source addresses it."
+      },
+      "effectEducationLiteracy": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "No source addresses it."
+      },
+      "effectInformationAccess": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "No source addresses it."
+      },
+      "effectTraditionalAuthority": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "No source addresses it."
+      },
+      "culturalDomains": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "No source says the Gatling changed a cultural domain within the case; Stern's 'gat' slang is not narrated."
+      },
+      "culturalHomogenization": {
+        "value": null,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "No source addresses it."
+      },
+      "unforeseenConsequence": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          4
+        ],
+        "note": "Gatling's letter records what he expected (smaller armies, less disease); no source documents an unforeseen major effect of the Gatling itself within the case. Stern's account of machine-gun slaughter in the First World War concerns Maxim-type guns."
+      }
+    },
+    "candidates": [
+      "Whether the originator stated a humanitarian aim (fewer soldiers exposed to battle and disease) that the technology's later use contradicted.",
+      "Whether a disaster (here the 1862 Cincinnati factory fire that destroyed the first six guns and their drawings) set back early production.",
+      "Whether field officers and a state governor endorsed the technology years before the central procurement bureau adopted it.",
+      "Whether early military adoption came from individual commanders buying with private funds rather than from central procurement.",
+      "Whether the originator's suspected political disloyalty (Stern's account of Gatling's Copperhead links and offers to sell abroad) affected official reception.",
+      "Whether the main sources were written to establish the inventor's priority (Greeley 1872, Norton 1880), biasing reported performance."
     ]
   },
   "germ-theory-antisepsis-hospital-practice": {
@@ -34315,6 +37603,638 @@
       "Whether a concurrent price or tax policy makes the technology's own effects hard to separate.",
       "Whether the official origin story (a symbolic first adopter) was constructed later by the state.",
       "Whether adopters feared policy reversal, and the state issued tenure guarantees to reassure them."
+    ]
+  },
+  "hypodermic-syringe-pravaz-wood": {
+    "codebookVersion": "0.2.4",
+    "coder": "A",
+    "variables": {
+      "caseStructure": {
+        "value": "single-transition",
+        "confidence": "medium",
+        "sources": [
+          3,
+          4,
+          7
+        ],
+        "note": "The narrative follows Wood's hypodermic morphia injection in Edinburgh; Pravaz's Lyon syringe appears only as an ancestor in the predevelopment paragraph and the 1868 US book only as a mention of hypodermic atropine, neither narrated through adoption."
+      },
+      "inventionYear": {
+        "value": 1853,
+        "confidence": "high",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "Wood's first hypodermic morphia injection, 28 November 1853, Edinburgh (rule 8: first version that gives a drug by injection; Pravaz's 1853 syringe delivered a clotting agent into arteries and is a prior attempt)."
+      },
+      "firstUseYear": {
+        "value": null,
+        "note": "No narrated use by anyone but Wood: his 1853-55 injections (incl. the Royal Infirmary case in Gairdner's ward) are the originator's own operations (rule 8). The 1855 pamphlet [4] reports Dr Thomas Wright's dispensary cases, which the narrative does not narrate (rule 4); Day 1868 [7] reports US hypodermic atropine use but shows earlier undated use ('I have seen several')."
+      },
+      "takeOffYear": {
+        "value": null,
+        "note": "Rule 5 needs first users other than the inventor or first opponents; the take-off paragraph narrates only Wood's own patients (Nov-Dec 1853, Apr 1854) and Young making a cheaper instrument; no other user or opponent is narrated and dated. If patients counted as users the year would be 1853."
+      },
+      "accelerationYear": {
+        "value": null,
+        "note": "No source gives evidence of rapid spread among users; the acceleration paragraph narrates Wood's 1855 publication, not uptake; caution says no source measures how many injected."
+      },
+      "stabilizationYear": {
+        "value": null,
+        "note": "No source shows the method routine in Scotland; Day 1868 [7] mentions 'many eminent researches of late' on hypodermic giving in the US but that is another setting and not evidence of routine use."
+      },
+      "datePrecision": {
+        "value": "exact",
+        "confidence": "high",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "Only inventionYear is coded; Wood dates the first injection to 28 November 1853."
+      },
+      "multipleDiscovery": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          1,
+          2,
+          5
+        ],
+        "note": "Sources discuss priority (NMS: Wood credited although Pravaz built a syringe the same year); the narrative states Pravaz's syringe delivered a clotting agent into blood vessels and Wood was first to give a drug with one [1][2], so under rule 8 Pravaz's device lacked the case's function and is a prior attempt, not an independent discovery."
+      },
+      "independentInventors": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          2,
+          3,
+          5
+        ],
+        "note": "Wood alone is credited with giving a drug by hypodermic syringe; Pravaz is counted in priorAttempts (see multipleDiscovery)."
+      },
+      "priorAttempts": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Pravaz's Lyon screw-piston syringe injecting perchloride of iron into arteries of a sheep and two horses (reported Jan 1853) and Ferguson's London syringe built for injecting naevi: ancestors that lacked the drug-giving function. Wood's own failed attempts with acupuncture needles [3] and Lafargue's morphia inoculation [4] are reported by sources but not narrated, so not counted."
+      },
+      "scientificPrincipleYear": {
+        "value": null,
+        "note": "No narrated publication of the absorption principle before Wood; Wood's own 1855 conclusion that injected narcotics reach the brain through the veins is part of the invention's report, and the earlier physiology he cites (Christison, Muller) is not narrated."
+      },
+      "recombination": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "Wood joined an existing instrument (Ferguson's naevus syringe) to an existing drug (morphia solution) applied at nerve points; no new principle or part."
+      },
+      "enablingConditions": {
+        "value": [
+          "precision-manufacturing"
+        ],
+        "confidence": "low",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "Wood could try the method only because instrument makers (Ferguson of London, then Young of Edinburgh) made small fine syringes; no source states other preconditions."
+      },
+      "innovationDrivers": {
+        "value": [
+          "demand-pull"
+        ],
+        "confidence": "high",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "Wood sought a more direct way to bring narcotics to painful nerves in neuralgia, for a patient who could not take opium by mouth."
+      },
+      "inventorBackground": {
+        "value": "trained-in-field",
+        "confidence": "high",
+        "sources": [
+          3,
+          6
+        ],
+        "note": "Wood was an Edinburgh physician, FRCP and lecturer on practice of medicine."
+      },
+      "userInnovation": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "Wood, a physician using the syringe on his own patients, devised the method and had Young build the simpler instrument for him; the makers supplied equipment only."
+      },
+      "fundingSource": {
+        "value": "personal",
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "Wood 'procured' Ferguson's syringe himself for his practice; no patron or institution is named."
+      },
+      "knowledgeChannels": {
+        "value": [
+          "publication"
+        ],
+        "confidence": "medium",
+        "sources": [
+          3,
+          4,
+          6
+        ],
+        "note": "The method reached other physicians through Wood's April 1855 Edinburgh Medical and Surgical Journal article and the MacLachlan and Stewart pamphlet."
+      },
+      "continuedImprovement": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          4,
+          5
+        ],
+        "note": "By April 1855 Young's trocar-cannula with small glass syringe replaced Ferguson's: less liable to break, under half the price, glass showing the dose; one documented improvement."
+      },
+      "pervasiveness": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          3,
+          7
+        ],
+        "note": "By 1868 used for neuralgic pain relief and for giving atropine against opium overdose [7]; Wood expected other drug classes to act the same way [3]."
+      },
+      "spawnedInnovations": {
+        "value": null,
+        "note": "No source names a further invention the syringe made possible within the window."
+      },
+      "adopterUnit": {
+        "value": "professional",
+        "confidence": "high",
+        "sources": [
+          3,
+          4,
+          7
+        ],
+        "note": "Physicians decided to inject (Wood; the 1868 practitioner giving hypodermic atropine)."
+      },
+      "novelty": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "A new device-and-method for an existing task, giving opiates for pain, previously done by mouth."
+      },
+      "infrastructureDependence": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "Depended on specialist surgical instrument makers (Ferguson, Young) to make and repair the syringe, which 'got out of repair'."
+      },
+      "adoptionCost": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          4
+        ],
+        "note": "A small instrument; Young's version cost less than half Ferguson's 'costly' one; no price given."
+      },
+      "trialability": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "Wood tried it on a single patient with a syringe he already had; cheap to try and give up."
+      },
+      "networkEffects": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "Each physician's injection gained nothing from others adopting."
+      },
+      "standardRequired": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "Worked without any common standard."
+      },
+      "laborEffectType": {
+        "value": "augments",
+        "confidence": "medium",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "Physicians gave drugs more directly and quickly; no workers were replaced."
+      },
+      "knowledgeBase": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "Mixed: tried empirically on patients, but framed by physiological reasoning that narcotics act locally on nerves and reach the brain through the veins."
+      },
+      "relativeAdvantage": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "Only Wood's own judgment is reported ('safe, easy and almost painless', rapid effect); no contemporary reception by others is reported, so coded at low confidence (rule 14)."
+      },
+      "compatibility": {
+        "value": 2,
+        "confidence": "low",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "Used existing drugs (morphia solution) and an existing instrument within ordinary medical practice."
+      },
+      "complexity": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "Needs instruction: locating the painful nerve points and dosing; done by physicians."
+      },
+      "observability": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "Pain relief was visible to the patient and attending physicians; others learned of it from Wood's report."
+      },
+      "originatorType": {
+        "value": "independent-individual",
+        "confidence": "high",
+        "sources": [
+          3
+        ],
+        "note": "Wood, a physician in private practice, devised it."
+      },
+      "originRegion": {
+        "value": "western-europe",
+        "confidence": "high",
+        "sources": [
+          3
+        ],
+        "note": "Edinburgh, Scotland; English Wikipedia 'United Kingdom of Great Britain and Ireland' (opened) describes the state as in Northwestern Europe."
+      },
+      "regimeAtOrigin": {
+        "value": "constitutional-monarchy",
+        "confidence": "high",
+        "sources": [
+          3
+        ],
+        "note": "English Wikipedia 'United Kingdom of Great Britain and Ireland' (opened): 'Unitary parliamentary constitutional monarchy', 1801-1922."
+      },
+      "statePromotionAtOrigin": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "Wood's account of procuring the syringe and developing the method names no state grant, prize or commission."
+      },
+      "legalProtection": {
+        "value": "none",
+        "confidence": "medium",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "Wood offered the method openly 'to the profession' in a journal and pamphlet; no patent is mentioned."
+      },
+      "arrivalMode": {
+        "value": null,
+        "note": "Invented in the case's place (Edinburgh)."
+      },
+      "transferMode": {
+        "value": null,
+        "note": "The narrative reaches the US (Day 1868), which is listed in countryOfCase; it narrates no transfer to a country outside GBR, FRA, USA."
+      },
+      "transitionPathway": {
+        "value": null,
+        "note": "Sources do not describe how the method changed medical practice within the case period."
+      },
+      "landscapePressures": {
+        "value": null,
+        "note": "No source describes outside events shaping take-off in Edinburgh; the US war soldiers in Day 1868 relate to opium eating, not to the syringe's take-off."
+      },
+      "cpcClasses": {
+        "value": [
+          "A61M"
+        ],
+        "confidence": "high",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "A61M 'Devices for introducing media into, or onto, the body; ...' (main group A61M 5/00 'Devices for bringing media into the body in a subcutaneous, intra-vascular or intramuscular way'; A61M 5/178 'Syringes'), checked on the USPTO CPC page."
+      },
+      "isicAdopting": {
+        "value": [
+          "86"
+        ],
+        "confidence": "high",
+        "sources": [
+          3,
+          7
+        ],
+        "note": "ISIC Rev. 4 division 86 'Human health activities' (862 'Medical and dental practice activities'), checked in the UNSD ISIC Rev. 4 structure file; physicians and the Royal Infirmary used it."
+      },
+      "isicDisplaced": {
+        "value": [
+          "86"
+        ],
+        "confidence": "medium",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "ISIC 86 'Human health activities' (UNSD structure file): the displaced practice, physicians giving opiates by mouth, belonged to the same division (rule 9)."
+      },
+      "hiscoDisplaced": {
+        "value": [],
+        "confidence": "medium",
+        "sources": [
+          3
+        ],
+        "note": "laborEffectType is augments, so nothing displaced (rule 9)."
+      },
+      "hiscoCreated": {
+        "value": null,
+        "note": "laborEffectType is augments and no source describes a workforce created or enlarged; HISCO 061 'Medical Doctors' (hisco_occupations.tsv) used it, and 842 'Watch, Clock and Precision Instrument Makers' fits Young/Ferguson, but neither is said to have grown."
+      },
+      "wikidataTechnology": {
+        "value": "Q131195430",
+        "confidence": "high",
+        "sources": [
+          3,
+          5
+        ],
+        "note": "Wikidata Q131195430, label 'hypodermic syringe' ('graduated barrel and plunger with a needle, used to draw or inject fluid'), checked via the Wikidata API."
+      },
+      "countryOfOrigin": {
+        "value": "GBR",
+        "confidence": "high",
+        "sources": [
+          3
+        ],
+        "note": "Edinburgh, Scotland."
+      },
+      "countryOfCase": {
+        "value": [
+          "GBR",
+          "FRA",
+          "USA"
+        ],
+        "confidence": "medium",
+        "sources": [
+          1,
+          3,
+          7
+        ],
+        "note": "Edinburgh (Wood), Lyon (Pravaz, predevelopment) and the United States (Day 1868, stabilization paragraph)."
+      },
+      "oppositionPresent": {
+        "value": null,
+        "note": "No source reports any objection to hypodermic injection; sources do not describe how other physicians received it, so not 0."
+      },
+      "opponents": {
+        "value": null,
+        "note": "oppositionPresent is null (rule 9)."
+      },
+      "oppositionGrounds": {
+        "value": null,
+        "note": "oppositionPresent is null (rule 9)."
+      },
+      "oppositionForms": {
+        "value": null,
+        "note": "oppositionPresent is null (rule 9)."
+      },
+      "moralFoundations": {
+        "value": null,
+        "note": "oppositionPresent is null (rule 9)."
+      },
+      "oppositionIntensity": {
+        "value": null,
+        "note": "oppositionPresent is null."
+      },
+      "oppositionOutcome": {
+        "value": null,
+        "note": "oppositionPresent is null."
+      },
+      "oppositionVindicated": {
+        "value": null,
+        "note": "oppositionPresent is null."
+      },
+      "advocates": {
+        "value": [
+          "inventor-entrepreneurs",
+          "professionals"
+        ],
+        "confidence": "high",
+        "sources": [
+          3,
+          4,
+          7
+        ],
+        "note": "Wood recommended the method 'for trial' to the profession [3][4]; the 1868 practitioner in Day's book recommends hypodermic atropine for opium overdose to practitioners [7]."
+      },
+      "stateStanceAtTakeOff": {
+        "value": null,
+        "note": "No source describes any state action; takeOffYear is null as well."
+      },
+      "stateStandardSetting": {
+        "value": null,
+        "note": "No source describes any state action toward the syringe (rule 9)."
+      },
+      "publicProvision": {
+        "value": null,
+        "note": "No source describes any state action toward the syringe (rule 9)."
+      },
+      "technologySpecificLaw": {
+        "value": null,
+        "note": "No source describes any state action toward the syringe (rule 9)."
+      },
+      "taxedOrLicensed": {
+        "value": null,
+        "note": "No source describes any state action toward the syringe (rule 9)."
+      },
+      "stateInstruments": {
+        "value": null,
+        "note": "No source describes the state's part."
+      },
+      "militaryRole": {
+        "value": null,
+        "note": "Day 1868 names Civil War soldiers among opium users but does not say whether the syringe was used in the war; no source describes military use (rule 9). The narrative cuts Civil War syringe claims (uncertaintyNotes)."
+      },
+      "displacedTechnology": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          3,
+          4
+        ],
+        "note": "Wood used injection in place of opiates by mouth, for a patient who could not take oral opium, and recommended it to spare physicians the temptation of giving opiates by mouth."
+      },
+      "incumbentPersisted": {
+        "value": null,
+        "note": "Narrative ends 1868, less than 25 years after 1853 (rule 9)."
+      },
+      "crossBorderLagYears": {
+        "value": null,
+        "note": "firstUseYear is null and no transfer outside countryOfCase is narrated."
+      },
+      "reversal": {
+        "value": null,
+        "note": "No source surveys later adoption; Day 1868 still describes its use."
+      },
+      "effectHealth": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          3
+        ],
+        "note": "Wood reports pain relieved within half an hour and neuralgia not returning in his first patient and relief in later cases; one patient slept deeply and was hard to rouse. No source ties injection to addiction (caution)."
+      },
+      "effectProductivity": {
+        "value": null,
+        "note": "No source attributes such a change to the syringe."
+      },
+      "effectPrices": {
+        "value": null,
+        "note": "No source attributes such a change to the syringe."
+      },
+      "effectIncumbentEmployment": {
+        "value": null,
+        "note": "No source attributes such a change to the syringe."
+      },
+      "effectWages": {
+        "value": null,
+        "note": "No source attributes such a change to the syringe."
+      },
+      "effectConsumerAccess": {
+        "value": null,
+        "note": "No source attributes such a change to the syringe."
+      },
+      "effectMarketConcentration": {
+        "value": null,
+        "note": "No source attributes such a change to the syringe."
+      },
+      "effectNewIndustries": {
+        "value": null,
+        "note": "No source attributes such a change to the syringe."
+      },
+      "effectInequality": {
+        "value": null,
+        "note": "No source attributes such a change to the syringe."
+      },
+      "gainsDistribution": {
+        "value": null,
+        "note": "No source attributes such a change to the syringe."
+      },
+      "effectStateCapacity": {
+        "value": null,
+        "note": "No source attributes such a change to the syringe."
+      },
+      "effectPowerCentralization": {
+        "value": null,
+        "note": "No source attributes such a change to the syringe."
+      },
+      "effectPoliticalParticipation": {
+        "value": null,
+        "note": "No source attributes such a change to the syringe."
+      },
+      "effectLaborConditions": {
+        "value": null,
+        "note": "No source attributes such a change to the syringe."
+      },
+      "effectUrbanization": {
+        "value": null,
+        "note": "No source attributes such a change to the syringe."
+      },
+      "effectGenderRoles": {
+        "value": null,
+        "note": "No source attributes such a change to the syringe."
+      },
+      "effectSocialMobility": {
+        "value": null,
+        "note": "No source attributes such a change to the syringe."
+      },
+      "effectEducationLiteracy": {
+        "value": null,
+        "note": "No source attributes such a change to the syringe."
+      },
+      "effectEnvironment": {
+        "value": null,
+        "note": "No source attributes such a change to the syringe."
+      },
+      "effectInformationAccess": {
+        "value": null,
+        "note": "No source attributes such a change to the syringe."
+      },
+      "effectTraditionalAuthority": {
+        "value": null,
+        "note": "No source attributes such a change to the syringe."
+      },
+      "culturalHomogenization": {
+        "value": null,
+        "note": "No source attributes such a change to the syringe."
+      },
+      "newPoliticalActors": {
+        "value": null,
+        "note": "No source reports an organized group formed around it."
+      },
+      "culturalDomains": {
+        "value": null,
+        "note": "No source says it changed a cultural domain."
+      },
+      "unforeseenConsequence": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          4,
+          7
+        ],
+        "note": "Wood's 1855 preface records what he expected (injection as a guard against rising oral opium doses); no case source documents an unforeseen major effect: none measures injection-related dependence (caution), and Day 1868 mentions injection only as an antidote route."
+      }
+    },
+    "candidates": [
+      "Whether the originator adapted an instrument built for a different procedure (Ferguson's naevus syringe) rather than designing a new one.",
+      "Whether the inventor claimed at introduction that the technology would reduce a harm (oral opium dependence) that later critics associated with it.",
+      "Whether the originator died before the technology spread (Pravaz died in 1853).",
+      "Whether popular credit went to one of two near-simultaneous developers for reasons no source explains.",
+      "Whether the technology was promoted to the profession by open publication rather than protected.",
+      "Whether a cheaper, simpler version by a local instrument maker replaced the first instrument within two years."
     ]
   },
   "incandescent-light-bulb-artificial-light": {
@@ -80411,6 +84331,806 @@
       "Whether attempts to transfer the technology abroad failed for lack of local makers of spare parts (Venice, 1621).",
       "Whether a guild formed by early adopters restricted entry, and the trade then moved to unregulated provinces with lower wages.",
       "Whether an undocumented story of a ruler blocking the invention to protect jobs became part of its standard history."
+    ]
+  },
+  "tachistoscope-subliminal-perception": {
+    "codebookVersion": "0.2.4",
+    "coder": "A",
+    "variables": {
+      "caseStructure": {
+        "value": "survey-of-episodes",
+        "confidence": "low",
+        "sources": [
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "note": "The narrative tells a German laboratory episode (Volkmann at Halle 1859, Cattell at Leipzig 1885-86) and a separate American episode a century later (Vicary's 1957 Fort Lee claim, speed-reading tachistoscopes in 1960s schools) without narrating the instrument's spread between them; read as a survey, though a connected reading is arguable."
+      },
+      "inventionYear": {
+        "value": 1859,
+        "confidence": "high",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Volkmann's paper 'Das Tachistoskop', Berichte der Kgl. Sächs. Gesellschaft der Wissenschaften, Math.-Phys. Classe, 1859, p. 90, per the society's 1889 index; Benschop's abstract also dates Volkmann's description to 1859."
+      },
+      "firstUseYear": {
+        "value": 1885,
+        "confidence": "medium",
+        "sources": [
+          5,
+          4,
+          3
+        ],
+        "note": "First documented use by someone other than Volkmann: Cattell's gravity-chronometer exposures at Leipzig; source 5 (April 1886) footnotes that the instrument was first devised for work published in Philosophische Studien iii.1 and Brain, October 1885; the narrative dates Cattell's work to 1886."
+      },
+      "takeOffYear": {
+        "value": 1885,
+        "confidence": "medium",
+        "sources": [
+          5,
+          4
+        ],
+        "note": "Take-off setting is Leipzig (earliest first users in the take-off paragraph); Cattell's gravity-chronometer in use by 1885 per source 5's footnote. No opposition is recorded before then."
+      },
+      "accelerationYear": {
+        "value": null,
+        "confidence": null,
+        "sources": [
+          5,
+          3
+        ],
+        "note": "Leipzig setting: no source shows rapid spread among users; Cattell's apparatus could be duplicated by Krille and examined in the laboratory (source 5), but no growth in use is reported. The 1960s school sales are a different setting."
+      },
+      "stabilizationYear": {
+        "value": null,
+        "confidence": null,
+        "sources": [
+          3
+        ],
+        "note": "No source shows the tachistoscope becoming routine in the Leipzig setting; Benschop's 'assembled again and again' argues against a fixed standard form. The relatedLocations role 'standard research tool' is not sourced in the narrative."
+      },
+      "datePrecision": {
+        "value": "exact",
+        "confidence": "high",
+        "sources": [
+          1,
+          5
+        ],
+        "note": "Years come from dated publications (1859 paper; 1885 publications cited by Cattell)."
+      },
+      "multipleDiscovery": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source discusses priority or names an independent rival inventor within ten years of Volkmann."
+      },
+      "independentInventors": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          1,
+          3
+        ],
+        "note": "Sources credit only Volkmann with the 1859 instrument; Cattell's gravity-chronometer is treated by Benschop as a later member of the same family, not a rival independent invention."
+      },
+      "priorAttempts": {
+        "value": null,
+        "confidence": null,
+        "sources": [
+          1
+        ],
+        "note": "No source surveys earlier devices for brief exposure; the electric spark that Volkmann's instrument replaced is the prior practice and goes in displacedTechnology, not here."
+      },
+      "scientificPrincipleYear": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No case source names a scientific principle on which the instrument rests or its date."
+      },
+      "recombination": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No opened source describes the mechanism of Volkmann's 1859 instrument (uncertaintyNotes), so its composition cannot be judged."
+      },
+      "enablingConditions": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source states conditions that had to exist before Volkmann's instrument."
+      },
+      "innovationDrivers": {
+        "value": [
+          "demand-pull"
+        ],
+        "confidence": "low",
+        "sources": [
+          1
+        ],
+        "note": "The paper's title presents the instrument as a replacement for the electric spark in research on momentary vision, i.e. a researcher's need for a better exposure method."
+      },
+      "inventorBackground": {
+        "value": "scientist",
+        "confidence": "high",
+        "sources": [
+          2,
+          1
+        ],
+        "note": "Volkmann was full professor of physiology at Halle from 1843 and described the instrument in an academy's proceedings."
+      },
+      "userInnovation": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1,
+          5,
+          3
+        ],
+        "note": "Researchers built instruments for their own experiments: Volkmann for his studies of momentary vision, and Cattell had his gravity-chronometer 'made under my direction' in Krille's workshop; Benschop stresses researchers reassembling it."
+      },
+      "fundingSource": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source says who paid for Volkmann's instrument."
+      },
+      "knowledgeChannels": {
+        "value": [
+          "publication",
+          "learned-society-academy"
+        ],
+        "confidence": "low",
+        "sources": [
+          1,
+          5
+        ],
+        "note": "Volkmann published his description in the proceedings of the Royal Saxon Society of Sciences at Leipzig; Cattell published his apparatus in Mind, noting Krille could supply duplicates and it could be examined in the Leipzig laboratory."
+      },
+      "continuedImprovement": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          4,
+          5,
+          3
+        ],
+        "note": "Cattell reports Wundt 'improving the apparatus and methods' and describes his own gravity-chronometer, which exposed the word and started the chronoscope at the same instant with constant falling time; Benschop describes repeated reassembly in differing forms."
+      },
+      "pervasiveness": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "note": "By the end of the narrative it served several functions: timing perception and naming in psychology laboratories, a claimed subliminal advertising projector (Vicary 1957), and speed-reading training in schools (1960s)."
+      },
+      "spawnedInnovations": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source names a further distinct invention that the tachistoscope made possible."
+      },
+      "adopterUnit": {
+        "value": "professional",
+        "confidence": "low",
+        "sources": [
+          4,
+          5,
+          6
+        ],
+        "note": "Take-off adopters were laboratory scholars (Cattell at Leipzig); later adopters included schools buying speed-reading tachistoscopes, but no source gives quantities."
+      },
+      "novelty": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "A new device for an existing task: brief exposure in momentary-vision experiments had been done with the electric spark."
+      },
+      "infrastructureDependence": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          5
+        ],
+        "note": "Cattell's apparatus was made in Carl Krille's instrument workshop, which 'can supply duplicates', and needed batteries and a chronoscope controlled daily."
+      },
+      "adoptionCost": {
+        "value": 2,
+        "confidence": "low",
+        "sources": [
+          5,
+          6
+        ],
+        "note": "A precision laboratory instrument with chronoscope and batteries, bought by laboratories and schools; no source gives prices."
+      },
+      "trialability": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          5
+        ],
+        "note": "The apparatus could be examined in the Leipzig laboratory before buying a duplicate, but trial still required building or buying an instrument."
+      },
+      "networkEffects": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          5
+        ],
+        "note": "Each laboratory's instrument worked on its own; nothing in the description makes it more useful as others adopt."
+      },
+      "standardRequired": {
+        "value": 0,
+        "confidence": "medium",
+        "sources": [
+          3,
+          5
+        ],
+        "note": "It worked without a shared standard; Benschop argues it never had one fixed form."
+      },
+      "laborEffectType": {
+        "value": "augments",
+        "confidence": "medium",
+        "sources": [
+          4,
+          5
+        ],
+        "note": "It let researchers time perception and naming more precisely; no source says it replaced any workers."
+      },
+      "knowledgeBase": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1,
+          5
+        ],
+        "note": "Built by physiologists and psychologists for experiments using electrical timing apparatus, but by mechanical design rather than derivation from explicit theory."
+      },
+      "relativeAdvantage": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          1,
+          4,
+          5
+        ],
+        "note": "Volkmann offered it as a replacement for the spark; Cattell complained existing apparatus seldom produced the stimulus satisfactorily and claimed his gravity-chronometer measured times very accurately."
+      },
+      "compatibility": {
+        "value": 2,
+        "confidence": "low",
+        "sources": [
+          5
+        ],
+        "note": "It fitted existing laboratory practice: Cattell's apparatus worked with the Hipp chronoscope and keys already in use."
+      },
+      "complexity": {
+        "value": 2,
+        "confidence": "medium",
+        "sources": [
+          4,
+          5
+        ],
+        "note": "Cattell describes timing apparatus as so delicate that it required the greatest care to operate and keep in order; his wiring required trained experimenters."
+      },
+      "observability": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          4,
+          5
+        ],
+        "note": "Its results (reaction times) were visible to non-adopters only through published papers."
+      },
+      "originatorType": {
+        "value": "scientist-academy",
+        "confidence": "high",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Volkmann, professor of physiology at Halle, described it in the Royal Saxon Society of Sciences' proceedings."
+      },
+      "originRegion": {
+        "value": "northern-central-europe",
+        "confidence": "medium",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Halle, where Volkmann was professor; English Wikipedia 'Halle (Saale)' (opened) places it in central Germany."
+      },
+      "regimeAtOrigin": {
+        "value": "constitutional-monarchy",
+        "confidence": "medium",
+        "sources": [
+          2
+        ],
+        "note": "Halle was in the Prussian Province of Saxony from 1815 (Wikipedia 'Halle (Saale)', opened); Wikipedia 'Kingdom of Prussia' (opened) gives its government as semi-constitutional monarchy from the constitution of 5 December 1848. The paper was published in Leipzig, Kingdom of Saxony."
+      },
+      "statePromotionAtOrigin": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source describes funding or state support for Volkmann's instrument."
+      },
+      "legalProtection": {
+        "value": null,
+        "confidence": null,
+        "sources": [
+          7
+        ],
+        "note": "No source discusses how Volkmann protected or shared the instrument beyond publishing it; Vicary's 1957-62 patent filing concerned his advertising use, not the originator."
+      },
+      "arrivalMode": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Invented in the case's place (Germany)."
+      },
+      "transferMode": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Both Germany and the United States are in countryOfCase; the narrative does not narrate the instrument leaving them for another country."
+      },
+      "transitionPathway": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source describes the tachistoscope changing an existing socio-technical system in the Geels-Schot sense; it replaced the spark within laboratory practice only."
+      },
+      "landscapePressures": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source describes large outside events at take-off in Leipzig in 1885."
+      },
+      "cpcClasses": {
+        "value": [
+          "A61B",
+          "G09B"
+        ],
+        "confidence": "medium",
+        "sources": [
+          4,
+          5,
+          6
+        ],
+        "note": "USPTO CPC scheme: A61B 'DIAGNOSIS; SURGERY; IDENTIFICATION' (A61B 5/16 'Devices for psychotechnics...; Testing reaction times') for laboratory timing of perception; G09B 'EDUCATIONAL OR DEMONSTRATION APPLIANCES; ...' (G09B 17/04 'for increasing the rate of reading; Reading rate control') for speed-reading tachistoscopes."
+      },
+      "isicAdopting": {
+        "value": [
+          "72",
+          "85",
+          "73"
+        ],
+        "confidence": "medium",
+        "sources": [
+          4,
+          5,
+          6
+        ],
+        "note": "ISIC Rev. 4 (UNSD structure file): 72 'Scientific research and development' (Leipzig laboratory); 85 'Education' (schools using speed-reading tachistoscopes); 73 'Advertising and market research' (Vicary's market-research business, a single claimed use)."
+      },
+      "isicDisplaced": {
+        "value": [
+          "72"
+        ],
+        "confidence": "low",
+        "sources": [
+          1
+        ],
+        "note": "ISIC 72 'Scientific research and development': the electric-spark method it replaced was used in the same research laboratories."
+      },
+      "hiscoDisplaced": {
+        "value": [],
+        "confidence": "medium",
+        "sources": [
+          4,
+          5
+        ],
+        "note": "laborEffectType is augments; nothing was displaced."
+      },
+      "hiscoCreated": {
+        "value": null,
+        "confidence": null,
+        "sources": [
+          5
+        ],
+        "note": "laborEffectType is augments and no source describes the workforce making or operating tachistoscopes beyond Krille's single workshop."
+      },
+      "wikidataTechnology": {
+        "value": "Q1756810",
+        "confidence": "high",
+        "sources": [
+          3
+        ],
+        "note": "Wikidata Q1756810, label 'tachistoscope' ('device that displays an image for a specific amount of time'), checked via the Wikidata API."
+      },
+      "countryOfOrigin": {
+        "value": "DEU",
+        "confidence": "high",
+        "sources": [
+          1,
+          2
+        ],
+        "note": "Halle, Germany."
+      },
+      "countryOfCase": {
+        "value": [
+          "DEU",
+          "USA"
+        ],
+        "confidence": "high",
+        "sources": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "note": "Halle and Leipzig, Germany; Fort Lee, New Jersey, and American schools, United States."
+      },
+      "oppositionPresent": {
+        "value": 1,
+        "confidence": "high",
+        "sources": [
+          7,
+          6
+        ],
+        "note": "In 1957-58 Henry Link of the Psychological Corporation and the Advertising Research Foundation challenged Vicary's tachistoscope claim, the FCC investigated, and the NAB prohibited subliminal advertising by its members."
+      },
+      "oppositionIntensity": {
+        "value": 3,
+        "confidence": "medium",
+        "sources": [
+          7
+        ],
+        "note": "The NAB prohibited subliminal advertising by its members (a binding rule of an industry body), and per Pratkanis the FCC ruled that using subliminal messages could cost a broadcast licence."
+      },
+      "opponents": {
+        "value": [
+          "professionals",
+          "state-officials"
+        ],
+        "confidence": "medium",
+        "sources": [
+          7
+        ],
+        "note": "Henry Link, president of the Psychological Corporation, and the Advertising Research Foundation (professionals); the FCC (state-officials). The National Association of Broadcasters, a broadcasters' trade body, fits no listed role cleanly and is left out."
+      },
+      "oppositionGrounds": {
+        "value": [
+          "doubt-it-works",
+          "moral-religious"
+        ],
+        "confidence": "low",
+        "sources": [
+          7
+        ],
+        "note": "Link, the ARF and an FCC commissioner ('I don't think it works') doubted the claims and demanded proof; Pratkanis says the FCC and NAB acted on Norman Cousins's warning that the device would break into 'the most private parts of the human mind' (moral ground, low)."
+      },
+      "oppositionOutcome": {
+        "value": "restricted",
+        "confidence": "low",
+        "sources": [
+          7,
+          6
+        ],
+        "note": "The FCC ruling and NAB prohibition restricted subliminal use; Messaris says Vicary's tachistoscopic advertising business failed and US audiences have probably not been exposed to true subliminal advertising since; how long the rules stayed in force is not stated."
+      },
+      "oppositionVindicated": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          7,
+          6
+        ],
+        "note": "The doubters were borne out (controlled test and CBC test found no effect; Vicary admitted too little data), while the fear of mind manipulation was not."
+      },
+      "oppositionForms": {
+        "value": [
+          "publication-speech",
+          "official-ban"
+        ],
+        "confidence": "medium",
+        "sources": [
+          7
+        ],
+        "note": "Link's public challenge and the ARF's demands in trade press (publication-speech); the FCC ruling on licence loss (official-ban). The NAB's members-only prohibition has no matching form value."
+      },
+      "moralFoundations": {
+        "value": [
+          "liberty"
+        ],
+        "confidence": "low",
+        "sources": [
+          7
+        ],
+        "note": "Cousins's warning, which Pratkanis says the FCC and NAB took to heart, objects to a device that breaks into the private mind and controls choice (coercion)."
+      },
+      "advocates": {
+        "value": [
+          "scientists",
+          "inventor-entrepreneurs",
+          "professionals",
+          "incumbent-producers"
+        ],
+        "confidence": "low",
+        "sources": [
+          1,
+          5,
+          6,
+          7
+        ],
+        "note": "Volkmann offered his instrument to replace the spark (scientists, inventor-entrepreneurs); Cattell published his apparatus with duplicates available for other laboratories (scientists); Vicary promoted tachistoscopic advertising at his 1957 press conference for his market-research business (professionals); makers advertised speed-reading tachistoscopes to schools, e.g. the 1966 Keystone ad (incumbent-producers)."
+      },
+      "stateStanceAtTakeOff": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "Window is Leipzig 1885 onward; no source describes any German state action toward the tachistoscope."
+      },
+      "militaryRole": {
+        "value": null,
+        "confidence": null,
+        "sources": [
+          5
+        ],
+        "note": "No source describes users in enough detail to rule military use in or out; source 5 notes a copy of Cattell's apparatus at the Army Medical Museum, Washington, which is display, not use."
+      },
+      "stateStandardSetting": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          7
+        ],
+        "note": "The FCC investigated and ruled on licence loss, a restriction rather than a technical standard; no standard is reported."
+      },
+      "publicProvision": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          6,
+          7
+        ],
+        "note": "No source reports a government owning or running tachistoscopes for public use; schools that bought speed-reading models are not identified as public."
+      },
+      "stateInstruments": {
+        "value": [
+          "information",
+          "authority"
+        ],
+        "confidence": "medium",
+        "sources": [
+          7
+        ],
+        "note": "The FCC investigated Vicary's study (information) and ruled that subliminal messages could cost a broadcast licence (authority)."
+      },
+      "technologySpecificLaw": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          7
+        ],
+        "note": "The FCC ruling named subliminal messages, not the tachistoscope; no law or decree naming the tachistoscope is reported."
+      },
+      "taxedOrLicensed": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          7
+        ],
+        "note": "No tax or licence specific to tachistoscopes is reported; the licence at stake was the broadcaster's general licence."
+      },
+      "displacedTechnology": {
+        "value": 1,
+        "confidence": "medium",
+        "sources": [
+          1
+        ],
+        "note": "Volkmann's paper title says the Tachistoskop replaced the electric spark in research on momentary vision."
+      },
+      "incumbentPersisted": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source says whether physiologists kept using the electric spark after 1859."
+      },
+      "crossBorderLagYears": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "transferMode is null; no use outside Germany and the United States is narrated."
+      },
+      "reversal": {
+        "value": 0,
+        "confidence": "low",
+        "sources": [
+          6,
+          7
+        ],
+        "note": "Tachistoscopic advertising failed and was prohibited by the NAB, but laboratory and school use continued into the 1960s; adoption as a whole was not abandoned."
+      },
+      "effectIncumbentEmployment": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No case source attributes a change in this quantity to the tachistoscope."
+      },
+      "effectWages": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No case source attributes a change in this quantity to the tachistoscope."
+      },
+      "effectConsumerAccess": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No case source attributes a change in this quantity to the tachistoscope."
+      },
+      "effectInequality": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No case source attributes a change in this quantity to the tachistoscope."
+      },
+      "gainsDistribution": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No case source attributes a change in this quantity to the tachistoscope."
+      },
+      "effectProductivity": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No case source attributes a change in this quantity to the tachistoscope."
+      },
+      "effectPrices": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No case source attributes a change in this quantity to the tachistoscope."
+      },
+      "effectMarketConcentration": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No case source attributes a change in this quantity to the tachistoscope."
+      },
+      "effectStateCapacity": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No case source attributes a change in this quantity to the tachistoscope."
+      },
+      "effectPowerCentralization": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No case source attributes a change in this quantity to the tachistoscope."
+      },
+      "effectPoliticalParticipation": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No case source attributes a change in this quantity to the tachistoscope."
+      },
+      "effectHealth": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No case source attributes a change in this quantity to the tachistoscope."
+      },
+      "effectEnvironment": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No case source attributes a change in this quantity to the tachistoscope."
+      },
+      "effectUrbanization": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No case source attributes a change in this quantity to the tachistoscope."
+      },
+      "effectGenderRoles": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No case source attributes a change in this quantity to the tachistoscope."
+      },
+      "effectSocialMobility": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No case source attributes a change in this quantity to the tachistoscope."
+      },
+      "effectLaborConditions": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No case source attributes a change in this quantity to the tachistoscope."
+      },
+      "effectInformationAccess": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No case source attributes a change in this quantity to the tachistoscope."
+      },
+      "effectTraditionalAuthority": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No case source attributes a change in this quantity to the tachistoscope."
+      },
+      "culturalHomogenization": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No case source attributes a change in this quantity to the tachistoscope."
+      },
+      "effectEducationLiteracy": {
+        "value": null,
+        "confidence": null,
+        "sources": [
+          6
+        ],
+        "note": "Only a 1966 maker's advertisement ('Thousands of Schools are Teaching MORE with LESS effort') addresses schooling; an advertisement is not evidence of an effect."
+      },
+      "effectNewIndustries": {
+        "value": 1,
+        "confidence": "low",
+        "sources": [
+          6
+        ],
+        "note": "Messaris (summarizing Acland) says speed-reading tachistoscopes generated some profits in the education industry, with firms such as Keystone selling them to schools."
+      },
+      "newPoliticalActors": {
+        "value": null,
+        "confidence": null,
+        "sources": [
+          7
+        ],
+        "note": "No source says the tachistoscope created an organized political group; the NAB and ARF already existed."
+      },
+      "culturalDomains": {
+        "value": [
+          "leisure-entertainment"
+        ],
+        "confidence": "low",
+        "sources": [
+          6,
+          7
+        ],
+        "note": "Acland, via Messaris, says Vicary's tachistoscope claim made 'the subliminal' a folkloric staple of movies and TV for five decades; Pratkanis's surveys show 81% awareness by the early 1980s."
+      },
+      "unforeseenConsequence": {
+        "value": null,
+        "confidence": null,
+        "sources": [],
+        "note": "No source records what Volkmann or Cattell expected the instrument to lead to, so the later subliminal-advertising scare cannot be scored as unforeseen."
+      }
+    },
+    "candidates": [
+      "Whether a technology's best-known public use rested on a fabricated or unverified demonstration (Vicary's unpublished Fort Lee test).",
+      "Whether public belief in a technology's power outlasted and grew after its debunking (41% aware in 1958, 81% in the early 1980s, two-thirds believing it worked).",
+      "Whether the instrument lacked a fixed design and was reassembled by each user (Benschop's family-resemblance argument).",
+      "Whether an industry self-regulatory body (the NAB) restricted a use of the technology independently of the state.",
+      "Whether a later application moved the technology from scientific research into commerce or education, decades after the invention.",
+      "Whether opposition targeted one application of the technology (subliminal advertising) rather than the device itself."
     ]
   },
   "tally-stick-exchequer-accounting": {
