@@ -6806,32 +6806,52 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "In 1853, working independently and unaware of each other, the Scottish physician Alexander Wood and the French surgeon Charles Gabriel Pravaz each built a syringe fine enough to inject medicine, usually morphine, directly under the skin rather than requiring a patient to swallow it.[1][2]\n\nIt entered a medical world where pain relief meant oral doses of opium or morphine, slow to act and hard to dose precisely, since the drug had to pass through digestion before it took effect.[1]",
-    "takeOff": "Fast, precisely dosed relief delivered straight into the tissue, acting within minutes instead of the uncertain hour or more that swallowed medicine took, with Wood's glass barrel letting doctors see and estimate the dose directly.[1][2]\n\nInstruments were fragile, expensive, and inconsistently made in the technique's first years, and physicians had to be persuaded that injecting a substance under the skin bypassed the body's usual defenses safely, so uptake outside major cities and hospitals was slow at first.[2]",
-    "acceleration": "Wood's 1855 publication in the Edinburgh Medical and Surgical Journal gave the device a formal medical introduction, and its use expanded enormously during the Civil War of the 1860s, whose scale of injury normalized injection as standard practice even as its addictive costs became fully visible only in the decades afterward.[2][3]\n\nManufacturing had to catch up, producing reliable glass barrels, fine needles, and calibrated markings at scale, and physicians needed to learn technique and dosing that had no precedent, all while germ theory and sterile practice were still years from being medical standard.[1][2]",
-    "stabilization": "What people at the time could not yet see was that injected morphine, used at enormous scale to treat wounded soldiers in the American Civil War, where the Union Army alone issued nearly 10 million opium pills plus millions of ounces of opium powders and tinctures, would produce a wave of addiction among veterans so common it was nicknamed 'soldier's disease,' with the syringe's precision making dependency easier to sustain rather than harder.[3]"
+    "predevelopment": "In January 1853 the Académie des sciences in Paris heard a letter describing how Charles Gabriel Pravaz, a Lyon physician, had clotted blood in the carotid arteries of a sheep and two horses at the Lyon veterinary school by injecting a few drops of perchloride of iron through a fine gold or platinum trocar. His syringe had a screw-threaded piston, so that each full turn pushed out about two drops and the dose could be measured exactly; he proposed the method for curing aneurysms.[1] Pravaz is often named beside Wood as an inventor of morphine injection, but he built his syringe to deliver a clotting agent into blood vessels, and Wood was the first to use such a syringe to give a drug.[1][2]\n\nLate in 1853 Alexander Wood, an Edinburgh physician, bought a small syringe made by Mr Ferguson of Giltspur Street, London, to inject perchloride of iron into a naevus, a birthmark made of blood vessels. On 28 November 1853 he used it to inject twenty drops of a morphia solution beside the painful nerve of an elderly woman with neuralgia who could not tolerate opium by mouth.[3][4]",
+    "takeOff": "About ten minutes after the injection Wood's patient grew giddy, and within half an hour her pain had gone; she slept until late the next morning and was hard to rouse.[3] Wood used the syringe on more neuralgia patients in December 1853 and April 1854.[3]\n\nFerguson's syringe was costly and broke easily. By April 1855 Wood had replaced it with a simpler instrument from Mr Young, an Edinburgh surgical instrument maker: a trocar needle whose cannula stayed in the skin and took a small glass syringe, less liable to get out of repair and less than half the price.[4] Pravaz's syringe was made of silver; the glass of Wood's let the user see the dose.[5]",
+    "acceleration": "Wood published the method in the April 1855 issue of the Edinburgh Medical and Surgical Journal as \"New Method of Treating Neuralgia by the Direct Application of Opiates to the Painful Points,\" and the same year MacLachlan and Stewart of Edinburgh issued it as a 22-page pamphlet.[3][4][6] He reported that a man injected at the Royal Infirmary felt drunk within a very few minutes, and he concluded that the small syringe was a safe, easy and almost painless way to give medicine.[3]\n\nWood argued that narcotics injected near a painful nerve dulled that nerve and also reached the brain through the veins, and that other classes of drugs would probably act the same way.[2][3]",
+    "stabilization": "Wood presented injection partly as a guard against the opium habit. In the preface to his 1855 pamphlet he wrote that injection kept physicians from the temptation of giving opiates by mouth, after seeing tic douloureux patients whose oral doses rose until they suffered \"slow opium poisoning.\"[4]\n\nIn 1868 Harper & Brothers of New York published The Opium Habit, an anonymous compilation attributed to Horace B. Day, which put the number of confirmed opium-eaters in the United States at 80,000 to 100,000 on the testimony of druggists, and named maimed survivors of \"a hundred battle-fields\" and soldiers released from \"hostile prisons\" among those who had turned to opium.[7] The book mentions hypodermic injection once, as a way to give atropine to patients who had taken an overdose of opium.[7]"
   },
   "questionsForPresent": [
-    "When a new intervention shows an immediate, visible benefit, how long should practitioners wait before treating an absence of visible harm as evidence of real safety?",
-    "Who is responsible for surfacing a slow-building harm, like addiction, that only becomes visible after a technology is already in mass use for an urgent purpose, like wartime medicine?"
+    "Wood offered injection in 1855 as a way to spare patients the rising oral opium doses he had seen; what evidence should a physician require before claiming that a new way of giving a drug lowers the risk of dependence?",
+    "Wood's 1855 report rested on a handful of neuralgia cases followed for days or weeks; who should be responsible for tracking whether patients given a new route of administration become dependent over years?"
   ],
-  "caution": "The scale of Civil War-era opium and morphine use is well documented, but the precise share of post-war addiction attributable specifically to hypodermic injection versus oral opiate use is not cleanly separated in the sources consulted here.",
-  "uncertaintyNotes": "Sources agree Wood and Pravaz worked independently in the same year, but differ slightly on why Wood, rather than Pravaz, is more often credited as 'the' inventor; some note it may partly reflect Wood's 1855 publication and Pravaz's death soon after his own invention.",
+  "caution": "None of the sources checked here measures how many nineteenth-century opiate users injected morphine rather than swallowing opium; Day's 1868 estimate rested on druggists' testimony and does not separate the two.[7]",
+  "uncertaintyNotes": "The Union Army's opium supply totals and the nickname \"soldier's disease\" are left out because the only source given for them, a Smithsonian Magazine article, refused the fetch, and the scholarly articles on the subject (David Courtwright, Civil War History, 1978; Jonathan S. Jones, Journal of the Civil War Era, 2020) could not be opened. The statement that Civil War surgeons made hypodermic injection standard practice is cut for the same reason; secondary accounts report that Courtwright found the hypodermic method uncommon during the war, but that could not be checked. Statements that swallowed opium took an hour or more to act, that uptake was slow outside cities, and that germ theory lagged behind the syringe are cut because no checked source supports them. The National Museum of Scotland notes that Wood is usually credited with the invention although Pravaz built his syringe in the same year,[5] and Pravaz died in 1853,[2] but no source checked explains why Wood gets the credit.",
   "sources": [
     {
-      "citation": "National Museums Scotland, \"The story of syringes\"",
+      "citation": "[Charles Gabriel] Pravaz, \"Sur un nouveau moyen d'opérer la coagulation du sang dans les artères, applicable à la guérison des anévrismes\" (extract of a letter from M. Lallemand to M. Rayer), Comptes rendus hebdomadaires des séances de l'Académie des sciences 36 (séance du 10 janvier 1853): 88–90.",
+      "url": "https://archive.org/details/comptesrendusheb36acad",
+      "note": "Primary source. Reports Pravaz's experiments injecting perchloride of iron into the carotid arteries of a sheep and two horses at the Lyon veterinary school with a screw-piston syringe that measured the dose precisely, proposed for curing aneurysms."
+    },
+    {
+      "citation": "Samuel J. Zakon, \"The Centenary of the Hypodermic Syringe 1853–1953,\" AMA Archives of Dermatology and Syphilology 68, no. 5 (1953): 591.",
+      "url": "https://doi.org/10.1001/archderm.1953.01540110113025",
+      "note": "Abstract states that Pravaz (1791–1853) designed his syringe mainly to apply ferric chloride to nevi and aneurysms, and that Wood was the first physician to use the syringe to give drugs, concluding that what held for narcotics would hold for other drugs."
+    },
+    {
+      "citation": "Alexander Wood, \"New Method of Treating Neuralgia by the Direct Application of Opiates to the Painful Points,\" Edinburgh Medical and Surgical Journal 82, no. 203 (April 1855): 265–281.",
+      "url": "https://archive.org/details/edinburghmedica08unkngoog",
+      "note": "Primary source. Wood's account of procuring Ferguson's syringe for a naevus late in 1853, his first morphia injection and its effects, later cases, the Royal Infirmary case, and his conclusions."
+    },
+    {
+      "citation": "Alexander Wood, On a New Method of Treating Neuralgia by the Direct Application of Opiates to the Painful Points (Edinburgh: MacLachlan and Stewart, 1855), prefatory note dated April 1855, iii–iv, and 7–8.",
+      "url": "https://wellcomecollection.org/works/mjj3gd2u",
+      "note": "Primary source. Pamphlet edition whose preface describes Young's cheaper glass-syringe instrument replacing Ferguson's and warns of rising oral opium doses in tic douloureux; also gives the 28 November date of the first injection."
+    },
+    {
+      "citation": "National Museums Scotland, \"The Story of Syringes,\" accessed December 2026.",
       "url": "https://www.nms.ac.uk/discover-catalogue/the-story-of-syringes",
-      "note": "Overview of Wood's and Pravaz's parallel development of the hypodermic syringe."
+      "note": "Museum account noting that Wood's glass syringe showed the dose, that Pravaz's was silver and screw-driven, and that Wood is credited although both worked in the same year."
     },
     {
-      "citation": "JAMA Dermatology, \"The Centenary of the Hypodermic Syringe 1853-1953\"",
-      "url": "https://jamanetwork.com/journals/jamadermatology/fullarticle/523793",
-      "note": "Historical review of the syringe's invention and early medical adoption."
+      "citation": "Royal College of Physicians of Edinburgh, \"Alexander Wood,\" RCPE Heritage, accessed December 2026.",
+      "url": "https://rcpe.ac.uk/heritage/alexander-wood",
+      "note": "College heritage record stating that Wood (1817–1884) published his method in the Edinburgh Medical and Surgical Journal in 1855."
     },
     {
-      "citation": "Smithsonian Magazine, \"Inside the Story of America's 19th-Century Opiate Addiction\"",
-      "url": "https://www.smithsonianmag.com/history/inside-story-americas-19th-century-opiate-addiction-180967673/",
-      "note": "Account of Civil War morphine use and the resulting addiction epidemic."
+      "citation": "[Horace B. Day], The Opium Habit, with Suggestions as to the Remedy (New York: Harper & Brothers, 1868), 6–7, 299.",
+      "url": "https://archive.org/details/opiumhabitwithsu00dayh",
+      "note": "Primary source. Estimates 80,000 to 100,000 confirmed opium-eaters in the United States, names disabled soldiers among them, and mentions hypodermic atropine for opium overdose."
     }
   ]
 },
@@ -6868,32 +6888,37 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "In 1856 the English engineer Henry Bessemer announced a process that blew air through molten pig iron to burn off carbon and impurities, converting it into steel in minutes rather than the days earlier methods required, and making steel cheap enough to produce in bulk for the first time.[1][2]\n\nIt entered an industry where steel was a scarce, expensive specialty material made in small batches by skilled crucible smiths, while the vast bulk of iron and construction used cheaper but weaker wrought and cast iron.[1]",
-    "takeOff": "Steel, previously a premium material, at prices and volumes that could make it the default choice for rails, ships, and structural building rather than a luxury reserved for tools and blades.[1][3]\n\nIronmasters who licensed the process right after the 1856 announcement got brittle, unusable metal, badly damaging Bessemer's credibility; the failure traced back to phosphorus in the cheap, local pig iron they had substituted for the low-phosphorus Swedish iron of Bessemer's original demonstration, a problem he had not anticipated.[2][3]",
-    "acceleration": "Once the phosphorus problem was solved using low-phosphorus Swedish ores, and later the basic process for phosphoric ores, Bessemer steel scaled from a publicly discredited 1856 demonstration into the material that built the railways, bridges, and machinery of the later industrial age.[2][3]\n\nSteelmakers had to learn to source low-phosphorus iron ore, and it took until the late 1870s, with Sidney Gilchrist Thomas's basic lining process, before the phosphorus-rich ores common across much of Europe could be used at all, delaying the process's full global reach by two decades.[3]",
-    "stabilization": "What people at the time could not yet see was that cheap mass steel would remake construction itself, enabling railways, steel-hulled ships, and eventually steel-framed skyscrapers, industries and building forms that did not yet exist when Bessemer made his 1856 announcement.[1]"
+    "predevelopment": "In August 1856 Henry Bessemer, a London inventor with no background in the iron trade, read a paper titled \"The Manufacture of Iron without Fuel\" to the British Association at Cheltenham, and The Times printed it in full on 14 August.[1][2] He described blowing air through molten pig iron in a firebrick-lined vessel. The carbon burned and heated the metal, and 3 to 5 tons of crude iron became malleable iron in 30 to 35 minutes, where a puddling furnace made 4½ hundredweight in two hours.[1] Stopped earlier, the same blow gave steel of any hardness.[1]\n\nBefore the 1850s steelmakers, led by Sheffield's, made steel slowly by cementation and in crucibles, which burned much fuel and produced small quantities at high cost, so steel went mainly into cutlery and edge tools.[2] Bessemer later wrote that good cast steel sold for £50 to £60 a ton, while the pig iron he converted into it cost him £7 a ton delivered in London.[1]",
+    "takeOff": "Ironmasters had paid Bessemer £27,000 for licences to make malleable iron by the process, and small fixed converters went up at Galloway's in Manchester, at Dowlais in Wales, at Butterley in Derbyshire and at the Govan works in Glasgow.[1] Every trial failed. The ordinary pig iron these works used contained so much phosphorus that the metal was useless, and one newspaper called the invention \"a brilliant meteor\" that had died out in a train of sparks.[1]\n\nBessemer had tested only grey Blaenavon pig iron, sent by a London founder, which happened to be low in phosphorus; he later concluded that the clay or firebrick lining of his London vessels had also removed some phosphorus, while the licensees' siliceous linings removed none.[1] Swedish iron is sometimes placed in his first demonstrations, but Bessemer ordered Swedish charcoal pig iron only after the licensees failed, to test whether phosphorus-free iron would convert.[1]",
+    "acceleration": "The Swedish pig iron converted into soft iron and into steel of various hardness.[1] No Sheffield steelmaker would take a licence at £2 a ton, so Bessemer, his partner Longsdon, his brother-in-law William Allen and the Galloways built their own works in Sheffield to undersell the crucible makers.[1] The works was in operation by April 1859, and Philip Bishop of the Smithsonian concludes it ran on the best Swedish pig iron and on hematite pig iron from Workington.[2] In Sweden, Göran Fredrik Göransson of Gefle, who had bought part of the Swedish patent in 1857, made his first good charge on 18 July 1858 after setting twelve wider tuyeres in one row and lowering the blast pressure; when he visited Sheffield that September, Bessemer was still granulating his converter steel in water and remelting it in crucibles.[2][3] Robert Mushet's September 1856 patent for adding spiegeleisen, a manganese-rich pig iron, to the blown metal remained essential in 1891 wherever pure manganese-bearing pig iron could not be had.[3]\n\nIn the United States the holders of the Kelly, Bessemer and Mushet patents pooled them in 1866, fees and royalties fell, and new works followed; Carnegie Brothers' Edgar Thomson works at Bessemer station, Allegheny County, made its first blow in August 1875.[3] American mills rolled 2,550 net tons of Bessemer steel rails in 1867 and 19.5 million net tons between 1867 and 1890.[3] Ironmakers with phosphoric ores still had no way to remove the phosphorus until Sidney Gilchrist Thomas patented a lime lining and lime additions for the converter on 22 November 1877; by 1892 the Thomas-Gilchrist process was in use in Britain, France, Germany, Austria, Belgium and Russia, most of all in Germany.[3]",
+    "stabilization": "Bessemer later wrote that when the Swedish iron succeeded he expected steel to replace wrought iron in ships, guns, viaducts, bridges, rails and locomotives.[1] In the United States the change from iron to steel went fastest on the railroads. By 1890 steel rails made up 80.4 per cent of American track, virtually all rails laid in the previous ten years were Bessemer steel, and steel rails cost much less than iron rails.[3]"
   },
   "questionsForPresent": [
-    "When a new process fails its first public test for a reason nobody had identified yet, how does a field decide whether to keep investing in fixing it or to write it off?",
-    "How much of a technology's ultimate success depends on later, unrelated discoveries that its original inventor could not have predicted needing?"
+    "Bessemer's licensees abandoned their converters after phosphoric pig iron ruined the first trials, while Bessemer spent two more years and his own money. When a new process fails its first public test for a reason nobody had identified, who should pay to find the cause?",
+    "The converter needed Mushet's spiegeleisen, Göransson's tuyere changes and Thomas's basic lining before it worked on most iron. How much of a process's success depends on later work its inventor did not foresee?"
   ],
-  "caution": "The American inventor William Kelly developed a very similar pneumatic steelmaking process independently around the same time but kept it secret and lost priority; crediting the process solely to Bessemer, as is conventional, obscures this parallel and contested history.",
-  "uncertaintyNotes": "Sources agree on the core sequence (1856 announcement, early licensee failures, the phosphorus diagnosis, and the later basic process solution), but differ on how quickly the phosphorus problem was understood and how widely the process had spread by any given year in the 1860s.",
+  "caution": "William Kelly, an ironmaster at Eddyville, Kentucky, said he had blown air through molten iron in his refinery from 1847, and on 13 April 1857 the US Acting Commissioner of Patents awarded him priority over Bessemer; US Patent 17,628, issued 23 June 1857, claimed blowing air up through liquid iron to decarbonize it.[2][3][4] Kelly is sometimes said to have lost priority, but the Patent Office decided in his favour, and Swank wrote that the decision kept anyone from seriously trying to introduce the Bessemer process in the United States for several years.[3] Writers disagree on what his work amounted to: James Swank of the American Iron and Steel Association called Kelly's claim to the pneumatic principle unimpeachable in 1892, while Bishop judged in 1959 that Kelly may never have got beyond experiments, never aimed at steel, and has been overemphasized at the expense of Alexander Holley, who established Bessemer steel in America.[2][3] Bishop also concludes that Bessemer owed more to his Swedish licensees than to Mushet.[2]",
+  "uncertaintyNotes": "The 1856 paper announced a process for malleable iron and mentioned steel as an intermediate stage, so the text now says that rather than describing it as a steel process cut from days to minutes.[1] Bessemer's own account of the licensee failures, the Blaenavon iron and the linings comes from his autobiography, written decades later and published in 1905.[1] Bishop infers, rather than documents, that the Sheffield works ran on Swedish and Workington hematite pig iron.[2] The claim that the phosphorus failure delayed the process's global reach by two decades was cut as interpretation without a source; the text now gives the 1877 date of Thomas's patent instead.[3] The claim that cheap steel enabled steel-hulled ships and steel-framed skyscrapers was cut because no acceptable source for it was opened. Swank's figures for American rail output and track come from the American Iron and Steel Association, which he served, and from Poor's Manual for 1891.[3]",
   "sources": [
     {
-      "citation": "Britannica, \"Bessemer process\"",
-      "url": "https://www.britannica.com/technology/Bessemer-process",
-      "note": "Overview of the process's mechanism and industrial impact."
+      "citation": "Henry Bessemer, *Sir Henry Bessemer, F.R.S.: An Autobiography* (London: Offices of \"Engineering,\" 1905), 154–176, including a reprint of his British Association paper \"The Manufacture of Iron without Fuel\" as printed in *The Times*, 14 August 1856, 156–161.",
+      "url": "https://archive.org/details/sirhenrybessemer00bess",
+      "note": "Primary source. Bessemer's 1856 paper (blow times, tonnages, puddling comparison, steel stage) and his account of the licensee failures, the Blaenavon iron, the linings, the Swedish trial, the cost of pig iron and steel, and the founding of the Sheffield works."
     },
     {
-      "citation": "Wikipedia, \"Henry Bessemer\"",
-      "url": "https://en.wikipedia.org/wiki/Henry_Bessemer",
-      "note": "Biography and account of the 1856 announcement and the William Kelly controversy."
+      "citation": "Philip W. Bishop, \"The Beginnings of Cheap Steel,\" *Contributions from the Museum of History and Technology*, Paper 3, United States National Museum Bulletin 218 (Washington, DC: Smithsonian Institution, 1959), 29–46; Project Gutenberg edition, 2009.",
+      "url": "https://www.gutenberg.org/ebooks/29633",
+      "note": "Smithsonian curator's study of steelmaking before the 1850s, the Times printing of the 1856 paper, the Sheffield works and its pig iron, Göransson's trials, the 13 April 1857 priority decision for Kelly, and the judgments on Kelly, Mushet and Holley."
     },
     {
-      "citation": "EBSCO Research Starters, \"Bessemer's Steel-Processing Method\"",
-      "url": "https://www.ebsco.com/research-starters/history/bessemers-steel-processing-method/",
-      "note": "Account of the early licensee failures and the phosphorus diagnosis."
+      "citation": "James M. Swank, *History of the Manufacture of Iron in All Ages, and Particularly in the United States from Colonial Times to 1891*, 2nd ed. (Philadelphia: American Iron and Steel Association, 1892; facsimile reprint, New York: Burt Franklin), 396–416, 441, 529.",
+      "url": "https://archive.org/details/historyofmanufac00swanuoft",
+      "note": "Primary source. The Iron and Steel Association secretary's 1892 account, with Kelly's own statement, Göransson's 1879 letter, Mushet's patent, the 1866 patent pool, the dates of the first American Bessemer works, Thomas's 1877 patent, and US rail output and track figures to 1890."
+    },
+    {
+      "citation": "William Kelly, \"Improvement in the Manufacture of Iron,\" US Patent 17,628, issued June 23, 1857.",
+      "url": "https://patents.google.com/patent/US17628A/en",
+      "note": "Primary source. Kelly's patent claiming the blowing of air up through liquid iron to decarbonize and refine it without fuel."
     }
   ]
 },
@@ -6930,32 +6955,62 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "Starting in 1856, the British metallurgist Alexander Parkes developed Parkesine, a moldable material made from nitrocellulose treated with solvents, camphor, and oils, which he patented in 1862 as the first man-made plastic.[1][2]\n\nIt entered a world of manufactured goods, combs, buttons, knife handles, and billiard balls, made from scarce natural materials like ivory, tortoiseshell, and horn, whose supply was limited and whose cost was rising.[1]",
-    "takeOff": "Its advocates promised a cheap, colorful, moldable substitute for ivory and tortoiseshell that could be shaped into almost any object, freeing everyday manufacture from the limits of animal and mineral supply.[1][2]\n\nParkes's own company, set up in 1866 to manufacture Parkesine at scale, failed within two years: the material cracked and warped, was expensive to produce reliably, and Parkes had cut costs on ingredients in ways that worsened its quality problems.[1][2]",
-    "acceleration": "Hyatt's Celluloid Manufacturing Company put the material into genuine mass production in the 1870s, at which point celluloid moved from a failed British venture into a global industry, and, as historians note, became the direct ancestor of the plastics that now saturate manufacturing.[1][3]\n\nIt took other people to make the idea work commercially: Parkes's former factory manager Daniel Spill kept refining the formula, and the American inventor John Wesley Hyatt, working to win a cash prize for a substitute for ivory billiard balls, developed celluloid, a more stable nitrocellulose plastic, into a material that reached genuine mass production around 1869 to 1870.[1][3]",
-    "stabilization": "What people at the time could not yet see was that the new material was dangerously flammable, since nitrocellulose is closely related to guncotton explosive; celluloid billiard balls sometimes produced small explosions on impact, and celluloid factories and stockpiles were prone to fire, hazards that took years of accidents to be recognized and controlled.[3]"
+    "predevelopment": "In October 1855 the Birmingham inventor Alexander Parkes took out his first patent for a material made from pyroxyline, a less explosive relative of guncotton, combined with oils; in later work he added camphor to control shrinkage.[1] He showed it under the name Parkesine at the Exhibition of 1862 in London, where it won a prize medal.[1]\n\nManufacturers made combs, buttons, knife handles and billiard balls from ivory, tortoiseshell and horn, and Parkes offered Parkesine as a replacement for all of them.[1] In 1859 Michael Phelan, co-owner of the billiard makers Phelan & Collender, called the Ceylon ivory he preferred \"dreadfully dear\" and wrote that only one tusk in fifty was sound enough for a ball.[2] The Science Museum in London notes that continued demand for ivory for piano keys and billiard balls threatened elephants with extinction.[3]",
+    "takeOff": "Parkes told the Society of Arts in London in December 1865 that solid material made from photographic collodion cost 130 shillings a pound, while his own solvents and waste cotton brought Parkesine below one shilling a pound.[1] He predicted it would sell for much less than ivory, tortoiseshell or india-rubber, and listed knife handles, combs, buttons, shoe soles and telegraph-wire insulation among its uses.[1]\n\nBy August 1865 Parkesine was being tested at Hackney Wick in east London, where Parkes's associate Daniel Spill was based.[1] At meetings in London on 12 August and 2 September 1868, members of the Parkesine Company (Limited) voted to wind the company up and appointed a Birmingham accountant, Charles Augustus Harrison, as liquidator.[4] Parkes did not profit from his invention.[3]",
+    "acceleration": "Spill, Parkes's former factory manager, kept working on the material: in June 1869 he received a United States patent for compounds of xyloidine (nitrocellulose) with camphor, oils and paraffin.[3][5] In Albany, New York, the printer John Wesley Hyatt was trying to make billiard balls without ivory; Phelan & Collender had advertised a prize, reported as $10,000, for a substitute in 1863.[2][6] On 6 April 1869 Hyatt patented a way of coating balls with collodion to give them the look of ivory.[7] He and his brother Isaiah then found that camphor dissolved nitrocellulose pulp under heat and pressure, and on 12 July 1870 they patented the process, which produced a material that hardened \"as hard as horn or bone.\"[8][9] The Hyatts never entered their balls for Phelan's prize.[2]\n\nIsaiah Hyatt brought in New York investors, chiefly General Marshall Lefferts, Joseph Larocque and Tracy R. Edson, and in the winter of 1872-73 the brothers moved the works to Newark, New Jersey.[9] John Wesley Hyatt recalled that designing and building the machinery took two or three years and that blanks for dental plates made up most of the early business.[9] The firm was the Celluloid Manufacturing Company.[3]",
+    "stabilization": "Parkes and the Hyatts both knew nitrocellulose burned. Parkes mixed in fire retardants such as tungstate of soda and chloride of zinc, and when Admiral Sir Edward Belcher asked at the Society of Arts in 1865 whether Parkesine was inflammable, Parkes answered that it could be made almost uninflammable.[1] Charles Seeley, a chemist sent by the American Hard Rubber Company to inspect the Hyatts' process in Albany, warned them that a slightly too high temperature would destroy them and the building; John Wesley Hyatt then heated a mould to about 500 degrees Fahrenheit behind a plank, and the mixture only hissed and smoked.[9] Hyatt's collodion-coated billiard balls caught fire if touched with a lighted cigar, and violent contact occasionally set off \"a mild explosion like a percussion guncap\"; a saloon owner in Colorado wrote that every man in the room drew a gun.[9] These were the early coated balls, made before the brothers added camphor, although the story is often told of celluloid balls.[2][9] Two or three years after the move to Newark, a fire destroyed the company's four-storey building with its stock and machinery and badly injured several workers.[9]"
   },
   "questionsForPresent": [
     "When a new material solves a real scarcity problem, like pressure on ivory-bearing species, how long does it typically take for the material's own hazards to become visible enough to regulate?",
     "Who ends up credited with an invention: the original patent holder who failed commercially, or the person who later made it work at scale?"
   ],
-  "caution": "The famous stories of exploding celluloid billiard balls are documented by Hyatt himself and by museum sources, but appear to have been occasional and localized incidents rather than a routine, widespread hazard; some retellings exaggerate their frequency.",
-  "uncertaintyNotes": "Sources agree on the broad timeline (Parkes from 1856, patent 1862, company failure by 1868, Hyatt's commercial success around 1869-1870), but exact dates for individual steps, and the degree of credit due to Daniel Spill versus Hyatt, are described somewhat differently across sources.",
+  "caution": "John Wesley Hyatt's 1914 Perkin Medal address, given more than forty years after the events, is the only first-hand account found of the exploding billiard balls and the Colorado saloon letter. Hyatt said the explosions happened \"occasionally\" and that a lit cigar was enough to set the coating alight.[9]",
+  "uncertaintyNotes": "The reasons usually given for the Parkesine Company's failure (cracking, warping and cost-cutting on ingredients) could not be confirmed in a primary or scholarly source and were cut. The company's founding year, usually given as 1866, and the siting of its works at Hackney Wick could not be confirmed; the text says only that Parkesine was tested at Hackney Wick in 1865 and that the company was wound up in 1868. The $10,000 prize amount rests on a 2005 MRS Bulletin note, and no copy of the 1863 Phelan & Collender advertisement was found. Parkes's own 1865 paper dates his first patent to October 1855, while the Science Museum dates the Parkesine patent to 1862, the year he exhibited the material; the text gives 1855 for the first patent and 1862 for the exhibition. The claim that celluloid reached mass production in 1869-70 was replaced with Hyatt's own dates: patent in 1870, move to Newark in 1872-73, and two or three years of building machinery. The claim that celluloid was the direct ancestor of later plastics was cut for lack of a source. The text does not divide credit between Spill and the Hyatts, because the records of their United States patent litigation were not consulted.",
   "sources": [
     {
-      "citation": "Science Museum (UK), \"The Age of Plastic: From Parkesine to pollution\"",
+      "citation": "Alexander Parkes, \"On the Properties of Parkesine, and Its Application to the Arts and Manufactures,\" with discussion, *Journal of the Society of Arts* 14, no. 683 (22 December 1865): 81-86.",
+      "url": "https://archive.org/details/jstor-41323799",
+      "note": "Primary source. Parkes's own account of his October 1855 patent, the 1862 Exhibition prize medal, Parkesine's ingredients and fire retardants, costs, intended uses and replaced materials, the Hackney Wick tests, and his reply on flammability."
+    },
+    {
+      "citation": "Tim Palucka, \"Artificial Billiard Balls,\" historical note, *MRS Bulletin* 30, no. 8 (August 2005): 614-615.",
+      "url": "https://doi.org/10.1557/mrs2005.186",
+      "note": "Supports Phelan's 1859 complaint about ivory costs, the $10,000 prize, Hyatt as an Albany printer, the pre-camphor composition of the balls Hyatt described, and that the Hyatts never entered the prize."
+    },
+    {
+      "citation": "Science Museum, \"The Age of Plastic: From Parkesine to Pollution,\" Science Museum, London, accessed 27 December 2026.",
       "url": "https://www.sciencemuseum.org.uk/objects-and-stories/chemistry/age-plastic-parkesine-pollution",
-      "note": "History of Parkesine's development, failure, and legacy in the plastics industry."
+      "note": "Supports ivory demand threatening elephants, Parkes's lack of commercial success, Spill as his former factory manager, and Hyatt's founding of the Celluloid Manufacturing Company."
     },
     {
-      "citation": "Britannica, \"Alexander Parkes\"",
-      "url": "https://www.britannica.com/biography/Alexander-Parkes",
-      "note": "Biography and account of Parkes's invention and commercial failure."
+      "citation": "\"The Parkesine Company (Limited),\" notice of voluntary winding up, *The London Gazette*, no. 23426, 25 September 1868, p. 5128.",
+      "url": "https://www.thegazette.co.uk/London/issue/23426/page/5128",
+      "note": "Primary source. Records the special resolutions of 12 August and 2 September 1868 to wind up the company and the appointment of Charles Augustus Harrison as liquidator."
     },
     {
-      "citation": "Smithsonian Magazine, \"Once Upon a Time, Exploding Billiard Balls Were An Everyday Thing\"",
-      "url": "https://www.smithsonianmag.com/smart-news/once-upon-time-exploding-billiard-balls-were-everyday-thing-180962751/",
-      "note": "Account of Hyatt's celluloid billiard balls and their flammability hazards."
+      "citation": "Daniel Spill, \"Improvement in Compounds Containing Xyloidine,\" US Patent 91,377, issued 15 June 1869.",
+      "url": "https://patents.google.com/patent/US91377",
+      "note": "Primary source. Shows Spill, of Hackney, patenting xyloidine compounds with camphor, oils and paraffin in 1869."
+    },
+    {
+      "citation": "Louise Dennis, \"A Brief History of the Use of Plastics,\" *Cambridge Prisms: Plastics* 2 (2024): e19, https://doi.org/10.1017/plc.2024.17.",
+      "url": "https://www.cambridge.org/core/product/53071678A889842678C9048D72A8D570",
+      "note": "Supports the 1863 date of Phelan & Collender's prize offer for an ivory substitute and Hyatt's response to it."
+    },
+    {
+      "citation": "John W. Hyatt Jr., \"Improved Method of Coating Billiard-Balls,\" US Patent 88,634, issued 6 April 1869.",
+      "url": "https://patents.google.com/patent/US88634",
+      "note": "Primary source. Hyatt's patent for coating billiard balls with collodion to give them the appearance of ivory."
+    },
+    {
+      "citation": "John W. Hyatt Jr. and Isaiah S. Hyatt, \"Improvement in Treating and Molding Pyroxyline,\" US Patent 105,338, issued 12 July 1870.",
+      "url": "https://patents.google.com/patent/US105338",
+      "note": "Primary source. The Hyatts' patent for mixing pyroxyline pulp with camphor and molding it under heat and pressure into a material that becomes as hard as horn or bone."
+    },
+    {
+      "citation": "John Wesley Hyatt, \"Address of Acceptance\" [Perkin Medal], *Journal of Industrial and Engineering Chemistry* 6, no. 2 (February 1914): 158-161, https://doi.org/10.1021/ie50062a021.",
+      "url": "https://zenodo.org/record/1678643",
+      "note": "Primary source (memoir). Hyatt's account of the camphor discovery, Seeley's warning, the flammable collodion-coated billiard balls and the Colorado letter, the move to Newark in 1872-73 and its investors, dental plate blanks, and the Newark factory fire."
     }
   ]
 },
@@ -6967,7 +7022,7 @@ export const cases: Case[] = [
   "theme": "instruments-and-images",
   "scale": "local-institution",
   "reversibility": "easily-reversible",
-  "researchStatus": "research-backed-sources-linked",
+  "researchStatus": "prototype-verification-in-progress",
   "period": "1859-1957",
   "periodStartYear": 1859,
   "geography": "Germany, later United States",
@@ -6992,32 +7047,52 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "In 1859 the German physiologist Alfred Wilhelm Volkmann described an instrument, later named the tachistoscope, that used a falling shutter to expose an image to a viewer for a brief, controlled fraction of a second.[1]\n\nIt entered a young field of experimental psychology with almost no way to measure perception or mental processes precisely, since researchers lacked a reliable method for controlling exactly how long a person saw something before responding.[2]",
-    "takeOff": "Its advocates promised a way to make the length of a glimpse into a measurable, repeatable variable, opening perception, reading, and reaction time to the same kind of quantitative experiment already used in physics and physiology.[1][2]\n\nThe instrument's meaning and purpose were not fixed from the start; historians who have studied it note that the tachistoscope was repeatedly reinvented and repurposed by different researchers for different questions, from eye movement and reading speed to memory and attention, so no single agreed use of it existed for decades.[2]",
-    "acceleration": "Vicary's publicized, later admitted-false claim turned a specialized laboratory instrument into a symbol of hidden manipulation in popular culture, permanently attaching the idea of an unconscious mind open to influence to a device that had spent nearly a century as a tool for measuring ordinary perception and reading.[3]\n\nLaboratories had to be built around precise instrumentation at all; following Wilhelm Wundt's Leipzig institute, researchers including James McKeen Cattell adapted the tachistoscope to time how quickly people recognized words, letters, and colors, turning it from a curiosity into a standard tool of the new discipline.[2]",
-    "stabilization": "What people at the time could not yet see was that the tachistoscope's ability to flash an image too briefly for conscious recognition would, nearly a century later, be used to claim people could be secretly influenced by messages they never consciously saw; in 1957 market researcher James Vicary claimed a tachistoscope had flashed 'drink Coke' and 'eat popcorn' in a New Jersey theater and boosted sales, a claim that fed public fear of subliminal advertising for decades before Vicary admitted he had fabricated the results.[3]"
+    "predevelopment": "In 1859 Alfred Wilhelm Volkmann, professor of physiology at Halle since 1843, published a paper in the proceedings of the Royal Saxon Society of Sciences at Leipzig describing an instrument he named the Tachistoskop.[1][2][3] The paper's title gave its purpose: it replaced the electric spark that physiologists had used to show a scene for an instant in experiments on \"momentary vision.\"[1]\n\nTiming the exposure remained a problem for decades. In 1886 James McKeen Cattell, an assistant in the psychological laboratory at Leipzig, complained that the apparatus used to time mental processes \"seldom produces the stimulus in a satisfactory manner.\"[4][5]",
+    "takeOff": "Cattell argued in Mind in 1886 that measuring the speed of mental processes, which he called \"psychometry,\" had produced results that proved wrong those who, with Kant, held that psychology could never become an exact science.[4]\n\nRuth Benschop, writing in Science in Context in 1998, argues that the tachistoscope never had one fixed form: researchers assembled it \"again and again,\" and the result differed from Volkmann's 1859 device to Cattell's gravity chronometer of the 1880s.[3] By the 1960s companies were selling speed-reading tachistoscopes to American schools.[6]",
+    "acceleration": "In Wilhelm Wundt's Leipzig laboratory, Cattell had a \"gravity-chronometer\" built in the workshop of Carl Krille: a heavy iron screen fell between two brass columns, uncovering a printed word and starting a chronoscope at the same instant.[5] With this and simpler methods he timed how long people took to see and name letters, words, colours and pictures of objects.[4][5] Benschop treats the gravity chronometer as a member of the tachistoscope family.[3]\n\nOn 12 September 1957 the market researcher James Vicary told a press conference that he had installed a tachistoscope in a movie theater in Fort Lee, New Jersey, and for six weeks had flashed \"eat popcorn\" and \"drink Coca-Cola\" on the screen for 1/3000th of a second every five seconds. He said the theater's Coca-Cola sales had risen 18.1 percent and its popcorn sales 57.5 percent.[6]",
+    "stabilization": "Vicary never published an account of the test, though the Advertising Research Foundation pressed him in 1958 for his data and procedures. A controlled test arranged after Henry Link of the Psychological Corporation challenged him found no change in Coke or popcorn purchases, and in 1958 the Canadian Broadcasting Corporation flashed \"Phone Now\" 352 times during a Sunday-night show without any rise in calls.[7] In a 1962 interview with Advertising Age, Vicary said \"we hadn't done any research, except what was needed for filing for a patent\" and that his data were \"too small to be meaningful.\"[7] By then the Federal Communications Commission had investigated his claim and the National Association of Broadcasters had banned subliminal advertising by its members. In 1958, 41 percent of Americans surveyed had heard of subliminal advertising; by the early 1980s, 81 percent had, and more than two-thirds of them believed it sold products.[7]"
   },
   "questionsForPresent": [
     "When a scientific instrument built to measure the mind gets used instead to claim the mind can be secretly controlled, how does the public tell the difference between the underlying science and a fabricated demonstration?",
     "How much of what a research instrument is 'for' gets decided by whoever later finds a dramatic use for it, rather than by its inventor?"
   ],
-  "caution": "The 1957 Vicary 'drink Coke, eat popcorn' claim, often cited as proof that subliminal messaging works, was fabricated by Vicary himself; this case should not be read as evidence that subliminal advertising is effective, only as a case study in how a real scientific instrument became attached to an unfounded popular claim.",
-  "uncertaintyNotes": "The 1859 invention date and Volkmann's authorship are well documented, though some earlier related instruments existed for similar purposes; separately, legitimate psychological research using tachistoscopes has found narrow, measurable effects on brief recognition and priming, distinct from and much smaller than the covert behavior-control claims popularly associated with 'subliminal advertising.'",
+  "caution": "Vicary's 1957 Fort Lee test is widely cited as proof that subliminal advertising works. He published no data, controlled replications found no effect, and in 1962 he said his data were too small to be meaningful.[7] Nothing in this case shows that subliminal advertising is effective.",
+  "uncertaintyNotes": "Volkmann's 1859 paper itself could not be opened; its title, year and pages come from the Leipzig society's 1889 index, and the statement of what it replaced rests on that title.[1] No opened source describes the mechanism of Volkmann's instrument; the falling screen described here is Cattell's.[5] Later research uses of the tachistoscope in studies of eye movement, memory and attention are left out because no opened source confirmed them. Whether Vicary's test ran as he described is uncertain: Charles Acland, as summarized by Messaris, treats the claimed audience of 45,699 as possibly a \"wild estimate,\" and the film shown, Picnic, was identified only afterwards.[6] Pratkanis reads Vicary's 1962 remarks as an admission that the study was a fabrication; Vicary's quoted words say he had done no research and had too little data.[7] Laboratory research has found considerable evidence for subliminal perception, the detection of stimuli below reported awareness, but little good evidence that subliminal messages change behaviour.[7]",
   "sources": [
     {
-      "citation": "Wikipedia, \"Alfred Wilhelm Volkmann\"",
-      "url": "https://en.wikipedia.org/wiki/Alfred_Wilhelm_Volkmann",
-      "note": "Biographical detail on Volkmann and his 1859 description of the tachistoscope."
+      "citation": "Königlich Sächsische Gesellschaft der Wissenschaften zu Leipzig, Register zu den Jahrgängen 1846–1885 der Berichte über die Verhandlungen und zu den Bänden I–XII der Abhandlungen der mathematisch-physischen Classe (Leipzig: S. Hirzel, 1889), 27, entry for Alfred Wilhelm Volkmann, \"Das Tachistoskop, ein Instrument, welches bei Untersuchung des momentanen Sehens den Gebrauch des elektrischen Funkens ersetzt,\" Berichte über die Verhandlungen, Math.-Phys. Classe (1859): 90–98.",
+      "url": "https://archive.org/details/bub_gb_1d8AAAAAYAAJ",
+      "note": "Primary source. The Leipzig society's own index records Volkmann's 1859 paper by title and pages, showing he named the instrument the Tachistoskop and offered it as a replacement for the electric spark in studies of momentary vision."
     },
     {
-      "citation": "Cambridge Core / Science in Context, \"What Is a Tachistoscope? Historical Explorations of an Instrument\" (Ruth Benschop)",
-      "url": "https://www.cambridge.org/core/journals/science-in-context/article/abs/what-is-a-tachistoscope-historical-explorations-of-an-instrument/A6EA603BF14D81CE8AAFAC3B3AAA89E8",
-      "note": "Historical analysis of the instrument's shifting scientific uses from the 19th into the 20th century."
+      "citation": "Werner E. Gerabek, \"Volkmann, Alfred Wilhelm,\" in Neue Deutsche Biographie, vol. 27 (Berlin: Duncker & Humblot, 2020), 94–95.",
+      "url": "https://www.deutsche-biographie.de/sfz64802.html",
+      "note": "Supports that Volkmann (1801–1877) became full professor of physiology at the University of Halle in 1843."
     },
     {
-      "citation": "Snopes, \"Popcorn Subliminal Advertising\"",
-      "url": "https://www.snopes.com/fact-check/subliminal-advertising/",
-      "note": "Fact-check of James Vicary's 1957 claim and his later admission that the data was fabricated."
+      "citation": "Ruth Benschop, \"What Is a Tachistoscope? Historical Explorations of an Instrument,\" Science in Context 11, no. 1 (1998): 23–50.",
+      "url": "https://doi.org/10.1017/S0269889700002908",
+      "note": "Abstract supports Volkmann's 1859 description of the tachistoscope, Cattell's gravity chronometer at Wundt's Leipzig institute in the 1880s as a member of the same instrument family, and the argument that the instrument was assembled again and again in differing forms."
+    },
+    {
+      "citation": "James McKeen Cattell, \"The Time It Takes to See and Name Objects,\" Mind 11, no. 41 (January 1886): 63–65.",
+      "url": "https://archive.org/details/sim_mind_1886-01_11_41",
+      "note": "Primary source. Cattell's claims for 'psychometry' against Kant, his complaint about existing stimulus apparatus, and his timing of how long people took to see and name letters, words, colours and pictures."
+    },
+    {
+      "citation": "James McKeen Cattell, \"The Time Taken Up by Cerebral Operations,\" Mind 11, no. 42 (April 1886): 220–242.",
+      "url": "https://archive.org/details/sim_mind_1886-04_11_42",
+      "note": "Primary source. Cattell, assistant in the Leipzig psychological laboratory, describes his gravity-chronometer, built in Carl Krille's Leipzig workshop, in which a falling iron screen uncovers a printed word and starts a chronoscope."
+    },
+    {
+      "citation": "Paul Messaris, review of Swift Viewing: The Popular Life of Subliminal Influence, by Charles R. Acland, and Freud on Madison Avenue, by Lawrence R. Samuel, International Journal of Communication 7 (2013): 626–641.",
+      "url": "https://ijoc.org/index.php/ijoc/article/view/1993",
+      "note": "Summarizes Acland's account of Vicary's 12 September 1957 press conference and claimed Fort Lee tachistoscope test, Acland's doubts about its details, the 'folkloric status' of the subliminal, and speed-reading tachistoscopes sold to schools in the 1960s."
+    },
+    {
+      "citation": "Anthony R. Pratkanis, \"The Cargo-Cult Science of Subliminal Persuasion,\" Skeptical Inquirer 16, no. 3 (Spring 1992): 260–272.",
+      "url": "https://centerforinquiry.s3.amazonaws.com/wp-content/uploads/sites/29/1992/04/22165159/p50.pdf",
+      "note": "Supports the absence of any published account of Vicary's study, failed replications, Vicary's 1962 Advertising Age remarks (quoting Fred Danzig's interview), the FCC and broadcaster responses, survey figures on public belief, and the distinction between subliminal perception and subliminal persuasion."
     }
   ]
 },
@@ -7041,32 +7116,67 @@ export const cases: Case[] = [
   },
   "relatedLocations": [],
   "course": {
-    "predevelopment": "A small instrument combining a prism, a gas burner, and a viewing telescope, built by chemist Robert Bunsen and physicist Gustav Kirchhoff in the autumn of 1859.[1] It let them separate light into its component colors and read off the dark or bright lines unique to each chemical element, effectively giving every substance a visible fingerprint in light.[2]\n\nIt entered a scientific world that already knew heated substances produced characteristic colored flames, a curiosity chemists had noted for decades without a systematic way to use it.[1] Astronomy at the time could measure a star's position and brightness but had no way to know what a star was actually made of, since no one could ever bring a sample of it into a laboratory.[3]",
-    "takeOff": "Kirchhoff and Bunsen used their new instrument to identify known elements by their spectral lines, and within a year had discovered two previously unknown elements, cesium and rubidium, by spotting spectral lines that matched nothing catalogued before.[1] The pair published their method as \"Chemical Analysis by Spectral Observations\" in 1860, establishing spectroscopy as a rigorous technique rather than a curiosity.[2]\n\nThe bigger claim, that this method could reveal the composition of the sun and stars, met open skepticism, since it seemed to violate the basic intuition that chemical analysis required a physical sample in hand.[3] Some contemporaries doubted that starlight, after traveling such vast distances, could carry reliable information about its source at all.",
-    "acceleration": "The 1860 discovery of cesium, an element no one had isolated before, announced purely from spectral lines never seen previously, demonstrated that the method could find what direct chemistry had missed and settled its scientific credibility.[1]\n\nAstronomy had to absorb an entirely new instrument and a new kind of evidence. Observatories began mounting spectroscopes on telescopes, and a new specialty, astrophysics, grew up around interpreting stellar spectra rather than just their positions and motions.[3] Chemistry gained a fast, sensitive method for detecting trace elements, used almost immediately to find cesium and rubidium in mineral water and mica.[1]",
-    "stabilization": "Neither Bunsen nor Kirchhoff could have anticipated how far the technique would extend. Later scientists used it to determine that stars are made of the same basic elements found on Earth, hydrogen most abundant of all, and eventually to measure the expansion of the universe itself through the redshift of spectral lines, discoveries built directly on the 1859 instrument.[3]"
+    "predevelopment": "By October 1859 the chemist Robert Bunsen and the physicist Gustav Kirchhoff, colleagues at Heidelberg, were studying the spectra of coloured flames together.[1][3] In the instrument they described in 1860, light from a gas-burner flame passed through a slit and a small telescope into a hollow prism filled with carbon disulphide, and a second telescope showed the spread-out spectrum; each metal heated in the flame gave its own bright lines.[2]\n\nChemists already knew that certain substances give a flame a definite colour.[2] Joseph Fraunhofer had seen two bright lines in a candle flame at the position of the two dark D lines of sunlight, and David Brewster had found bright lines in a saltpetre flame at the dark solar lines A, a and B.[1] In 1835 the French philosopher Auguste Comte wrote that people could determine the shapes, distances, sizes and motions of the stars but would never be able to study their chemical composition.[4]",
+    "takeOff": "Kirchhoff passed strong sunlight through a flame containing common salt and saw the dark D lines grow darker. In a report to the Berlin Academy in October 1859 he concluded that the sun's atmosphere contains sodium, and that the method might also apply to the brighter fixed stars.[1] On 15 November 1859 Bunsen wrote to the chemist Henry Roscoe that the joint work \"doesn't let us sleep\" and that it gave a means to determine the composition of the sun and fixed stars.[3]\n\nIn August 1860 the Philosophical Magazine printed Kirchhoff and Bunsen's paper \"Chemical Analysis by Spectrum-observations.\" They reported that the eye could detect less than a three-millionth of a milligram of sodium salt in the flame, announced a fourth alkali metal known so far only by two blue spectral lines, and wrote that the same analysis must apply to the atmospheres of the sun and the brighter fixed stars.[2]",
+    "acceleration": "Bunsen and Kirchhoff traced the blue lines to mother liquor from the Dürkheim mineral water, announced the metal to the Berlin Academy on 10 May 1860, and named it caesium, from the Latin caesius for sky blue.[3] They also found it in spring waters at Kreuznach and Baden.[5] On 23 February 1861 they announced a second new alkali metal, rubidium, named for its dark red lines, which they found in lepidolite from Saxony.[3] Bunsen isolated rubidium; metallic caesium was first produced about twenty years later by Carl Setterberg, working in Bunsen's laboratory.[3]\n\nIn January 1862 William Huggins and William Allen Miller began comparing star spectra with the spectra of laboratory flames and sparks, using an 8-inch refracting telescope in Huggins's observatory at Upper Tulse Hill, London.[6] In 1864 they reported lines of sodium, magnesium, hydrogen, calcium, iron, bismuth, tellurium, antimony and mercury in the spectrum of Aldebaran, and concluded that stars differ from the sun and from each other in their elements.[6] By 1895 a specialist periodical, the Astrophysical Journal, was printing reports such as Aristarkh Belopolsky's on a spectrograph used with the 30-inch refractor at Pulkovo and James Keeler's spectroscopic proof that Saturn's rings are made of separate meteoric particles.[7]",
+    "stabilization": "In 1868 Huggins measured a small shift of a hydrogen line in the spectrum of Sirius toward the red, compared with the same line from a laboratory tube, and read it as Sirius and the Earth moving apart.[8] In 1925 Cecilia Payne at Harvard Observatory concluded from stellar spectra that the atmospheres of stars share a uniform composition closely parallel to that of the Earth's crust; her figures also made hydrogen and helium enormously abundant, a result she called \"almost certainly not real.\"[9] In 1929 Edwin Hubble of Mount Wilson Observatory published a relation between the distances and the radial velocities of extragalactic nebulae.[10]"
   },
   "questionsForPresent": [
-    "When a new instrument lets us detect patterns invisible to older methods, how long does it typically take before the wider field trusts conclusions drawn only from that instrument?[3]",
+    "Kirchhoff concluded in 1859 that the sun contains sodium from laboratory comparisons alone, with no sample. How long does a field take to accept conclusions that rest on a single new instrument?",
     "What other kinds of \"chemical fingerprints,\" not yet imagined, might be sitting unused in signals we already have the equipment to record?"
   ],
-  "caution": "This case describes the founding instrument of spectroscopy narrowly. It does not attempt to cover the full, much longer history of astrophysics or later spectroscopic techniques, which is a far larger story than one entry can hold.",
-  "uncertaintyNotes": "Sources agree on the autumn 1859 construction date and the 1860 publication, though some popular summaries round the invention to simply \"1859\" without distinguishing prototype from published method. This case follows the more precise sourced sequence.",
+  "caution": "The case follows the Heidelberg flame-spectrum work of 1859 to 1861 and a few later stellar results that used the same comparison of bright and dark lines. It leaves out solar physics, photographic spectroscopy and the theory of spectra after Kirchhoff.",
+  "uncertaintyNotes": "The German original of the 1860 paper in Poggendorff's Annalen could not be opened (the publisher and Heidelberg University Library refused automated access), so the case cites the English version printed in the Philosophical Magazine in August 1860. The earlier text said the instrument was built in autumn 1859; the sources show only that the joint flame-spectrum work was under way by October 1859, so the date is narrowed. The earlier text said cesium and rubidium were both found within a year; caesium was announced in May 1860 and rubidium in February 1861, so the dates are now given. The earlier claim that the stellar application met open skepticism, and that contemporaries doubted starlight could carry information about its source, was not found in any acceptable source and is cut; Comte's 1835 statement is given instead as the earlier view. The statement that hydrogen is the most abundant element in stars is cut: Payne's 1925 monograph, the source opened, calls her own high hydrogen figure spurious, and no acceptable source for its later confirmation could be opened. The claim that spectral redshifts measured the expansion of the universe is narrowed to Hubble's 1929 distance and radial-velocity relation, because only the catalogue record of his paper could be opened. The sentence that neither Bunsen nor Kirchhoff could have anticipated these results is cut as unsourced.",
   "sources": [
     {
-      "citation": "Science History Institute, \"Robert Bunsen and Gustav Kirchhoff\"",
-      "url": "https://www.sciencehistory.org/education/scientific-biographies/robert-bunsen-and-gustav-kirchhoff/",
-      "note": "Biographical overview of the 1859 spectroscope and 1860 publication."
+      "citation": "Gustav Kirchhoff, \"Ueber die Fraunhofer'schen Linien,\" Annalen der Physik und Chemie 185, no. 1 (1860): 148–150, reprinted from Monatsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin, October 1859. https://doi.org/10.1002/andp.18601850115.",
+      "url": "https://zenodo.org/records/1423666",
+      "note": "Primary source. Kirchhoff's October 1859 report of the joint flame-spectrum work with Bunsen, Fraunhofer's and Brewster's earlier flame lines, the salt-flame experiment with sunlight, and his conclusion that the sun's atmosphere contains sodium."
     },
     {
-      "citation": "Chemistry World, \"Kirchhoff's spectroscope\"",
-      "url": "https://www.chemistryworld.com/opinion/kirchhoffs-spectroscope/6547.article",
-      "note": "Account of the instrument's construction and early use."
+      "citation": "Gustav Kirchhoff and Robert Bunsen, \"Chemical Analysis by Spectrum-observations,\" The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science, 4th ser., 20, no. 131 (August 1860): 89–109.",
+      "url": "https://archive.org/details/londonedinburghd20lond/page/89/mode/1up",
+      "note": "Primary source. Describes the apparatus, notes that flame colours were well known, gives the sodium sensitivity, announces a fourth alkali metal with two blue lines, and applies the method to the sun and brighter fixed stars."
     },
     {
-      "citation": "University of Waterloo Chemistry, \"Spectroscopy (1855-1864)\"",
-      "url": "https://uwaterloo.ca/chemistry/community-outreach/timeline-of-elements/spectroscopy-1855-1864",
-      "note": "Timeline covering the discovery of cesium and rubidium and spectroscopy's later reach into astronomy."
+      "citation": "Mary Elvira Weeks, Discovery of the Elements, 6th ed. (Easton, PA: Journal of Chemical Education, 1956), 625–633.",
+      "url": "https://archive.org/details/discoveryoftheel002045mbp",
+      "note": "Kirchhoff's collaboration with Bunsen at Heidelberg, Bunsen's November 1859 letter to Roscoe, the announcement and naming of caesium (10 May 1860) from Dürkheim water, the announcement of rubidium in lepidolite (23 February 1861), and Setterberg's later isolation of caesium."
+    },
+    {
+      "citation": "Auguste Comte, Cours de philosophie positive, vol. 2, La philosophie astronomique et la philosophie de la physique (Paris: Bachelier, 1835), 8.",
+      "url": "https://archive.org/details/bub_gb_eiHRNoN1q88C",
+      "note": "Primary source. Comte's statement that the chemical composition of the stars could never be studied by any means."
+    },
+    {
+      "citation": "Robert Bunsen and Gustav Kirchhoff, \"On a New Alkali-Metal,\" Journal of the Franklin Institute 71, no. 5 (May 1861): 321–323, reprinted from the Chemical News, no. 51. https://doi.org/10.1016/0016-0032(61)90396-9.",
+      "url": "https://zenodo.org/records/2343933",
+      "note": "Primary source. Period report that the new alkali metal had been found in the waters of Kreuznach, Dürkheim and Baden, with its two blue spectral lines."
+    },
+    {
+      "citation": "William Huggins and William Allen Miller, \"On the Spectra of Some of the Fixed Stars,\" Philosophical Transactions of the Royal Society of London 154 (1864): 413–435. https://doi.org/10.1098/rstl.1864.0012.",
+      "url": "https://archive.org/details/philtrans08377282",
+      "note": "Primary source. Start of the work in January 1862, the 8-inch refractor at Upper Tulse Hill, the elements found in Aldebaran, and the conclusion that stars differ in their elements."
+    },
+    {
+      "citation": "\"Scientific Journals: The Astrophysical Journal, May,\" Science, n.s., 1, no. 22 (May 31, 1895): 615–616. https://doi.org/10.1126/science.1.22.615.",
+      "url": "https://zenodo.org/records/2458978",
+      "note": "Primary source. Contents of the May 1895 Astrophysical Journal, including Belopolsky on the Pulkovo 30-inch refractor spectrograph and Keeler's spectroscopic proof of the meteoric constitution of Saturn's rings."
+    },
+    {
+      "citation": "William Huggins, \"Further Observations on the Spectra of Some of the Stars and Nebulae, with an Attempt to Determine Therefrom Whether These Bodies Are Moving towards or from the Earth,\" Philosophical Transactions of the Royal Society of London 158 (1868): 529–564. https://doi.org/10.1098/rstl.1868.0022.",
+      "url": "https://archive.org/details/philtrans03312430",
+      "note": "Primary source. Huggins's measurement of the lower refrangibility of a hydrogen line in Sirius, read as a motion of recession between Sirius and the Earth."
+    },
+    {
+      "citation": "Cecilia H. Payne, Stellar Atmospheres: A Contribution to the Observational Study of High Temperature in the Reversing Layers of Stars, Harvard Observatory Monographs 1 (Cambridge, MA: Harvard Observatory, 1925), 186–189.",
+      "url": "https://www.gutenberg.org/ebooks/73996",
+      "note": "Primary source. Payne's conclusions on the uniform composition of stellar atmospheres, its parallel with the Earth's crust, and her statement that the derived hydrogen and helium abundance is almost certainly not real."
+    },
+    {
+      "citation": "Edwin Hubble, \"A Relation between Distance and Radial Velocity among Extra-Galactic Nebulae,\" Proceedings of the National Academy of Sciences 15, no. 3 (1929): 168–173. https://doi.org/10.1073/pnas.15.3.168.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC522427/",
+      "note": "Primary source. Catalogue record of Hubble's 1929 paper from Mount Wilson Observatory, cited only for its title, author, affiliation and date."
     }
   ]
 },
@@ -7078,7 +7188,7 @@ export const cases: Case[] = [
   "theme": "war-and-weapons",
   "scale": "national-government",
   "reversibility": "hard-to-reverse",
-  "researchStatus": "research-backed-sources-linked",
+  "researchStatus": "prototype-verification-in-progress",
   "period": "1862-1866",
   "periodStartYear": 1862,
   "geography": "United States, first used in the Civil War and later adopted worldwide",
@@ -7097,27 +7207,47 @@ export const cases: Case[] = [
     }
   ],
   "course": {
-    "predevelopment": "A hand-cranked weapon with six rotating barrels that could fire up to 200 rounds a minute, patented by Richard Jordan Gatling on November 4, 1862.[1] Each turn of the crank fed a new round into a barrel, fired it, and ejected the spent case, letting one operator sustain a rate of fire no single-barreled weapon could match.[1]\n\nIt entered the middle of the American Civil War, an era of single-shot and slow-loading rifles where volume of fire depended almost entirely on the number of soldiers shooting at once.[1] Gatling, a physician by training, said he built the gun hoping it would reduce the size of armies needed for battle and, by extension, reduce deaths from disease in army camps.[1]",
-    "takeOff": "Gatling pitched the gun as a way to let fewer men do more fighting, writing later that he hoped rapid fire would \"supersede the necessity of large armies\" and cut exposure to combat and disease.[1] A handful of Union commanders purchased and used early models privately during the war.[2]\n\nThe federal government was slow to act. Despite the gun's obvious rate-of-fire advantage, the Civil War was nearly over before Washington consented to any official adoption, and only a small number of guns saw limited service before the fighting ended.[1] Army ordnance officers were cautious about an unproven weapon prone to jamming in its early models.[2]",
-    "acceleration": "The 1866 official U.S. Army adoption, arriving only after the war it was designed for had ended, marked the moment rapid-fire weapons shifted from a wartime improvisation to a standard piece of peacetime military planning.[1]\n\nMilitary organizations had to rework tactics built around massed infantry volleys, since a single gun position could now deliver fire equivalent to dozens of riflemen. The U.S. Army formally adopted the Gatling gun on August 24, 1866, after the war had already ended, and other nations' armies followed over subsequent decades.[1]",
-    "stabilization": "Neither Gatling nor the Army fully anticipated how automatic and semi-automatic fire would reshape combat by the century's end. The hand-cranked Gatling was itself succeeded within a few decades by Hiram Maxim's fully automatic machine gun, which removed the human crank entirely and became the defining, devastating weapon of trench warfare in the First World War."
+    "predevelopment": "Richard Jordan Gatling, an inventor living in Indianapolis, received U.S. Patent 36,836 on November 4, 1862, for a \"revolving battery-gun\" with six barrels turned by a hand crank.[1] As the barrels revolved, loaded cartridge-chambers capped with percussion caps rolled from a hopper into grooves behind the barrels; an inclined ring cocked each hammer and released it in turn, and the fired chambers dropped out of the carrier by their own weight.[1] Gatling demonstrated the gun publicly in Indianapolis during 1862, firing about 200 shots a minute.[2][3]\n\nGatling had taken a course of medical study after a bout of smallpox, but an 1872 profile says he never intended to practise.[2] In an 1877 letter he wrote that early in the war he had seen most soldiers die of sickness and exposure rather than in battle, and that a gun letting one man \"do as much battle duty as a hundred\" would \"supersede the necessity of large armies\" and greatly reduce \"exposure to battle and disease.\"[4]",
+    "takeOff": "Indiana governor Oliver P. Morton recommended the gun to Assistant Secretary of War P. H. Watson on December 2, 1862, and on March 11, 1863, Major General H. G. Wright, commanding at Cincinnati, wrote to Chief of Ordnance James W. Ripley that it offered \"a heavy fire of small arms with very few men.\"[3] A fire at the Miles Greenwood works in Cincinnati had destroyed Gatling's first six factory-built guns, with their patterns and drawings, in late 1862.[2] After trials at the Washington Navy Yard in May and July 1863, Rear Admiral John A. Dahlgren let fleet commanders order the gun, but Gatling could supply only a few.[3]\n\nThe Army Ordnance Department repeatedly turned Gatling away.[4] The few guns that saw Civil War service were obtained by individual commanders, sometimes with private funds; General Benjamin Butler got a dozen for his troops, and some were fired at Confederate attacks on his lines near Richmond.[3][4] The Ordnance Bureau tested an improved model in January 1865, at the Washington Arsenal.[3] The gun saw little action during the war.[5]",
+    "acceleration": "After the war, Chief of Ordnance Alexander B. Dyer ordered further trials, including one-inch-calibre guns tested at Frankford Arsenal in Philadelphia.[3] On July 14, 1866, Captain T. G. Baylor reported from Fort Monroe that the gun fired 80 to 100 buck-and-ball cartridges a minute, against four rounds a minute from the 24-pounder flank-defence howitzer it was tested beside.[3]\n\nOn August 24, 1866, the U.S. government ordered 100 Gatling guns, 50 of one-inch calibre and 50 of a smaller calibre, which Colt's Armory in Hartford built and delivered in 1867.[3] By 1872 Gatling guns had been built at Hartford for Russia, at Vienna for Hungary and Turkey, and at Newcastle upon Tyne for Britain.[2][5]",
+    "stabilization": "By 1872 improved Gatling guns could fire 400 shots a minute.[2] Hiram Stevens Maxim, an American inventor living in England, patented a machine gun there on February 23, 1884, and in the United States in 1885; its \"automatic operation\" depended on \"the recoil or force of the explosion of the cartridges,\" so no operator had to turn a crank.[6] Machine guns built on Maxim's recoil principle were used in the First World War.[4]"
   },
   "questionsForPresent": [
-    "Gatling believed a weapon that let fewer soldiers fight would reduce overall harm; instead the technology scaled up the lethality available to any given force.[1] When does a tool built to reduce exposure to risk end up increasing the scale of the activity it was meant to limit?",
-    "How long does it typically take a military or government bureaucracy to officially adopt a technology whose advantages are already demonstrated in practice?"
+    "Gatling wrote that a gun letting one soldier do the battle duty of a hundred would shrink armies and cut deaths from disease.[4] When does a tool built to reduce exposure to risk end up enlarging the activity it was meant to limit?",
+    "Indiana's governor and a Union general recommended the gun in December 1862 and March 1863, but the Army ordered it only in August 1866, after the war had ended.[3] How long does it take a military bureaucracy to adopt a technology that field officers have already endorsed?"
   ],
-  "caution": "Casualty and effectiveness figures for the Gatling gun's Civil War use vary across popular sources; this case sticks to the patent date, adoption date, and the inventor's own stated motive, all of which are consistently reported.",
-  "uncertaintyNotes": "Some sources describe the 1862 patent gun as firing closer to 200 rounds per minute under ideal conditions, while battlefield rates were typically lower due to jamming and reloading; this case uses the commonly cited maximum figure but notes it as a ceiling rather than a typical rate.",
+  "caution": "Most of the early rates of fire and trial results come from two accounts written to establish Gatling as the first inventor of a practical machine gun: Horace Greeley's 1872 profile and Charles Norton's 1880 book, which reprints the favourable official reports.[2][3] Gatling's 1877 letter on his motive is known here only through Philip Van Doren Stern's 1957 article, which does not name the recipient.[4]",
+  "uncertaintyNotes": "Greeley and Norton give about 200 shots a minute for the 1862 trials, the Indiana committee's 1862 report to Governor Morton gave 150 a minute, and Captain Baylor's 1866 trial recorded 80 to 100 buck-and-ball cartridges a minute; these figures are trial rates, not battlefield rates.[2][3] Norton prints the Indiana committee report with the heading July 14, 1863, but both he and Greeley date it to 1862.[2][3] The earlier statement that each crank turn ejected a spent case was corrected: the 1862 patent describes capped cartridge-chambers that fell out of the carrier, and extraction of metallic cartridge shells is described only for later models.[1][2] The claim that Ordnance officers distrusted the early gun because it jammed was cut, because no acceptable source located supports it. The claims that the gun forced armies to rework infantry tactics and that the Maxim gun was the defining weapon of trench warfare were cut as unsourced interpretation. The statement that Gatling was a physician by training was narrowed to his course of medical study, which Greeley says he took without intending to practise.[2]",
   "sources": [
     {
-      "citation": "HISTORY, \"Gatling Gun - Date, Inventor & Usage\"",
-      "url": "https://www.history.com/articles/gatling-gun",
-      "note": "Overview of the patent date, mechanism, and Gatling's own stated motive."
+      "citation": "Richard J. Gatling, \"Improvement in Revolving Battery-Guns,\" U.S. Patent 36,836, issued November 4, 1862.",
+      "url": "https://patents.google.com/patent/US36836",
+      "note": "Primary source. Supports the patent date, Gatling's Indianapolis residence, the six barrels, the crank drive, and the hopper-fed percussion cartridge-chambers that dropped out after firing."
     },
     {
-      "citation": "Britannica, \"Richard Jordan Gatling\"",
-      "url": "https://www.britannica.com/biography/Richard-Jordan-Gatling",
-      "note": "Biographical account of the gun's invention and slow military adoption."
+      "citation": "Horace Greeley et al., \"The Gatling Gun,\" in *The Great Industries of the United States* (Hartford: J. B. Burr & Hyde, 1872), 944–950.",
+      "url": "https://archive.org/details/greatindustrieso00greeuoft",
+      "note": "Primary source. Contemporary profile giving the 1862 Indianapolis trials at 200 shots a minute, the Cincinnati factory fire, Gatling's medical study, foreign production, the 400-shot rate of improved guns, and its purpose of establishing Gatling's priority."
+    },
+    {
+      "citation": "Charles B. Norton, *American Inventions and Improvements in Breech-Loading Small Arms, Heavy Ordnance, Machine Guns, Magazine Arms, Fixed Ammunition, Pistols, Projectiles, Explosives, and Other Munitions of War* (Springfield, MA: Chapin & Gould, 1880), 241–249.",
+      "url": "https://archive.org/details/cu31924030759702",
+      "note": "Primary source. Reprints Morton's 1862 letter, Wright's 1863 letter to Ripley, the 1863 Navy Yard and 1865–1866 Army trial reports including Baylor's Fort Monroe report, and records the August 24, 1866 order for 100 guns built at Colt's Armory."
+    },
+    {
+      "citation": "Philip Van Doren Stern, \"Doctor Gatling and His Gun,\" *American Heritage* 8, no. 6 (October 1957).",
+      "url": "https://www.americanheritage.com/doctor-gatling-and-his-gun",
+      "note": "Quotes Gatling's 1877 letter on his motive and describes the Ordnance Department's rebuffs, Butler's dozen guns, private purchases by commanders, and Maxim's recoil principle in First World War weapons."
+    },
+    {
+      "citation": "National Museum of American History, Smithsonian Institution, \"Gatling Gun Patent Model,\" Division of the History of Technology, Armed Forces History, transfer from the U.S. Patent Office.",
+      "url": "https://civilwar.si.edu/weapons_gatling.html",
+      "note": "Museum record stating that the Gatling gun saw little action in the Civil War, was adopted by the U.S. Army by 1866, and was then bought by other countries."
+    },
+    {
+      "citation": "Hiram Stevens Maxim, \"Machine-Gun,\" U.S. Patent 321,513, issued July 7, 1885 (patented in England February 23, 1884).",
+      "url": "https://patents.google.com/patent/US321513",
+      "note": "Primary source. Supports Maxim's English and U.S. patent dates and that the gun's automatic operation depended on recoil."
     }
   ]
 },
@@ -7141,27 +7271,37 @@ export const cases: Case[] = [
   },
   "relatedLocations": [],
   "course": {
-    "predevelopment": "A bow-mounted cannon that fired a barbed, explosive-tipped harpoon, mounted on a small steam-powered catcher boat, developed by Norwegian whaling magnate Svend Foyn starting in 1864.[1] The harpoon hooked into a whale's body and detonated moments later, inflicting a fatal wound the old hand-thrown harpoon never could.[2]\n\nIt entered a whaling industry that for centuries had hunted only slower, more buoyant whale species from open rowing boats, because faster rorqual whales like the blue and fin whale could simply outswim and outdive any vessel or crew that chased them.[2] Foyn converted an existing steam whale catcher, the Spes et Fides, built in 1863, to carry his new gun, creating what became the first modern whale-catching boat.[1]",
-    "takeOff": "Steam power meant a boat could keep pace with a fleeing rorqual, and the exploding harpoon meant a solid hit could kill instead of merely wounding and losing the animal.[1] Foyn believed the combination could finally open the fast whale species to commercial hunting.[2]\n\nThe early results were modest. Foyn's first voyage in 1864 yielded only a handful of whales, and the technology needed years of refinement, and a formal patent in 1870, before it reliably worked at scale.[1] Success was far from immediate or obvious in the technology's first years.",
-    "acceleration": "Foyn's 1870 patent, following six years of refinement after the tentative 1864 voyage, marked the point where the harpoon cannon shifted from an unproven experiment to a repeatable, industrial method that other whaling operations began to copy.[1]\n\nWhaling had to reorganize around steam catcher boats, factory processing, and Foyn's cannon-and-explosive-harpoon combination, rather than open boats and hand harpoons. By the 1870s the method proved so effective that it made Norway the dominant whaling power of the era, and the technology spread to whaling fleets in other nations.[1][2]",
-    "stabilization": "Neither Foyn nor his contemporaries could foresee how thoroughly the new efficiency would draw down whale populations across the twentieth century, eventually prompting international efforts to regulate or ban commercial whaling once several species were hunted toward collapse."
+    "predevelopment": "Svend Foyn, a sealing skipper from Tønsberg, had the steamer Spes & Fides built to his own design at Nylands mekaniske Verksted in Christiania and launched in 1863. She was a 94-foot screw steamer that made 7 knots without sails, with a cannon in the bow, a rubber compensator on the harpoon line and a steam-driven winch.[1] In spring 1864 Foyn took her north to try for fin whales off Finnmark.[1][2]\n\nEarlier whalers hunted from open rowing boats, and fin whales had been impossible to take in open water.[1] Writing from Bergen in 1884, Niels Juel reported that most whales shot off Finnmark sank.[3] Foyn's catchers hauled them up with a winch strong enough to lift the largest rorquals.[4]",
+    "takeOff": "The 1864 season brought three whales and a share in a fourth.[1] Foyn spent the next four seasons on trial and error, and in 1868 his crew caught 30 whales, the first usable result.[1][2] The parish priest Hans Morten Thrane Esmark had designed an impact fuse for fired grenades and showed Foyn a method that set off the charge once the line tightened after the harpoon entered the whale.[1] In the years after 1868 Foyn's grenade harpoon took its final form, one projectile that replaced separate grenades and harpoons.[2]\n\nIn the version Juel described in 1884, the harpoon's four barbs swung open inside the whale and crushed a glass tube of sulphuric acid, and the acid ignited the powder in the shell. The gunner fired a steel muzzle-loader from 20 to 40 meters, aiming between the ribs near the spine.[3]",
+    "acceleration": "In 1870 Foyn opened his first land station near Vadsø, where whales were flensed and boiled down.[1] A muzzle-loading harpoon gun of Foyn's from 1870, 118 cm long with a 67 mm bore, is held by Vestfold Fylkesmuseum in Tønsberg.[2] In 1873 Foyn received a patent on his method that gave him a ten-year monopoly on whaling along the Finnmark coast.[1][2] The patent covered shooting from the steamer itself, the grenade harpoon fired from a fixed bow cannon with recoil buffers, a steam winch to haul the whale in, and an elastic accumulator that took the jerks out of the line.[2]\n\nOne steamer hunted off Finnmark until 1868, and two, both owned by Foyn's company, until 1877.[3] After the monopoly expired in 1881, four new companies started, three in Tønsberg and one in Sandefjord.[1] By 1883, 14 companies ran 23 steamers, 11 of the companies in East Finnmark and three in West Finnmark, hunting blue whales and fin whales.[3]",
+    "stabilization": "Juel called Foyn \"the creator of the Norwegian whale fishery in Finmark.\"[3] Overhunting off Finnmark sent Norwegian firms abroad. Foyn opened a station in Iceland in 1883, Norwegians opened stations in the Faroe Islands in 1894, and the Newfoundland-Norwegian Cabot Steam Whaling Company, incorporated in 1896, killed its first whale in 1898.[3][4]\n\nFoyn's methods, used by whalers in northern and southern waters, brought whale stocks dangerously close to extinction before the hunt was stopped.[1]"
   },
   "questionsForPresent": [
-    "A technology that looked modest and unreliable in its first year became, within a decade, powerful enough to reorganize an entire global industry. What makes early results a poor guide to a technology's eventual scale of impact?",
-    "When a new tool removes a previous natural limit, in this case the whale's speed as protection, who is responsible for anticipating the resource depletion that follows?"
+    "Foyn's first season in 1864 brought three whales; by 1883 fourteen companies ran 23 catchers off Finnmark. What in the first seasons could have shown an investor the later scale?",
+    "The steam catcher, grenade harpoon and winch removed the fin whale's speed and its tendency to sink as protection. Overhunting off Finnmark followed within two decades. Who, if anyone, was in a position to anticipate it?"
   ],
-  "caution": "This case focuses on the invention and early industrial adoption of the harpoon cannon, not the later twentieth-century history of whaling regulation and the International Whaling Commission, which is a separate and much longer story.",
-  "uncertaintyNotes": "Sources vary slightly on whether Foyn's core innovation is best dated to 1864 (first cannon and catcher boat) or 1870 (the formal patent); this case reports both to be transparent about the difference between initial invention and mature, patented method.",
+  "caution": "This case covers the invention and first industrial use of the harpoon cannon off Finnmark, and its spread to Iceland, the Faroes and Newfoundland. It does not cover twentieth-century Antarctic whaling or the International Whaling Commission.",
+  "uncertaintyNotes": "Foyn's patent is often dated 1870; the sources opened here date the patent on his whaling method, and the ten-year Finnmark monopoly it carried, to 1873, and an 1870 patent could not be confirmed. Juel's 1884 report gives a third version, invention about 1860 and a patent in 1882, which conflicts with both. Spes & Fides was built new to Foyn's design in 1863, not converted from an existing catcher as sometimes stated. The claim that Norway became the dominant whaling power by the 1870s was cut, because the sources support only the growth of Finnmark whaling to 1883 and the spread abroad from 1883. Juel's year-by-year catch table is illegible in the available scan and is not used. The sentence saying Foyn could not foresee the depletion of whale stocks was cut as unsourced.",
   "sources": [
     {
-      "citation": "Wikipedia, \"Svend Foyn\"",
-      "url": "https://en.wikipedia.org/wiki/Svend_Foyn",
-      "note": "Biography covering the 1864 harpoon cannon and the Spes et Fides catcher boat."
+      "citation": "Per Thoresen and Susan Barr, \"Svend Foyn,\" Store norske leksikon (containing text from Norsk biografisk leksikon), last updated 30 November 2026.",
+      "url": "https://snl.no/Svend_Foyn",
+      "note": "Norwegian national biography text covering Spes & Fides (1863), the 1864 and 1868 seasons, Esmark's fuse, the Vadsø station (1870), the 1873 monopoly and its 1881 expiry, and the depletion of whale stocks."
     },
     {
-      "citation": "Wikipedia, \"Whaling in Norway\"",
-      "url": "https://en.wikipedia.org/wiki/Whaling_in_Norway",
-      "note": "Overview of how the new technology made Norway the dominant whaling power."
+      "citation": "Erling Eriksen, \"Til sjøs med kanon: Trekk fra hvalkanonens utvikling,\" Handels- og Søfartsmuseets på Kronborg Årbog 40 (1981): 76–86.",
+      "url": "https://tidsskrift.dk/mfs_aarbog/article/view/96316",
+      "note": "Museum yearbook article by the head of Vestfold's museums on the failed 1864 voyage, the 1868 breakthrough, the final form of the grenade harpoon, the 1873 patent and its five elements, and Foyn's 1870 gun at Vestfold Fylkesmuseum."
+    },
+    {
+      "citation": "Niels Juel, \"The Whale Fishery of Norway,\" Bulletin of the United States Fish Commission 5 (1885): 63–64 (dated Bergen, 22 September 1884).",
+      "url": "https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/fish-bull/fb5.18.pdf",
+      "note": "Primary source. Contemporary report on the number of Finnmark whaling companies and steamers 1864–1883, the species hunted, the guns and the sulphuric-acid grenade harpoon, sinking whales, and Foyn's Iceland station."
+    },
+    {
+      "citation": "Chesley W. Sanger and Anthony B. Dickinson, \"The Construction and Display of the First Full-Scale Model of a Blue Whale: The Newfoundland Connection,\" Acadiensis 27, no. 1 (1997): 67ff.",
+      "url": "https://journals.lib.unb.ca/index.php/Acadiensis/article/view/10857",
+      "note": "Peer-reviewed article on the winch that let catchers retrieve the largest rorquals and on overhunting off Finnmark driving Norwegian whaling to Iceland (1883), the Faroes (1894) and Newfoundland (1896–98)."
     }
   ]
 },
@@ -7185,32 +7325,47 @@ export const cases: Case[] = [
   },
   "relatedLocations": [],
   "course": {
-    "predevelopment": "A twisted double-strand wire fence with sharp barbs woven in at intervals, designed by DeKalb, Illinois farmer Joseph Glidden, who filed his patent application on October 27, 1873, and received the patent, for a design he called \"The Winner,\" on November 24, 1874.[1] The twisted double wire held the barbs firmly in place, an improvement over earlier, less durable barbed designs.[1]\n\nIt entered the vast, largely unfenced grasslands of the American West and Great Plains, opened to settlement by the 1862 Homestead Act, where wood for traditional fencing was scarce and expensive and open grazing land had long been treated as a shared, unfenced commons by ranchers running cattle across it.[2]",
-    "takeOff": "Barbed wire was cheap to produce, easy to install, and effective at containing livestock and marking boundaries in landscapes where timber for conventional fences was scarce.[2] By 1880, more than 80 million pounds of Glidden-style barbed wire had been sold, making it the most popular fencing wire in the country.[2]\n\nOpen-range ranchers, whose cattle had long grazed freely across unfenced land, resisted the spread of fencing that cut off traditional grazing routes and water access, leading in some places to so-called \"fence-cutting wars\" between ranchers and the settlers and farmers who fenced their claims.[3]",
-    "acceleration": "The sharp rise in sales through the late 1870s and into 1880, reaching more than 80 million pounds sold that year, marked the shift from barbed wire as a novel product to barbed wire as the default method of enclosing land across the plains.[2]\n\nLand use across the plains shifted from open, communal grazing to enclosed, individually owned parcels. Cattle drives across open range became increasingly difficult to sustain as fenced private land spread, and ranching itself had to adapt toward smaller, fenced pastures rather than free movement across the plains.[2]",
-    "stabilization": "Settlers and lawmakers who saw barbed wire as simply an efficient way to mark private property could not fully anticipate how completely it would end the open range cattle economy, nor how it would also restrict the movement of Native American communities and wildlife across land that had never before been divided by continuous man-made barriers.[3]"
+    "predevelopment": "Joseph F. Glidden, a farmer in DeKalb, Illinois, filed a patent application on October 27, 1873, for a fence of two twisted wires with short spur wires coiled around one strand and clamped by the other, so that the twist locked each barb in place.[1] After Glidden amended the application three times, the Patent Office granted it as No. 157,124 on November 24, 1874.[1][2] Glidden called the design \"the Winner.\"[3] Ten earlier US patents covered barbed or spiked fences, the first issued to A. Dabb of Elizabethport, New Jersey, on April 2, 1867; a manuscript history kept by the American Steel and Wire Company called Glidden's \"the first practical form of barbed wire.\"[2]\n\nThe Homestead Act of May 20, 1862, offered 160 acres of surveyed government land to settlers who lived on and improved it.[5] On the prairies and Great Plains few trees grew, lumber was so scarce that farmers built houses of sod, and wooden fences were costly and hard to get.[2][4] Cattlemen there wanted an open range and argued that farmers should fence their crops; farmers argued that cattlemen should fence their stock.[2]",
+    "takeOff": "Ranchers valued the wire because it cost little in treeless country, held up in harsh weather, and went up easily.[3] Glidden took his DeKalb neighbor Isaac L. Ellwood as a partner, and railroads were early customers.[3] Sales agents H. B. Sanborn and J. P. Warner pushed the wire in Texas, where their Galveston News advertisement claimed Glidden wire outsold all other wires combined five times over.[2] Industry records summarized by the historian Walter Prescott Webb put sales of all barbed wire at 10,000 pounds in 1874, 2,840,000 pounds in 1876, and 80,500,000 pounds in 1880.[2]\n\nCattlemen opposed the wire at first, and fence-cutter wars broke out in Texas, Wyoming and New Mexico wherever settlers or ranchers fenced land that had been open grass.[2] In Texas, cowmen cut fences to reach grass and water; by fall 1883 the cutting had spread to more than half the state's counties, caused an estimated $20 million in damage, and left at least three people dead.[6]",
+    "acceleration": "Governor John Ireland called the Texas legislature into special session on January 8, 1884. It made fence cutting and pasture burning crimes punishable by prison, ordered fences off public land and land owned by others, and required gates where fences crossed public roads.[6] Cutting went on: in 1888 Texas Ranger Ira Aten reported from Richland, Texas, that the cutters there were small cowmen owning 15 to 200 head of cattle who hated \"anybody that will fence land.\"[2]\n\nWebb argued that barbed wire ended the long drive, turned the cattle trail into a \"crooked lane,\" and forced cattlemen to ship by railroad. Fenced pastures let ranchers keep their herds apart and replace longhorns with blooded stock, and stock farming replaced open-range ranching as the main occupation on the Great Plains.[2]",
+    "stabilization": "The National Archives' teaching guide to Glidden's patent says barbed wire ended the open range and the yearly cattle drives across unfenced land, and altered the living patterns of nomadic Native Americans, who called it \"the Devil's rope.\"[4]"
   },
   "questionsForPresent": [
-    "Barbed wire was marketed and adopted as a simple, practical fencing improvement, yet it ended up reorganizing land rights, grazing economies, and access to open land across an entire region.[2][3] How often does a tool sold as a narrow practical fix turn out to carry much larger social consequences?",
+    "Glidden's patent described a way to stop cattle from breaking through wire fences; within ten years Texas cowmen were cutting fences across half the state's counties, and the long drive was ending.[1][2][6] How often does a tool sold as a narrow practical fix carry larger social consequences?",
     "Who bears the cost when a new technology enforces boundaries, literal or otherwise, that previously depended on informal custom rather than physical barriers?"
   ],
-  "caution": "This case centers on Glidden's 1873-74 patent as the commercially decisive design, though earlier barbed wire patents by other inventors existed; sources agree Glidden's version was the one that achieved mass adoption.",
-  "uncertaintyNotes": "Figures on total wire sold and the pace of range enclosure vary somewhat by source; this case uses the commonly cited 80-million-pound figure for 1880 sales from the National Archives and Britannica-aligned summaries.",
+  "caution": "This case centers on Glidden's 1874 patent. Ten earlier US patents covered barbed or spiked fences, and Jacob Haish's application of June 17, 1874, kept Glidden's claims in conflict at the Patent Office for years.[2] The 1874 to 1880 sales figures are estimates for barbed wire of all makes, drawn from company records of the American Steel and Wire Company, Washburn & Moen's successor.[2]",
+  "uncertaintyNotes": "The sales figures come from a company manuscript history quoted by Webb, not from census data, and cover all barbed wire rather than Glidden's wire alone. The claim that barbed wire was the most popular fencing wire in the country was narrowed to the Texas agents' own advertising claim, because no independent sales comparison was found. The claim that barbed wire restricted the movement of wildlife was cut, because no acceptable source opened for this case supports it. The claim that settlers and lawmakers could not anticipate the end of the open range was cut as unsourced speculation. The fence-cutting conflict is described as cowmen against fence owners, because the sources show small cowmen cutting the pastures of both large ranchers and farmers, not only ranchers against farmers.",
   "sources": [
     {
-      "citation": "HISTORY, \"Joseph Glidden applies for a patent on his barbed wire design\"",
-      "url": "https://www.history.com/this-day-in-history/october-27/joseph-glidden-applies-for-a-patent-on-his-barbed-wire-design",
-      "note": "Patent filing and grant dates."
+      "citation": "Joseph F. Glidden, \"Improvement in Wire-Fences,\" US Patent 157,124, filed October 27, 1873, issued November 24, 1874.",
+      "url": "https://patents.google.com/patent/US157124A/en",
+      "note": "Primary source. Glidden's filing and grant dates, his DeKalb residence, and the twisted two-strand design that locks each spur wire in place."
     },
     {
-      "citation": "National Archives, \"Glidden's Patent Application for Barbed Wire\"",
+      "citation": "Walter Prescott Webb, *The Great Plains* (Boston: Ginn and Company, 1931; reissued Waltham, MA: Blaisdell, 1959), 280–318.",
+      "url": "https://archive.org/details/in.ernet.dli.2015.227820",
+      "note": "Scholarly history covering the fencing debate and timber scarcity (pp. 281–283), Glidden's amended application and the pre-Glidden patents (pp. 300–301), the Sanborn and Warner agency and advertisement (pp. 295, 307–308), the 1874–1880 sales table from American Steel and Wire Company records (p. 309), and the fence-cutter wars, Ira Aten's 1888 report, and the end of the long drive (pp. 313–314)."
+    },
+    {
+      "citation": "Anne Dingus, \"Barbed Wire,\" in *Encyclopedia of the Great Plains*, ed. David J. Wishart (Lincoln: University of Nebraska–Lincoln, 2011).",
+      "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.ag.011.html",
+      "note": "University-published reference entry for the name \"the Winner,\" the Ellwood partnership, railroads as early customers, and why ranchers adopted the wire."
+    },
+    {
+      "citation": "Emily Ray and Wynell Schamel, \"Glidden's Patent Application for Barbed Wire,\" *Social Education* 61, no. 1 (January 1997): 52–55; republished by the US National Archives, Educator Resources.",
       "url": "https://www.archives.gov/education/lessons/barbed-wire",
-      "note": "Context on the Homestead Act, wire sales figures, and closing of the open range."
+      "note": "National Archives teaching guide for the patent number and date, scarce lumber and sod houses on the plains, the end of the open range and cattle drives, and the effect on nomadic Native Americans and their name \"the Devil's rope.\""
     },
     {
-      "citation": "Britannica, \"Joseph Farwell Glidden\"",
-      "url": "https://www.britannica.com/biography/Joseph-Farwell-Glidden",
-      "note": "Biographical overview of the invention and its rapid commercial spread."
+      "citation": "An Act to Secure Homesteads to Actual Settlers on the Public Domain (Homestead Act), May 20, 1862, 12 Stat. 392; transcript, US National Archives, Milestone Documents.",
+      "url": "https://www.archives.gov/milestone-documents/homestead-act",
+      "note": "Primary source. The act's date and its offer of 160 acres of surveyed government land to settlers who lived on and improved it."
+    },
+    {
+      "citation": "Texas State Library and Archives Commission, \"N.R. Stegall to Ireland, March 31, 1884,\" Portraits of Texas Governors (exhibit page with commentary on fence cutting), from Records of John Ireland, Texas Office of the Governor.",
+      "url": "https://www.tsl.texas.gov/governors/west/ireland-fence.html",
+      "note": "State archives exhibit whose commentary covers the extent and damage of Texas fence cutting by fall 1883, Governor Ireland's special session of January 8, 1884, and the laws it passed."
     }
   ]
 },
