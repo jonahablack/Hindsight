@@ -1,0 +1,1776 @@
+{
+ "question": "Do the twelve technology traits coded for every case reduce to a few underlying dimensions, and do technologies that met opposition sit differently on them?",
+ "codebookVersion": [
+  "0.2.4"
+ ],
+ "nCasesCoded": 121,
+ "nCasesUsed": 115,
+ "traits": [
+  "novelty",
+  "infrastructureDependence",
+  "trialability",
+  "networkEffects",
+  "standardRequired",
+  "knowledgeBase",
+  "relativeAdvantage",
+  "compatibility",
+  "complexity",
+  "observability",
+  "adoptionCost",
+  "pervasiveness"
+ ],
+ "method": {
+  "correlation": "Spearman",
+  "extraction": "principal-axis factoring, iterated communalities",
+  "rotation": "varimax",
+  "factorsRetained": 3,
+  "retentionRule": "Horn's parallel analysis on the full correlation matrix, 95th percentile of 1000 column permutations",
+  "bootstrapResamples": 1000,
+  "seed": 20261228
+ },
+ "kmo": 0.579,
+ "kmoPerTrait": {
+  "novelty": 0.386,
+  "infrastructureDependence": 0.575,
+  "trialability": 0.733,
+  "networkEffects": 0.522,
+  "standardRequired": 0.539,
+  "knowledgeBase": 0.461,
+  "relativeAdvantage": 0.42,
+  "compatibility": 0.494,
+  "complexity": 0.611,
+  "observability": 0.546,
+  "adoptionCost": 0.624,
+  "pervasiveness": 0.721
+ },
+ "eigenvaluesReduced": [
+  1.96,
+  1.544,
+  0.676,
+  0.413,
+  0.174,
+  0.155,
+  0.017,
+  -0.027,
+  -0.164,
+  -0.205,
+  -0.251,
+  -0.298
+ ],
+ "eigenvaluesFull": [
+  2.467,
+  2.017,
+  1.463,
+  1.218,
+  0.984,
+  0.851,
+  0.822,
+  0.755,
+  0.53,
+  0.435,
+  0.277,
+  0.182
+ ],
+ "parallelThreshold": [
+  1.709,
+  1.515,
+  1.376,
+  1.256,
+  1.163,
+  1.079,
+  0.993,
+  0.918,
+  0.843,
+  0.771,
+  0.691,
+  0.613
+ ],
+ "parallelThresholdReduced": [
+  0.849,
+  0.646,
+  0.487,
+  0.367,
+  0.262,
+  0.167,
+  0.077,
+  -0.006,
+  -0.081,
+  -0.147,
+  -0.224,
+  -0.293
+ ],
+ "varianceExplained": [
+  0.162,
+  0.148,
+  0.058
+ ],
+ "loadings": {
+  "novelty": [
+   {
+    "value": -0.062,
+    "ci": [
+     -0.253,
+     0.133
+    ]
+   },
+   {
+    "value": 0.059,
+    "ci": [
+     -0.185,
+     0.289
+    ]
+   },
+   {
+    "value": 0.171,
+    "ci": [
+     -0.336,
+     0.644
+    ]
+   }
+  ],
+  "infrastructureDependence": [
+   {
+    "value": 0.449,
+    "ci": [
+     0.13,
+     0.645
+    ]
+   },
+   {
+    "value": -0.006,
+    "ci": [
+     -0.282,
+     0.286
+    ]
+   },
+   {
+    "value": 0.344,
+    "ci": [
+     -0.147,
+     0.803
+    ]
+   }
+  ],
+  "trialability": [
+   {
+    "value": -0.648,
+    "ci": [
+     -0.858,
+     -0.353
+    ]
+   },
+   {
+    "value": 0.137,
+    "ci": [
+     -0.077,
+     0.351
+    ]
+   },
+   {
+    "value": 0.2,
+    "ci": [
+     -0.229,
+     0.643
+    ]
+   }
+  ],
+  "networkEffects": [
+   {
+    "value": 0.004,
+    "ci": [
+     -0.109,
+     0.129
+    ]
+   },
+   {
+    "value": 0.953,
+    "ci": [
+     0.687,
+     1.003
+    ]
+   },
+   {
+    "value": 0.055,
+    "ci": [
+     -0.105,
+     0.265
+    ]
+   }
+  ],
+  "standardRequired": [
+   {
+    "value": -0.153,
+    "ci": [
+     -0.275,
+     0.005
+    ]
+   },
+   {
+    "value": 0.803,
+    "ci": [
+     0.622,
+     0.995
+    ]
+   },
+   {
+    "value": -0.071,
+    "ci": [
+     -0.253,
+     0.128
+    ]
+   }
+  ],
+  "knowledgeBase": [
+   {
+    "value": 0.07,
+    "ci": [
+     -0.173,
+     0.269
+    ]
+   },
+   {
+    "value": 0.071,
+    "ci": [
+     -0.171,
+     0.295
+    ]
+   },
+   {
+    "value": -0.173,
+    "ci": [
+     -0.862,
+     0.368
+    ]
+   }
+  ],
+  "relativeAdvantage": [
+   {
+    "value": 0.019,
+    "ci": [
+     -0.22,
+     0.242
+    ]
+   },
+   {
+    "value": 0.057,
+    "ci": [
+     -0.166,
+     0.28
+    ]
+   },
+   {
+    "value": 0.309,
+    "ci": [
+     -0.119,
+     0.651
+    ]
+   }
+  ],
+  "compatibility": [
+   {
+    "value": -0.211,
+    "ci": [
+     -0.449,
+     0.035
+    ]
+   },
+   {
+    "value": -0.013,
+    "ci": [
+     -0.209,
+     0.2
+    ]
+   },
+   {
+    "value": 0.361,
+    "ci": [
+     -0.129,
+     0.834
+    ]
+   }
+  ],
+  "complexity": [
+   {
+    "value": 0.645,
+    "ci": [
+     0.391,
+     0.819
+    ]
+   },
+   {
+    "value": 0.13,
+    "ci": [
+     -0.049,
+     0.286
+    ]
+   },
+   {
+    "value": -0.188,
+    "ci": [
+     -0.559,
+     0.206
+    ]
+   }
+  ],
+  "observability": [
+   {
+    "value": 0.238,
+    "ci": [
+     -0.026,
+     0.463
+    ]
+   },
+   {
+    "value": 0.099,
+    "ci": [
+     -0.092,
+     0.315
+    ]
+   },
+   {
+    "value": 0.435,
+    "ci": [
+     -0.004,
+     0.739
+    ]
+   }
+  ],
+  "adoptionCost": [
+   {
+    "value": 0.88,
+    "ci": [
+     0.602,
+     0.999
+    ]
+   },
+   {
+    "value": -0.109,
+    "ci": [
+     -0.256,
+     0.031
+    ]
+   },
+   {
+    "value": 0.143,
+    "ci": [
+     -0.209,
+     0.52
+    ]
+   }
+  ],
+  "pervasiveness": [
+   {
+    "value": 0.005,
+    "ci": [
+     -0.188,
+     0.219
+    ]
+   },
+   {
+    "value": 0.397,
+    "ci": [
+     0.176,
+     0.599
+    ]
+   },
+   {
+    "value": 0.028,
+    "ci": [
+     -0.263,
+     0.357
+    ]
+   }
+  ]
+ },
+ "communalities": {
+  "novelty": 0.037,
+  "infrastructureDependence": 0.321,
+  "trialability": 0.479,
+  "networkEffects": 0.911,
+  "standardRequired": 0.673,
+  "knowledgeBase": 0.04,
+  "relativeAdvantage": 0.099,
+  "compatibility": 0.175,
+  "complexity": 0.468,
+  "observability": 0.256,
+  "adoptionCost": 0.807,
+  "pervasiveness": 0.158
+ },
+ "bootstrapCongruenceMedian": [
+  0.971,
+  0.969,
+  0.768
+ ],
+ "correlations": [
+  [
+   1.0,
+   0.094,
+   0.245,
+   0.064,
+   -0.003,
+   0.074,
+   0.062,
+   0.035,
+   0.059,
+   0.066,
+   -0.064,
+   0.004
+  ],
+  [
+   0.094,
+   1.0,
+   -0.232,
+   0.066,
+   -0.123,
+   0.068,
+   0.12,
+   0.04,
+   0.19,
+   0.234,
+   0.465,
+   -0.064
+  ],
+  [
+   0.245,
+   -0.232,
+   1.0,
+   0.126,
+   0.182,
+   -0.016,
+   0.013,
+   0.215,
+   -0.434,
+   -0.07,
+   -0.544,
+   0.091
+  ],
+  [
+   0.064,
+   0.066,
+   0.126,
+   1.0,
+   0.78,
+   0.07,
+   0.081,
+   -0.036,
+   0.082,
+   0.113,
+   -0.108,
+   0.35
+  ],
+  [
+   -0.003,
+   -0.123,
+   0.182,
+   0.78,
+   1.0,
+   -0.022,
+   -0.03,
+   0.054,
+   0.013,
+   -0.002,
+   -0.203,
+   0.319
+  ],
+  [
+   0.074,
+   0.068,
+   -0.016,
+   0.07,
+   -0.022,
+   1.0,
+   0.037,
+   -0.247,
+   0.117,
+   -0.097,
+   -0.039,
+   0.091
+  ],
+  [
+   0.062,
+   0.12,
+   0.013,
+   0.081,
+   -0.03,
+   0.037,
+   1.0,
+   0.112,
+   -0.009,
+   0.218,
+   -0.036,
+   0.058
+  ],
+  [
+   0.035,
+   0.04,
+   0.215,
+   -0.036,
+   0.054,
+   -0.247,
+   0.112,
+   1.0,
+   -0.219,
+   0.027,
+   -0.08,
+   0.059
+  ],
+  [
+   0.059,
+   0.19,
+   -0.434,
+   0.082,
+   0.013,
+   0.117,
+   -0.009,
+   -0.219,
+   1.0,
+   0.053,
+   0.557,
+   0.131
+  ],
+  [
+   0.066,
+   0.234,
+   -0.07,
+   0.113,
+   -0.002,
+   -0.097,
+   0.218,
+   0.027,
+   0.053,
+   1.0,
+   0.264,
+   0.108
+  ],
+  [
+   -0.064,
+   0.465,
+   -0.544,
+   -0.108,
+   -0.203,
+   -0.039,
+   -0.036,
+   -0.08,
+   0.557,
+   0.264,
+   1.0,
+   -0.04
+  ],
+  [
+   0.004,
+   -0.064,
+   0.091,
+   0.35,
+   0.319,
+   0.091,
+   0.058,
+   0.059,
+   0.131,
+   0.108,
+   -0.04,
+   1.0
+  ]
+ ],
+ "opposition": {
+  "nOpposed": 78,
+  "nUnopposed": 11,
+  "nUnknown": 26,
+  "comparisons": [
+   {
+    "factor": 1,
+    "meanOpposed": -0.044,
+    "meanUnopposed": 0.289,
+    "difference": -0.333,
+    "permutationP": 0.2727
+   },
+   {
+    "factor": 2,
+    "meanOpposed": 0.072,
+    "meanUnopposed": -0.127,
+    "difference": 0.199,
+    "permutationP": 0.6233
+   },
+   {
+    "factor": 3,
+    "meanOpposed": -0.051,
+    "meanUnopposed": -0.03,
+    "difference": -0.021,
+    "permutationP": 0.9244
+   }
+  ]
+ },
+ "takeOffLag": {
+  "n": 96,
+  "medianYears": 2.0,
+  "note": "takeOffYear minus inventionYear, cases where both are coded and take-off is not earlier than invention",
+  "correlations": [
+   {
+    "factor": 1,
+    "spearmanRho": 0.118,
+    "permutationP": 0.2534
+   },
+   {
+    "factor": 2,
+    "spearmanRho": -0.107,
+    "permutationP": 0.2987
+   },
+   {
+    "factor": 3,
+    "spearmanRho": 0.123,
+    "permutationP": 0.2292
+   }
+  ]
+ },
+ "scores": [
+  {
+   "id": "alcoholic-drink-fermentation-to-prohibition",
+   "scores": [
+    -0.873,
+    -0.176,
+    0.564
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 4366
+  },
+  {
+   "id": "anesthesia-laughing-gas-to-surgery",
+   "scores": [
+    -0.655,
+    -0.408,
+    -0.187
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 0
+  },
+  {
+   "id": "argand-lamp-whale-oil-lighting",
+   "scores": [
+    0.371,
+    -0.515,
+    0.512
+   ],
+   "oppositionPresent": 0,
+   "takeOffLag": 2
+  },
+  {
+   "id": "artificial-fertilizer-soil-chemistry",
+   "scores": [
+    -0.985,
+    -0.468,
+    0.361
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 1
+  },
+  {
+   "id": "astrolabe",
+   "scores": [
+    0.581,
+    -0.292,
+    -0.057
+   ],
+   "oppositionPresent": null,
+   "takeOffLag": 175
+  },
+  {
+   "id": "ball-bearing",
+   "scores": [
+    -0.585,
+    -0.485,
+    -0.235
+   ],
+   "oppositionPresent": null,
+   "takeOffLag": 0
+  },
+  {
+   "id": "barbed-wire-enclosing-the-plains",
+   "scores": [
+    -0.86,
+    -0.53,
+    1.037
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 1
+  },
+  {
+   "id": "beriberi-diet-reform-japanese-navy",
+   "scores": [
+    -0.507,
+    -0.481,
+    -1.085
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 0
+  },
+  {
+   "id": "bessemer-steel-process",
+   "scores": [
+    0.923,
+    -0.371,
+    -0.985
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 0
+  },
+  {
+   "id": "blood-transfusion-childbirth-hemorrhage",
+   "scores": [
+    -0.108,
+    -0.345,
+    -0.887
+   ],
+   "oppositionPresent": null,
+   "takeOffLag": 7
+  },
+  {
+   "id": "braille-touch-reading-system",
+   "scores": [
+    -0.518,
+    2.37,
+    -0.545
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 2
+  },
+  {
+   "id": "button-ornament-to-fastener",
+   "scores": [
+    -0.557,
+    -0.461,
+    0.292
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 3815
+  },
+  {
+   "id": "canal-mesopotamia-to-railroad-decline",
+   "scores": [
+    2.151,
+    1.944,
+    1.093
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": null
+  },
+  {
+   "id": "cane-toad-biocontrol-queensland",
+   "scores": [
+    -1.063,
+    -0.55,
+    -0.887
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 15
+  },
+  {
+   "id": "chinese-magnetic-compass-divination-to-navigation",
+   "scores": [
+    -1.571,
+    -0.203,
+    -0.353
+   ],
+   "oppositionPresent": 0,
+   "takeOffLag": 0
+  },
+  {
+   "id": "chinese-stirrup-mounted-warfare",
+   "scores": [
+    -1.019,
+    -0.38,
+    1.084
+   ],
+   "oppositionPresent": null,
+   "takeOffLag": 0
+  },
+  {
+   "id": "cigarette-tobacco-smoking",
+   "scores": [
+    -1.035,
+    -0.47,
+    1.054
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": null
+  },
+  {
+   "id": "coal-shale-oil-refining-young",
+   "scores": [
+    0.854,
+    -0.248,
+    -0.664
+   ],
+   "oppositionPresent": 0,
+   "takeOffLag": null
+  },
+  {
+   "id": "coke-smelting-abraham-darby",
+   "scores": [
+    0.748,
+    -0.288,
+    -0.988
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 0
+  },
+  {
+   "id": "colonial-boston-smallpox-inoculation-1721",
+   "scores": [
+    -0.131,
+    -0.43,
+    -1.516
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": null
+  },
+  {
+   "id": "condom-falloppio-syphilis-prevention",
+   "scores": [
+    -0.873,
+    -0.436,
+    -0.323
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 153
+  },
+  {
+   "id": "cream-separator-danish-cooperative-creameries",
+   "scores": [
+    1.149,
+    -0.381,
+    -0.607
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 2
+  },
+  {
+   "id": "cuneiform-tokens-to-writing",
+   "scores": [
+    0.725,
+    2.653,
+    -0.569
+   ],
+   "oppositionPresent": null,
+   "takeOffLag": 0
+  },
+  {
+   "id": "eli-whitney-cotton-gin-slavery-expansion",
+   "scores": [
+    -0.045,
+    -0.505,
+    1.246
+   ],
+   "oppositionPresent": 0,
+   "takeOffLag": 1
+  },
+  {
+   "id": "flush-toilet-harington-to-cumming",
+   "scores": [
+    0.625,
+    -0.557,
+    0.099
+   ],
+   "oppositionPresent": 0,
+   "takeOffLag": 6
+  },
+  {
+   "id": "flying-shuttle-john-kay",
+   "scores": [
+    -0.345,
+    -0.486,
+    -0.367
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 0
+  },
+  {
+   "id": "fordlandia-rubber-plantation",
+   "scores": [
+    1.515,
+    -0.343,
+    -0.255
+   ],
+   "oppositionPresent": null,
+   "takeOffLag": null
+  },
+  {
+   "id": "fourdrinier-machine-continuous-papermaking",
+   "scores": [
+    0.76,
+    -0.365,
+    -0.529
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 6
+  },
+  {
+   "id": "foyn-harpoon-cannon-whaling",
+   "scores": [
+    0.938,
+    -0.331,
+    0.359
+   ],
+   "oppositionPresent": null,
+   "takeOffLag": 13
+  },
+  {
+   "id": "franklin-stove-circulating-fireplace",
+   "scores": [
+    -0.327,
+    -0.444,
+    -0.907
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 2
+  },
+  {
+   "id": "gatling-gun-mechanized-fire",
+   "scores": [
+    -0.078,
+    -0.465,
+    1.399
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 1
+  },
+  {
+   "id": "germ-theory-antisepsis-hospital-practice",
+   "scores": [
+    -1.494,
+    -0.535,
+    -0.853
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 0
+  },
+  {
+   "id": "greek-catapult-gastraphetes-siege-warfare",
+   "scores": [
+    0.944,
+    -0.24,
+    0.237
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 2
+  },
+  {
+   "id": "gregorian-calendar-adoption",
+   "scores": [
+    -0.626,
+    2.476,
+    -1.957
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 0
+  },
+  {
+   "id": "groundnut-scheme-tanganyika",
+   "scores": [
+    1.515,
+    -0.343,
+    -0.255
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": null
+  },
+  {
+   "id": "guillotine-equal-execution-france",
+   "scores": [
+    0.669,
+    -0.415,
+    0.131
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 227
+  },
+  {
+   "id": "gunpowder",
+   "scores": [
+    1.367,
+    -0.247,
+    0.231
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 476
+  },
+  {
+   "id": "hand-cannon-to-musket",
+   "scores": [
+    -0.367,
+    -0.447,
+    -0.048
+   ],
+   "oppositionPresent": null,
+   "takeOffLag": 0
+  },
+  {
+   "id": "hand-forged-nail",
+   "scores": [
+    -1.063,
+    -0.494,
+    0.527
+   ],
+   "oppositionPresent": null,
+   "takeOffLag": null
+  },
+  {
+   "id": "hangul-alphabet-joseon-korea",
+   "scores": [
+    -1.452,
+    2.459,
+    -0.699
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 1
+  },
+  {
+   "id": "hindu-arabic-numerals-europe",
+   "scores": [
+    0.027,
+    2.09,
+    -0.696
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": null
+  },
+  {
+   "id": "horace-wells-nitrous-oxide-dentistry",
+   "scores": [
+    -0.887,
+    -0.251,
+    -0.454
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 1
+  },
+  {
+   "id": "horse-collar",
+   "scores": [
+    -1.002,
+    -0.413,
+    0.133
+   ],
+   "oppositionPresent": null,
+   "takeOffLag": 512
+  },
+  {
+   "id": "household-responsibility-system-china",
+   "scores": [
+    -1.24,
+    -0.471,
+    0.035
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 0
+  },
+  {
+   "id": "hypodermic-syringe-pravaz-wood",
+   "scores": [
+    -0.763,
+    -0.273,
+    0.082
+   ],
+   "oppositionPresent": null,
+   "takeOffLag": null
+  },
+  {
+   "id": "incandescent-light-bulb-artificial-light",
+   "scores": [
+    0.526,
+    -0.61,
+    0.77
+   ],
+   "oppositionPresent": null,
+   "takeOffLag": 3
+  },
+  {
+   "id": "indigo-planting-bengal-blue-mutiny",
+   "scores": [
+    0.551,
+    -0.465,
+    -0.397
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 9
+  },
+  {
+   "id": "induction-motor-factory-unit-drive",
+   "scores": [
+    0.758,
+    -0.426,
+    -0.119
+   ],
+   "oppositionPresent": 0,
+   "takeOffLag": 7
+  },
+  {
+   "id": "internet-collapse-editorial-scarcity",
+   "scores": [
+    -0.161,
+    1.959,
+    0.925
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 3
+  },
+  {
+   "id": "iodized-salt-goiter-united-states",
+   "scores": [
+    -1.605,
+    -0.459,
+    0.042
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 0
+  },
+  {
+   "id": "ir8-rice-philippines",
+   "scores": [
+    -0.587,
+    -0.399,
+    0.395
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 2
+  },
+  {
+   "id": "irrigation-mesopotamia-canals",
+   "scores": [
+    -0.334,
+    -0.53,
+    1.267
+   ],
+   "oppositionPresent": null,
+   "takeOffLag": 500
+  },
+  {
+   "id": "jacquard-loom-punched-card-programming",
+   "scores": [
+    0.551,
+    -0.465,
+    -0.397
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 2
+  },
+  {
+   "id": "land-mine-song-dynasty-to-ottawa-treaty",
+   "scores": [
+    0.448,
+    -0.422,
+    0.161
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 0
+  },
+  {
+   "id": "larrey-flying-ambulance-battlefield-triage",
+   "scores": [
+    1.446,
+    -0.22,
+    0.066
+   ],
+   "oppositionPresent": 0,
+   "takeOffLag": 0
+  },
+  {
+   "id": "marine-chronometer-longitude",
+   "scores": [
+    0.65,
+    -0.439,
+    -0.244
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 8
+  },
+  {
+   "id": "matchlock-firearms-sengoku-tokugawa-japan",
+   "scores": [
+    -0.29,
+    -0.372,
+    0.356
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": null
+  },
+  {
+   "id": "mccormick-reaper-farm-labor",
+   "scores": [
+    0.651,
+    -0.457,
+    0.671
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 1
+  },
+  {
+   "id": "mechanical-typewriter-thurber-sholes",
+   "scores": [
+    0.59,
+    -0.441,
+    0.297
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 29
+  },
+  {
+   "id": "meikle-threshing-machine-swing-riots",
+   "scores": [
+    0.811,
+    -0.492,
+    -0.517
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 0
+  },
+  {
+   "id": "mesoamerican-rubber-ball-ballgame",
+   "scores": [
+    -0.617,
+    2.454,
+    1.19
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 0
+  },
+  {
+   "id": "metric-system-decimal-measurement",
+   "scores": [
+    -0.448,
+    2.423,
+    -1.088
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 0
+  },
+  {
+   "id": "miners-safety-lamp-davy",
+   "scores": [
+    -0.924,
+    -0.484,
+    0.735
+   ],
+   "oppositionPresent": null,
+   "takeOffLag": 1
+  },
+  {
+   "id": "mobile-money-m-pesa-kenya",
+   "scores": [
+    -0.087,
+    1.925,
+    1.367
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 2
+  },
+  {
+   "id": "motion-pictures-nickelodeon-audiences",
+   "scores": [
+    0.293,
+    -0.26,
+    1.48
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 13
+  },
+  {
+   "id": "movable-type-before-gutenberg",
+   "scores": [
+    0.562,
+    -0.465,
+    -0.23
+   ],
+   "oppositionPresent": 0,
+   "takeOffLag": 189
+  },
+  {
+   "id": "municipal-water-filtration-paisley",
+   "scores": [
+    0.71,
+    -0.412,
+    0.192
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 0
+  },
+  {
+   "id": "mysorean-iron-rockets",
+   "scores": [
+    1.243,
+    -0.203,
+    0.456
+   ],
+   "oppositionPresent": null,
+   "takeOffLag": null
+  },
+  {
+   "id": "newbold-cast-iron-plow-farmer-resistance",
+   "scores": [
+    -0.66,
+    -0.562,
+    -0.727
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 0
+  },
+  {
+   "id": "newcomen-engine-mine-drainage",
+   "scores": [
+    0.906,
+    -0.375,
+    -0.653
+   ],
+   "oppositionPresent": 0,
+   "takeOffLag": 0
+  },
+  {
+   "id": "newspaper-periodical-press",
+   "scores": [
+    -1.0,
+    -0.586,
+    0.856
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 0
+  },
+  {
+   "id": "omnibus-public-transport",
+   "scores": [
+    0.334,
+    -0.593,
+    1.327
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 0
+  },
+  {
+   "id": "oral-contraceptive-pill-intimate-life",
+   "scores": [
+    -0.773,
+    -0.439,
+    -0.031
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 4
+  },
+  {
+   "id": "oral-rehydration-therapy-bangladesh",
+   "scores": [
+    -1.271,
+    -0.33,
+    -1.313
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 3
+  },
+  {
+   "id": "otis-safety-passenger-elevator",
+   "scores": [
+    0.731,
+    -0.333,
+    0.265
+   ],
+   "oppositionPresent": 0,
+   "takeOffLag": 2
+  },
+  {
+   "id": "paper-money-tang-song-china",
+   "scores": [
+    -0.893,
+    2.366,
+    0.974
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 0
+  },
+  {
+   "id": "papermaking",
+   "scores": [
+    -0.934,
+    -0.447,
+    0.166
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 985
+  },
+  {
+   "id": "parchment-writing-material",
+   "scores": [
+    -1.063,
+    -0.494,
+    0.527
+   ],
+   "oppositionPresent": null,
+   "takeOffLag": null
+  },
+  {
+   "id": "pare-jointed-prosthetic-limb",
+   "scores": [
+    -1.617,
+    -0.457,
+    -0.091
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 15
+  },
+  {
+   "id": "patio-process-mercury-amalgamation-new-spain",
+   "scores": [
+    0.821,
+    -0.381,
+    -0.155
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 7
+  },
+  {
+   "id": "pesticide-sulfur-to-ddt",
+   "scores": [
+    -0.88,
+    -0.369,
+    1.293
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 4
+  },
+  {
+   "id": "photography-fixing-a-moment",
+   "scores": [
+    -0.24,
+    -0.37,
+    -0.337
+   ],
+   "oppositionPresent": null,
+   "takeOffLag": 12
+  },
+  {
+   "id": "plaster-lime-gypsum-fire-safety",
+   "scores": [
+    -0.535,
+    -0.212,
+    0.011
+   ],
+   "oppositionPresent": null,
+   "takeOffLag": 1500
+  },
+  {
+   "id": "print-vernacular-scripture-reformation-publics",
+   "scores": [
+    -0.292,
+    -0.245,
+    -0.339
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 0
+  },
+  {
+   "id": "printing-press-ottoman-muteferrika",
+   "scores": [
+    0.76,
+    -0.365,
+    -0.529
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 213
+  },
+  {
+   "id": "proto-sinaitic-alphabet",
+   "scores": [
+    -1.46,
+    2.453,
+    -0.494
+   ],
+   "oppositionPresent": 0,
+   "takeOffLag": 0
+  },
+  {
+   "id": "pyroscaphe-early-steamboat",
+   "scores": [
+    1.068,
+    -0.328,
+    -0.749
+   ],
+   "oppositionPresent": null,
+   "takeOffLag": null
+  },
+  {
+   "id": "railways-british-india",
+   "scores": [
+    1.959,
+    2.373,
+    0.439
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": null
+  },
+  {
+   "id": "rivet-ancient-fastening-titanic",
+   "scores": [
+    -0.842,
+    -0.3,
+    0.248
+   ],
+   "oppositionPresent": null,
+   "takeOffLag": 4275
+  },
+  {
+   "id": "secret-ballot-victoria",
+   "scores": [
+    0.948,
+    -0.542,
+    0.809
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": -1
+  },
+  {
+   "id": "seed-drill-row-sowing",
+   "scores": [
+    0.725,
+    -0.471,
+    -0.687
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": -1
+  },
+  {
+   "id": "sewage-system-drains-to-sanitary-reform",
+   "scores": [
+    1.495,
+    -0.484,
+    0.64
+   ],
+   "oppositionPresent": null,
+   "takeOffLag": 1675
+  },
+  {
+   "id": "sewing-machine-garment-labor",
+   "scores": [
+    -0.395,
+    -0.471,
+    -0.575
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 1
+  },
+  {
+   "id": "shipping-container-us-ports",
+   "scores": [
+    1.952,
+    1.925,
+    1.117
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 0
+  },
+  {
+   "id": "shrapnel-spherical-case-shot",
+   "scores": [
+    1.289,
+    -0.291,
+    -0.1
+   ],
+   "oppositionPresent": null,
+   "takeOffLag": 18
+  },
+  {
+   "id": "smallpox-inoculation-and-vaccination",
+   "scores": [
+    -0.301,
+    -0.504,
+    -0.713
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 172
+  },
+  {
+   "id": "spinning-jenny-lancashire-cotton",
+   "scores": [
+    -0.448,
+    -0.443,
+    0.191
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 3
+  },
+  {
+   "id": "standard-measures-indus-mesopotamia-weights",
+   "scores": [
+    -0.909,
+    2.276,
+    0.944
+   ],
+   "oppositionPresent": null,
+   "takeOffLag": 0
+  },
+  {
+   "id": "standardized-screw-thread-whitworth",
+   "scores": [
+    0.677,
+    2.281,
+    -0.507
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 0
+  },
+  {
+   "id": "stethoscope-mediated-listening",
+   "scores": [
+    -1.333,
+    -0.327,
+    -0.566
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 3
+  },
+  {
+   "id": "stocking-frame-mechanized-knitting",
+   "scores": [
+    0.776,
+    -0.274,
+    -0.499
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 21
+  },
+  {
+   "id": "tachistoscope-subliminal-perception",
+   "scores": [
+    0.741,
+    -0.204,
+    -0.273
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 26
+  },
+  {
+   "id": "tally-stick-exchequer-accounting",
+   "scores": [
+    -1.852,
+    0.2,
+    -1.008
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 0
+  },
+  {
+   "id": "telegraph-synchronized-public-life",
+   "scores": [
+    -0.144,
+    2.464,
+    0.744
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 0
+  },
+  {
+   "id": "tongil-rice-green-revolution-korea",
+   "scores": [
+    -0.204,
+    -0.463,
+    -1.28
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 3
+  },
+  {
+   "id": "trevithick-high-pressure-steam-engine",
+   "scores": [
+    0.872,
+    -0.223,
+    -0.304
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 0
+  },
+  {
+   "id": "trevithick-penydarren-steam-locomotive",
+   "scores": [
+    0.966,
+    -0.425,
+    -0.424
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 0
+  },
+  {
+   "id": "truss-bridge-railroad-expansion",
+   "scores": [
+    1.279,
+    -0.42,
+    0.438
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": null
+  },
+  {
+   "id": "umbrella-parasol-to-rain-shield",
+   "scores": [
+    -0.891,
+    -0.355,
+    0.039
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 0
+  },
+  {
+   "id": "uniform-penny-post-postage-stamp",
+   "scores": [
+    -0.245,
+    -0.614,
+    0.737
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": -2
+  },
+  {
+   "id": "vacuum-sealed-jar-appert-canning",
+   "scores": [
+    -0.857,
+    -0.39,
+    0.218
+   ],
+   "oppositionPresent": null,
+   "takeOffLag": 8
+  },
+  {
+   "id": "vernalization-lysenko-soviet-agriculture",
+   "scores": [
+    -0.813,
+    -0.333,
+    -0.537
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": 1
+  },
+  {
+   "id": "vulcanization-stable-rubber",
+   "scores": [
+    0.765,
+    -0.274,
+    -0.665
+   ],
+   "oppositionPresent": null,
+   "takeOffLag": 5
+  },
+  {
+   "id": "water-filter-taste-to-germ-theory",
+   "scores": [
+    0.71,
+    -0.412,
+    0.192
+   ],
+   "oppositionPresent": null,
+   "takeOffLag": 0
+  },
+  {
+   "id": "wusong-railway-qing-china",
+   "scores": [
+    1.507,
+    -0.421,
+    0.433
+   ],
+   "oppositionPresent": 1,
+   "takeOffLag": null
+  }
+ ]
+}

@@ -5,6 +5,7 @@ const navLinks = [
   { href: "/classification", label: "Classification" },
   { href: "/map", label: "Routes" },
   { href: "/methodology", label: "Methodology" },
+  { href: "/research", label: "Research" },
   { href: "/about", label: "About" },
 ];
 
