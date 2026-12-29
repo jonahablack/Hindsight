@@ -33,23 +33,23 @@ export default function ResearchWorkflow({ columns, rows, chosen, levels, nUsed,
   const steps = [
     {
       title: "The table",
-      text: "Each row is a case and each column a variable. A value comes from the case's sources; where the sources are silent the cell is blank.",
+      text: "Each row is a case and each column a variable. Values come from the case's sources, and where the sources are silent the cell is left blank.",
     },
     {
       title: "Pick columns",
-      text: "A question needs only some columns. To ask whether costly technologies were opposed more often, keep cost to adopt and opposition.",
+      text: "A question requires only some of the columns. The question “Were costly technologies opposed more often than cheap ones?” requires two of them, cost to adopt and opposition.",
     },
     {
       title: "Drop blanks",
-      text: "Cases with a blank in either column are set aside. Here the sources for the astrolabe and the hypodermic syringe do not say how anyone received them.",
+      text: "Cases with a blank in either column are set aside. Among these eight, the sources for the astrolabe and the hypodermic syringe do not describe how anyone received them.",
     },
     {
       title: "Compare",
-      text: `Run the comparison on every coded case with both values: ${nUsed} of ${nCoded}. At every level of cost, ${lo} to ${hi} percent of cases record opposition.`,
+      text: `The comparison is then run across every coded case with both values, ${nUsed} of ${nCoded}. At every level of cost, between ${lo} and ${hi} percent of cases record opposition.`,
     },
     {
       title: "Check a value",
-      text: "Every value carries the coder's note and the sources it rests on. Select any cell to read them, or open the case.",
+      text: "Each value carries the coder's note and the sources on which it rests. Select any cell to read them, or open the case.",
     },
   ];
   const last = steps.length - 1;

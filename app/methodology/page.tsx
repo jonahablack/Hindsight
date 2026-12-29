@@ -99,8 +99,9 @@ export default function MethodologyPage() {
           <p className="mt-2 leading-relaxed text-ink-muted">
             Each case traces a single science or technology from its first
             users to the point at which it became routine or was abandoned.
-            It records who adopted it, who opposed it, and which laws, trades,
-            and habits had to change before it was accepted.
+            For each, we record who adopted the technology, who opposed it,
+            and which laws, trades, and habits had to change before it was
+            accepted.
           </p>
         </section>
 
@@ -110,8 +111,8 @@ export default function MethodologyPage() {
           </h2>
           <div className="mt-2 space-y-4 leading-relaxed text-ink-muted">
             <p>
-              Every case is narrated in four phases, adapted from the field of
-              transition studies.
+              We narrate every case in four phases, which we have adapted from
+              the field of transition studies.
             </p>
             <aside className="rounded-sm bg-paper-raised px-5 py-4 text-[0.95rem]">
               <p className="font-semibold text-ink">About transition studies</p>
@@ -219,8 +220,9 @@ export default function MethodologyPage() {
               laboratory to market.<Ref n={10} />
             </p>
             <p>
-              The phases serve to arrange the evidence. In practice, cases
-              often stall, reverse, or pass through two phases at once.
+              The phases are intended to organize the evidence, and in practice
+              many cases stall, reverse, or pass through two phases at once.
+              The narratives record these departures from the pattern.
             </p>
           </div>
         </section>
@@ -230,7 +232,7 @@ export default function MethodologyPage() {
             Categories
           </h2>
           <p className="mt-2 leading-relaxed text-ink-muted">
-            Cases are classified by the part of life they altered, under four
+            We classify cases by the part of life they altered, under four
             domains: the body; knowledge and communication; work and
             materials; and power and order. Each domain is divided into
             themes, so that <i>instruments and images</i>, for example, falls

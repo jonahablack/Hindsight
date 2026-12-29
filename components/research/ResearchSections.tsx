@@ -144,32 +144,43 @@ export default function ResearchSections({ rogers }: { rogers: ReactNode }) {
     return { label, total: at.length, opposed: at.filter((e) => e.variables.oppositionPresent.value === 1).length };
   });
 
+  const REPO = "https://github.com/jonahablack/Hindsight/blob/main";
+  const P = "mt-3 leading-relaxed text-ink-muted";
+
   return (
     <>
       <section id="coding" className="scroll-mt-24">
         <h2 className={H2}>Coding the cases</h2>
-        <div className="mt-2 space-y-3 leading-relaxed text-ink-muted">
-          <p>
-            Each case is also coded on the same {nVariables} variables, so that cases can be compared statistically.
-            Coders read the case and its sources and record values such as the year of invention, whether the state
-            funded it, who objected and on what grounds, and how much the technology cost one adopter. Each value
-            cites the source it rests on, and a value the sources do not settle is left blank. A random quarter of
-            the cases are coded twice by coders working separately, to measure how often two coders reach the same
-            value.
-          </p>
-          <p>
-            {r.nCasesCoded} cases are coded so far, set in {countries.size} present-day countries and running from
-            Mesopotamian cuneiform to the shipping container. The codings, the codebook that defines each variable,
-            and the rules for coding are in the {ext("https://github.com/jonahablack/Hindsight", "project repository")}.
-          </p>
-        </div>
+        <p className="mt-2 leading-relaxed text-ink-muted">
+          In order to permit statistical comparison, each case is also coded on a common set of {nVariables}{" "}
+          variables. These describe the invention, the technology itself, the course of its adoption, the opposition
+          it met, the role of the state, and its economic, political, social, and cultural effects. Each value rests
+          on one or more of the case&apos;s sources and is stored together with a confidence rating and a note
+          explaining the evidence for it. Where the sources do not settle a value, it is left blank.
+        </p>
+        <p className={P}>
+          The coding is carried out by language-model agents, each of which works from the case, its sources, and a
+          written codebook. A randomly selected quarter of the cases is coded a second time by a separate agent
+          working blind, and disagreements between the two codings are settled by reference to the sources.
+          Agreement on these cases is reported for every variable. Because two agents may share blind spots that two
+          people would not, we plan to have a sample of cases recoded by people before any result is presented as a
+          finding. The procedure is set out in {ext(`${REPO}/research/CODING.md`, "How values are assigned")}, and
+          the variables and the rules for choosing their values in the {ext(`${REPO}/research/CODEBOOK.md`, "codebook")}.
+        </p>
+        <p className={P}>
+          At the time of writing, {r.nCasesCoded} cases have been coded. They are set in {countries.size} present-day
+          countries and range from Mesopotamian cuneiform to the shipping container.
+        </p>
       </section>
 
       <section id="research" className="scroll-mt-24">
         <h2 className={H2}>Using the data</h2>
         <p className="mt-2 leading-relaxed text-ink-muted">
-          A study starts from a question, keeps the variables that bear on it, sets aside cases with blanks in those
-          variables, and runs the comparison. The example below uses eight real cases and their coded values.
+          A researcher can move from a question to a result in a small number of steps. The researcher selects the
+          variables relevant to the question, sets aside cases with blank values in those variables, and runs the
+          comparison across the cases that remain. Any value that contributes to the result can then be traced back
+          to its note and its sources. The walkthrough below illustrates these steps with eight real cases and their
+          coded values.
         </p>
         <div className="mt-5">
           <ResearchWorkflow
@@ -186,74 +197,70 @@ export default function ResearchSections({ rogers }: { rogers: ReactNode }) {
 
       <section id="example" className="scroll-mt-24">
         <h2 className={H2}>A longer example: factor analysis</h2>
-        <div className="mt-2 space-y-3 leading-relaxed text-ink-muted">
-          <p>
-            This example demonstrates a method. With {r.nCasesUsed} cases its results are provisional, and it will
-            be rerun as more cases are coded.
-          </p>
-          <p>
-            Factor analysis asks whether many measurements are really a few. If cost, complexity and need for
-            infrastructure tend to rise and fall together across cases, they may all be signs of one underlying
-            property. The analysis estimates such properties, called factors, and how strongly each measurement
-            tracks each one.
-          </p>
-          <p>
-            Coders rate every technology on twelve traits, most of them from Everett Rogers&apos;s study of how
-            innovations spread, including cost to adopt, ease of trying it and need for a shared standard.{rogers} The
-            example asks:
-          </p>
-          <p className="border-l-2 border-accent pl-4 text-lg text-ink">
-            Were the technologies people opposed costlier, more complex or more dependent on other people adopting
-            them than the ones nobody opposed?
-          </p>
-          <p>
-            {r.nCasesUsed} cases have all twelve traits coded. In them the traits reduce to two factors that come
-            out the same when the analysis is repeated on resampled data.
-          </p>
-        </div>
+        <p className="mt-2 leading-relaxed text-ink-muted">
+          The following example demonstrates a longer analysis. Because it rests on only {r.nCasesUsed} cases, its
+          results should be regarded as provisional, and the analysis will be rerun as further cases are coded.
+        </p>
+        <p className={P}>
+          Factor analysis asks whether a large number of measurements reflect a smaller number of underlying
+          properties. If cost, complexity, and the need for outside infrastructure tend to rise and fall together
+          across cases, for example, they may all be signs of a single property of the technology. The analysis
+          estimates such properties, which are called factors, along with the strength with which each measurement
+          tracks each one.
+        </p>
+        <p className={P}>
+          Coders rate every technology on twelve traits, most of them drawn from Everett Rogers&apos;s study of how
+          innovations spread.{rogers} They include the cost of adoption, the ease of trying the technology, and the
+          need for a shared standard. The example asks one question:
+        </p>
+        <p className="mt-3 border-l-2 border-accent pl-4 text-lg text-ink">
+          Were the technologies people opposed harder to adopt than the ones nobody opposed?
+        </p>
+        <p className={P}>
+          By harder to adopt we mean costlier, more complex, or more dependent on other people adopting the
+          technology as well. Of the coded cases, {r.nCasesUsed} have all twelve traits coded. Within them, the
+          traits reduce to two factors that remain the same when the analysis is repeated on resampled data.
+        </p>
         <div className="mt-6">
           <LoadingChart rows={rows} factors={FACTORS} />
           <p className="mt-2 text-sm text-ink-faint">
-            How strongly each trait tracks each factor, with 95% intervals from 1,000 resamples. Dark marks: traits
-            with a loading of at least 0.4 whose interval excludes zero.
+            How strongly each trait tracks each factor, with 95 percent intervals from 1,000 resamples. Dark marks
+            show traits with a loading of at least 0.4 whose interval excludes zero.
           </p>
         </div>
-        <div className="mt-5 space-y-3 leading-relaxed text-ink-muted">
-          <p>
-            <span className="font-semibold text-ink">Heaviness</span> combines cost to adopt, complexity and need
-            for outside infrastructure, and is low where a technology was easy to try. The heaviest cases are{" "}
-            {list(e1.high)}; the lightest are {list(e1.low)}.
-          </p>
-          <p>
-            <span className="font-semibold text-ink">Coordination</span> combines network effects and the need for a
-            shared standard. It separates {nCoord} technologies that were worth more to each user as others adopted
-            them, such as {list(e2.high)}, from the rest.
-          </p>
-        </div>
+        <p className="mt-5 leading-relaxed text-ink-muted">
+          The first factor, which we refer to as <span className="font-semibold text-ink">heaviness</span>, combines
+          the cost of adoption, complexity, and the need for outside infrastructure, and is low where a technology
+          was easy to try. The heaviest cases are {list(e1.high)}; the lightest are {list(e1.low)}.
+        </p>
+        <p className={P}>
+          The second, which we refer to as <span className="font-semibold text-ink">coordination</span>, combines
+          network effects with the need for a shared standard. It separates {nCoord} technologies that became more
+          valuable to each user as others adopted them, among them {list(e2.high)}, from the remainder.
+        </p>
         <div className="mt-6">
           <CaseScatter points={points} xName="Heaviness" yName="Coordination" />
         </div>
         <h3 className="mt-6 font-semibold text-ink">What the example shows</h3>
-        <ul className="mt-2 list-disc space-y-2 pl-5 leading-relaxed text-ink-muted">
-          <li>Later analyses can use the two factor scores in place of the traits that load on them.</li>
-          <li>
-            Heaviness and coordination are uncorrelated ({num(scoreCorr)}). Braille and the metric system score high
-            on coordination and low on heaviness, {list(heavyLone)} the reverse, and the canal and Indian railway
-            cases high on both.
-          </li>
-          <li>Novelty, the science base, clear advantage and fit with existing practice load on neither factor.</li>
-          <li>
-            Opposed technologies were not detectably heavier or more coordination-dependent than unopposed ones
-            (average heaviness {num(c1.meanOpposed)} against {num(c1.meanUnopposed)}; a gap this size arises by
-            chance {pct(c1.permutationP)} of the time). Neither factor predicts how quickly a technology found its
-            first adopters.
-          </li>
-        </ul>
-        <p className="mt-4 leading-relaxed text-ink-muted">
-          The opposition result is the weakest. Only {r.opposition.nUnopposed} cases record no opposition, against{" "}
-          {r.opposition.nOpposed} that record some, because the archive began as a collection of contested
-          adoptions. The traits are coders&apos; judgments on short scales, the sample leans toward Europe and North
-          America, and {r.nCasesUsed} cases is a small sample for factor analysis.
+        <p className="mt-2 leading-relaxed text-ink-muted">
+          The two factor scores can stand in for the traits that load on them in later analyses. Scores on the two
+          factors are uncorrelated ({num(scoreCorr)}). Braille and the metric system, for instance, score high on
+          coordination and low on heaviness, {list(heavyLone)} show the reverse pattern, and the canal and Indian
+          railway cases score high on both. Novelty, the science base, clear advantage, and fit with existing
+          practice load on neither factor.
+        </p>
+        <p className={P}>
+          With respect to the question posed, opposed technologies were not detectably harder to adopt than
+          unopposed ones. Their average heaviness was {num(c1.meanOpposed)}, compared with {num(c1.meanUnopposed)}{" "}
+          for unopposed technologies, and a gap of this size arises by chance in {pct(c1.permutationP)} of random
+          relabelings. Coordination scores differ even less. Neither factor predicts how quickly a technology found
+          its first adopters.
+        </p>
+        <p className={P}>
+          The opposition result is the weakest of these. Only {r.opposition.nUnopposed} cases record no opposition,
+          against {r.opposition.nOpposed} that record some, because the archive began as a collection of contested
+          adoptions. The traits are, moreover, coders&apos; judgments on short scales, the sample leans toward Europe
+          and North America, and {r.nCasesUsed} cases is a small sample for factor analysis.
         </p>
         <p className="mt-4 text-sm leading-relaxed text-ink-faint">
           Method: Spearman rank correlations; principal-axis factoring with iterated communalities; varimax rotation;
@@ -265,43 +272,29 @@ export default function ResearchSections({ rogers }: { rogers: ReactNode }) {
           {num(r.kmo)}; regression factor scores; permutation tests with 10,000 shuffles; time to first adoption
           correlated with each score across {r.takeOffLag.n} cases (Spearman {num(l1.spearmanRho)} and{" "}
           {num(l2.spearmanRho)}). Agreement between independent coders on the twelve traits: weighted kappa 0.63 to
-          0.94. The script is <code>research/analysis/fa_technology_traits.py</code>.
+          0.94. The script is {ext(`${REPO}/research/analysis/fa_technology_traits.py`, "fa_technology_traits.py")}.
         </p>
       </section>
 
       <section id="studies" className="scroll-mt-24">
-        <h2 className={H2}>Other studies the data supports</h2>
-        <ul className="mt-2 list-disc space-y-2 pl-5 leading-relaxed text-ink-muted">
-          <li>
-            <span className="font-semibold text-ink">Timing.</span> Cases date invention, first use and the phases of
-            adoption where the sources allow, so survival analysis can ask what shortened the wait between invention
-            and routine use, and whether the wait has shrunk over the centuries.
-          </li>
-          <li>
-            <span className="font-semibold text-ink">Opposition.</span> Cases record who objected, on what grounds,
-            by what means and with what result, so regression can ask which opponents managed to delay or ban a
-            technology, and whether objections on moral grounds fared differently from objections on cost.
-          </li>
-          <li>
-            <span className="font-semibold text-ink">The state.</span> Codes for state funding, bans, standards and
-            licensing allow comparisons of technologies the state promoted with those it left alone or resisted.
-          </li>
-          <li>
-            <span className="font-semibold text-ink">Origins.</span> Codes for rival inventors, earlier failed
-            attempts and the inventor&apos;s background allow tests of how often inventions were made independently
-            by more than one person.
-          </li>
-          <li>
-            <span className="font-semibold text-ink">Spread.</span> Where the sources show it, a case records how a
-            technology left its country of origin and how long it took, which can be mapped as a network of
-            transfers between regions.
-          </li>
-          <li>
-            <span className="font-semibold text-ink">Comparison with other data.</span> Countries and dates are coded
-            in standard forms, and occupations, industries and technologies use international classifications, so
-            the cases can be joined to historical economic and political datasets.
-          </li>
-        </ul>
+        <h2 className={H2}>Other lines of research</h2>
+        <p className="mt-2 leading-relaxed text-ink-muted">
+          Factor analysis is only one of the methods the data can support. Because cases date invention, first use,
+          and each phase of adoption where the sources allow, survival analysis could be used to ask what shortened
+          the interval between invention and routine use, and whether that interval has shrunk over the centuries.
+          Because cases record who objected, on what grounds, by what means, and with what result, regression could
+          be used to ask which opponents succeeded in delaying or banning a technology, and whether objections on
+          moral grounds fared differently from objections on grounds of cost.
+        </p>
+        <p className={P}>
+          Codes for state funding, bans, standards, and licensing likewise permit comparison between technologies
+          that states promoted and those they left alone or resisted, and codes for rival inventors, earlier failed
+          attempts, and inventors&apos; backgrounds permit tests of how often an invention was made independently by
+          more than one person. Where the sources allow, cases also record how a technology left its country of
+          origin and how long the transfer took, information that could be mapped as a network of transfers between
+          regions. Finally, because countries, industries, occupations, and technologies are coded in standard
+          classifications, the cases can be joined to existing historical economic and political data sets.
+        </p>
       </section>
     </>
   );
