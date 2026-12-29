@@ -15,6 +15,10 @@ Method (numpy only, no external stats packages):
   - factor scores by the regression (Thurstone) method
   - comparison of mean factor scores between cases with and without
     recorded opposition, with a permutation test
+  - example use of the scores: Spearman correlation of factor 1 ("cost and
+    difficulty": cost, complexity, infrastructure dependence, low trialability)
+    with gainsDistribution (0 = gains mainly to a few owners, 2 = spread
+    widely), with a permutation test
 
 Usage: python3 research/analysis/fa_technology_traits.py [--out data/analysis/technology-traits.json]
 """
@@ -148,7 +152,7 @@ def main():
     rng = np.random.default_rng(SEED)
     coding = json.load(open(f"{REPO}/data/coding.json"))
 
-    ids, rows, opp, lags = [], [], [], []
+    ids, rows, opp, lags, gains = [], [], [], [], []
     for cid, d in sorted(coding.items()):
         v = d["variables"]
         vals = [v.get(t, {}).get("value") for t in TRAITS]
@@ -159,6 +163,7 @@ def main():
         opp.append(v.get("oppositionPresent", {}).get("value"))
         iy, ty = v.get("inventionYear", {}).get("value"), v.get("takeOffYear", {}).get("value")
         lags.append(ty - iy if iy is not None and ty is not None else None)
+        gains.append(v.get("gainsDistribution", {}).get("value"))
     X = np.array(rows, dtype=float)
     n, p = X.shape
     R = spearman(X)
@@ -248,6 +253,33 @@ def main():
                 cnt += 1
         lag_res.append({"factor": j + 1, "spearmanRho": round(float(rho), 3), "permutationP": round((cnt + 1) / (N_PERM * 10 + 1), 4)})
 
+    # Example use: did technologies that were costly and difficult to take up mainly benefit their owners?
+    g_mask = np.array([x is not None for x in gains])
+    g_arr = np.array([x if x is not None else -1 for x in gains], dtype=float)
+    ga, gc = rank(S[g_mask, 0]), rank(g_arr[g_mask])
+    g_rho = np.corrcoef(ga, gc)[0, 1]
+    cnt = 0
+    for _ in range(N_PERM * 10):
+        if abs(np.corrcoef(ga, rng.permutation(gc))[0, 1]) >= abs(g_rho):
+            cnt += 1
+    g_levels = []
+    for lev in (0, 1, 2):
+        m = g_mask & (g_arr == lev)
+        g_levels.append({
+            "value": lev,
+            "n": int(m.sum()),
+            "meanHeaviness": round(float(S[m, 0].mean()), 3) if m.any() else None,
+            "ids": [ids[i] for i in np.where(m)[0]],
+        })
+    gains_res = {
+        "question": "Did technologies that were costly and difficult to take up mainly benefit their owners?",
+        "variable": "gainsDistribution",
+        "n": int(g_mask.sum()),
+        "spearmanRho": round(float(g_rho), 3),
+        "permutationP": round((cnt + 1) / (N_PERM * 10 + 1), 4),
+        "levels": g_levels,
+    }
+
     kmo_all, kmo_per = kmo(R)
     result = {
         "question": "Do the twelve technology traits coded for every case reduce to a few underlying dimensions, and do technologies that met opposition sit differently on them?",
@@ -293,8 +325,9 @@ def main():
             "note": "takeOffYear minus inventionYear, cases where both are coded and take-off is not earlier than invention",
             "correlations": lag_res,
         },
+        "gains": gains_res,
         "scores": [
-            {"id": cid, "scores": [round(float(x), 3) for x in S[i]], "oppositionPresent": opp[i], "takeOffLag": lags[i]}
+            {"id": cid, "scores": [round(float(x), 3) for x in S[i]], "oppositionPresent": opp[i], "takeOffLag": lags[i], "gainsDistribution": gains[i]}
             for i, cid in enumerate(ids)
         ],
     }

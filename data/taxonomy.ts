@@ -143,8 +143,8 @@ export const coursePhaseLabels: Record<CoursePhase, string> = {
 
 /** What each phase covers in a case, in plain words. */
 export const coursePhaseHelp: Record<CoursePhase, string> = {
-  predevelopment: "The invention, its makers, and the trades and rules already in place.",
-  takeOff: "First users and first opponents.",
-  acceleration: "Rapid spread, and the laws and trades that changed.",
-  stabilization: "What became routine, and what no one foresaw.",
+  predevelopment: "A new invention appears beside the old way of doing things.",
+  takeOff: "The first users and the first opponents appear.",
+  acceleration: "Use spreads quickly as laws and jobs change around it.",
+  stabilization: "Everyday use brings effects no one expected.",
 };
