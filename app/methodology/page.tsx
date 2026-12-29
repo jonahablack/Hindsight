@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import AdoptionCurve from "@/components/AdoptionCurve";
+import ResearchSections from "@/components/research/ResearchSections";
 import { coursePhaseHelp, coursePhaseLabels, coursePhaseOrder } from "@/data/taxonomy";
 
 const references = [
@@ -77,7 +78,7 @@ function Ref({ n }: { n: number }) {
 
 export const metadata: Metadata = {
   title: "Methodology",
-  description: "How cases are chosen, sourced, written, and sorted.",
+  description: "How cases are chosen, sourced, written, sorted and coded, and how to use the coded data for research.",
 };
 
 export default function MethodologyPage() {
@@ -87,7 +88,7 @@ export default function MethodologyPage() {
         Methodology
       </h1>
       <p className="mt-4 border-b border-border-strong pb-8 text-xl leading-relaxed text-ink-muted">
-        How cases are selected, sourced, narrated, and classified.
+        How cases are selected, sourced, narrated, classified and coded, and how to use the data for research.
       </p>
 
       <div className="mt-10 flex flex-col gap-9">
@@ -291,6 +292,8 @@ export default function MethodologyPage() {
             </li>
           </ul>
         </section>
+
+        <ResearchSections rogers={<Ref n={5} />} />
 
         <section id="contribute">
           <h2 className="font-serif-display text-lg font-semibold text-ink">

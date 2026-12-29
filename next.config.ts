@@ -6,6 +6,9 @@ const nextConfig: NextConfig = {
     root: __dirname,
   },
   outputFileTracingRoot: __dirname,
+  async redirects() {
+    return [{ source: "/research", destination: "/methodology#research", permanent: true }];
+  },
 };
 
 export default nextConfig;
