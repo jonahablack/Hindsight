@@ -99,7 +99,7 @@ export default function MethodologyPage() {
             Debates about artificial intelligence frequently center on whose work it will replace, who will benefit
             from it, and how governments will respond to those who resist it. Hindsight was created to examine how
             these questions were settled for earlier technologies, and to enable macro-level and comparative analyses
-            of historical technological trends. Each case follows a single technology from its first users to the point at
+            of historical technological trends. To that end, each case follows a single technology from its first users to the point at
             which it became routine or was abandoned, and records who adopted it, who opposed it, who gained from it,
             and which laws, trades, and habits changed before it was accepted. Because every case is written and coded
             in the same way, these questions can be asked across many technologies at once.
@@ -111,15 +111,15 @@ export default function MethodologyPage() {
           <p className={P}>
             A case requires a specific technology or scientific finding and documentary evidence of how people
             responded to it; political and biographical episodes are included only when a technology stands at their
-            center. We began with the entries in Kendall Haven&apos;s{" "}
+            center. To choose which technologies to include, we began with the entries in Kendall Haven&apos;s{" "}
             <i>100 Greatest Science Discoveries of All Time</i> and Jack Challoner&apos;s{" "}
             <i>1001 Inventions That Changed the World</i>, which serve as a list of the innovations we want to study
             (see the{" "}
             <a href="https://github.com/jonahablack/Hindsight/blob/main/data/haven-seed-candidates.json" target="_blank" rel="noopener noreferrer" className="underline decoration-border-strong underline-offset-2 hover:text-accent">Haven</a>{" "}
             and{" "}
             <a href="https://github.com/jonahablack/Hindsight/blob/main/data/1001-inventions-seed-candidates.json" target="_blank" rel="noopener noreferrer" className="underline decoration-border-strong underline-offset-2 hover:text-accent">Challoner</a>{" "}
-            lists). Neither book is cited as a source. Each case is built instead from primary source documents and
-            scholarly histories, with a footnote to the source of every statement. We classify cases by the part of life they altered, under four
+            lists). Neither book, however, is cited as a source. Instead, each case is built from primary source documents and
+            scholarly histories, with a footnote to the source of every statement. Finally, we classify cases by the part of life they altered, under four
             domains (the body, knowledge and communication, work and materials, and power and order).
           </p>
         </section>
@@ -184,11 +184,10 @@ export default function MethodologyPage() {
               ]}
             />
             <p>
-              The phase model has been tested against long historical transitions, among them the replacement of
+              This model has been tested against long historical transitions, among them the replacement of
               horse-drawn carriages by automobiles.<Ref n={3} /> We prefer it to the older sequence of discovery,
               invention, innovation, and diffusion,<Ref n={5} /><Ref n={6} /> because that sequence leaves out the
-              people who opposed a technology and the laws and occupations that changed around it. In practice many
-              cases stall, reverse, or pass through two phases at once, and the narratives record these departures.
+              people who opposed a technology and the laws and occupations that changed around it. In practice, however, many cases stall, reverse, or pass through two phases at once, and the narratives record these departures.
             </p>
           </div>
         </section>

@@ -141,11 +141,10 @@ export default function ResearchSections({ rogers, paper }: { rogers: ReactNode;
         <p className="mt-2 leading-relaxed text-ink-muted">
           So that cases can be compared, we code each one on the same {nVariables} variables, which describe the
           invention, the technology, its adoption, the opposition it met, the role of the state, and its effects.
-          Every value cites the case sources it rests on, and a value the sources do not settle is left blank. The
-          coders are language-model agents working from a written codebook. A random quarter of the cases is coded
+          Every value cites the case sources it rests on, and a value the sources do not settle is left blank. The coding itself is done by language-model agents working from a written codebook. To check their work, a random quarter of the cases is coded
           twice, blind, and disagreements are settled against the sources; because two agents may share blind
-          spots, a sample will be recoded by people before any result is reported as a finding. {r.nCasesCoded}{" "}
-          cases, set in {countries.size} present-day countries, have been coded so far. The procedure is described
+          spots, a sample will be recoded by people before any result is reported as a finding. So far, {r.nCasesCoded}{" "}
+          cases, set in {countries.size} present-day countries, have been coded. The procedure is described
           in {ext(`${REPO}/research/CODING.md`, "How values are assigned")} and the variables in the{" "}
           {ext(`${REPO}/research/CODEBOOK.md`, "codebook")}.
         </p>
@@ -196,15 +195,15 @@ export default function ResearchSections({ rogers, paper }: { rogers: ReactNode;
         </p>
         <p className="mt-3 border-l-2 border-accent pl-4 text-lg text-ink">{g.question}</p>
         <p className={P}>
-          The sources for {g.n} of the cases say who gained from the technology. Where the gains spread widely, as
+          To answer it, we used the {g.n} cases whose sources say who gained from the technology. Where the gains spread widely, as
           with {wide}, the technologies scored low on cost and difficulty, at {num(meanOf(2))} on average, where zero
-          is the average case. Where the gains were mixed the average was {num(meanOf(1))}, and where they went
+          is the average case. By contrast, where the gains were mixed the average was {num(meanOf(1))}, and where they went
           mainly to a few owners, as with {few}, it was {num(meanOf(0))}. If the two had nothing to do with each
           other, a pattern this strong would turn up by chance{" "}
           {g.permutationP < 0.01 ? "less than once in 100 tries" : `in ${pct(g.permutationP)} of tries`}.
         </p>
         <p className={P}>
-          Two cautions apply. We picked this question after comparing the scores with several recorded effects, so
+          Two cautions apply, however. We picked this question after comparing the scores with several recorded effects, so
           the pattern has to hold up on cases coded later before it counts as a finding. Part of it may also be built
           in, since a technology that only a firm could afford was likely to reward the firm.
         </p>
@@ -212,14 +211,14 @@ export default function ResearchSections({ rogers, paper }: { rogers: ReactNode;
           <GainsStrip points={gainsPoints} />
         </div>
         <p className="mt-6 leading-relaxed text-ink-muted">
-          The same data can answer other kinds of question, such as how long each technology took to go from
+          Beyond factor analysis, the same data can answer other kinds of question, such as how long each technology took to go from
           invention to routine use and what shortened the wait, which opponents managed to delay or ban a
           technology, how technologies the state promoted differed from those it resisted, and how technologies
           moved from one country to another. Because countries, industries, and occupations are coded in standard
           classifications, the cases can also be joined to historical economic and political data.
         </p>
         <p className={P}>
-          The <a href={paper} className="text-ink underline decoration-border-strong underline-offset-2 hover:text-accent">white paper</a>{" "}
+          For a fuller account, the <a href={paper} className="text-ink underline decoration-border-strong underline-offset-2 hover:text-accent">white paper</a>{" "}
           (PDF) describes the coding procedure, these examples, and their limits in detail. The analysis script is{" "}
           {ext(`${REPO}/research/analysis/fa_technology_traits.py`, "fa_technology_traits.py")}.
         </p>
