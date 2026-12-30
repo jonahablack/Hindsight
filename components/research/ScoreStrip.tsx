@@ -3,33 +3,36 @@
 import Link from "next/link";
 import { useState } from "react";
 
-export type GainsPoint = { id: string; title: string; x: number; level: 0 | 1 | 2 };
+export type ScorePoint = { id: string; title: string; x: number; group: string };
+export type ScoreGroup = { key: string; label: string };
 
-const LEVELS: { value: 0 | 1 | 2; label: string }[] = [
-  { value: 2, label: "Spread widely" },
-  { value: 1, label: "Mixed" },
-  { value: 0, label: "Mainly to a few owners" },
-];
+type Props = {
+  points: ScorePoint[];
+  groups: ScoreGroup[];
+  title: string;
+  description: string;
+  groupHeading: string;
+};
 
 const W = 640;
 const ROW = 52;
 const M = { top: 10, right: 16, bottom: 34, left: 150 };
-const H = M.top + ROW * LEVELS.length + M.bottom;
 const X0 = -2.5;
 const X1 = 2.5;
 
-export default function GainsStrip({ points }: { points: GainsPoint[] }) {
-  const [hover, setHover] = useState<GainsPoint | null>(null);
+export default function ScoreStrip({ points, groups, title, description, groupHeading }: Props) {
+  const [hover, setHover] = useState<ScorePoint | null>(null);
+  const H = M.top + ROW * groups.length + M.bottom;
   const x = (v: number) => M.left + ((v - X0) / (X1 - X0)) * (W - M.left - M.right);
   const rowY = (i: number) => M.top + ROW * i + ROW / 2;
-  const byLevel = LEVELS.map((l) => points.filter((p) => p.level === l.value).sort((a, b) => a.x - b.x));
-  const mean = (ps: GainsPoint[]) => ps.reduce((t, p) => t + p.x, 0) / ps.length;
+  const byGroup = groups.map((g) => points.filter((p) => p.group === g.key).sort((a, b) => a.x - b.x));
+  const mean = (ps: ScorePoint[]) => ps.reduce((t, p) => t + p.x, 0) / ps.length;
 
   return (
     <figure className="not-prose font-sans">
-      <p className="text-sm font-semibold text-ink">Cost-and-difficulty score of each technology, by who gained from it</p>
+      <p className="text-sm font-semibold text-ink">{title}</p>
       <div className="relative">
-        <svg viewBox={`0 0 ${W} ${H}`} className="mt-2 w-full select-none" role="img" aria-label="Strip chart of cost-and-difficulty scores grouped by how widely gains were shared. Technologies whose gains spread widely score lower than those whose gains were mixed or went mainly to a few owners.">
+        <svg viewBox={`0 0 ${W} ${H}`} className="mt-2 w-full select-none" role="img" aria-label={description}>
           {[-2, -1, 0, 1, 2].map((t) => (
             <g key={t}>
               <line x1={x(t)} x2={x(t)} y1={M.top} y2={H - M.bottom} stroke="var(--color-border)" strokeWidth={t === 0 ? 1 : 0.6} />
@@ -41,11 +44,11 @@ export default function GainsStrip({ points }: { points: GainsPoint[] }) {
           <text x={x(0)} y={H - 4} fontSize={11} fontWeight={600} textAnchor="middle" fill="var(--color-ink-muted)">
             Cost-and-difficulty score (0 = average case) →
           </text>
-          {LEVELS.map((l, i) => {
-            const ps = byLevel[i];
+          {groups.map((l, i) => {
+            const ps = byGroup[i];
             const m = ps.length ? mean(ps) : null;
             return (
-              <g key={l.value}>
+              <g key={l.key}>
                 <text x={M.left - 12} y={rowY(i) - 2} fontSize={12} textAnchor="end" fill="var(--color-ink)">
                   {l.label}
                 </text>
@@ -93,13 +96,13 @@ export default function GainsStrip({ points }: { points: GainsPoint[] }) {
           <thead>
             <tr className="border-b border-border text-ink">
               <th className="py-1 font-semibold">Case</th>
-              <th className="py-1 font-semibold">Gains</th>
+              <th className="py-1 font-semibold">{groupHeading}</th>
               <th className="py-1 text-right font-semibold">Score</th>
             </tr>
           </thead>
           <tbody>
-            {LEVELS.flatMap((l, i) =>
-              byLevel[i].map((p) => (
+            {groups.flatMap((l, i) =>
+              byGroup[i].map((p) => (
                 <tr key={p.id} className="border-b border-border/60">
                   <td className="py-0.5">
                     <Link href={`/case/${p.id}`} className="underline decoration-border-strong underline-offset-2 hover:text-accent">

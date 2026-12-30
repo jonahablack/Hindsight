@@ -144,7 +144,7 @@ export const coursePhaseLabels: Record<CoursePhase, string> = {
 /** What each phase covers in a case, in plain words. */
 export const coursePhaseHelp: Record<CoursePhase, string> = {
   predevelopment: "A new invention appears beside the old way of doing things.",
-  takeOff: "The first users and the first opponents appear.",
+  takeOff: "The first users and opponents appear.",
   acceleration: "Use spreads quickly as laws and jobs change around it.",
   stabilization: "Everyday use brings effects no one expected.",
 };

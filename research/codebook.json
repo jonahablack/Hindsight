@@ -9,32 +9,66 @@
         "multi-setting-connected",
         "survey-of-episodes"
       ],
-      "layer": "core"
+      "layer": "core",
+      "label": "Case structure",
+      "definition": "How the narrative is organized across places.",
+      "levels": [
+        [
+          "single-transition",
+          "The narrative follows one technology into one society."
+        ],
+        [
+          "multi-setting-connected",
+          "The narrative moves between places that the technology's own spread connects."
+        ],
+        [
+          "survey-of-episodes",
+          "The narrative describes separate, unconnected episodes; at least two settings are each narrated through adoption."
+        ]
+      ]
     },
     "inventionYear": {
       "group": "timing",
       "type": "year",
-      "layer": "core"
+      "layer": "core",
+      "label": "Year invented",
+      "definition": "Year of the first working device or method documented in a source, for the version whose development the case narrates (rule 8)."
     },
     "firstUseYear": {
       "group": "timing",
       "type": "year",
-      "layer": "core"
+      "layer": "core",
+      "label": "Year of first use",
+      "definition": "Year of the first use for the case's purpose, in the case's countries, by someone other than the originator: a sale, an official adoption, or regular use."
     },
     "takeOffYear": {
       "group": "timing",
       "type": "year",
-      "layer": "core"
+      "layer": "core",
+      "label": "Year of take-off",
+      "definition": "The earlier of the year of first use and the year of the first recorded objection (rule 5)."
     },
     "accelerationYear": {
       "group": "timing",
       "type": "year",
-      "layer": "core"
+      "layer": "core",
+      "label": "Year of acceleration",
+      "definition": "First year a source shows rapid spread among users in the case's setting: a source describes the spread as rapid, or counts of users, units or output at least double within ten years. Blank if it never spread.",
+      "codedUnder": {
+        "version": "0.2.4",
+        "wording": "The first evidence of rapid spread among users."
+      }
     },
     "stabilizationYear": {
       "group": "timing",
       "type": "year",
-      "layer": "core"
+      "layer": "core",
+      "label": "Year of stabilization",
+      "definition": "First year a source shows the technology was routine in the case's setting: a source calls it routine, standard or common there, or reports that most of those who could use it did. Blank if that never happened or it was reversed first.",
+      "codedUnder": {
+        "version": "0.2.4",
+        "wording": "The first evidence the technology had become routine in the case's setting."
+      }
     },
     "datePrecision": {
       "group": "timing",
@@ -46,32 +80,92 @@
         "century",
         "millennium"
       ],
-      "layer": "core"
+      "layer": "core",
+      "label": "Date precision",
+      "definition": "Precision of the least precise of the timing years.",
+      "levels": [
+        [
+          "exact",
+          "Known to the year."
+        ],
+        [
+          "decade",
+          "Known to within 10 years."
+        ],
+        [
+          "quarter-century",
+          "Known to within 25 years."
+        ],
+        [
+          "century",
+          "Known to within 150 years."
+        ],
+        [
+          "millennium",
+          "Known less precisely than that."
+        ]
+      ]
     },
     "multipleDiscovery": {
       "group": "breakthrough",
       "type": "binary",
       "layer": "A",
-      "framework": "Merton 1961, multiple discoveries"
+      "framework": "Merton 1961, multiple discoveries",
+      "label": "Independent rival discovery",
+      "definition": "Whether someone else reached the same device or method independently.",
+      "levels": [
+        [
+          1,
+          "A source records someone else arriving at it independently within about ten years."
+        ],
+        [
+          0,
+          "A source discusses who was first and names no rival."
+        ]
+      ]
     },
     "independentInventors": {
       "group": "breakthrough",
       "type": "integer",
       "layer": "A",
-      "framework": "Merton 1961"
+      "framework": "Merton 1961",
+      "label": "Number of independent inventors",
+      "definition": "Number of inventors or teams the sources credit with reaching it independently within about ten years, counting the originator."
     },
     "priorAttempts": {
       "group": "breakthrough",
       "type": "ordinal",
       "min": 0,
       "max": 2,
-      "layer": "core"
+      "layer": "core",
+      "label": "Earlier failed attempts",
+      "definition": "Earlier attempts at the same goal that failed, were abandoned, or met the goal only in part.",
+      "levels": [
+        [
+          0,
+          "None recorded, although a source surveys what came before."
+        ],
+        [
+          1,
+          "One to three recorded."
+        ],
+        [
+          2,
+          "Four or more recorded."
+        ]
+      ],
+      "codedUnder": {
+        "version": "0.2.4",
+        "wording": "1 = one or a few; 2 = a long line of attempts."
+      }
     },
     "scientificPrincipleYear": {
       "group": "breakthrough",
       "type": "year",
       "layer": "A",
-      "framework": "Rosenberg; Mokyr 2002, propositional knowledge"
+      "framework": "Rosenberg; Mokyr 2002, propositional knowledge",
+      "label": "Year the underlying science was published",
+      "definition": "Year the scientific principle the technology rests on was first published. It may be later than the year invented. Blank for craft technologies with no such principle."
     },
     "recombination": {
       "group": "breakthrough",
@@ -79,7 +173,27 @@
       "min": 0,
       "max": 2,
       "layer": "A",
-      "framework": "Weitzman 1998; Arthur 2009"
+      "framework": "Weitzman 1998; Arthur 2009",
+      "label": "New principle or new combination",
+      "definition": "Whether the first working version rested on a new principle or combined existing parts.",
+      "levels": [
+        [
+          0,
+          "Its working principle (an effect, material property or method) had not been used in any earlier device a source mentions."
+        ],
+        [
+          1,
+          "At least one new component or principle joined to existing parts."
+        ],
+        [
+          2,
+          "Every main component existed before; what was new was the combination."
+        ]
+      ],
+      "codedUnder": {
+        "version": "0.2.4",
+        "wording": "0 = rests mainly on a new principle; 1 = a new element joined to existing parts; 2 = mainly a new combination of existing technologies."
+      }
     },
     "enablingConditions": {
       "group": "breakthrough",
@@ -96,7 +210,51 @@
         "organizational-method",
         "skilled-labor-pool"
       ],
-      "layer": "core"
+      "layer": "core",
+      "label": "Enabling conditions",
+      "definition": "Conditions that the sources say had to exist before the technology could be made or used.",
+      "levels": [
+        [
+          "new-material",
+          "A material that became available shortly before."
+        ],
+        [
+          "new-power-source",
+          "A source of power (water, steam, electricity) newly available to the makers or users."
+        ],
+        [
+          "precision-manufacturing",
+          "The ability to make parts to close tolerances."
+        ],
+        [
+          "scientific-discovery",
+          "A published scientific finding."
+        ],
+        [
+          "cheap-input",
+          "An input whose price had fallen."
+        ],
+        [
+          "transport-communication-network",
+          "Roads, waterways, railways, post or wires already in place."
+        ],
+        [
+          "capital-finance",
+          "Access to money on a scale the sources describe as needed."
+        ],
+        [
+          "legal-institution",
+          "A law or legal form (a patent system, a joint-stock company)."
+        ],
+        [
+          "organizational-method",
+          "A way of organizing work or administration."
+        ],
+        [
+          "skilled-labor-pool",
+          "Enough workers with the needed skills."
+        ]
+      ]
     },
     "innovationDrivers": {
       "group": "breakthrough",
@@ -112,7 +270,43 @@
         "curiosity-play"
       ],
       "layer": "A",
-      "framework": "Schmookler 1966; Hicks 1932 and Allen 2009, induced innovation"
+      "framework": "Schmookler 1966; Hicks 1932 and Allen 2009, induced innovation",
+      "label": "Why it was developed",
+      "definition": "The reasons for its development, by the sources' account.",
+      "levels": [
+        [
+          "science-push",
+          "New knowledge looking for a use."
+        ],
+        [
+          "demand-pull",
+          "A market or user need."
+        ],
+        [
+          "input-cost",
+          "To save an expensive input such as labour or fuel."
+        ],
+        [
+          "war-crisis",
+          "A war or other crisis."
+        ],
+        [
+          "rivalry-prize",
+          "Competition with rivals, or a prize."
+        ],
+        [
+          "state-mission",
+          "A government goal."
+        ],
+        [
+          "religious-ideological",
+          "To spread or serve a faith or doctrine."
+        ],
+        [
+          "curiosity-play",
+          "Developed for its own sake or as play."
+        ]
+      ]
     },
     "inventorBackground": {
       "group": "breakthrough",
@@ -125,13 +319,53 @@
         "entrepreneur-financier",
         "official-military"
       ],
-      "layer": "core"
+      "layer": "core",
+      "label": "Originator's training",
+      "definition": "The training of the person who made the first working version. Blank for collective or unattributed origins.",
+      "levels": [
+        [
+          "craft-practitioner",
+          "Trained in the trade by practice or apprenticeship."
+        ],
+        [
+          "trained-in-field",
+          "Formally trained in the discipline and working on products, or described only by a discipline (\"a chemist\")."
+        ],
+        [
+          "outsider-other-field",
+          "Trained in an unrelated field."
+        ],
+        [
+          "scientist",
+          "Found it through research in a university, academy or laboratory."
+        ],
+        [
+          "entrepreneur-financier",
+          "A merchant, investor or business owner without training in the field."
+        ],
+        [
+          "official-military",
+          "A government official or military officer acting in that role."
+        ]
+      ]
     },
     "userInnovation": {
       "group": "breakthrough",
       "type": "binary",
       "layer": "A",
-      "framework": "von Hippel 1988"
+      "framework": "von Hippel 1988",
+      "label": "Built by its users",
+      "definition": "Whether users rather than makers built or substantially changed it (von Hippel 1988).",
+      "levels": [
+        [
+          1,
+          "Users built or substantially changed it, including household production and a body that designed a system it operated."
+        ],
+        [
+          0,
+          "Makers built it for others."
+        ]
+      ]
     },
     "fundingSource": {
       "group": "breakthrough",
@@ -146,7 +380,43 @@
         "community-collective",
         "mixed"
       ],
-      "layer": "core"
+      "layer": "core",
+      "label": "Who paid for development",
+      "definition": "Who paid to develop the first working version.",
+      "levels": [
+        [
+          "personal",
+          "The originator's own money."
+        ],
+        [
+          "patron",
+          "A wealthy individual or court."
+        ],
+        [
+          "private-investors",
+          "Investors outside the originator's firm."
+        ],
+        [
+          "firm-internal",
+          "The originator's own firm."
+        ],
+        [
+          "state",
+          "A government, including a ruler acting with state authority."
+        ],
+        [
+          "religious-institution",
+          "A church, temple or monastery."
+        ],
+        [
+          "community-collective",
+          "A village or kin group pooling labour."
+        ],
+        [
+          "mixed",
+          "Two or more of these, none clearly dominant."
+        ]
+      ]
     },
     "knowledgeChannels": {
       "group": "breakthrough",
@@ -163,7 +433,51 @@
         "trade-fair-exhibition",
         "public-demonstration"
       ],
-      "layer": "core"
+      "layer": "core",
+      "label": "How the knowledge travelled",
+      "definition": "How the knowledge behind it reached the originator or other makers.",
+      "levels": [
+        [
+          "apprenticeship-guild",
+          "Apprenticeship or a guild."
+        ],
+        [
+          "learned-society-academy",
+          "A learned society or academy."
+        ],
+        [
+          "publication",
+          "Print or manuscript."
+        ],
+        [
+          "correspondence-network",
+          "Letters between practitioners."
+        ],
+        [
+          "university",
+          "A university."
+        ],
+        [
+          "firm-workshop",
+          "Work in a firm or workshop."
+        ],
+        [
+          "state-institution",
+          "A government office, arsenal or school."
+        ],
+        [
+          "migration-travel",
+          "People moving or travelling."
+        ],
+        [
+          "trade-fair-exhibition",
+          "A fair or exhibition."
+        ],
+        [
+          "public-demonstration",
+          "A lecture, show or demonstration of the effect."
+        ]
+      ]
     },
     "continuedImprovement": {
       "group": "breakthrough",
@@ -171,7 +485,27 @@
       "min": 0,
       "max": 2,
       "layer": "A",
-      "framework": "Bresnahan and Trajtenberg 1995, GPT"
+      "framework": "Bresnahan and Trajtenberg 1995, GPT",
+      "label": "Improvement after first use",
+      "definition": "Improvement in the technology after first use, within the case period.",
+      "levels": [
+        [
+          0,
+          "No improvement recorded, although a source describes later use."
+        ],
+        [
+          1,
+          "Improvements recorded."
+        ],
+        [
+          2,
+          "A source reports at least a halving of cost or a doubling of performance within the case period."
+        ]
+      ],
+      "codedUnder": {
+        "version": "0.2.4",
+        "wording": "0 = little; 1 = steady; 2 = large and sustained."
+      }
     },
     "pervasiveness": {
       "group": "breakthrough",
@@ -179,7 +513,27 @@
       "min": 0,
       "max": 2,
       "layer": "A",
-      "framework": "Bresnahan and Trajtenberg 1995, GPT"
+      "framework": "Bresnahan and Trajtenberg 1995, GPT",
+      "label": "Range of uses",
+      "definition": "Number of distinct functions it served by the end of the case period. Several industries using it for one function count as one.",
+      "levels": [
+        [
+          0,
+          "One function."
+        ],
+        [
+          1,
+          "Two to four distinct functions."
+        ],
+        [
+          2,
+          "Five or more, or functions in three or more ISIC sections."
+        ]
+      ],
+      "codedUnder": {
+        "version": "0.2.4",
+        "wording": "0 = one; 1 = several; 2 = many, across much of the economy or society."
+      }
     },
     "spawnedInnovations": {
       "group": "breakthrough",
@@ -187,7 +541,27 @@
       "min": 0,
       "max": 2,
       "layer": "A",
-      "framework": "Bresnahan and Trajtenberg 1995, GPT"
+      "framework": "Bresnahan and Trajtenberg 1995, GPT",
+      "label": "Later inventions it made possible",
+      "definition": "Distinct technologies with their own function that the sources say it made possible, within the case period plus 25 years. Imitations and improvements of the same thing do not count.",
+      "levels": [
+        [
+          0,
+          "None, although a source surveys what followed."
+        ],
+        [
+          1,
+          "One to three named."
+        ],
+        [
+          2,
+          "Four or more named."
+        ]
+      ],
+      "codedUnder": {
+        "version": "0.2.4",
+        "wording": "1 = some; 2 = many."
+      }
     },
     "adopterUnit": {
       "group": "technology",
@@ -202,45 +576,197 @@
         "community",
         "mixed"
       ],
-      "layer": "core"
+      "layer": "core",
+      "label": "Who decided to adopt",
+      "definition": "The kind of unit that made most adoption decisions over the case period, weighted by quantity where sources give it.",
+      "levels": [
+        [
+          "household-individual",
+          "A household or individual."
+        ],
+        [
+          "workshop-firm",
+          "A workshop or firm."
+        ],
+        [
+          "farm",
+          "A farm."
+        ],
+        [
+          "professional",
+          "A doctor, teacher, scholar or other professional."
+        ],
+        [
+          "municipality-public-body",
+          "A town or other public body below the state."
+        ],
+        [
+          "state-military",
+          "The state or its armed forces."
+        ],
+        [
+          "community",
+          "A village, kin group or settlement deciding together, where no state existed."
+        ],
+        [
+          "mixed",
+          "Two kinds of unit each made at least a third of adoption decisions."
+        ]
+      ],
+      "codedUnder": {
+        "version": "0.2.4",
+        "wording": "mixed if two kinds of unit each account for a large share."
+      }
     },
     "novelty": {
       "group": "technology",
       "type": "ordinal",
       "min": 1,
       "max": 3,
-      "layer": "core"
+      "layer": "core",
+      "label": "Novelty",
+      "definition": "What the technology did that had not been done before.",
+      "levels": [
+        [
+          1,
+          "Improved an existing device or method."
+        ],
+        [
+          2,
+          "A new device or method for an existing task."
+        ],
+        [
+          3,
+          "Made possible a task that could not be done before."
+        ]
+      ]
     },
     "infrastructureDependence": {
       "group": "technology",
       "type": "ordinal",
       "min": 0,
       "max": 3,
-      "layer": "core"
+      "layer": "core",
+      "label": "Needs outside infrastructure",
+      "definition": "What the technology needed from others in order to be made or kept in use.",
+      "levels": [
+        [
+          0,
+          "Works alone, or needs only materials anyone can gather, or users trained in a shared code."
+        ],
+        [
+          1,
+          "Depends on a specialist outside supplier or repairer, including a consumable that only specialists supply (whale oil, percussion caps)."
+        ],
+        [
+          2,
+          "Needs a shared network built by others (rails, wires, pipes, a postal system)."
+        ],
+        [
+          3,
+          "Is itself such a network."
+        ]
+      ],
+      "codedUnder": {
+        "version": "0.2.4",
+        "wording": "Level 1 did not say whether a consumable from a specialist supplier counts."
+      }
     },
     "adoptionCost": {
       "group": "technology",
       "type": "ordinal",
       "min": 0,
       "max": 3,
-      "layer": "core"
+      "layer": "core",
+      "label": "Cost to adopt",
+      "definition": "Cost for the adopting unit to start using it for its purpose: the price of the smallest working unit (one machine, one installation, or the first working line or segment of a network the case describes), measured in days of an unskilled adult labourer's work in the case's setting. Who paid is recorded by other variables. If a source gives a price, the note converts it with a stated wage. If none does, the coder picks the nearest level at low confidence and notes \"no price given\".",
+      "levels": [
+        [
+          0,
+          "Under 7 days' work."
+        ],
+        [
+          1,
+          "7 days to 1 year (300 days) of work."
+        ],
+        [
+          2,
+          "1 to 100 years of work."
+        ],
+        [
+          3,
+          "More than 100 years of work."
+        ]
+      ],
+      "codedUnder": {
+        "version": "0.2.4",
+        "wording": "0 = trivial; 1 = within an ordinary household's means; 2 = needs a firm's or wealthy household's capital; 3 = needs public or large corporate finance."
+      }
     },
     "trialability": {
       "group": "technology",
       "type": "ordinal",
       "min": 0,
       "max": 2,
-      "layer": "core"
+      "layer": "core",
+      "label": "Easy to try",
+      "definition": "Whether one adopter could try it without committing fully.",
+      "levels": [
+        [
+          0,
+          "Only at full scale (a canal, a sewer system, a state script reform)."
+        ],
+        [
+          1,
+          "At small scale, but only by acquiring a working unit."
+        ],
+        [
+          2,
+          "By borrowing, hiring or buying a small amount, and dropping it at little loss."
+        ]
+      ],
+      "codedUnder": {
+        "version": "0.2.4",
+        "wording": "0 = one adopter cannot try it without full commitment; 1 = trial is costly but possible; 2 = cheap to try and to give up."
+      }
     },
     "networkEffects": {
       "group": "technology",
       "type": "binary",
-      "layer": "core"
+      "layer": "core",
+      "label": "Network effects",
+      "definition": "Whether one person's use depended on others using it.",
+      "levels": [
+        [
+          1,
+          "Use depended on others using it (communication, exchange, a shared code or gauge). Lower prices from more buyers do not count."
+        ],
+        [
+          0,
+          "Each user could use it alone."
+        ]
+      ],
+      "codedUnder": {
+        "version": "0.2.4",
+        "wording": "1 if each user gained from more users adopting."
+      }
     },
     "standardRequired": {
       "group": "technology",
       "type": "binary",
-      "layer": "core"
+      "layer": "core",
+      "label": "Needs a shared standard",
+      "definition": "Whether it worked only once users agreed on a common standard.",
+      "levels": [
+        [
+          1,
+          "It worked only once users agreed on a common standard (units, thread pitch, gauge, code)."
+        ],
+        [
+          0,
+          "No common standard was needed."
+        ]
+      ]
     },
     "laborEffectType": {
       "group": "technology",
@@ -252,14 +778,58 @@
         "new-tasks-only",
         "none"
       ],
-      "layer": "core"
+      "layer": "core",
+      "label": "Effect on work",
+      "definition": "Main effect on the work it touched, as it happened in the case's setting.",
+      "levels": [
+        [
+          "replaces-skilled",
+          "A source says it was used in place of workers with training in a trade."
+        ],
+        [
+          "replaces-unskilled",
+          "A source says it was used in place of workers without such training."
+        ],
+        [
+          "augments",
+          "Workers did more with it, and no source says it replaced them."
+        ],
+        [
+          "new-tasks-only",
+          "It created work no one did before without replacing any."
+        ],
+        [
+          "none",
+          "It did not change paid or unpaid work."
+        ]
+      ]
     },
     "knowledgeBase": {
       "group": "technology",
       "type": "ordinal",
       "min": 0,
       "max": 2,
-      "layer": "core"
+      "layer": "core",
+      "label": "Rests on science",
+      "definition": "The kind of knowledge it was developed from.",
+      "levels": [
+        [
+          0,
+          "Craft knowledge or trial and error."
+        ],
+        [
+          1,
+          "Systematic experiment or measurement, or published science used as a guide but not as its design basis."
+        ],
+        [
+          2,
+          "Designed from an explicit scientific theory that a source names."
+        ]
+      ],
+      "codedUnder": {
+        "version": "0.2.4",
+        "wording": "0 = craft or trial and error; 1 = mixed; 2 = designed from explicit scientific theory."
+      }
     },
     "relativeAdvantage": {
       "group": "technology",
@@ -267,7 +837,27 @@
       "min": 0,
       "max": 2,
       "layer": "A",
-      "framework": "Rogers 2003, perceived attributes"
+      "framework": "Rogers 2003, perceived attributes",
+      "label": "Clear advantage",
+      "definition": "How much better than what it replaced its contemporaries judged it (Rogers 2003; rule 14).",
+      "levels": [
+        [
+          0,
+          "Contemporaries disputed whether it was better."
+        ],
+        [
+          1,
+          "Contemporaries judged it better, or a source reports a measured gain smaller than the thresholds for 2."
+        ],
+        [
+          2,
+          "A source reports at least a halving of cost or time or a doubling of output, or contemporaries called it far better."
+        ]
+      ],
+      "codedUnder": {
+        "version": "0.2.4",
+        "wording": "0 = doubtful; 1 = clear; 2 = overwhelming."
+      }
     },
     "compatibility": {
       "group": "technology",
@@ -275,7 +865,27 @@
       "min": 0,
       "max": 2,
       "layer": "A",
-      "framework": "Rogers 2003, perceived attributes"
+      "framework": "Rogers 2003, perceived attributes",
+      "label": "Fits existing practice",
+      "definition": "How well it fit adopters' existing practice, equipment and stated beliefs (Rogers 2003).",
+      "levels": [
+        [
+          0,
+          "Adopters had to give up existing equipment or skills, or act against a belief a source records."
+        ],
+        [
+          1,
+          "Adopters had to change some existing practice or equipment."
+        ],
+        [
+          2,
+          "It fit existing practice with little change."
+        ]
+      ],
+      "codedUnder": {
+        "version": "0.2.4",
+        "wording": "0 = poor; 1 = partial; 2 = good."
+      }
     },
     "complexity": {
       "group": "technology",
@@ -283,7 +893,27 @@
       "min": 0,
       "max": 2,
       "layer": "A",
-      "framework": "Rogers 2003, perceived attributes"
+      "framework": "Rogers 2003, perceived attributes",
+      "label": "Complexity",
+      "definition": "Training needed to operate it in ordinary use, not to make, install or repair it (Rogers 2003).",
+      "levels": [
+        [
+          0,
+          "An adult could use it after being shown once."
+        ],
+        [
+          1,
+          "Needed instruction or practice lasting days to weeks."
+        ],
+        [
+          2,
+          "Operated only by people with months or years of training (a trade, a profession, a trained crew)."
+        ]
+      ],
+      "codedUnder": {
+        "version": "0.2.4",
+        "wording": "0 = simple; 1 = needs instruction; 2 = needs specialists."
+      }
     },
     "observability": {
       "group": "technology",
@@ -291,7 +921,23 @@
       "min": 0,
       "max": 2,
       "layer": "A",
-      "framework": "Rogers 2003, perceived attributes"
+      "framework": "Rogers 2003, perceived attributes",
+      "label": "Results visible",
+      "definition": "How visible the benefit contemporaries valued was to people who had not adopted it (Rogers 2003).",
+      "levels": [
+        [
+          0,
+          "Hard to see."
+        ],
+        [
+          1,
+          "Visible only when non-adopters examined or compared."
+        ],
+        [
+          2,
+          "Seen by non-adopters without seeking it (in the street, in public use)."
+        ]
+      ]
     },
     "originatorType": {
       "group": "origin",
@@ -304,7 +950,35 @@
         "religious-institution",
         "collective-unattributable"
       ],
-      "layer": "core"
+      "layer": "core",
+      "label": "Who made it first",
+      "definition": "Who made the first working version.",
+      "levels": [
+        [
+          "independent-individual",
+          "An individual working on their own account."
+        ],
+        [
+          "craft-workshop-firm",
+          "A craft workshop or firm."
+        ],
+        [
+          "scientist-academy",
+          "A scientist, academy or laboratory."
+        ],
+        [
+          "state-military",
+          "A government or its armed forces."
+        ],
+        [
+          "religious-institution",
+          "A church, temple or monastery."
+        ],
+        [
+          "collective-unattributable",
+          "No individual or body can be credited."
+        ]
+      ]
     },
     "originRegion": {
       "group": "origin",
@@ -323,7 +997,63 @@
         "latin-america",
         "oceania"
       ],
-      "layer": "core"
+      "layer": "core",
+      "label": "Region of origin",
+      "definition": "Region of the present-day territory where the first working version was made.",
+      "levels": [
+        [
+          "western-europe",
+          "United Kingdom, Ireland, France, Belgium, the Netherlands, Luxembourg, Switzerland."
+        ],
+        [
+          "southern-europe",
+          "Portugal, Spain, Italy, Malta, Greece, Cyprus, Albania and the former Yugoslav states."
+        ],
+        [
+          "northern-central-europe",
+          "Germany, Austria, Denmark, Norway, Sweden, Finland, Iceland, Poland, Czechia, Slovakia, Hungary."
+        ],
+        [
+          "eastern-europe",
+          "Russia, Ukraine, Belarus, Moldova, Romania, Bulgaria, Estonia, Latvia, Lithuania."
+        ],
+        [
+          "middle-east-north-africa",
+          "North Africa from Morocco to Egypt and Sudan; Turkey, Iran, Iraq, the Levant, the Arabian Peninsula and the Caucasus."
+        ],
+        [
+          "sub-saharan-africa",
+          "Africa south of the Sahara."
+        ],
+        [
+          "south-asia",
+          "India, Pakistan, Bangladesh, Sri Lanka, Nepal, Bhutan, the Maldives, Afghanistan."
+        ],
+        [
+          "east-asia",
+          "China, Japan, North and South Korea, Mongolia, Taiwan."
+        ],
+        [
+          "southeast-asia",
+          "Myanmar, Thailand, Laos, Cambodia, Vietnam, Malaysia, Singapore, Indonesia, the Philippines, Brunei, Timor-Leste."
+        ],
+        [
+          "north-america",
+          "United States, Canada."
+        ],
+        [
+          "latin-america",
+          "Mexico, Central America, the Caribbean, South America."
+        ],
+        [
+          "oceania",
+          "Australia, New Zealand and the Pacific islands."
+        ]
+      ],
+      "codedUnder": {
+        "version": "0.2.4",
+        "wording": "Region where the first working version was made, with no list of countries."
+      }
     },
     "regimeAtOrigin": {
       "group": "origin",
@@ -340,12 +1070,68 @@
         "temple-state",
         "other"
       ],
-      "layer": "core"
+      "layer": "core",
+      "label": "Government at origin",
+      "definition": "Form of government where and when the first working version was made. Blank if the form is unknown.",
+      "levels": [
+        [
+          "absolute-monarchy",
+          "A hereditary ruler governing without a binding legislature."
+        ],
+        [
+          "constitutional-monarchy",
+          "A hereditary ruler bound by a legislature or written constitution."
+        ],
+        [
+          "republic-representative",
+          "No monarch; officials chosen by election or rotation."
+        ],
+        [
+          "multiethnic-empire",
+          "One ruler governing many peoples across a large territory."
+        ],
+        [
+          "colonial-administration",
+          "Governed by officials of a foreign power."
+        ],
+        [
+          "one-party-authoritarian",
+          "A single party or military group ruling without competitive elections."
+        ],
+        [
+          "city-state-monarchy",
+          "A single city and its hinterland, under a hereditary ruler."
+        ],
+        [
+          "city-state-oligarchy",
+          "A single city and its hinterland, ruled by a council of leading families."
+        ],
+        [
+          "temple-state",
+          "A temple administration governing (rule 20)."
+        ],
+        [
+          "other",
+          "A known form that fits none of these."
+        ]
+      ]
     },
     "statePromotionAtOrigin": {
       "group": "origin",
       "type": "binary",
-      "layer": "core"
+      "layer": "core",
+      "label": "State support at origin",
+      "definition": "Whether a government helped develop the first working version, before or during its first use.",
+      "levels": [
+        [
+          1,
+          "A government gave a prize, grant, commission or privilege beyond an ordinary patent, or itself developed it."
+        ],
+        [
+          0,
+          "A source describes the origin and reports no such support."
+        ]
+      ]
     },
     "legalProtection": {
       "group": "origin",
@@ -356,7 +1142,27 @@
         "privilege-monopoly",
         "secrecy"
       ],
-      "layer": "core"
+      "layer": "core",
+      "label": "Legal protection",
+      "definition": "The main protection the originator held over the invention.",
+      "levels": [
+        [
+          "none",
+          "A source discusses how the originator protected or shared it, and reports no protection."
+        ],
+        [
+          "patent",
+          "A patent."
+        ],
+        [
+          "privilege-monopoly",
+          "A royal privilege or monopoly."
+        ],
+        [
+          "secrecy",
+          "Trade secrecy."
+        ]
+      ]
     },
     "arrivalMode": {
       "group": "origin",
@@ -369,7 +1175,35 @@
         "copying-espionage",
         "conquest-colonial"
       ],
-      "layer": "core"
+      "layer": "core",
+      "label": "How it arrived",
+      "definition": "How it reached the case's place, if it was invented elsewhere (rule 8). Blank if it was invented there.",
+      "levels": [
+        [
+          "trade-in-goods",
+          "Imported goods."
+        ],
+        [
+          "migration-of-workers",
+          "Workers who moved and brought the skill."
+        ],
+        [
+          "publication",
+          "A book, article or other text."
+        ],
+        [
+          "licensing",
+          "A licence from the holder of the rights."
+        ],
+        [
+          "copying-espionage",
+          "Copying or espionage."
+        ],
+        [
+          "conquest-colonial",
+          "Conquest or colonial rule."
+        ]
+      ]
     },
     "transferMode": {
       "group": "origin",
@@ -383,7 +1217,39 @@
         "conquest-colonial",
         "did-not-spread"
       ],
-      "layer": "core"
+      "layer": "core",
+      "label": "How it spread abroad",
+      "definition": "How it first left the case's place for a country outside the case's countries (rule 8).",
+      "levels": [
+        [
+          "trade-in-goods",
+          "Exported goods."
+        ],
+        [
+          "migration-of-workers",
+          "Workers who moved and took the skill."
+        ],
+        [
+          "publication",
+          "A book, article or other text."
+        ],
+        [
+          "licensing",
+          "A licence from the holder of the rights."
+        ],
+        [
+          "copying-espionage",
+          "Copying or espionage."
+        ],
+        [
+          "conquest-colonial",
+          "Conquest or colonial rule."
+        ],
+        [
+          "did-not-spread",
+          "It did not leave the case's countries within the case period."
+        ]
+      ]
     },
     "transitionPathway": {
       "group": "transition",
@@ -395,7 +1261,27 @@
         "de-alignment-re-alignment"
       ],
       "layer": "A",
-      "framework": "Geels and Schot 2007"
+      "framework": "Geels and Schot 2007",
+      "label": "Transition pathway",
+      "definition": "The pathway the case followed, after Geels and Schot (2007). Blank for a venture that failed without changing the existing system.",
+      "levels": [
+        [
+          "transformation",
+          "Existing producers adjusted their practice under pressure from a large outside event."
+        ],
+        [
+          "reconfiguration",
+          "The new technology was first added to the existing system and then changed it from within."
+        ],
+        [
+          "technological-substitution",
+          "Newcomers displaced the incumbents, who lost most of their market within the case period."
+        ],
+        [
+          "de-alignment-re-alignment",
+          "The existing system broke down first, rivals competed, and one won."
+        ]
+      ]
     },
     "landscapePressures": {
       "group": "transition",
@@ -411,75 +1297,163 @@
         "disaster"
       ],
       "layer": "A",
-      "framework": "Geels 2002"
+      "framework": "Geels 2002",
+      "label": "Outside pressures at take-off",
+      "definition": "Large events outside the technology's own sector that the sources say shaped take-off.",
+      "levels": [
+        [
+          "war",
+          "A war."
+        ],
+        [
+          "epidemic",
+          "An epidemic."
+        ],
+        [
+          "economic-crisis",
+          "A general economic crisis."
+        ],
+        [
+          "demographic-change",
+          "A large change in population."
+        ],
+        [
+          "political-revolution",
+          "A revolution or change of regime."
+        ],
+        [
+          "religious-ideological-movement",
+          "A religious or ideological movement."
+        ],
+        [
+          "environmental-shock",
+          "Climate or ecological change."
+        ],
+        [
+          "disaster",
+          "A fire, flood or earthquake, here or elsewhere."
+        ]
+      ]
     },
     "cpcClasses": {
       "group": "classification",
       "type": "codes",
       "pattern": "^[A-HY][0-9]{2}[A-Z]$",
       "layer": "B",
-      "framework": "Cooperative Patent Classification, subclass"
+      "framework": "Cooperative Patent Classification, subclass",
+      "label": "Patent classes",
+      "definition": "Cooperative Patent Classification subclasses that describe the technology, looked up in the official schedule, most important first."
     },
     "isicAdopting": {
       "group": "classification",
       "type": "codes",
       "pattern": "^[0-9]{2}$",
       "layer": "B",
-      "framework": "ISIC Rev. 4 division"
+      "framework": "ISIC Rev. 4 division",
+      "label": "Industries that adopted it",
+      "definition": "ISIC Rev. 4 divisions (two digits) of the industries whose firms used it as part of their activity. Blank, with a note, if only households adopted it."
     },
     "isicDisplaced": {
       "group": "classification",
       "type": "codes",
       "pattern": "^[0-9]{2}$",
       "layer": "B",
-      "framework": "ISIC Rev. 4 division"
+      "framework": "ISIC Rev. 4 division",
+      "label": "Industries it displaced",
+      "definition": "ISIC Rev. 4 divisions of the industries it displaced."
     },
     "hiscoDisplaced": {
       "group": "classification",
       "type": "codes",
       "pattern": "^-?[0-9]-?[0-9]{2}$",
       "layer": "B",
-      "framework": "HISCO unit group"
+      "framework": "HISCO unit group",
+      "label": "Occupations it displaced",
+      "definition": "HISCO unit groups (three digits) of the occupations it displaced or deskilled."
     },
     "hiscoCreated": {
       "group": "classification",
       "type": "codes",
       "pattern": "^-?[0-9]-?[0-9]{2}$",
       "layer": "B",
-      "framework": "HISCO unit group"
+      "framework": "HISCO unit group",
+      "label": "Occupations it created",
+      "definition": "HISCO unit groups of the occupations it created or greatly enlarged."
     },
     "wikidataTechnology": {
       "group": "classification",
       "type": "code",
       "pattern": "^Q[1-9][0-9]*$",
       "layer": "B",
-      "framework": "Wikidata item"
+      "framework": "Wikidata item",
+      "label": "Wikidata item",
+      "definition": "Wikidata item ID of the technology, checked against the item's label."
     },
     "countryOfOrigin": {
       "group": "classification",
       "type": "code",
       "pattern": "^[A-Z]{3}$",
       "layer": "B",
-      "framework": "ISO 3166-1 alpha-3, present-day territory"
+      "framework": "ISO 3166-1 alpha-3, present-day territory",
+      "label": "Country of origin",
+      "definition": "ISO 3166-1 alpha-3 code of the present-day country where the first working version was made."
     },
     "countryOfCase": {
       "group": "classification",
       "type": "codes",
       "pattern": "^[A-Z]{3}$",
       "layer": "B",
-      "framework": "ISO 3166-1 alpha-3, present-day territory"
+      "framework": "ISO 3166-1 alpha-3, present-day territory",
+      "label": "Countries of the case",
+      "definition": "ISO 3166-1 alpha-3 codes of the present-day countries the case's place covers."
     },
     "oppositionPresent": {
       "group": "opposition",
       "type": "binary",
-      "layer": "core"
+      "layer": "core",
+      "label": "Opposed",
+      "definition": "Whether anyone objected at the time to using or adopting it (rule 18).",
+      "levels": [
+        [
+          1,
+          "A source records someone objecting at the time."
+        ],
+        [
+          0,
+          "Sources describe how it was received and report no objection."
+        ]
+      ]
     },
     "oppositionIntensity": {
       "group": "opposition",
       "type": "ordinal",
       "min": 0,
       "max": 4,
-      "layer": "core"
+      "layer": "core",
+      "label": "Strength of opposition",
+      "definition": "The highest level the opposition reached.",
+      "levels": [
+        [
+          0,
+          "None recorded, although sources describe reception."
+        ],
+        [
+          1,
+          "Criticism in print or speech."
+        ],
+        [
+          2,
+          "Organized petitions, campaigns or lawsuits."
+        ],
+        [
+          3,
+          "A law, ban or official restriction sought or enacted, including a binding rule a guild or professional body imposed on its members."
+        ],
+        [
+          4,
+          "Physical violence or destruction of machines."
+        ]
+      ]
     },
     "opponents": {
       "group": "opposition",
@@ -499,7 +1473,63 @@
         "intellectuals-press",
         "foreign-rivals"
       ],
-      "layer": "core"
+      "layer": "core",
+      "label": "Who opposed it",
+      "definition": "Every group recorded objecting, by the role a source states.",
+      "levels": [
+        [
+          "workers-craft",
+          "Workers with training in a trade."
+        ],
+        [
+          "workers-unskilled",
+          "Day labourers and hand workers without a trade."
+        ],
+        [
+          "incumbent-producers",
+          "Guilds and established firms."
+        ],
+        [
+          "landowners",
+          "Landed interests."
+        ],
+        [
+          "farmers-peasants",
+          "Cultivators, including tenants, objecting as growers."
+        ],
+        [
+          "professionals",
+          "Doctors, lawyers, teachers and other professionals."
+        ],
+        [
+          "religious-authorities",
+          "Clergy and religious bodies."
+        ],
+        [
+          "state-officials",
+          "Rulers and officials acting on their own authority."
+        ],
+        [
+          "legislators",
+          "Members of a legislature acting as such."
+        ],
+        [
+          "consumers-public",
+          "Users and the general public."
+        ],
+        [
+          "social-movements",
+          "Organized campaign groups."
+        ],
+        [
+          "intellectuals-press",
+          "Writers, scholars and newspapers."
+        ],
+        [
+          "foreign-rivals",
+          "Foreign governments or producers."
+        ]
+      ]
     },
     "oppositionGrounds": {
       "group": "opposition",
@@ -514,7 +1544,43 @@
         "cost",
         "environmental-harm"
       ],
-      "layer": "core"
+      "layer": "core",
+      "label": "Reasons given",
+      "definition": "Every reason a source attributes to the opponents. Interests a historian infers do not count.",
+      "levels": [
+        [
+          "livelihood",
+          "Loss of work or income."
+        ],
+        [
+          "safety-health",
+          "Danger to safety or health."
+        ],
+        [
+          "moral-religious",
+          "Moral or religious wrong."
+        ],
+        [
+          "doubt-it-works",
+          "Doubt that it works, or that its output is accurate."
+        ],
+        [
+          "political-sovereignty",
+          "Threat to political power or independence."
+        ],
+        [
+          "cultural-aesthetic",
+          "Harm to custom or beauty."
+        ],
+        [
+          "cost",
+          "Its cost."
+        ],
+        [
+          "environmental-harm",
+          "Harm to wildlife or ecosystems."
+        ]
+      ]
     },
     "oppositionOutcome": {
       "group": "opposition",
@@ -526,14 +1592,54 @@
         "restricted",
         "blocked"
       ],
-      "layer": "core"
+      "layer": "core",
+      "label": "What opposition achieved",
+      "definition": "The most the opposition achieved within the case period. Blank if there was no opposition.",
+      "levels": [
+        [
+          "no-effect",
+          "No effect a source connects to the opposition, including a legal limit repealed within ten years with no reported effect."
+        ],
+        [
+          "delayed",
+          "A source connects slower adoption to the opposition."
+        ],
+        [
+          "modified",
+          "Forced a change in the design or in how it was used."
+        ],
+        [
+          "restricted",
+          "A legal limit in force for at least ten years, or to the end of the case."
+        ],
+        [
+          "blocked",
+          "Stopped its use in the case's setting within the case period."
+        ]
+      ]
     },
     "oppositionVindicated": {
       "group": "opposition",
       "type": "ordinal",
       "min": 0,
       "max": 2,
-      "layer": "core"
+      "layer": "core",
+      "label": "Were opponents proved right",
+      "definition": "Whether the harms opponents named later happened, by the sources' account. Blank if there was no opposition or no source assesses it.",
+      "levels": [
+        [
+          0,
+          "Sources say the harms did not happen."
+        ],
+        [
+          1,
+          "Some of the named harms happened, or they happened on a smaller scale."
+        ],
+        [
+          2,
+          "Most of the named harms happened as predicted."
+        ]
+      ]
     },
     "oppositionForms": {
       "group": "opposition",
@@ -550,7 +1656,47 @@
         "violence-against-persons"
       ],
       "layer": "A",
-      "framework": "Tilly, repertoires of contention; CAMEO protest codes"
+      "framework": "Tilly, repertoires of contention; CAMEO protest codes",
+      "label": "Forms of opposition",
+      "definition": "Every form the opposition took.",
+      "levels": [
+        [
+          "publication-speech",
+          "Writing or speeches."
+        ],
+        [
+          "petition",
+          "A petition."
+        ],
+        [
+          "lawsuit",
+          "A lawsuit."
+        ],
+        [
+          "lobbying-legislation",
+          "Lobbying or a bill in a legislature."
+        ],
+        [
+          "official-ban",
+          "A ban or restriction issued by a ruler or officials."
+        ],
+        [
+          "strike-boycott",
+          "A strike or boycott."
+        ],
+        [
+          "demonstration",
+          "A public demonstration."
+        ],
+        [
+          "machine-breaking",
+          "Destroying machines or installations."
+        ],
+        [
+          "violence-against-persons",
+          "Violence against people."
+        ]
+      ]
     },
     "moralFoundations": {
       "group": "opposition",
@@ -564,7 +1710,35 @@
         "liberty"
       ],
       "layer": "A",
-      "framework": "Graham, Haidt and Nosek 2009"
+      "framework": "Graham, Haidt and Nosek 2009",
+      "label": "Moral appeals",
+      "definition": "The moral foundations (Graham, Haidt and Nosek 2009) that opponents' stated objections appeal to, coded from what they said.",
+      "levels": [
+        [
+          "care",
+          "Harm to people."
+        ],
+        [
+          "fairness",
+          "Cheating or unjust gain."
+        ],
+        [
+          "loyalty",
+          "Betraying a group or nation."
+        ],
+        [
+          "authority",
+          "Undermining rightful order."
+        ],
+        [
+          "sanctity",
+          "Degradation, unnaturalness or impurity."
+        ],
+        [
+          "liberty",
+          "Domination or coercion."
+        ]
+      ]
     },
     "advocates": {
       "group": "opposition",
@@ -583,14 +1757,90 @@
         "patrons-philanthropists",
         "social-movements"
       ],
-      "layer": "core"
+      "layer": "core",
+      "label": "Who promoted it",
+      "definition": "Every group recorded urging its adoption or use within the case period, by the role in which they promoted it. Adopting it is not promoting it.",
+      "levels": [
+        [
+          "inventor-entrepreneurs",
+          "The originator, or entrepreneurs selling it."
+        ],
+        [
+          "investors",
+          "People who put money into it."
+        ],
+        [
+          "workers",
+          "Workers promoting it for their own work."
+        ],
+        [
+          "incumbent-producers",
+          "Established firms, including those advertising it to customers."
+        ],
+        [
+          "professionals",
+          "Professionals promoting it for their own work."
+        ],
+        [
+          "religious-authorities",
+          "Clergy and religious bodies."
+        ],
+        [
+          "state-officials",
+          "Rulers and officials."
+        ],
+        [
+          "consumers-public",
+          "Users promoting it by their own example."
+        ],
+        [
+          "intellectuals-press",
+          "Writers, scholars, newspapers, and physicians or scientists addressing the public."
+        ],
+        [
+          "scientists",
+          "Scientists advising adopters."
+        ],
+        [
+          "patrons-philanthropists",
+          "Those who funded or sponsored it."
+        ],
+        [
+          "social-movements",
+          "Organized campaign groups."
+        ]
+      ]
     },
     "stateStanceAtTakeOff": {
       "group": "state",
       "type": "ordinal",
       "min": -2,
       "max": 2,
-      "layer": "core"
+      "layer": "core",
+      "label": "Government stance at take-off",
+      "definition": "The strongest government stance in force for at least a year between take-off and acceleration, and at most 25 years after take-off.",
+      "levels": [
+        [
+          -2,
+          "Banned."
+        ],
+        [
+          -1,
+          "Restricted."
+        ],
+        [
+          0,
+          "Permitted, including regulation that neither aided nor limited adoption."
+        ],
+        [
+          1,
+          "Encouraged: endorsement, purchases or tax relief."
+        ],
+        [
+          2,
+          "Actively promoted: funding, a mandate or state construction."
+        ]
+      ]
     },
     "militaryRole": {
       "group": "state",
@@ -600,17 +1850,57 @@
         "military-origin",
         "major-military-adoption"
       ],
-      "layer": "core"
+      "layer": "core",
+      "label": "Military role",
+      "definition": "The armed forces' part in its origin or adoption. Goods merely made with it do not count.",
+      "levels": [
+        [
+          "military-origin",
+          "Made for or by the military."
+        ],
+        [
+          "major-military-adoption",
+          "The armed forces were a main adopter."
+        ],
+        [
+          "none",
+          "A source describes who used it and the armed forces were not a main adopter."
+        ]
+      ]
     },
     "stateStandardSetting": {
       "group": "state",
       "type": "binary",
-      "layer": "core"
+      "layer": "core",
+      "label": "State standard",
+      "definition": "Whether a government set a binding technical or operating standard for it within the case period.",
+      "levels": [
+        [
+          1,
+          "A government set a binding technical or operating standard, including a statutory duty to maintain it. Price caps do not count."
+        ],
+        [
+          0,
+          "A source describes state action toward it and reports no such standard."
+        ]
+      ]
     },
     "publicProvision": {
       "group": "state",
       "type": "binary",
-      "layer": "core"
+      "layer": "core",
+      "label": "Public provision",
+      "definition": "Whether a government owned or ran it for public use within the case period.",
+      "levels": [
+        [
+          1,
+          "A government or town owned or ran it for public use."
+        ],
+        [
+          0,
+          "A source describes state action toward it and reports no public provision."
+        ]
+      ]
     },
     "stateInstruments": {
       "group": "state",
@@ -622,189 +1912,783 @@
         "organization"
       ],
       "layer": "A",
-      "framework": "Hood 1983, NATO"
+      "framework": "Hood 1983, NATO",
+      "label": "Government tools",
+      "definition": "Every tool a government used on it within the case period (Hood 1983).",
+      "levels": [
+        [
+          "information",
+          "Publicity, official reports, hearings or exhibitions."
+        ],
+        [
+          "authority",
+          "Laws, bans, licences or standards."
+        ],
+        [
+          "treasure",
+          "Money: grants, prizes, purchases or tax relief."
+        ],
+        [
+          "organization",
+          "A public body built or ran it."
+        ]
+      ]
     },
     "technologySpecificLaw": {
       "group": "state",
       "type": "binary",
-      "layer": "core"
+      "layer": "core",
+      "label": "Law naming it",
+      "definition": "Whether a law or decree governing the technology in general named it within the case period.",
+      "levels": [
+        [
+          1,
+          "A general law or decree named it, even if it applied to one region."
+        ],
+        [
+          0,
+          "A source describes state action toward it and reports no such law."
+        ]
+      ]
     },
     "taxedOrLicensed": {
       "group": "state",
       "type": "binary",
-      "layer": "core"
+      "layer": "core",
+      "label": "Taxed or licensed",
+      "definition": "Whether it was taxed, or needed a state licence specific to it, within the case period.",
+      "levels": [
+        [
+          1,
+          "It was taxed or needed a licence specific to it, including a separate statute authorizing each project."
+        ],
+        [
+          0,
+          "A source describes state action toward it and reports neither."
+        ]
+      ]
     },
     "displacedTechnology": {
       "group": "diffusion",
       "type": "binary",
-      "layer": "core"
+      "layer": "core",
+      "label": "Replaced something",
+      "definition": "Whether it replaced a named earlier technology or practice.",
+      "levels": [
+        [
+          1,
+          "It replaced a named earlier technology or practice."
+        ],
+        [
+          0,
+          "A source describes the practice before take-off, and nothing was replaced."
+        ]
+      ]
     },
     "incumbentPersisted": {
       "group": "diffusion",
       "type": "binary",
-      "layer": "core"
+      "layer": "core",
+      "label": "Old way persisted",
+      "definition": "Whether the displaced technology stayed in common use for 25 years or more after take-off. Blank if nothing was displaced or the narrative ends within 25 years.",
+      "levels": [
+        [
+          1,
+          "The displaced technology stayed in common use for 25 years or more after take-off."
+        ],
+        [
+          0,
+          "It fell out of common use within 25 years."
+        ]
+      ]
     },
     "crossBorderLagYears": {
       "group": "diffusion",
       "type": "integer",
-      "layer": "core"
+      "layer": "core",
+      "label": "Years to first use abroad",
+      "definition": "Years from first use to the first documented use in a country outside the case's countries."
     },
     "reversal": {
       "group": "diffusion",
       "type": "binary",
-      "layer": "core"
+      "layer": "core",
+      "label": "Later abandoned",
+      "definition": "Whether adoption was later reversed within the case period.",
+      "levels": [
+        [
+          1,
+          "A source reports that most users stopped using it, or that a ban ended most use."
+        ],
+        [
+          0,
+          "Use continued."
+        ]
+      ],
+      "codedUnder": {
+        "version": "0.2.4",
+        "wording": "1 if adoption was later largely abandoned or banned."
+      }
     },
     "effectIncumbentEmployment": {
       "group": "effects-economic",
       "type": "ordinal",
       "min": -2,
       "max": 2,
-      "layer": "core"
+      "layer": "core",
+      "label": "Jobs in the old trade",
+      "definition": "Employment in the trade or practice it displaced. Effects are coded only when a source connects the change to the technology (rule 15).",
+      "levels": [
+        [
+          -2,
+          "Large decrease: a source calls the decrease large, reports at least a halving, or ties it to the abandonment of settlements or of a whole activity."
+        ],
+        [
+          -1,
+          "Decrease smaller than that."
+        ],
+        [
+          0,
+          "A source addresses the quantity and reports no clear change, or says that changes in both directions offset."
+        ],
+        [
+          1,
+          "Increase smaller than a doubling, and not called large."
+        ],
+        [
+          2,
+          "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
+        ]
+      ]
     },
     "effectWages": {
       "group": "effects-economic",
       "type": "ordinal",
       "min": -2,
       "max": 2,
-      "layer": "core"
+      "layer": "core",
+      "label": "Wages",
+      "definition": "Wages or earnings of the workers most affected. Effects are coded only when a source connects the change to the technology (rule 15).",
+      "levels": [
+        [
+          -2,
+          "Large decrease: a source calls the decrease large, reports at least a halving, or ties it to the abandonment of settlements or of a whole activity."
+        ],
+        [
+          -1,
+          "Decrease smaller than that."
+        ],
+        [
+          0,
+          "A source addresses the quantity and reports no clear change, or says that changes in both directions offset."
+        ],
+        [
+          1,
+          "Increase smaller than a doubling, and not called large."
+        ],
+        [
+          2,
+          "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
+        ]
+      ]
     },
     "effectConsumerAccess": {
       "group": "effects-economic",
       "type": "ordinal",
       "min": -2,
       "max": 2,
-      "layer": "core"
+      "layer": "core",
+      "label": "Access to the product",
+      "definition": "How many people could afford or reach the product or service. Effects are coded only when a source connects the change to the technology (rule 15).",
+      "levels": [
+        [
+          -2,
+          "Large decrease: a source calls the decrease large, reports at least a halving, or ties it to the abandonment of settlements or of a whole activity."
+        ],
+        [
+          -1,
+          "Decrease smaller than that."
+        ],
+        [
+          0,
+          "A source addresses the quantity and reports no clear change, or says that changes in both directions offset."
+        ],
+        [
+          1,
+          "Increase smaller than a doubling, and not called large."
+        ],
+        [
+          2,
+          "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
+        ]
+      ]
     },
     "effectInequality": {
       "group": "effects-economic",
       "type": "ordinal",
       "min": -2,
       "max": 2,
-      "layer": "core"
+      "layer": "core",
+      "label": "Inequality",
+      "definition": "The gap in wealth or power between those who gained and those who lost. Positive means the gap widened. Effects are coded only when a source connects the change to the technology (rule 15).",
+      "levels": [
+        [
+          -2,
+          "Large decrease: a source calls the decrease large, reports at least a halving, or ties it to the abandonment of settlements or of a whole activity."
+        ],
+        [
+          -1,
+          "Decrease smaller than that."
+        ],
+        [
+          0,
+          "A source addresses the quantity and reports no clear change, or says that changes in both directions offset."
+        ],
+        [
+          1,
+          "Increase smaller than a doubling, and not called large."
+        ],
+        [
+          2,
+          "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
+        ]
+      ]
     },
     "gainsDistribution": {
       "group": "effects-economic",
       "type": "ordinal",
       "min": 0,
       "max": 2,
-      "layer": "core"
+      "layer": "core",
+      "label": "Who gained",
+      "definition": "How widely the gains from the technology were shared in the case's setting.",
+      "levels": [
+        [
+          0,
+          "Sources say most gains went to a small group (owners, investors, a ruler or officials), named in the note."
+        ],
+        [
+          1,
+          "Sources name gains to both a small group and a broad one, or disagree."
+        ],
+        [
+          2,
+          "Sources say gains reached most people in the case's setting."
+        ]
+      ],
+      "codedUnder": {
+        "version": "0.2.4",
+        "wording": "0 = gains went mainly to a few owners; 1 = mixed; 2 = spread widely."
+      }
     },
     "effectProductivity": {
       "group": "effects-economic",
       "type": "ordinal",
       "min": -2,
       "max": 2,
-      "layer": "core"
+      "layer": "core",
+      "label": "Productivity",
+      "definition": "Output per worker or per unit of input in the activity it entered. Effects are coded only when a source connects the change to the technology (rule 15).",
+      "levels": [
+        [
+          -2,
+          "Large decrease: a source calls the decrease large, reports at least a halving, or ties it to the abandonment of settlements or of a whole activity."
+        ],
+        [
+          -1,
+          "Decrease smaller than that."
+        ],
+        [
+          0,
+          "A source addresses the quantity and reports no clear change, or says that changes in both directions offset."
+        ],
+        [
+          1,
+          "Increase smaller than a doubling, and not called large."
+        ],
+        [
+          2,
+          "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
+        ]
+      ]
     },
     "effectPrices": {
       "group": "effects-economic",
       "type": "ordinal",
       "min": -2,
       "max": 2,
-      "layer": "core"
+      "layer": "core",
+      "label": "Prices",
+      "definition": "Price of the good or service. Negative means cheaper. Effects are coded only when a source connects the change to the technology (rule 15).",
+      "levels": [
+        [
+          -2,
+          "Large decrease: a source calls the decrease large, reports at least a halving, or ties it to the abandonment of settlements or of a whole activity."
+        ],
+        [
+          -1,
+          "Decrease smaller than that."
+        ],
+        [
+          0,
+          "A source addresses the quantity and reports no clear change, or says that changes in both directions offset."
+        ],
+        [
+          1,
+          "Increase smaller than a doubling, and not called large."
+        ],
+        [
+          2,
+          "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
+        ]
+      ]
     },
     "effectMarketConcentration": {
       "group": "effects-economic",
       "type": "ordinal",
       "min": -2,
       "max": 2,
-      "layer": "core"
+      "layer": "core",
+      "label": "Market concentration",
+      "definition": "Share of the market held by the largest producers. Positive means fewer, larger producers. Effects are coded only when a source connects the change to the technology (rule 15).",
+      "levels": [
+        [
+          -2,
+          "Large decrease: a source calls the decrease large, reports at least a halving, or ties it to the abandonment of settlements or of a whole activity."
+        ],
+        [
+          -1,
+          "Decrease smaller than that."
+        ],
+        [
+          0,
+          "A source addresses the quantity and reports no clear change, or says that changes in both directions offset."
+        ],
+        [
+          1,
+          "Increase smaller than a doubling, and not called large."
+        ],
+        [
+          2,
+          "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
+        ]
+      ]
     },
     "effectNewIndustries": {
       "group": "effects-economic",
       "type": "ordinal",
       "min": 0,
       "max": 2,
-      "layer": "core"
+      "layer": "core",
+      "label": "New industries",
+      "definition": "New industries the sources attribute to it.",
+      "levels": [
+        [
+          0,
+          "None, although a source describes the economy around it."
+        ],
+        [
+          1,
+          "New trades or firms."
+        ],
+        [
+          2,
+          "A source describes a new industry at national scale, by output, employment or number of firms."
+        ]
+      ],
+      "codedUnder": {
+        "version": "0.2.4",
+        "wording": "2 = a large new sector."
+      }
     },
     "effectStateCapacity": {
       "group": "effects-political",
       "type": "ordinal",
       "min": -2,
       "max": 2,
-      "layer": "core"
+      "layer": "core",
+      "label": "State capacity",
+      "definition": "A government's ability to tax, count, communicate, police or fight. Offices created to regulate the technology do not count. Effects are coded only when a source connects the change to the technology (rule 15).",
+      "levels": [
+        [
+          -2,
+          "Large decrease: a source calls the decrease large, reports at least a halving, or ties it to the abandonment of settlements or of a whole activity."
+        ],
+        [
+          -1,
+          "Decrease smaller than that."
+        ],
+        [
+          0,
+          "A source addresses the quantity and reports no clear change, or says that changes in both directions offset."
+        ],
+        [
+          1,
+          "Increase smaller than a doubling, and not called large."
+        ],
+        [
+          2,
+          "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
+        ]
+      ]
     },
     "effectPowerCentralization": {
       "group": "effects-political",
       "type": "ordinal",
       "min": -2,
       "max": 2,
-      "layer": "core"
+      "layer": "core",
+      "label": "Centralization of power",
+      "definition": "Power of central authorities relative to local authorities and outlying regions. Positive means more central. Effects are coded only when a source connects the change to the technology (rule 15).",
+      "levels": [
+        [
+          -2,
+          "Large decrease: a source calls the decrease large, reports at least a halving, or ties it to the abandonment of settlements or of a whole activity."
+        ],
+        [
+          -1,
+          "Decrease smaller than that."
+        ],
+        [
+          0,
+          "A source addresses the quantity and reports no clear change, or says that changes in both directions offset."
+        ],
+        [
+          1,
+          "Increase smaller than a doubling, and not called large."
+        ],
+        [
+          2,
+          "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
+        ]
+      ]
     },
     "effectPoliticalParticipation": {
       "group": "effects-political",
       "type": "ordinal",
       "min": -2,
       "max": 2,
-      "layer": "core"
+      "layer": "core",
+      "label": "Political participation",
+      "definition": "How many people could take part in political life: read political news, organize, vote or petition. Effects are coded only when a source connects the change to the technology (rule 15).",
+      "levels": [
+        [
+          -2,
+          "Large decrease: a source calls the decrease large, reports at least a halving, or ties it to the abandonment of settlements or of a whole activity."
+        ],
+        [
+          -1,
+          "Decrease smaller than that."
+        ],
+        [
+          0,
+          "A source addresses the quantity and reports no clear change, or says that changes in both directions offset."
+        ],
+        [
+          1,
+          "Increase smaller than a doubling, and not called large."
+        ],
+        [
+          2,
+          "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
+        ]
+      ]
     },
     "newPoliticalActors": {
       "group": "effects-political",
       "type": "binary",
-      "layer": "core"
+      "layer": "core",
+      "label": "New political groups",
+      "definition": "Whether the technology created an organized group that acted politically.",
+      "levels": [
+        [
+          1,
+          "It created a union, trade association, profession or movement that acted politically. One firm lobbying does not count."
+        ],
+        [
+          0,
+          "A source describes the politics around it and reports no such group."
+        ]
+      ]
     },
     "effectHealth": {
       "group": "effects-social",
       "type": "ordinal",
       "min": -2,
       "max": 2,
-      "layer": "core"
+      "layer": "core",
+      "label": "Health",
+      "definition": "Health or survival of the people exposed to it. Negative if it caused injury or death. Effects are coded only when a source connects the change to the technology (rule 15).",
+      "levels": [
+        [
+          -2,
+          "Large decrease: a source calls the decrease large, reports at least a halving, or ties it to the abandonment of settlements or of a whole activity."
+        ],
+        [
+          -1,
+          "Decrease smaller than that."
+        ],
+        [
+          0,
+          "A source addresses the quantity and reports no clear change, or says that changes in both directions offset."
+        ],
+        [
+          1,
+          "Increase smaller than a doubling, and not called large."
+        ],
+        [
+          2,
+          "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
+        ]
+      ]
     },
     "effectEnvironment": {
       "group": "effects-social",
       "type": "ordinal",
       "min": -2,
       "max": 2,
-      "layer": "core"
+      "layer": "core",
+      "label": "Environment",
+      "definition": "Environmental quality. Negative means harm. Effects are coded only when a source connects the change to the technology (rule 15).",
+      "levels": [
+        [
+          -2,
+          "Large decrease: a source calls the decrease large, reports at least a halving, or ties it to the abandonment of settlements or of a whole activity."
+        ],
+        [
+          -1,
+          "Decrease smaller than that."
+        ],
+        [
+          0,
+          "A source addresses the quantity and reports no clear change, or says that changes in both directions offset."
+        ],
+        [
+          1,
+          "Increase smaller than a doubling, and not called large."
+        ],
+        [
+          2,
+          "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
+        ]
+      ]
     },
     "effectUrbanization": {
       "group": "effects-social",
       "type": "ordinal",
       "min": -2,
       "max": 2,
-      "layer": "core"
+      "layer": "core",
+      "label": "Urbanization",
+      "definition": "Share of people living in towns and cities. Effects are coded only when a source connects the change to the technology (rule 15).",
+      "levels": [
+        [
+          -2,
+          "Large decrease: a source calls the decrease large, reports at least a halving, or ties it to the abandonment of settlements or of a whole activity."
+        ],
+        [
+          -1,
+          "Decrease smaller than that."
+        ],
+        [
+          0,
+          "A source addresses the quantity and reports no clear change, or says that changes in both directions offset."
+        ],
+        [
+          1,
+          "Increase smaller than a doubling, and not called large."
+        ],
+        [
+          2,
+          "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
+        ]
+      ]
     },
     "effectGenderRoles": {
       "group": "effects-social",
       "type": "ordinal",
       "min": -2,
       "max": 2,
-      "layer": "core"
+      "layer": "core",
+      "label": "Women's opportunities",
+      "definition": "Women's access to paid work, education or public life. Effects are coded only when a source connects the change to the technology (rule 15).",
+      "levels": [
+        [
+          -2,
+          "Large decrease: a source calls the decrease large, reports at least a halving, or ties it to the abandonment of settlements or of a whole activity."
+        ],
+        [
+          -1,
+          "Decrease smaller than that."
+        ],
+        [
+          0,
+          "A source addresses the quantity and reports no clear change, or says that changes in both directions offset."
+        ],
+        [
+          1,
+          "Increase smaller than a doubling, and not called large."
+        ],
+        [
+          2,
+          "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
+        ]
+      ]
     },
     "effectSocialMobility": {
       "group": "effects-social",
       "type": "ordinal",
       "min": -2,
       "max": 2,
-      "layer": "core"
+      "layer": "core",
+      "label": "Social mobility",
+      "definition": "Movement between classes or occupations, up or down. Effects are coded only when a source connects the change to the technology (rule 15).",
+      "levels": [
+        [
+          -2,
+          "Large decrease: a source calls the decrease large, reports at least a halving, or ties it to the abandonment of settlements or of a whole activity."
+        ],
+        [
+          -1,
+          "Decrease smaller than that."
+        ],
+        [
+          0,
+          "A source addresses the quantity and reports no clear change, or says that changes in both directions offset."
+        ],
+        [
+          1,
+          "Increase smaller than a doubling, and not called large."
+        ],
+        [
+          2,
+          "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
+        ]
+      ]
     },
     "effectLaborConditions": {
       "group": "effects-social",
       "type": "ordinal",
       "min": -2,
       "max": 2,
-      "layer": "core"
+      "layer": "core",
+      "label": "Working conditions",
+      "definition": "Hours, safety, autonomy and pace of work for those who used it. Negative means worse. Effects are coded only when a source connects the change to the technology (rule 15).",
+      "levels": [
+        [
+          -2,
+          "Large decrease: a source calls the decrease large, reports at least a halving, or ties it to the abandonment of settlements or of a whole activity."
+        ],
+        [
+          -1,
+          "Decrease smaller than that."
+        ],
+        [
+          0,
+          "A source addresses the quantity and reports no clear change, or says that changes in both directions offset."
+        ],
+        [
+          1,
+          "Increase smaller than a doubling, and not called large."
+        ],
+        [
+          2,
+          "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
+        ]
+      ]
     },
     "effectEducationLiteracy": {
       "group": "effects-social",
       "type": "ordinal",
       "min": -2,
       "max": 2,
-      "layer": "core"
+      "layer": "core",
+      "label": "Education and literacy",
+      "definition": "Literacy, schooling or access to training. Effects are coded only when a source connects the change to the technology (rule 15).",
+      "levels": [
+        [
+          -2,
+          "Large decrease: a source calls the decrease large, reports at least a halving, or ties it to the abandonment of settlements or of a whole activity."
+        ],
+        [
+          -1,
+          "Decrease smaller than that."
+        ],
+        [
+          0,
+          "A source addresses the quantity and reports no clear change, or says that changes in both directions offset."
+        ],
+        [
+          1,
+          "Increase smaller than a doubling, and not called large."
+        ],
+        [
+          2,
+          "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
+        ]
+      ]
     },
     "effectInformationAccess": {
       "group": "effects-cultural",
       "type": "ordinal",
       "min": -2,
       "max": 2,
-      "layer": "core"
+      "layer": "core",
+      "label": "Access to information",
+      "definition": "How much information ordinary people could get, and how fast. Effects are coded only when a source connects the change to the technology (rule 15).",
+      "levels": [
+        [
+          -2,
+          "Large decrease: a source calls the decrease large, reports at least a halving, or ties it to the abandonment of settlements or of a whole activity."
+        ],
+        [
+          -1,
+          "Decrease smaller than that."
+        ],
+        [
+          0,
+          "A source addresses the quantity and reports no clear change, or says that changes in both directions offset."
+        ],
+        [
+          1,
+          "Increase smaller than a doubling, and not called large."
+        ],
+        [
+          2,
+          "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
+        ]
+      ]
     },
     "effectTraditionalAuthority": {
       "group": "effects-cultural",
       "type": "ordinal",
       "min": -2,
       "max": 2,
-      "layer": "core"
+      "layer": "core",
+      "label": "Traditional authority",
+      "definition": "Authority of established institutions over belief and conduct: churches, guilds, elders, learned bodies. Effects are coded only when a source connects the change to the technology (rule 15).",
+      "levels": [
+        [
+          -2,
+          "Large decrease: a source calls the decrease large, reports at least a halving, or ties it to the abandonment of settlements or of a whole activity."
+        ],
+        [
+          -1,
+          "Decrease smaller than that."
+        ],
+        [
+          0,
+          "A source addresses the quantity and reports no clear change, or says that changes in both directions offset."
+        ],
+        [
+          1,
+          "Increase smaller than a doubling, and not called large."
+        ],
+        [
+          2,
+          "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
+        ]
+      ]
     },
     "culturalDomains": {
       "group": "effects-cultural",
@@ -820,19 +2704,95 @@
         "knowledge-authority",
         "everyday-habits"
       ],
-      "layer": "core"
+      "layer": "core",
+      "label": "Areas of culture changed",
+      "definition": "Every area of culture a source says it changed.",
+      "levels": [
+        [
+          "religion-belief",
+          "Religion and belief."
+        ],
+        [
+          "language-script",
+          "Language and writing."
+        ],
+        [
+          "arts-aesthetics",
+          "The arts and taste."
+        ],
+        [
+          "leisure-entertainment",
+          "Leisure and entertainment."
+        ],
+        [
+          "time-discipline",
+          "Standard time or clock-regulated public schedules. Scheduling inside one firm does not count."
+        ],
+        [
+          "family-intimacy",
+          "Family and private life."
+        ],
+        [
+          "identity-nationhood",
+          "Identity and nationhood."
+        ],
+        [
+          "knowledge-authority",
+          "Who counts as an expert."
+        ],
+        [
+          "everyday-habits",
+          "Everyday habits."
+        ]
+      ]
     },
     "culturalHomogenization": {
       "group": "effects-cultural",
       "type": "ordinal",
       "min": -2,
       "max": 2,
-      "layer": "core"
+      "layer": "core",
+      "label": "Cultural convergence",
+      "definition": "Whether cultural practices (language, belief, dress, timekeeping, customs) became more alike across places or groups. The spread of the technology itself does not count. Effects are coded only when a source connects the change to the technology (rule 15).",
+      "levels": [
+        [
+          -2,
+          "Large divergence, by the thresholds of rule 15."
+        ],
+        [
+          -1,
+          "Practices diverged."
+        ],
+        [
+          0,
+          "A source addresses it and reports no clear change."
+        ],
+        [
+          1,
+          "Practices became more alike."
+        ],
+        [
+          2,
+          "Large convergence (standard time, a national language)."
+        ]
+      ]
     },
     "unforeseenConsequence": {
       "group": "effects-general",
       "type": "binary",
-      "layer": "core"
+      "layer": "core",
+      "label": "Unforeseen effect",
+      "definition": "Whether a source documents a major effect that neither promoters nor opponents predicted at take-off.",
+      "levels": [
+        [
+          1,
+          "A source documents a major effect that no one at take-off predicted, and records or reconstructs what contemporaries expected."
+        ],
+        [
+          0,
+          "Sources discuss what was foreseen, and the major effects were predicted."
+        ]
+      ]
     }
   },
   "groups": [
@@ -850,5 +2810,6 @@
     "effects-social",
     "effects-cultural",
     "effects-general"
-  ]
+  ],
+  "definitionsNote": "label, definition and levels give the value definitions in force from v0.2.5. Where codedUnder is present, the existing codes were made under the earlier wording it gives and await recoding."
 }

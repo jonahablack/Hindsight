@@ -689,6 +689,36 @@
    }
   ]
  },
+ "oppositionOutcome": {
+  "question": "Did opponents do better against cheap technologies or costly ones?",
+  "variable": "oppositionOutcome",
+  "n": 76,
+  "nAchieved": 37,
+  "meanScoreAchieved": -0.322,
+  "meanScoreNoEffect": 0.201,
+  "permutationP": 0.0156,
+  "thirds": [
+   {
+    "third": "lowest",
+    "n": 26,
+    "achieved": 17
+   },
+   {
+    "third": "middle",
+    "n": 25,
+    "achieved": 14
+   },
+   {
+    "third": "highest",
+    "n": 25,
+    "achieved": 6
+   }
+  ],
+  "withoutCostItem": {
+   "meanGap": -1.298,
+   "permutationP": 0.0093
+  }
+ },
  "scores": [
   {
    "id": "alcoholic-drink-fermentation-to-prohibition",
@@ -699,7 +729,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 4366,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "restricted"
   },
   {
    "id": "anesthesia-laughing-gas-to-surgery",
@@ -710,7 +741,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 0,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "argand-lamp-whale-oil-lighting",
@@ -721,7 +753,8 @@
    ],
    "oppositionPresent": 0,
    "takeOffLag": 2,
-   "gainsDistribution": 0
+   "gainsDistribution": 0,
+   "oppositionOutcome": null
   },
   {
    "id": "artificial-fertilizer-soil-chemistry",
@@ -732,7 +765,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 1,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "astrolabe",
@@ -743,7 +777,8 @@
    ],
    "oppositionPresent": null,
    "takeOffLag": 175,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "ball-bearing",
@@ -754,7 +789,8 @@
    ],
    "oppositionPresent": null,
    "takeOffLag": 0,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "barbed-wire-enclosing-the-plains",
@@ -765,7 +801,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 1,
-   "gainsDistribution": 1
+   "gainsDistribution": 1,
+   "oppositionOutcome": "restricted"
   },
   {
    "id": "beriberi-diet-reform-japanese-navy",
@@ -776,7 +813,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 0,
-   "gainsDistribution": 2
+   "gainsDistribution": 2,
+   "oppositionOutcome": "delayed"
   },
   {
    "id": "bessemer-steel-process",
@@ -787,7 +825,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 0,
-   "gainsDistribution": 1
+   "gainsDistribution": 1,
+   "oppositionOutcome": "delayed"
   },
   {
    "id": "blood-transfusion-childbirth-hemorrhage",
@@ -798,7 +837,8 @@
    ],
    "oppositionPresent": null,
    "takeOffLag": 7,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "braille-touch-reading-system",
@@ -809,7 +849,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 2,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "delayed"
   },
   {
    "id": "button-ornament-to-fastener",
@@ -820,7 +861,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 3815,
-   "gainsDistribution": 2
+   "gainsDistribution": 2,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "canal-mesopotamia-to-railroad-decline",
@@ -831,7 +873,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": null,
-   "gainsDistribution": 1
+   "gainsDistribution": 1,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "cane-toad-biocontrol-queensland",
@@ -842,7 +885,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 15,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "delayed"
   },
   {
    "id": "chinese-magnetic-compass-divination-to-navigation",
@@ -853,7 +897,8 @@
    ],
    "oppositionPresent": 0,
    "takeOffLag": 0,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "chinese-stirrup-mounted-warfare",
@@ -864,7 +909,8 @@
    ],
    "oppositionPresent": null,
    "takeOffLag": 0,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "cigarette-tobacco-smoking",
@@ -875,7 +921,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": null,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "coal-shale-oil-refining-young",
@@ -886,7 +933,8 @@
    ],
    "oppositionPresent": 0,
    "takeOffLag": null,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "coke-smelting-abraham-darby",
@@ -897,7 +945,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 0,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "colonial-boston-smallpox-inoculation-1721",
@@ -908,7 +957,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": null,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "condom-falloppio-syphilis-prevention",
@@ -919,7 +969,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 153,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "cream-separator-danish-cooperative-creameries",
@@ -930,7 +981,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 2,
-   "gainsDistribution": 2
+   "gainsDistribution": 2,
+   "oppositionOutcome": "delayed"
   },
   {
    "id": "cuneiform-tokens-to-writing",
@@ -941,7 +993,8 @@
    ],
    "oppositionPresent": null,
    "takeOffLag": 0,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "eli-whitney-cotton-gin-slavery-expansion",
@@ -952,7 +1005,8 @@
    ],
    "oppositionPresent": 0,
    "takeOffLag": 1,
-   "gainsDistribution": 0
+   "gainsDistribution": 0,
+   "oppositionOutcome": null
   },
   {
    "id": "flush-toilet-harington-to-cumming",
@@ -963,7 +1017,8 @@
    ],
    "oppositionPresent": 0,
    "takeOffLag": 6,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "flying-shuttle-john-kay",
@@ -974,7 +1029,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 0,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "fordlandia-rubber-plantation",
@@ -985,7 +1041,8 @@
    ],
    "oppositionPresent": null,
    "takeOffLag": null,
-   "gainsDistribution": 1
+   "gainsDistribution": 1,
+   "oppositionOutcome": null
   },
   {
    "id": "fourdrinier-machine-continuous-papermaking",
@@ -996,7 +1053,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 6,
-   "gainsDistribution": 1
+   "gainsDistribution": 1,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "foyn-harpoon-cannon-whaling",
@@ -1007,7 +1065,8 @@
    ],
    "oppositionPresent": null,
    "takeOffLag": 13,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "franklin-stove-circulating-fireplace",
@@ -1018,7 +1077,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 2,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "gatling-gun-mechanized-fire",
@@ -1029,7 +1089,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 1,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "delayed"
   },
   {
    "id": "germ-theory-antisepsis-hospital-practice",
@@ -1040,7 +1101,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 0,
-   "gainsDistribution": 2
+   "gainsDistribution": 2,
+   "oppositionOutcome": "delayed"
   },
   {
    "id": "greek-catapult-gastraphetes-siege-warfare",
@@ -1051,7 +1113,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 2,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "gregorian-calendar-adoption",
@@ -1062,7 +1125,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 0,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "delayed"
   },
   {
    "id": "groundnut-scheme-tanganyika",
@@ -1073,7 +1137,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": null,
-   "gainsDistribution": 1
+   "gainsDistribution": 1,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "guillotine-equal-execution-france",
@@ -1084,7 +1149,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 227,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "gunpowder",
@@ -1095,7 +1161,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 476,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "hand-cannon-to-musket",
@@ -1106,7 +1173,8 @@
    ],
    "oppositionPresent": null,
    "takeOffLag": 0,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "hand-forged-nail",
@@ -1117,7 +1185,8 @@
    ],
    "oppositionPresent": null,
    "takeOffLag": null,
-   "gainsDistribution": 2
+   "gainsDistribution": 2,
+   "oppositionOutcome": null
   },
   {
    "id": "hangul-alphabet-joseon-korea",
@@ -1128,7 +1197,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 1,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "restricted"
   },
   {
    "id": "hindu-arabic-numerals-europe",
@@ -1139,7 +1209,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": null,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "restricted"
   },
   {
    "id": "horace-wells-nitrous-oxide-dentistry",
@@ -1150,7 +1221,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 1,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "delayed"
   },
   {
    "id": "horse-collar",
@@ -1161,7 +1233,8 @@
    ],
    "oppositionPresent": null,
    "takeOffLag": 512,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "household-responsibility-system-china",
@@ -1172,7 +1245,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 0,
-   "gainsDistribution": 2
+   "gainsDistribution": 2,
+   "oppositionOutcome": "modified"
   },
   {
    "id": "hypodermic-syringe-pravaz-wood",
@@ -1183,7 +1257,8 @@
    ],
    "oppositionPresent": null,
    "takeOffLag": null,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "incandescent-light-bulb-artificial-light",
@@ -1194,7 +1269,8 @@
    ],
    "oppositionPresent": null,
    "takeOffLag": 3,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "indigo-planting-bengal-blue-mutiny",
@@ -1205,7 +1281,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 9,
-   "gainsDistribution": 0
+   "gainsDistribution": 0,
+   "oppositionOutcome": "blocked"
   },
   {
    "id": "induction-motor-factory-unit-drive",
@@ -1216,7 +1293,8 @@
    ],
    "oppositionPresent": 0,
    "takeOffLag": 7,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "internet-collapse-editorial-scarcity",
@@ -1227,7 +1305,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 3,
-   "gainsDistribution": 1
+   "gainsDistribution": 1,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "iodized-salt-goiter-united-states",
@@ -1238,7 +1317,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 0,
-   "gainsDistribution": 2
+   "gainsDistribution": 2,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "ir8-rice-philippines",
@@ -1249,7 +1329,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 2,
-   "gainsDistribution": 2
+   "gainsDistribution": 2,
+   "oppositionOutcome": "modified"
   },
   {
    "id": "irrigation-mesopotamia-canals",
@@ -1260,7 +1341,8 @@
    ],
    "oppositionPresent": null,
    "takeOffLag": 500,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "jacquard-loom-punched-card-programming",
@@ -1271,7 +1353,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 2,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "land-mine-song-dynasty-to-ottawa-treaty",
@@ -1282,7 +1365,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 0,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "restricted"
   },
   {
    "id": "larrey-flying-ambulance-battlefield-triage",
@@ -1293,7 +1377,8 @@
    ],
    "oppositionPresent": 0,
    "takeOffLag": 0,
-   "gainsDistribution": 2
+   "gainsDistribution": 2,
+   "oppositionOutcome": null
   },
   {
    "id": "marine-chronometer-longitude",
@@ -1304,7 +1389,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 8,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "matchlock-firearms-sengoku-tokugawa-japan",
@@ -1315,7 +1401,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": null,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "mccormick-reaper-farm-labor",
@@ -1326,7 +1413,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 1,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "mechanical-typewriter-thurber-sholes",
@@ -1337,7 +1425,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 29,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "meikle-threshing-machine-swing-riots",
@@ -1348,7 +1437,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 0,
-   "gainsDistribution": 0
+   "gainsDistribution": 0,
+   "oppositionOutcome": null
   },
   {
    "id": "mesoamerican-rubber-ball-ballgame",
@@ -1359,7 +1449,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 0,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "blocked"
   },
   {
    "id": "metric-system-decimal-measurement",
@@ -1370,7 +1461,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 0,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "modified"
   },
   {
    "id": "miners-safety-lamp-davy",
@@ -1381,7 +1473,8 @@
    ],
    "oppositionPresent": null,
    "takeOffLag": 1,
-   "gainsDistribution": 1
+   "gainsDistribution": 1,
+   "oppositionOutcome": null
   },
   {
    "id": "mobile-money-m-pesa-kenya",
@@ -1392,7 +1485,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 2,
-   "gainsDistribution": 1
+   "gainsDistribution": 1,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "motion-pictures-nickelodeon-audiences",
@@ -1403,7 +1497,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 13,
-   "gainsDistribution": 2
+   "gainsDistribution": 2,
+   "oppositionOutcome": "restricted"
   },
   {
    "id": "movable-type-before-gutenberg",
@@ -1414,7 +1509,8 @@
    ],
    "oppositionPresent": 0,
    "takeOffLag": 189,
-   "gainsDistribution": 0
+   "gainsDistribution": 0,
+   "oppositionOutcome": null
   },
   {
    "id": "municipal-water-filtration-paisley",
@@ -1425,7 +1521,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 0,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "mysorean-iron-rockets",
@@ -1436,7 +1533,8 @@
    ],
    "oppositionPresent": null,
    "takeOffLag": null,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "newbold-cast-iron-plow-farmer-resistance",
@@ -1447,7 +1545,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 0,
-   "gainsDistribution": 2
+   "gainsDistribution": 2,
+   "oppositionOutcome": "delayed"
   },
   {
    "id": "newcomen-engine-mine-drainage",
@@ -1458,7 +1557,8 @@
    ],
    "oppositionPresent": 0,
    "takeOffLag": 0,
-   "gainsDistribution": 0
+   "gainsDistribution": 0,
+   "oppositionOutcome": null
   },
   {
    "id": "newspaper-periodical-press",
@@ -1469,7 +1569,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 0,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "blocked"
   },
   {
    "id": "omnibus-public-transport",
@@ -1480,7 +1581,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 0,
-   "gainsDistribution": 1
+   "gainsDistribution": 1,
+   "oppositionOutcome": "delayed"
   },
   {
    "id": "oral-contraceptive-pill-intimate-life",
@@ -1491,7 +1593,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 4,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "delayed"
   },
   {
    "id": "oral-rehydration-therapy-bangladesh",
@@ -1502,7 +1605,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 3,
-   "gainsDistribution": 2
+   "gainsDistribution": 2,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "otis-safety-passenger-elevator",
@@ -1513,7 +1617,8 @@
    ],
    "oppositionPresent": 0,
    "takeOffLag": 2,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "paper-money-tang-song-china",
@@ -1524,7 +1629,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 0,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "restricted"
   },
   {
    "id": "papermaking",
@@ -1535,7 +1641,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 985,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "restricted"
   },
   {
    "id": "parchment-writing-material",
@@ -1546,7 +1653,8 @@
    ],
    "oppositionPresent": null,
    "takeOffLag": null,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "pare-jointed-prosthetic-limb",
@@ -1557,7 +1665,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 15,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "patio-process-mercury-amalgamation-new-spain",
@@ -1568,7 +1677,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 7,
-   "gainsDistribution": 0
+   "gainsDistribution": 0,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "pesticide-sulfur-to-ddt",
@@ -1579,7 +1689,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 4,
-   "gainsDistribution": 2
+   "gainsDistribution": 2,
+   "oppositionOutcome": "restricted"
   },
   {
    "id": "photography-fixing-a-moment",
@@ -1590,7 +1701,8 @@
    ],
    "oppositionPresent": null,
    "takeOffLag": 12,
-   "gainsDistribution": 2
+   "gainsDistribution": 2,
+   "oppositionOutcome": null
   },
   {
    "id": "plaster-lime-gypsum-fire-safety",
@@ -1601,7 +1713,8 @@
    ],
    "oppositionPresent": null,
    "takeOffLag": 1500,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "print-vernacular-scripture-reformation-publics",
@@ -1612,7 +1725,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 0,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "modified"
   },
   {
    "id": "printing-press-ottoman-muteferrika",
@@ -1623,7 +1737,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 213,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "proto-sinaitic-alphabet",
@@ -1634,7 +1749,8 @@
    ],
    "oppositionPresent": 0,
    "takeOffLag": 0,
-   "gainsDistribution": 2
+   "gainsDistribution": 2,
+   "oppositionOutcome": null
   },
   {
    "id": "pyroscaphe-early-steamboat",
@@ -1645,7 +1761,8 @@
    ],
    "oppositionPresent": null,
    "takeOffLag": null,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "railways-british-india",
@@ -1656,7 +1773,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": null,
-   "gainsDistribution": 1
+   "gainsDistribution": 1,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "rivet-ancient-fastening-titanic",
@@ -1667,7 +1785,8 @@
    ],
    "oppositionPresent": null,
    "takeOffLag": 4275,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "secret-ballot-victoria",
@@ -1678,7 +1797,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": -1,
-   "gainsDistribution": 2
+   "gainsDistribution": 2,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "seed-drill-row-sowing",
@@ -1689,7 +1809,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": -1,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "modified"
   },
   {
    "id": "sewage-system-drains-to-sanitary-reform",
@@ -1700,7 +1821,8 @@
    ],
    "oppositionPresent": null,
    "takeOffLag": 1675,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "sewing-machine-garment-labor",
@@ -1711,7 +1833,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 1,
-   "gainsDistribution": 1
+   "gainsDistribution": 1,
+   "oppositionOutcome": "delayed"
   },
   {
    "id": "shipping-container-us-ports",
@@ -1722,7 +1845,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 0,
-   "gainsDistribution": 1
+   "gainsDistribution": 1,
+   "oppositionOutcome": "modified"
   },
   {
    "id": "shrapnel-spherical-case-shot",
@@ -1733,7 +1857,8 @@
    ],
    "oppositionPresent": null,
    "takeOffLag": 18,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "smallpox-inoculation-and-vaccination",
@@ -1744,7 +1869,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 172,
-   "gainsDistribution": 2
+   "gainsDistribution": 2,
+   "oppositionOutcome": "modified"
   },
   {
    "id": "spinning-jenny-lancashire-cotton",
@@ -1755,7 +1881,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 3,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "delayed"
   },
   {
    "id": "standard-measures-indus-mesopotamia-weights",
@@ -1766,7 +1893,8 @@
    ],
    "oppositionPresent": null,
    "takeOffLag": 0,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "standardized-screw-thread-whitworth",
@@ -1777,7 +1905,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 0,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "stethoscope-mediated-listening",
@@ -1788,7 +1917,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 3,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "stocking-frame-mechanized-knitting",
@@ -1799,7 +1929,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 21,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "tachistoscope-subliminal-perception",
@@ -1810,7 +1941,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 26,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "restricted"
   },
   {
    "id": "tally-stick-exchequer-accounting",
@@ -1821,7 +1953,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 0,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "blocked"
   },
   {
    "id": "telegraph-synchronized-public-life",
@@ -1832,7 +1965,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 0,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "tongil-rice-green-revolution-korea",
@@ -1843,7 +1977,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 3,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "trevithick-high-pressure-steam-engine",
@@ -1854,7 +1989,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 0,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "trevithick-penydarren-steam-locomotive",
@@ -1865,7 +2001,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 0,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "truss-bridge-railroad-expansion",
@@ -1876,7 +2013,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": null,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "umbrella-parasol-to-rain-shield",
@@ -1887,7 +2025,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 0,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "delayed"
   },
   {
    "id": "uniform-penny-post-postage-stamp",
@@ -1898,7 +2037,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": -2,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "vacuum-sealed-jar-appert-canning",
@@ -1909,7 +2049,8 @@
    ],
    "oppositionPresent": null,
    "takeOffLag": 8,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "vernalization-lysenko-soviet-agriculture",
@@ -1920,7 +2061,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": 1,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": "no-effect"
   },
   {
    "id": "vulcanization-stable-rubber",
@@ -1931,7 +2073,8 @@
    ],
    "oppositionPresent": null,
    "takeOffLag": 5,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "water-filter-taste-to-germ-theory",
@@ -1942,7 +2085,8 @@
    ],
    "oppositionPresent": null,
    "takeOffLag": 0,
-   "gainsDistribution": null
+   "gainsDistribution": null,
+   "oppositionOutcome": null
   },
   {
    "id": "wusong-railway-qing-china",
@@ -1953,7 +2097,8 @@
    ],
    "oppositionPresent": 1,
    "takeOffLag": null,
-   "gainsDistribution": 2
+   "gainsDistribution": 2,
+   "oppositionOutcome": "blocked"
   }
  ]
 }

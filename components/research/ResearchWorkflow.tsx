@@ -6,7 +6,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 export type WorkflowCell = { value: string | null; confidence?: string; note?: string };
 export type WorkflowRow = { id: string; title: string; cells: Record<string, WorkflowCell> };
 export type WorkflowColumn = { key: string; label: string };
-export type WorkflowLevel = { label: string; opposed: number; total: number };
+export type WorkflowLevel = { label: string; hits: number; total: number };
 
 type Props = {
   columns: WorkflowColumn[];
@@ -27,9 +27,9 @@ export default function ResearchWorkflow({ columns, rows, chosen, levels, nUsed,
   const [playing, setPlaying] = useState(false);
   const [picked, setPicked] = useState<{ row: string; column: string } | null>(null);
 
-  const shares = levels.filter((l) => l.total).map((l) => Math.round((100 * l.opposed) / l.total));
-  const lo = Math.min(...shares);
-  const hi = Math.max(...shares);
+  const share = (l: WorkflowLevel) => Math.round((100 * l.hits) / l.total);
+  const first = levels[0];
+  const final = levels[levels.length - 1];
   const steps = [
     {
       title: "The table",
@@ -37,15 +37,15 @@ export default function ResearchWorkflow({ columns, rows, chosen, levels, nUsed,
     },
     {
       title: "Pick columns",
-      text: "A question requires only some of the columns. The question “Were costly technologies opposed more often than cheap ones?” requires two of them, cost to adopt and opposition.",
+      text: "A question requires only some of the columns. The question above requires two of them, cost to adopt and what opposition achieved.",
     },
     {
       title: "Drop blanks",
-      text: "Cases with a blank in either column are set aside. Among these eight, the sources for the astrolabe and the hypodermic syringe do not describe how anyone received them.",
+      text: "Cases with a blank in either column are set aside. Among these eight, no one opposed the Argand lamp, and the sources for the astrolabe do not say how anyone received it.",
     },
     {
       title: "Compare",
-      text: `The comparison is then run across every coded case with both values, ${nUsed} of ${nCoded}. At every level of cost, between ${lo} and ${hi} percent of cases record opposition.`,
+      text: `The comparison is then run across every coded case with both values, ${nUsed} of ${nCoded}. Opposition achieved something in ${share(first)} percent of the cheapest technologies and ${share(final)} percent of the costliest.`,
     },
     {
       title: "Check a value",
@@ -157,7 +157,7 @@ export default function ResearchWorkflow({ columns, rows, chosen, levels, nUsed,
           className={`overflow-x-auto transition-opacity duration-500 ${step === 3 ? "pointer-events-none opacity-0" : "opacity-100"}`}
           aria-hidden={step === 3}
         >
-          <table className="w-full min-w-[34rem] border-collapse text-left text-xs">
+          <table className="w-full min-w-[40rem] border-collapse text-left text-xs">
             <thead>
               <tr className="border-b border-border-strong">
                 <th className="py-1.5 pr-2 font-semibold text-ink">Case</th>
@@ -218,21 +218,21 @@ export default function ResearchWorkflow({ columns, rows, chosen, levels, nUsed,
           className={`absolute inset-0 flex flex-col justify-center transition-opacity duration-500 ${step === 3 ? "opacity-100" : "pointer-events-none opacity-0"}`}
           aria-hidden={step !== 3}
         >
-          <p className="mb-6 text-xs font-semibold text-ink">Share of cases with recorded opposition, by cost to adopt</p>
+          <p className="mb-6 text-xs font-semibold text-ink">Share of opposed technologies where opposition achieved something, by cost to adopt</p>
           <div className="flex items-end gap-3 sm:gap-6" style={{ height: BAR_H + 56 }}>
             {levels.map((l) => {
-              const share = l.total ? l.opposed / l.total : 0;
+              const frac = l.total ? l.hits / l.total : 0;
               return (
                 <div key={l.label} className="flex flex-1 flex-col items-center justify-end">
-                  <span className="num mb-1 text-xs font-semibold text-ink">{Math.round(share * 100)}%</span>
+                  <span className="num mb-1 text-xs font-semibold text-ink">{Math.round(frac * 100)}%</span>
                   <div
                     className="w-full max-w-16 rounded-t bg-accent transition-[height] duration-700 ease-out"
-                    style={{ height: step === 3 ? (share / maxShare) * BAR_H : 0 }}
-                    title={`${l.label}: ${l.opposed} of ${l.total} cases opposed`}
+                    style={{ height: step === 3 ? (frac / maxShare) * BAR_H : 0 }}
+                    title={`${l.label}: opposition achieved something in ${l.hits} of ${l.total} cases`}
                   />
                   <span className="mt-1.5 text-center text-[0.7rem] leading-tight text-ink">{l.label}</span>
                   <span className="num text-[0.7rem] text-ink-faint">
-                    {l.opposed} of {l.total}
+                    {l.hits} of {l.total}
                   </span>
                 </div>
               );

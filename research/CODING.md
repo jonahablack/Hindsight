@@ -10,7 +10,7 @@ The coders are language-model agents. Each agent receives one case, the codebook
 
 1. **The case.** The narrative, its numbered sources and its period and places, exported from `data/cases.ts` to one JSON file per case.
 2. **The sources.** The coder opens the case's sources and codes from what they say (codebook rule 1). Background knowledge is not evidence. A standard reference may supply a few background facts, such as the region and form of government at the place of origin (rule 6), and the coder must name the reference consulted.
-3. **The codebook.** `codebook.json` lists every variable, its type and its allowed values. `CODEBOOK.md` gives the rules for choosing among them, such as what counts as the invention (rule 8), which year marks each phase (rule 5) and what counts as opposition (rule 18).
+3. **The codebook.** `codebook.json` lists every variable, its type, its allowed values and the definition and threshold for each value; the same definitions are shown on the site's Variables page (`/methodology/variables`). `CODEBOOK.md` gives the rules for choosing among them, such as what counts as the invention (rule 8), which year marks each phase (rule 5) and what counts as opposition (rule 18).
 
 If a website refuses an automated request, the coder does not retry it by another route and uses a different source instead.
 

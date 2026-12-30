@@ -15,13 +15,6 @@ const references = [
     Case-Study,&rdquo; <i>Research Policy</i> 31, no. 8&ndash;9 (2002):
     1257&ndash;1274.
   </>,
-  <>
-    Frank W. Geels, &ldquo;The Dynamics of Transitions in Socio-technical
-    Systems: A Multi-level Analysis of the Transition Pathway from
-    Horse-drawn Carriages to Automobiles (1860&ndash;1930),&rdquo;{" "}
-    <i>Technology Analysis &amp; Strategic Management</i> 17, no. 4 (2005):
-    445&ndash;476.
-  </>,
   <>Everett M. Rogers, <i>Diffusion of Innovations</i> (New York: Free Press, 1962; 5th ed., 2003).</>,
   <>
     Joseph A. Schumpeter, <i>The Theory of Economic Development</i>, trans.
@@ -84,43 +77,40 @@ export default function MethodologyPage() {
         Methodology
       </h1>
       <p className="mt-4 border-b border-border-strong pb-8 text-xl leading-relaxed text-ink-muted">
-        How cases are selected, written, and coded, and how the coded data can be used for research. A fuller
-        account is given in the{" "}
+        How we select, write, and code cases&mdash;and how researchers can use the resulting data. See the{" "}
         <a href={PAPER} className="text-ink underline decoration-border-strong underline-offset-4 hover:text-accent">
           white paper
         </a>{" "}
-        (PDF).
+        (PDF) for details.
       </p>
 
       <div className="mt-10 flex flex-col gap-9">
         <section>
           <h2 className={H2}>The question</h2>
           <p className={P}>
-            Debates about artificial intelligence frequently center on whose work it will replace, who will benefit
-            from it, and how governments will respond to those who resist it. Hindsight was created to examine how
-            these questions were settled for earlier technologies, and to enable macro-level and comparative analyses
-            of historical technological trends. To that end, each case follows a single technology from its first users to the point at
-            which it became routine or was abandoned, and records who adopted it, who opposed it, who gained from it,
-            and which laws, trades, and habits changed before it was accepted. Because every case is written and coded
-            in the same way, these questions can be asked across many technologies at once.
+            Conversations about the socioeconomic impacts of AI center largely on whose work it will replace, who
+            will benefit, and how governments will respond to pushback. Hindsight tracks how past technologies
+            settled these same questions. Each case follows a single technology from its first users until it
+            becomes routine or gets abandoned, recording who adopted it, who opposed it, who profited, and which
+            laws, trades, and habits had to shift before it was accepted. Using one format across the board lets
+            you compare them side by side.
           </p>
         </section>
 
         <section>
           <h2 className={H2}>Selecting cases</h2>
           <p className={P}>
-            A case requires a specific technology or scientific finding and documentary evidence of how people
-            responded to it; political and biographical episodes are included only when a technology stands at their
-            center. To choose which technologies to include, we began with the entries in Kendall Haven&apos;s{" "}
+            A case requires a specific technology or scientific finding plus documentary evidence of how people
+            responded to it. To build our list, we started with Kendall Haven&apos;s{" "}
             <i>100 Greatest Science Discoveries of All Time</i> and Jack Challoner&apos;s{" "}
-            <i>1001 Inventions That Changed the World</i>, which serve as a list of the innovations we want to study
-            (see the{" "}
+            <i>1001 Inventions That Changed the World</i>
+            {" "}(see the{" "}
             <a href="https://github.com/jonahablack/Hindsight/blob/main/data/haven-seed-candidates.json" target="_blank" rel="noopener noreferrer" className="underline decoration-border-strong underline-offset-2 hover:text-accent">Haven</a>{" "}
             and{" "}
             <a href="https://github.com/jonahablack/Hindsight/blob/main/data/1001-inventions-seed-candidates.json" target="_blank" rel="noopener noreferrer" className="underline decoration-border-strong underline-offset-2 hover:text-accent">Challoner</a>{" "}
-            lists). Neither book, however, is cited as a source. Instead, each case is built from primary source documents and
-            scholarly histories, with a footnote to the source of every statement. Finally, we classify cases by the part of life they altered, under four
-            domains (the body, knowledge and communication, work and materials, and power and order).
+            lists), though we don&apos;t cite either book. Instead, we build each case from primary documents and
+            scholarly histories, footnoting every statement. We sort cases into four domains based on what they
+            changed: the body, knowledge and communication, work and materials, and power and order.
           </p>
         </section>
 
@@ -128,10 +118,9 @@ export default function MethodologyPage() {
           <h2 className={H2}>How a case is told</h2>
           <div className="mt-2 space-y-4 leading-relaxed text-ink-muted">
             <p>
-              We narrate every case in four phases adapted from transition studies, a field that began in Dutch
-              research on energy and environmental policy in the late 1990s and holds that a superior technology
-              seldom prevails until the regulations, firms, skills, and habits built around the old one change as
-              well.<Ref n={1} /><Ref n={2} />
+              We tell every story in four phases adapted from transition studies, which holds that a better
+              technology seldom wins out until the regulations, firms, skills, and habits built around the old one
+              change as well.<Ref n={1} /><Ref n={2} />
             </p>
             <dl className="space-y-3 border-l border-border pl-4">
               {coursePhaseOrder.map((phase) => (
@@ -142,57 +131,54 @@ export default function MethodologyPage() {
               ))}
             </dl>
             <p>
-              During predevelopment a technology has few users, and their number grows slowly. At take-off its use
-              begins to climb, and during acceleration it spreads quickly, as cheaper production, new laws, and new
-              training draw in further users; at stabilization growth slows, because most of those who will use it
-              already do.<Ref n={1} /> Studies of the diffusion of innovations find the same course, and from them we
-              take the term &ldquo;early adopters&rdquo; for the first users outside the group that developed a
-              technology.<Ref n={4} /> The electrification of American homes and farms followed it closely.
+              We borrow the term &ldquo;early adopters&rdquo; from diffusion studies for the first users outside the
+              team that developed the technology.<Ref n={3} /> The electrification of American homes and farms
+              followed this arc closely.
             </p>
             <AdoptionCurve
               markers={[
                 {
                   year: 1882,
                   value: 0,
-                  text: <>September 4, 1882: Thomas Edison&apos;s Pearl Street Station in lower Manhattan begins selling electricity to the surrounding blocks.<Ref n={9} /></>,
+                  text: <>September 4, 1882: Thomas Edison&apos;s Pearl Street Station in lower Manhattan begins selling electricity to the surrounding blocks.<Ref n={8} /></>,
                 },
                 {
                   year: 1907,
                   value: 8.0,
-                  text: <>1907: 8 percent of American homes have electric service, in the first year for which national figures exist.<Ref n={7} /></>,
+                  text: <>1907: 8 percent of American homes have electric service, in the first year for which national figures exist.<Ref n={6} /></>,
                 },
                 {
                   year: 1920,
                   value: 34.7,
-                  text: <>1920: 34.7 percent of homes have electric service, but only 1.6 percent of farms.<Ref n={7} /></>,
+                  text: <>1920: 34.7 percent of homes have electric service, but only 1.6 percent of farms.<Ref n={6} /></>,
                 },
                 {
                   year: 1930,
                   value: 68.2,
-                  text: <>1930&ndash;1935: Through the worst years of the Depression, the share of homes with electricity stays between 66.7 and 68.2 percent.<Ref n={7} /></>,
+                  text: <>1930&ndash;1935: Through the worst years of the Depression, the share of homes with electricity stays between 66.7 and 68.2 percent.<Ref n={6} /></>,
                 },
                 {
                   year: 1935,
                   value: 12.6,
-                  text: <>May 11, 1935: President Franklin Roosevelt establishes the Rural Electrification Administration to run a program of power projects in rural areas, where 12.6 percent of farms then have electricity. By 1950 the figure is 77.7 percent.<Ref n={7} /><Ref n={8} /></>,
+                  text: <>May 11, 1935: President Franklin Roosevelt establishes the Rural Electrification Administration to run a program of power projects in rural areas, where 12.6 percent of farms then have electricity. By 1950 the figure is 77.7 percent.<Ref n={6} /><Ref n={7} /></>,
                 },
                 {
                   year: 1956,
                   value: 98.8,
-                  text: <>1956: 98.8 percent of homes and 95.9 percent of farms have electric service.<Ref n={7} /></>,
+                  text: <>1956: 98.8 percent of homes and 95.9 percent of farms have electric service.<Ref n={6} /></>,
                 },
               ]}
             />
             <p>
-              This model has been tested against long historical transitions, among them the replacement of
-              horse-drawn carriages by automobiles.<Ref n={3} /> We prefer it to the older sequence of discovery,
-              invention, innovation, and diffusion,<Ref n={5} /><Ref n={6} /> because that sequence leaves out the
-              people who opposed a technology and the laws and occupations that changed around it. In practice, however, many cases stall, reverse, or pass through two phases at once, and the narratives record these departures.
+              We prefer this model to the older sequence of discovery, invention, innovation, and diffusion,
+              <Ref n={4} /><Ref n={5} /> because that leaves out both opposition and the laws and jobs that changed
+              around the technology. In practice, many technologies stall, reverse, or pass through two phases at
+              once; our narratives note these detours.
             </p>
           </div>
         </section>
 
-        <ResearchSections rogers={<Ref n={4} />} paper={PAPER} />
+        <ResearchSections rogers={<Ref n={3} />} />
 
         <section id="contribute">
           <h2 className={H2}>Contribute</h2>
@@ -206,9 +192,8 @@ export default function MethodologyPage() {
             >
               CONTRIBUTING.md
             </a>
-            . Work under way includes rewriting the remaining cases from primary and scholarly sources, adding cases
-            from outside Europe and North America and cases without recorded opposition, and recoding a sample of
-            cases by hand.
+            . We&apos;re currently rewriting remaining cases from primary and scholarly sources, adding cases from
+            outside Europe and North America (and cases without opposition), and recoding a sample by hand.
           </p>
         </section>
 

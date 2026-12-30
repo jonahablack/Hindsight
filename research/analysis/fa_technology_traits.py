@@ -15,7 +15,12 @@ Method (numpy only, no external stats packages):
   - factor scores by the regression (Thurstone) method
   - comparison of mean factor scores between cases with and without
     recorded opposition, with a permutation test
-  - example use of the scores: Spearman correlation of factor 1 ("cost and
+  - example question: did opponents do better against cheap technologies or
+    costly ones? Mean factor-1 score of cases where opposition achieved
+    something (delay, modification, restriction or block) against cases where
+    it had no effect, with a permutation test, and the same test on a score
+    built without the cost item
+  - earlier example use of the scores: Spearman correlation of factor 1 ("cost and
     difficulty": cost, complexity, infrastructure dependence, low trialability)
     with gainsDistribution (0 = gains mainly to a few owners, 2 = spread
     widely), with a permutation test
@@ -152,7 +157,7 @@ def main():
     rng = np.random.default_rng(SEED)
     coding = json.load(open(f"{REPO}/data/coding.json"))
 
-    ids, rows, opp, lags, gains = [], [], [], [], []
+    ids, rows, opp, lags, gains, outcome = [], [], [], [], [], []
     for cid, d in sorted(coding.items()):
         v = d["variables"]
         vals = [v.get(t, {}).get("value") for t in TRAITS]
@@ -164,6 +169,7 @@ def main():
         iy, ty = v.get("inventionYear", {}).get("value"), v.get("takeOffYear", {}).get("value")
         lags.append(ty - iy if iy is not None and ty is not None else None)
         gains.append(v.get("gainsDistribution", {}).get("value"))
+        outcome.append(v.get("oppositionOutcome", {}).get("value"))
     X = np.array(rows, dtype=float)
     n, p = X.shape
     R = spearman(X)
@@ -280,6 +286,46 @@ def main():
         "levels": g_levels,
     }
 
+    # Example question: did opponents do better against cheap technologies or costly ones?
+    # Outcome: whether opposition achieved anything (delayed, modified, restricted or blocked)
+    # rather than no effect. Cases without recorded opposition have no outcome and drop out.
+    o_mask = np.array([x is not None for x in outcome])
+    o_hit = np.array([x not in (None, "no-effect") for x in outcome])
+
+    def mean_gap_test(score):
+        x, y = score[o_mask], o_hit[o_mask]
+        gap = x[y].mean() - x[~y].mean()
+        cnt = 0
+        for _ in range(N_PERM * 10):
+            yy = rng.permutation(y)
+            if abs(x[yy].mean() - x[~yy].mean()) >= abs(gap):
+                cnt += 1
+        return float(gap), (cnt + 1) / (N_PERM * 10 + 1)
+
+    o_gap, o_p = mean_gap_test(S[:, 0])
+    # Robustness: the same test on a score built without the cost item
+    # (standardized complexity + infrastructure dependence - trialability).
+    zc = lambda t: (X[:, TRAITS.index(t)] - X[:, TRAITS.index(t)].mean()) / X[:, TRAITS.index(t)].std()
+    alt = zc("complexity") + zc("infrastructureDependence") - zc("trialability")
+    alt_gap, alt_p = mean_gap_test(alt)
+    xs = S[o_mask, 0]
+    cuts = np.quantile(xs, [1 / 3, 2 / 3])
+    thirds = []
+    for lo_c, hi_c, name in ((-np.inf, cuts[0], "lowest"), (cuts[0], cuts[1], "middle"), (cuts[1], np.inf, "highest")):
+        m = o_mask & (S[:, 0] > lo_c) & (S[:, 0] <= hi_c)
+        thirds.append({"third": name, "n": int(m.sum()), "achieved": int((m & o_hit).sum())})
+    opp_outcome_res = {
+        "question": "Did opponents do better against cheap technologies or costly ones?",
+        "variable": "oppositionOutcome",
+        "n": int(o_mask.sum()),
+        "nAchieved": int((o_mask & o_hit).sum()),
+        "meanScoreAchieved": round(float(S[o_mask & o_hit, 0].mean()), 3),
+        "meanScoreNoEffect": round(float(S[o_mask & ~o_hit, 0].mean()), 3),
+        "permutationP": round(o_p, 4),
+        "thirds": thirds,
+        "withoutCostItem": {"meanGap": round(alt_gap, 3), "permutationP": round(alt_p, 4)},
+    }
+
     kmo_all, kmo_per = kmo(R)
     result = {
         "question": "Do the twelve technology traits coded for every case reduce to a few underlying dimensions, and do technologies that met opposition sit differently on them?",
@@ -326,8 +372,9 @@ def main():
             "correlations": lag_res,
         },
         "gains": gains_res,
+        "oppositionOutcome": opp_outcome_res,
         "scores": [
-            {"id": cid, "scores": [round(float(x), 3) for x in S[i]], "oppositionPresent": opp[i], "takeOffLag": lags[i], "gainsDistribution": gains[i]}
+            {"id": cid, "scores": [round(float(x), 3) for x in S[i]], "oppositionPresent": opp[i], "takeOffLag": lags[i], "gainsDistribution": gains[i], "oppositionOutcome": outcome[i]}
             for i, cid in enumerate(ids)
         ],
     }
@@ -346,6 +393,7 @@ def main():
         print(f"{t:26s} {cells}  h2={(L[i]**2).sum():.2f}  kmo={kmo_per[i]:.2f}")
     print("bootstrap congruence (median):", np.round(np.median(congr, 0), 3))
     print("lag:", lag_res, "n", lag_mask.sum(), "median", np.median(lag_arr[lag_mask]))
+    print("opposition outcome:", opp_outcome_res)
     print("opposition:", comps, "n opposed/unopposed/unknown", grp1.sum(), grp0.sum(), (opp_arr == -1).sum())
 
 
