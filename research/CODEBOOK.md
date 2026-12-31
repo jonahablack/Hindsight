@@ -130,7 +130,7 @@ How the first working version came about. Code these for the invention as rule 8
 | Variable | Values and rule |
 |---|---|
 | `originatorType` | Who made the first working version: an independent individual, a craft workshop or firm, a scientist or academy, the state or military, a religious institution, or `collective-unattributable`. |
-| `originRegion` | Region where the first working version was made. |
+| `originRegion` | UN M49 subregion (https://unstats.un.org/unsd/methodology/m49/) of the present-day country where the first working version was made: `northern-africa`, `sub-saharan-africa`, `latin-america-caribbean`, `northern-america`, `central-asia`, `eastern-asia`, `south-eastern-asia`, `southern-asia`, `western-asia`, `eastern-europe`, `northern-europe`, `southern-europe`, `western-europe`, `australia-new-zealand`, `melanesia`, `micronesia`, `polynesia`. Null if the possible countries fall in different subregions. (Revised in v0.2.5; existing codes recoded from `countryOfOrigin`.) |
 | `regimeAtOrigin` | Form of government where and when it was made. `temple-state` where a temple administration governed (rule 20). `other` is for a known form that fits no value; null for an unknown form. |
 | `statePromotionAtOrigin` | 1 if a government gave a prize, grant, commission or privilege before or during first use, or itself developed the first working version. |
 | `legalProtection` | Main protection the originator held: none, a patent, a royal privilege or monopoly, or trade secrecy. |

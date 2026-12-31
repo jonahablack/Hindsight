@@ -25,28 +25,44 @@
           "survey-of-episodes",
           "The narrative describes separate, unconnected episodes; at least two settings are each narrated through adoption."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Comparisons of one society's transition must know when a case instead spans several places; the values separate those structures by what the narrative itself does."
+      }
     },
     "inventionYear": {
       "group": "timing",
       "type": "year",
       "layer": "core",
       "label": "Year invented",
-      "definition": "Year of the first working device or method documented in a source, for the version whose development the case narrates (rule 8)."
+      "definition": "Year of the first working device or method documented in a source, for the version whose development the case narrates (rule 8).",
+      "basis": {
+        "kind": "framework",
+        "text": "Counted from the first working version, not the idea, because a working version is what sources can date and what anyone could adopt. Invention-to-adoption lags in this sense follow Comin and Hobijn (2010)."
+      }
     },
     "firstUseYear": {
       "group": "timing",
       "type": "year",
       "layer": "core",
       "label": "Year of first use",
-      "definition": "Year of the first use for the case's purpose, in the case's countries, by someone other than the originator: a sale, an official adoption, or regular use."
+      "definition": "Year of the first use for the case's purpose, in the case's countries, by someone other than the originator: a sale, an official adoption, or regular use.",
+      "basis": {
+        "kind": "framework",
+        "text": "Use by someone other than the originator marks the technology leaving the inventor's trials; it corresponds to the adoption year in Comin and Hobijn's (2010) lags."
+      }
     },
     "takeOffYear": {
       "group": "timing",
       "type": "year",
       "layer": "core",
       "label": "Year of take-off",
-      "definition": "The earlier of the year of first use and the year of the first recorded objection (rule 5)."
+      "definition": "The earlier of the year of first use and the year of the first recorded objection (rule 5).",
+      "basis": {
+        "kind": "framework",
+        "text": "The take-off phase of transition studies (Rotmans, Kemp and van Asselt 2001). Counting first opponents as well as first users dates the technology's first contact with society, whichever reaction came first."
+      }
     },
     "accelerationYear": {
       "group": "timing",
@@ -57,6 +73,10 @@
       "codedUnder": {
         "version": "0.2.4",
         "wording": "The first evidence of rapid spread among users."
+      },
+      "basis": {
+        "kind": "framework",
+        "text": "The acceleration phase of Rotmans, Kemp and van Asselt (2001). A doubling within ten years means growth of at least about 7 percent a year, a checkable meaning for rapid spread."
       }
     },
     "stabilizationYear": {
@@ -68,6 +88,10 @@
       "codedUnder": {
         "version": "0.2.4",
         "wording": "The first evidence the technology had become routine in the case's setting."
+      },
+      "basis": {
+        "kind": "framework",
+        "text": "Routine use defines the stabilization phase (Rotmans, Kemp and van Asselt 2001). Use by most potential users is the midpoint of an S-shaped diffusion curve, after which growth slows."
       }
     },
     "datePrecision": {
@@ -104,7 +128,11 @@
           "millennium",
           "Known less precisely than that."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "The bands match the precisions in which historical dates usually come (a year, a decade, a quarter-century, a century, longer), so analyses can drop or weight imprecise dates."
+      }
     },
     "multipleDiscovery": {
       "group": "breakthrough",
@@ -122,7 +150,11 @@
           0,
           "A source discusses who was first and names no rival."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "framework",
+        "text": "Multiple independent discovery as defined by Merton (1961). The ten-year window separates simultaneous discovery from later reinvention."
+      }
     },
     "independentInventors": {
       "group": "breakthrough",
@@ -130,7 +162,11 @@
       "layer": "A",
       "framework": "Merton 1961",
       "label": "Number of independent inventors",
-      "definition": "Number of inventors or teams the sources credit with reaching it independently within about ten years, counting the originator."
+      "definition": "Number of inventors or teams the sources credit with reaching it independently within about ten years, counting the originator.",
+      "basis": {
+        "kind": "framework",
+        "text": "Merton (1961), with the same ten-year window."
+      }
     },
     "priorAttempts": {
       "group": "breakthrough",
@@ -157,6 +193,10 @@
       "codedUnder": {
         "version": "0.2.4",
         "wording": "1 = one or a few; 2 = a long line of attempts."
+      },
+      "basis": {
+        "kind": "rationale",
+        "text": "Counts instead of adjectives, so two coders reading the same source reach the same value. The break at four separates a few trials from a sustained line of effort."
       }
     },
     "scientificPrincipleYear": {
@@ -165,7 +205,11 @@
       "layer": "A",
       "framework": "Rosenberg; Mokyr 2002, propositional knowledge",
       "label": "Year the underlying science was published",
-      "definition": "Year the scientific principle the technology rests on was first published. It may be later than the year invented. Blank for craft technologies with no such principle."
+      "definition": "Year the scientific principle the technology rests on was first published. It may be later than the year invented. Blank for craft technologies with no such principle.",
+      "basis": {
+        "kind": "framework",
+        "text": "Publication is the documented moment knowledge became available to others, Mokyr's (2002) propositional knowledge."
+      }
     },
     "recombination": {
       "group": "breakthrough",
@@ -193,6 +237,10 @@
       "codedUnder": {
         "version": "0.2.4",
         "wording": "0 = rests mainly on a new principle; 1 = a new element joined to existing parts; 2 = mainly a new combination of existing technologies."
+      },
+      "basis": {
+        "kind": "framework",
+        "text": "Invention as recombination (Weitzman 1998; Arthur 2009). The levels ask the one thing sources can show, whether the working principle or only the arrangement of parts was new."
       }
     },
     "enablingConditions": {
@@ -254,7 +302,11 @@
           "skilled-labor-pool",
           "Enough workers with the needed skills."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Conditions that recur in histories of technology, coded only when a source states the dependence, so the list records the sources' claims and not a theory of the coder's."
+      }
     },
     "innovationDrivers": {
       "group": "breakthrough",
@@ -306,7 +358,11 @@
           "curiosity-play",
           "Developed for its own sake or as play."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "framework",
+        "text": "Demand-pull (Schmookler 1966), science-push, and induced innovation to save costly inputs (Hicks 1932; Allen 2009); the other values cover motives sources report that these accounts leave out."
+      }
     },
     "inventorBackground": {
       "group": "breakthrough",
@@ -347,7 +403,11 @@
           "official-military",
           "A government official or military officer acting in that role."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Separates practitioners, the formally trained, outsiders and researchers, the distinction at stake in debates over whether craft or science drove invention."
+      }
     },
     "userInnovation": {
       "group": "breakthrough",
@@ -365,7 +425,11 @@
           0,
           "Makers built it for others."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "framework",
+        "text": "User innovation as defined by von Hippel (1988)."
+      }
     },
     "fundingSource": {
       "group": "breakthrough",
@@ -416,7 +480,11 @@
           "mixed",
           "Two or more of these, none clearly dominant."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "The funders that appear across the archive's periods. Modern research statistics (the OECD Frascati Manual) were considered and not used, because they do not separate patrons, religious bodies and communities."
+      }
     },
     "knowledgeChannels": {
       "group": "breakthrough",
@@ -477,7 +545,11 @@
           "public-demonstration",
           "A lecture, show or demonstration of the effect."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "The institutions histories of technology treat as carriers of useful knowledge, coded only from channels a source names."
+      }
     },
     "continuedImprovement": {
       "group": "breakthrough",
@@ -505,6 +577,10 @@
       "codedUnder": {
         "version": "0.2.4",
         "wording": "0 = little; 1 = steady; 2 = large and sustained."
+      },
+      "basis": {
+        "kind": "framework",
+        "text": "Improvement after introduction is a defining trait of a general-purpose technology (Bresnahan and Trajtenberg 1995). A halving or doubling is the codebook's threshold for a large change."
       }
     },
     "pervasiveness": {
@@ -533,6 +609,10 @@
       "codedUnder": {
         "version": "0.2.4",
         "wording": "0 = one; 1 = several; 2 = many, across much of the economy or society."
+      },
+      "basis": {
+        "kind": "framework",
+        "text": "Use across the economy is a defining trait of a general-purpose technology (Bresnahan and Trajtenberg 1995). The ISIC sections serve as an outside yardstick for the top level."
       }
     },
     "spawnedInnovations": {
@@ -561,6 +641,10 @@
       "codedUnder": {
         "version": "0.2.4",
         "wording": "1 = some; 2 = many."
+      },
+      "basis": {
+        "kind": "framework",
+        "text": "Spawning further innovation is a defining trait of a general-purpose technology (Bresnahan and Trajtenberg 1995). Counts make the levels checkable."
       }
     },
     "adopterUnit": {
@@ -616,6 +700,10 @@
       "codedUnder": {
         "version": "0.2.4",
         "wording": "mixed if two kinds of unit each account for a large share."
+      },
+      "basis": {
+        "kind": "rationale",
+        "text": "Separates units whose adoption decisions differ in scale and motive; farms and professionals stay apart because many cases turn on them. National-accounts sectors were considered and not used, because they merge farms into households or firms."
       }
     },
     "novelty": {
@@ -639,7 +727,11 @@
           3,
           "Made possible a task that could not be done before."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Separates improvements, substitutes and new capabilities, the distinction innovation studies draw between incremental and radical change. The OECD Oslo Manual's degrees of novelty were considered and not used, because they measure novelty to a firm or market."
+      }
     },
     "infrastructureDependence": {
       "group": "technology",
@@ -670,6 +762,10 @@
       "codedUnder": {
         "version": "0.2.4",
         "wording": "Level 1 did not say whether a consumable from a specialist supplier counts."
+      },
+      "basis": {
+        "kind": "framework",
+        "text": "Ordered by how much of what the technology needs lies outside the adopter's control. The top level separates networks themselves, the large technical systems of Hughes (1983)."
       }
     },
     "adoptionCost": {
@@ -691,16 +787,20 @@
         ],
         [
           2,
-          "1 to 100 years of work."
+          "1 to 40 years of work."
         ],
         [
           3,
-          "More than 100 years of work."
+          "More than 40 years of work."
         ]
       ],
       "codedUnder": {
         "version": "0.2.4",
         "wording": "0 = trivial; 1 = within an ordinary household's means; 2 = needs a firm's or wealthy household's capital; 3 = needs public or large corporate finance."
+      },
+      "basis": {
+        "kind": "convention",
+        "text": "Prices are converted to days of unskilled labour, the convention economic historians use to compare prices across periods and places (Allen 2001; Nordhaus 1997). The band edges mark how far the cost exceeds one person's means: under a week's work fits within current earnings; up to a year's work needs one worker's savings or credit; up to a working lifetime (40 years) needs accumulated wealth; beyond that, no one person's lifetime earnings suffice."
       }
     },
     "trialability": {
@@ -728,6 +828,10 @@
       "codedUnder": {
         "version": "0.2.4",
         "wording": "0 = one adopter cannot try it without full commitment; 1 = trial is costly but possible; 2 = cheap to try and to give up."
+      },
+      "basis": {
+        "kind": "framework",
+        "text": "Rogers (2003) defines the attribute. No published scheme codes it from historical documents, so the levels tie it to what sources can report: whether the technology could be divided into a small trial and then given up."
       }
     },
     "networkEffects": {
@@ -749,6 +853,10 @@
       "codedUnder": {
         "version": "0.2.4",
         "wording": "1 if each user gained from more users adopting."
+      },
+      "basis": {
+        "kind": "framework",
+        "text": "Direct network effects (Katz and Shapiro 1985). Gains through cheaper supply are excluded, so the variable measures one thing."
       }
     },
     "standardRequired": {
@@ -766,7 +874,11 @@
           0,
           "No common standard was needed."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "framework",
+        "text": "Coordination on a common standard, a distinct problem in the economics of standards (David 1985; Farrell and Saloner 1985)."
+      }
     },
     "laborEffectType": {
       "group": "technology",
@@ -802,7 +914,11 @@
           "none",
           "It did not change paid or unpaid work."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "framework",
+        "text": "The task framework of Acemoglu and Restrepo (2019): displacing workers, complementing them, or creating new tasks. Skill is judged by whether the displaced work needed training in a trade."
+      }
     },
     "knowledgeBase": {
       "group": "technology",
@@ -829,6 +945,10 @@
       "codedUnder": {
         "version": "0.2.4",
         "wording": "0 = craft or trial and error; 1 = mixed; 2 = designed from explicit scientific theory."
+      },
+      "basis": {
+        "kind": "framework",
+        "text": "Orders the knowledge behind a design by how far it rests on explicit theory, after Mokyr's (2002) epistemic base. The middle level separates systematic experiment, which preceded theory in many cases."
       }
     },
     "relativeAdvantage": {
@@ -857,6 +977,10 @@
       "codedUnder": {
         "version": "0.2.4",
         "wording": "0 = doubtful; 1 = clear; 2 = overwhelming."
+      },
+      "basis": {
+        "kind": "framework",
+        "text": "Rogers (2003) defines the attribute. No published scheme codes it from historical documents, so the levels tie it to what sources can report: contemporaries' judgments and measured gains, with the codebook's halving-or-doubling threshold for the top level."
       }
     },
     "compatibility": {
@@ -885,6 +1009,10 @@
       "codedUnder": {
         "version": "0.2.4",
         "wording": "0 = poor; 1 = partial; 2 = good."
+      },
+      "basis": {
+        "kind": "framework",
+        "text": "Rogers (2003) defines the attribute. No published scheme codes it from historical documents, so the levels tie it to what sources can report: what adopters had to give up or change in order to use it."
       }
     },
     "complexity": {
@@ -913,6 +1041,10 @@
       "codedUnder": {
         "version": "0.2.4",
         "wording": "0 = simple; 1 = needs instruction; 2 = needs specialists."
+      },
+      "basis": {
+        "kind": "framework",
+        "text": "Rogers (2003) defines the attribute. No published scheme codes it from historical documents, so the levels tie it to what sources can report: how long it took to learn to operate it, which sources often state."
       }
     },
     "observability": {
@@ -937,7 +1069,11 @@
           2,
           "Seen by non-adopters without seeking it (in the street, in public use)."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "framework",
+        "text": "Rogers (2003) defines the attribute. No published scheme codes it from historical documents, so the levels tie it to what sources can report: whether non-adopters could see the benefit without seeking it out."
+      }
     },
     "originatorType": {
       "group": "origin",
@@ -978,81 +1114,110 @@
           "collective-unattributable",
           "No individual or body can be credited."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "The kinds of originator debated in histories of invention: individuals, firms, research institutions, states and religious bodies."
+      }
     },
     "originRegion": {
       "group": "origin",
       "type": "enum",
       "values": [
-        "western-europe",
-        "southern-europe",
-        "northern-central-europe",
-        "eastern-europe",
-        "middle-east-north-africa",
+        "northern-africa",
         "sub-saharan-africa",
-        "south-asia",
-        "east-asia",
-        "southeast-asia",
-        "north-america",
-        "latin-america",
-        "oceania"
+        "latin-america-caribbean",
+        "northern-america",
+        "central-asia",
+        "eastern-asia",
+        "south-eastern-asia",
+        "southern-asia",
+        "western-asia",
+        "eastern-europe",
+        "northern-europe",
+        "southern-europe",
+        "western-europe",
+        "australia-new-zealand",
+        "melanesia",
+        "micronesia",
+        "polynesia"
       ],
       "layer": "core",
       "label": "Region of origin",
-      "definition": "Region of the present-day territory where the first working version was made.",
+      "definition": "UN M49 subregion of the present-day country where the first working version was made. Blank if the possible countries fall in different subregions.",
       "levels": [
         [
-          "western-europe",
-          "United Kingdom, Ireland, France, Belgium, the Netherlands, Luxembourg, Switzerland."
-        ],
-        [
-          "southern-europe",
-          "Portugal, Spain, Italy, Malta, Greece, Cyprus, Albania and the former Yugoslav states."
-        ],
-        [
-          "northern-central-europe",
-          "Germany, Austria, Denmark, Norway, Sweden, Finland, Iceland, Poland, Czechia, Slovakia, Hungary."
-        ],
-        [
-          "eastern-europe",
-          "Russia, Ukraine, Belarus, Moldova, Romania, Bulgaria, Estonia, Latvia, Lithuania."
-        ],
-        [
-          "middle-east-north-africa",
-          "North Africa from Morocco to Egypt and Sudan; Turkey, Iran, Iraq, the Levant, the Arabian Peninsula and the Caucasus."
+          "northern-africa",
+          "Algeria, Egypt, Libya, Morocco, Sudan, Tunisia, Western Sahara."
         ],
         [
           "sub-saharan-africa",
           "Africa south of the Sahara."
         ],
         [
-          "south-asia",
-          "India, Pakistan, Bangladesh, Sri Lanka, Nepal, Bhutan, the Maldives, Afghanistan."
-        ],
-        [
-          "east-asia",
-          "China, Japan, North and South Korea, Mongolia, Taiwan."
-        ],
-        [
-          "southeast-asia",
-          "Myanmar, Thailand, Laos, Cambodia, Vietnam, Malaysia, Singapore, Indonesia, the Philippines, Brunei, Timor-Leste."
-        ],
-        [
-          "north-america",
-          "United States, Canada."
-        ],
-        [
-          "latin-america",
+          "latin-america-caribbean",
           "Mexico, Central America, the Caribbean, South America."
         ],
         [
-          "oceania",
-          "Australia, New Zealand and the Pacific islands."
+          "northern-america",
+          "United States, Canada, Bermuda, Greenland, Saint Pierre and Miquelon."
+        ],
+        [
+          "central-asia",
+          "Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan."
+        ],
+        [
+          "eastern-asia",
+          "China, Japan, Mongolia, North Korea, South Korea, and Hong Kong and Macao."
+        ],
+        [
+          "south-eastern-asia",
+          "Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand, Timor-Leste, Vietnam."
+        ],
+        [
+          "southern-asia",
+          "Afghanistan, Bangladesh, Bhutan, India, Iran, the Maldives, Nepal, Pakistan, Sri Lanka."
+        ],
+        [
+          "western-asia",
+          "Turkey, the Caucasus, Cyprus, Iraq, the Levant and the Arabian Peninsula."
+        ],
+        [
+          "eastern-europe",
+          "Belarus, Bulgaria, Czechia, Hungary, Moldova, Poland, Romania, Russia, Slovakia, Ukraine."
+        ],
+        [
+          "northern-europe",
+          "United Kingdom, Ireland, the Nordic countries and the Baltic states."
+        ],
+        [
+          "southern-europe",
+          "Portugal, Spain, Andorra, Italy, Malta, San Marino, the Vatican, Greece, Albania, and the former Yugoslav states."
+        ],
+        [
+          "western-europe",
+          "Austria, Belgium, France, Germany, Liechtenstein, Luxembourg, Monaco, the Netherlands, Switzerland."
+        ],
+        [
+          "australia-new-zealand",
+          "Australia, New Zealand."
+        ],
+        [
+          "melanesia",
+          "Fiji, Papua New Guinea, the Solomon Islands, Vanuatu, New Caledonia."
+        ],
+        [
+          "micronesia",
+          "Kiribati, the Marshall Islands, the Federated States of Micronesia, Nauru, Palau, Guam."
+        ],
+        [
+          "polynesia",
+          "Samoa, Tonga, Tuvalu, French Polynesia and the other Polynesian islands."
         ]
       ],
-      "codedUnder": {
-        "version": "0.2.4",
-        "wording": "Region where the first working version was made, with no list of countries."
+      "basis": {
+        "kind": "convention",
+        "text": "The subregions of the UN Statistics Division's standard geographic grouping (M49), applied to the present-day country of origin."
       }
     },
     "regimeAtOrigin": {
@@ -1114,7 +1279,11 @@
           "other",
           "A known form that fits none of these."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Combines who ruled (one ruler, a council, elected officials, a party) with the polity's scale and independence (city-state, empire, colony). V-Dem's Regimes of the World was considered and not used: it begins in 1789 and grades degrees of democracy, which does not separate most pre-modern governments."
+      }
     },
     "statePromotionAtOrigin": {
       "group": "origin",
@@ -1131,7 +1300,11 @@
           0,
           "A source describes the origin and reports no such support."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Records state help beyond the ordinary legal framework; an ordinary patent, open to anyone, is recorded under legal protection."
+      }
     },
     "legalProtection": {
       "group": "origin",
@@ -1162,7 +1335,11 @@
           "secrecy",
           "Trade secrecy."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "The forms of protection open to originators across the periods covered."
+      }
     },
     "arrivalMode": {
       "group": "origin",
@@ -1203,7 +1380,11 @@
           "conquest-colonial",
           "Conquest or colonial rule."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "framework",
+        "text": "Close to the channels of international technology diffusion in economics (Keller 2004): trade, migration, licensing and imitation, with conquest added because many cases are pre-modern."
+      }
     },
     "transferMode": {
       "group": "origin",
@@ -1249,7 +1430,11 @@
           "did-not-spread",
           "It did not leave the case's countries within the case period."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "framework",
+        "text": "As for how it arrived (Keller 2004), with a value for technologies that did not spread."
+      }
     },
     "transitionPathway": {
       "group": "transition",
@@ -1281,7 +1466,11 @@
           "de-alignment-re-alignment",
           "The existing system broke down first, rivals competed, and one won."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "framework",
+        "text": "The transition pathways of Geels and Schot (2007), as they define them."
+      }
     },
     "landscapePressures": {
       "group": "transition",
@@ -1333,7 +1522,11 @@
           "disaster",
           "A fire, flood or earthquake, here or elsewhere."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "framework",
+        "text": "Landscape pressures in the multi-level perspective (Geels 2002): events outside the sector that it cannot influence."
+      }
     },
     "cpcClasses": {
       "group": "classification",
@@ -1342,7 +1535,11 @@
       "layer": "B",
       "framework": "Cooperative Patent Classification, subclass",
       "label": "Patent classes",
-      "definition": "Cooperative Patent Classification subclasses that describe the technology, looked up in the official schedule, most important first."
+      "definition": "Cooperative Patent Classification subclasses that describe the technology, looked up in the official schedule, most important first.",
+      "basis": {
+        "kind": "convention",
+        "text": "Cooperative Patent Classification, the patent schedule of the US and European patent offices."
+      }
     },
     "isicAdopting": {
       "group": "classification",
@@ -1351,7 +1548,11 @@
       "layer": "B",
       "framework": "ISIC Rev. 4 division",
       "label": "Industries that adopted it",
-      "definition": "ISIC Rev. 4 divisions (two digits) of the industries whose firms used it as part of their activity. Blank, with a note, if only households adopted it."
+      "definition": "ISIC Rev. 4 divisions (two digits) of the industries whose firms used it as part of their activity. Blank, with a note, if only households adopted it.",
+      "basis": {
+        "kind": "convention",
+        "text": "UN International Standard Industrial Classification, Revision 4."
+      }
     },
     "isicDisplaced": {
       "group": "classification",
@@ -1360,7 +1561,11 @@
       "layer": "B",
       "framework": "ISIC Rev. 4 division",
       "label": "Industries it displaced",
-      "definition": "ISIC Rev. 4 divisions of the industries it displaced."
+      "definition": "ISIC Rev. 4 divisions of the industries it displaced.",
+      "basis": {
+        "kind": "convention",
+        "text": "UN International Standard Industrial Classification, Revision 4."
+      }
     },
     "hiscoDisplaced": {
       "group": "classification",
@@ -1369,7 +1574,11 @@
       "layer": "B",
       "framework": "HISCO unit group",
       "label": "Occupations it displaced",
-      "definition": "HISCO unit groups (three digits) of the occupations it displaced or deskilled."
+      "definition": "HISCO unit groups (three digits) of the occupations it displaced or deskilled.",
+      "basis": {
+        "kind": "convention",
+        "text": "Historical International Standard Classification of Occupations (van Leeuwen, Maas and Miles 2002)."
+      }
     },
     "hiscoCreated": {
       "group": "classification",
@@ -1378,7 +1587,11 @@
       "layer": "B",
       "framework": "HISCO unit group",
       "label": "Occupations it created",
-      "definition": "HISCO unit groups of the occupations it created or greatly enlarged."
+      "definition": "HISCO unit groups of the occupations it created or greatly enlarged.",
+      "basis": {
+        "kind": "convention",
+        "text": "Historical International Standard Classification of Occupations (van Leeuwen, Maas and Miles 2002)."
+      }
     },
     "wikidataTechnology": {
       "group": "classification",
@@ -1387,7 +1600,11 @@
       "layer": "B",
       "framework": "Wikidata item",
       "label": "Wikidata item",
-      "definition": "Wikidata item ID of the technology, checked against the item's label."
+      "definition": "Wikidata item ID of the technology, checked against the item's label.",
+      "basis": {
+        "kind": "convention",
+        "text": "Wikidata item identifiers, which link the case to other datasets."
+      }
     },
     "countryOfOrigin": {
       "group": "classification",
@@ -1396,7 +1613,11 @@
       "layer": "B",
       "framework": "ISO 3166-1 alpha-3, present-day territory",
       "label": "Country of origin",
-      "definition": "ISO 3166-1 alpha-3 code of the present-day country where the first working version was made."
+      "definition": "ISO 3166-1 alpha-3 code of the present-day country where the first working version was made.",
+      "basis": {
+        "kind": "convention",
+        "text": "ISO 3166-1 alpha-3 country codes, applied to present-day territory."
+      }
     },
     "countryOfCase": {
       "group": "classification",
@@ -1405,7 +1626,11 @@
       "layer": "B",
       "framework": "ISO 3166-1 alpha-3, present-day territory",
       "label": "Countries of the case",
-      "definition": "ISO 3166-1 alpha-3 codes of the present-day countries the case's place covers."
+      "definition": "ISO 3166-1 alpha-3 codes of the present-day countries the case's place covers.",
+      "basis": {
+        "kind": "convention",
+        "text": "ISO 3166-1 alpha-3 country codes, applied to present-day territory."
+      }
     },
     "oppositionPresent": {
       "group": "opposition",
@@ -1422,7 +1647,11 @@
           0,
           "Sources describe how it was received and report no objection."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Requires an objection recorded at the time (rule 18), so opposition is never inferred from who stood to lose."
+      }
     },
     "oppositionIntensity": {
       "group": "opposition",
@@ -1453,7 +1682,11 @@
           4,
           "Physical violence or destruction of machines."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "An escalation ladder ordered by what each step demands of opponents and how much coercion it involves: words, then organization, then the force of law, then physical force."
+      }
     },
     "opponents": {
       "group": "opposition",
@@ -1529,7 +1762,11 @@
           "foreign-rivals",
           "Foreign governments or producers."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Groups as sources name them, kept apart where histories of resistance to technology find different interests (Mokyr 1990; Bauer 1995)."
+      }
     },
     "oppositionGrounds": {
       "group": "opposition",
@@ -1580,7 +1817,11 @@
           "environmental-harm",
           "Harm to wildlife or ecosystems."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "The reasons opponents gave, coded from their own words and not from interests a historian infers."
+      }
     },
     "oppositionOutcome": {
       "group": "opposition",
@@ -1616,7 +1857,11 @@
           "blocked",
           "Stopped its use in the case's setting within the case period."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Ordered by how much the opposition changed. The ten-year rule separates a lasting legal limit from a short-lived one."
+      }
     },
     "oppositionVindicated": {
       "group": "opposition",
@@ -1639,7 +1884,11 @@
           2,
           "Most of the named harms happened as predicted."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Records whether the named harms happened by the sources' account, with 'some' and 'most' as the thresholds."
+      }
     },
     "oppositionForms": {
       "group": "opposition",
@@ -1696,7 +1945,11 @@
           "violence-against-persons",
           "Violence against people."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "framework",
+        "text": "Repertoires of contention (Tilly) and the protest categories of the CAMEO event codes."
+      }
     },
     "moralFoundations": {
       "group": "opposition",
@@ -1738,7 +1991,11 @@
           "liberty",
           "Domination or coercion."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "framework",
+        "text": "Moral foundations theory (Graham, Haidt and Nosek 2009), as its authors define the foundations."
+      }
     },
     "advocates": {
       "group": "opposition",
@@ -1809,7 +2066,11 @@
           "social-movements",
           "Organized campaign groups."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Mirrors the opponent groups, so support and opposition can be compared group by group."
+      }
     },
     "stateStanceAtTakeOff": {
       "group": "state",
@@ -1840,7 +2101,11 @@
           2,
           "Actively promoted: funding, a mandate or state construction."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "A five-point scale from ban to active promotion. The window from take-off to acceleration captures the stance while the outcome was still open."
+      }
     },
     "militaryRole": {
       "group": "state",
@@ -1866,7 +2131,11 @@
           "none",
           "A source describes who used it and the armed forces were not a main adopter."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Separates technologies made for war from those armies adopted, and both from technologies armies did not take up."
+      }
     },
     "stateStandardSetting": {
       "group": "state",
@@ -1883,7 +2152,11 @@
           0,
           "A source describes state action toward it and reports no such standard."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "One kind of state action that sources report directly."
+      }
     },
     "publicProvision": {
       "group": "state",
@@ -1900,7 +2173,11 @@
           0,
           "A source describes state action toward it and reports no public provision."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "One kind of state action that sources report directly."
+      }
     },
     "stateInstruments": {
       "group": "state",
@@ -1932,7 +2209,11 @@
           "organization",
           "A public body built or ran it."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "framework",
+        "text": "The NATO scheme of government tools (Hood 1983): nodality (information), authority, treasure and organization."
+      }
     },
     "technologySpecificLaw": {
       "group": "state",
@@ -1949,7 +2230,11 @@
           0,
           "A source describes state action toward it and reports no such law."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "One kind of state action that sources report directly."
+      }
     },
     "taxedOrLicensed": {
       "group": "state",
@@ -1966,7 +2251,11 @@
           0,
           "A source describes state action toward it and reports neither."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "One kind of state action that sources report directly."
+      }
     },
     "displacedTechnology": {
       "group": "diffusion",
@@ -1983,7 +2272,11 @@
           0,
           "A source describes the practice before take-off, and nothing was replaced."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Records substitution only where a source names what was replaced."
+      }
     },
     "incumbentPersisted": {
       "group": "diffusion",
@@ -2000,14 +2293,22 @@
           0,
           "It fell out of common use within 25 years."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Twenty-five years, about a generation, separates lasting coexistence from a short overlap."
+      }
     },
     "crossBorderLagYears": {
       "group": "diffusion",
       "type": "integer",
       "layer": "core",
       "label": "Years to first use abroad",
-      "definition": "Years from first use to the first documented use in a country outside the case's countries."
+      "definition": "Years from first use to the first documented use in a country outside the case's countries.",
+      "basis": {
+        "kind": "framework",
+        "text": "A cross-country adoption lag in the sense of Comin and Hobijn (2010), measured from first use in the case's country."
+      }
     },
     "reversal": {
       "group": "diffusion",
@@ -2028,6 +2329,10 @@
       "codedUnder": {
         "version": "0.2.4",
         "wording": "1 if adoption was later largely abandoned or banned."
+      },
+      "basis": {
+        "kind": "rationale",
+        "text": "A majority threshold (most users stopped) separates abandonment from decline."
       }
     },
     "effectIncumbentEmployment": {
@@ -2059,7 +2364,11 @@
           2,
           "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Effects are recorded as the case's sources report them. A halving or doubling is the codebook's threshold for a large change because sources state it directly and it does not depend on the coder's sense of scale; a source calling the change large also counts."
+      }
     },
     "effectWages": {
       "group": "effects-economic",
@@ -2090,7 +2399,11 @@
           2,
           "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Effects are recorded as the case's sources report them. A halving or doubling is the codebook's threshold for a large change because sources state it directly and it does not depend on the coder's sense of scale; a source calling the change large also counts."
+      }
     },
     "effectConsumerAccess": {
       "group": "effects-economic",
@@ -2121,7 +2434,11 @@
           2,
           "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Effects are recorded as the case's sources report them. A halving or doubling is the codebook's threshold for a large change because sources state it directly and it does not depend on the coder's sense of scale; a source calling the change large also counts."
+      }
     },
     "effectInequality": {
       "group": "effects-economic",
@@ -2152,7 +2469,11 @@
           2,
           "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Effects are recorded as the case's sources report them. A halving or doubling is the codebook's threshold for a large change because sources state it directly and it does not depend on the coder's sense of scale; a source calling the change large also counts."
+      }
     },
     "gainsDistribution": {
       "group": "effects-economic",
@@ -2179,6 +2500,10 @@
       "codedUnder": {
         "version": "0.2.4",
         "wording": "0 = gains went mainly to a few owners; 1 = mixed; 2 = spread widely."
+      },
+      "basis": {
+        "kind": "rationale",
+        "text": "Records whom the sources say the gains reached, without assuming the gainers were owners."
       }
     },
     "effectProductivity": {
@@ -2210,7 +2535,11 @@
           2,
           "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Effects are recorded as the case's sources report them. A halving or doubling is the codebook's threshold for a large change because sources state it directly and it does not depend on the coder's sense of scale; a source calling the change large also counts."
+      }
     },
     "effectPrices": {
       "group": "effects-economic",
@@ -2241,7 +2570,11 @@
           2,
           "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Effects are recorded as the case's sources report them. A halving or doubling is the codebook's threshold for a large change because sources state it directly and it does not depend on the coder's sense of scale; a source calling the change large also counts."
+      }
     },
     "effectMarketConcentration": {
       "group": "effects-economic",
@@ -2272,7 +2605,11 @@
           2,
           "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Effects are recorded as the case's sources report them. A halving or doubling is the codebook's threshold for a large change because sources state it directly and it does not depend on the coder's sense of scale; a source calling the change large also counts."
+      }
     },
     "effectNewIndustries": {
       "group": "effects-economic",
@@ -2299,6 +2636,10 @@
       "codedUnder": {
         "version": "0.2.4",
         "wording": "2 = a large new sector."
+      },
+      "basis": {
+        "kind": "rationale",
+        "text": "National scale, judged by output, employment or number of firms, separates a new industry from new trades."
       }
     },
     "effectStateCapacity": {
@@ -2330,7 +2671,11 @@
           2,
           "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Effects are recorded as the case's sources report them. A halving or doubling is the codebook's threshold for a large change because sources state it directly and it does not depend on the coder's sense of scale; a source calling the change large also counts."
+      }
     },
     "effectPowerCentralization": {
       "group": "effects-political",
@@ -2361,7 +2706,11 @@
           2,
           "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Effects are recorded as the case's sources report them. A halving or doubling is the codebook's threshold for a large change because sources state it directly and it does not depend on the coder's sense of scale; a source calling the change large also counts."
+      }
     },
     "effectPoliticalParticipation": {
       "group": "effects-political",
@@ -2392,7 +2741,11 @@
           2,
           "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Effects are recorded as the case's sources report them. A halving or doubling is the codebook's threshold for a large change because sources state it directly and it does not depend on the coder's sense of scale; a source calling the change large also counts."
+      }
     },
     "newPoliticalActors": {
       "group": "effects-political",
@@ -2409,7 +2762,11 @@
           0,
           "A source describes the politics around it and reports no such group."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Counts organized groups that acted politically, the form in which a technology's interests enter politics."
+      }
     },
     "effectHealth": {
       "group": "effects-social",
@@ -2440,7 +2797,11 @@
           2,
           "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Effects are recorded as the case's sources report them. A halving or doubling is the codebook's threshold for a large change because sources state it directly and it does not depend on the coder's sense of scale; a source calling the change large also counts."
+      }
     },
     "effectEnvironment": {
       "group": "effects-social",
@@ -2471,7 +2832,11 @@
           2,
           "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Effects are recorded as the case's sources report them. A halving or doubling is the codebook's threshold for a large change because sources state it directly and it does not depend on the coder's sense of scale; a source calling the change large also counts."
+      }
     },
     "effectUrbanization": {
       "group": "effects-social",
@@ -2502,7 +2867,11 @@
           2,
           "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Effects are recorded as the case's sources report them. A halving or doubling is the codebook's threshold for a large change because sources state it directly and it does not depend on the coder's sense of scale; a source calling the change large also counts."
+      }
     },
     "effectGenderRoles": {
       "group": "effects-social",
@@ -2533,7 +2902,11 @@
           2,
           "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Effects are recorded as the case's sources report them. A halving or doubling is the codebook's threshold for a large change because sources state it directly and it does not depend on the coder's sense of scale; a source calling the change large also counts."
+      }
     },
     "effectSocialMobility": {
       "group": "effects-social",
@@ -2564,7 +2937,11 @@
           2,
           "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Effects are recorded as the case's sources report them. A halving or doubling is the codebook's threshold for a large change because sources state it directly and it does not depend on the coder's sense of scale; a source calling the change large also counts."
+      }
     },
     "effectLaborConditions": {
       "group": "effects-social",
@@ -2595,7 +2972,11 @@
           2,
           "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Effects are recorded as the case's sources report them. A halving or doubling is the codebook's threshold for a large change because sources state it directly and it does not depend on the coder's sense of scale; a source calling the change large also counts."
+      }
     },
     "effectEducationLiteracy": {
       "group": "effects-social",
@@ -2626,7 +3007,11 @@
           2,
           "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Effects are recorded as the case's sources report them. A halving or doubling is the codebook's threshold for a large change because sources state it directly and it does not depend on the coder's sense of scale; a source calling the change large also counts."
+      }
     },
     "effectInformationAccess": {
       "group": "effects-cultural",
@@ -2657,7 +3042,11 @@
           2,
           "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Effects are recorded as the case's sources report them. A halving or doubling is the codebook's threshold for a large change because sources state it directly and it does not depend on the coder's sense of scale; a source calling the change large also counts."
+      }
     },
     "effectTraditionalAuthority": {
       "group": "effects-cultural",
@@ -2688,7 +3077,11 @@
           2,
           "Large increase: a source calls the increase large, reports at least a doubling, or ties it to new settlements or a whole new activity."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Effects are recorded as the case's sources report them. A halving or doubling is the codebook's threshold for a large change because sources state it directly and it does not depend on the coder's sense of scale; a source calling the change large also counts."
+      }
     },
     "culturalDomains": {
       "group": "effects-cultural",
@@ -2744,7 +3137,11 @@
           "everyday-habits",
           "Everyday habits."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Areas of culture as sources describe change in them, coded only when a source ties the change to the technology."
+      }
     },
     "culturalHomogenization": {
       "group": "effects-cultural",
@@ -2775,7 +3172,11 @@
           2,
           "Large convergence (standard time, a national language)."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "rationale",
+        "text": "Effects are recorded as the case's sources report them. A halving or doubling is the codebook's threshold for a large change because sources state it directly and it does not depend on the coder's sense of scale; a source calling the change large also counts."
+      }
     },
     "unforeseenConsequence": {
       "group": "effects-general",
@@ -2792,7 +3193,11 @@
           0,
           "Sources discuss what was foreseen, and the major effects were predicted."
         ]
-      ]
+      ],
+      "basis": {
+        "kind": "framework",
+        "text": "Unanticipated consequences as defined by Merton (1936). It requires a record of what contemporaries expected, so hindsight alone does not count."
+      }
     }
   },
   "groups": [

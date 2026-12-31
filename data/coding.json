@@ -251,13 +251,13 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "east-asia",
+        "value": "eastern-asia",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "Jiahu, Henan Province, China.",
-        "agreement": "A=B"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of CHN. Previously east-asia.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "other",
@@ -1100,13 +1100,13 @@
         "agreement": "revised-0.2.4"
       },
       "originRegion": {
-        "value": "north-america",
+        "value": "northern-america",
         "confidence": "high",
         "sources": [
           3
         ],
-        "note": "Revised under v0.2.4 (rule 8): Hartford, Connecticut, where Wells's first extraction took place [3]. Value unchanged; previously Jefferson, Georgia (Long).",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of USA. Previously north-america.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "republic-representative",
@@ -2578,13 +2578,14 @@
         "note": "Ami Argand, an individual, designed and patented the lamp."
       },
       "originRegion": {
-        "value": "western-europe",
-        "confidence": "medium",
+        "value": null,
+        "confidence": null,
         "sources": [
           1,
           2
         ],
-        "note": "The places a case source ties to the first lamps, Paris (Jefferson: 'lately invented here') and London (Argand's Soho address on the 1784 patent), are both in western Europe. Wikipedia 'Argand lamp' and 'Aimé Argand' (opened) do not say where he built the first lamp."
+        "note": "Revised under v0.2.5 (originRegion row): Sources tie the first lamps to Paris (France, M49 Western Europe) and London (United Kingdom, M49 Northern Europe); the subregion is therefore unknown. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": null,
@@ -3376,13 +3377,14 @@
         "note": "John Bennet Lawes, a private landowner working on his own estate, held the patent."
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "high",
         "sources": [
           4,
           5
         ],
-        "note": "Lawes's patent and Deptford factory were in England (Rothamsted, Harpenden; London)."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -4211,12 +4213,13 @@
         "note": "Every candidate the sources name for the first instrument (Hipparchus, Ptolemy, Theon of Alexandria) was a Greek astronomer; who built it is disputed."
       },
       "originRegion": {
-        "value": "middle-east-north-africa",
+        "value": "northern-africa",
         "confidence": "low",
         "sources": [
           3
         ],
-        "note": "Theon of Alexandria's treatise documents the version coded; English Wikipedia 'Theon of Alexandria' (opened) says he lived in Alexandria, Egypt, c. 335-405."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of EGY. Previously middle-east-north-africa.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "multiethnic-empire",
@@ -5086,12 +5089,13 @@
         "note": "Babbage built the 1822 model himself before any government grant."
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "London; English Wikipedia 'Western Europe' (opened) places the British Isles in the northern part of Western Europe."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -5753,8 +5757,8 @@
           1,
           2
         ],
-        "note": "Lake Nemi, about 30 km south of Rome; the English Wikipedia article 'Nemi ships' (opened) places it in Lazio, Italy. [B: Lake Nemi, about 30 km south of Rome in Lazio, Italy (Wikipedia 'Nemi ships', opened); Wikipedia 'Southern Europe' (opened): 'The United Nations geoscheme includes Italy as a whole in Southern Europe.']",
-        "agreement": "A=B"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of ITA. Previously southern-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "multiethnic-empire",
@@ -6483,12 +6487,13 @@
         "note": "Joseph F. Glidden, a DeKalb farmer, working alone with a farm hand."
       },
       "originRegion": {
-        "value": "north-america",
+        "value": "northern-america",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "DeKalb, Illinois (patent); English Wikipedia 'Joseph Glidden' places him in DeKalb, Illinois, USA, and 'United States' says the country is primarily located in North America."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of USA. Previously north-america.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "republic-representative",
@@ -7374,12 +7379,13 @@
         "note": "Takaki devised the ration as vice-director and then director of the Naval Medical Bureau, inside the navy."
       },
       "originRegion": {
-        "value": "east-asia",
+        "value": "eastern-asia",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "Tokyo, Japan."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of JPN. Previously east-asia.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "absolute-monarchy",
@@ -8184,13 +8190,14 @@
         "note": "Henry Bessemer, a private inventor working at his own London works."
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "medium",
         "sources": [
           1,
           2
         ],
-        "note": "London, England; the English Wikipedia article 'Western Europe' (opened) lists the United Kingdom in Western Europe under the CIA and EuroVoc schemes."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -9022,13 +9029,13 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "Guy's Hospital, London [1]; English Wikipedia, 'United Kingdom of Great Britain and Ireland' (opened), places the state in northwestern Europe. [B: London, England; English Wikipedia 'United Kingdom of Great Britain and Ireland' (opened) describes the state as in Northwestern Europe.]",
-        "agreement": "A=B"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -9731,7 +9738,8 @@
         "sources": [
           2
         ],
-        "note": "Paris, France; Wikipedia 'Western Europe' (opened) lists France in Western Europe in the UN geoscheme."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of FRA. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -10417,13 +10425,13 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "south-asia",
+        "value": "southern-asia",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "Mohenjo-daro, Indus Valley (Sindh, Pakistan). [B: Mohenjo-daro is in the Indus valley of present-day Sindh, Pakistan (Kenoyer 2008, Encyclopedia of Archaeology).]",
-        "agreement": "A=B"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of PAK. Previously south-asia.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "city-state-oligarchy",
@@ -11231,13 +11239,13 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "middle-east-north-africa",
+        "value": "western-asia",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "Southern Mesopotamia, present-day Iraq.",
-        "agreement": "A=B"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of IRQ. Previously middle-east-north-africa.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": null,
@@ -12059,13 +12067,13 @@
         "agreement": "revised-0.2.4"
       },
       "originRegion": {
-        "value": "latin-america",
+        "value": "latin-america-caribbean",
         "confidence": "low",
         "sources": [
           1
         ],
-        "note": "Revised under v0.2.4 (rule 6): Puerto Rico [1] is a 'U.S. territory in the Caribbean' (English Wikipedia, 'Puerto Rico', opened). Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of PRI. Previously latin-america.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "colonial-administration",
@@ -12833,13 +12841,13 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "east-asia",
+        "value": "eastern-asia",
         "confidence": "low",
         "sources": [
           2
         ],
-        "note": "Qufu, Shandong, China (source 2); English Wikipedia 'Lu (state)' (opened) places Qufu as the capital of the Zhou-era state of Lu. [B: Oldest trigger excavated at Qufu, Shandong, China (source 2); Wikipedia 'Lu (state)' (opened) places Qufu in eastern China as Lu's capital.]",
-        "agreement": "A=B"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of CHN. Previously east-asia.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "other",
@@ -13632,13 +13640,13 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "east-asia",
+        "value": "eastern-asia",
         "confidence": "high",
         "sources": [
           3
         ],
-        "note": "Song China (standard reference: English Wikipedia, 'Song dynasty', opened: 'an imperial dynasty of China that ruled from 960 to 1279'). [B: Song China (source 3); English Wikipedia 'East Asia' (opened) lists China in East Asia.]",
-        "agreement": "A=B"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of CHN. Previously east-asia.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "absolute-monarchy",
@@ -14453,13 +14461,13 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "east-asia",
+        "value": "eastern-asia",
         "confidence": "low",
         "sources": [
           1
         ],
-        "note": "Earliest finds are in China (Changsha, Nanjing, Liaoning, Anyang); English Wikipedia 'Jin dynasty (266–420)' places Jiankang (Nanjing) as Eastern Jin capital in China. [B: The Nanjing (Jiankang) figurine and the fourth-century finds among China's northern neighbours lie in China; Wikipedia 'Jin dynasty (266-420)' (opened) places the Eastern Jin capital at Jiankang, modern Nanjing.]",
-        "agreement": "A=B"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of CHN. Previously east-asia.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "absolute-monarchy",
@@ -15175,7 +15183,8 @@
         "sources": [
           2
         ],
-        "note": "Source 2 places the self-rolled cigarette in the kingdom of Seville; English Wikipedia 'Southern Europe' (opened) places Spain in its Southwest Europe subregion. Low because the origin is undocumented."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of ESP. Previously southern-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "absolute-monarchy",
@@ -15999,14 +16008,14 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "high",
         "sources": [
           1,
           2
         ],
-        "note": "Young 'of Manchester, England'; English Wikipedia 'United Kingdom of Great Britain and Ireland' (opened) places the state in north-western Europe. [B: Manchester, England; English Wikipedia 'United Kingdom of Great Britain and Ireland' (opened) describes the state as a sovereign state in Northwestern Europe.]",
-        "agreement": "A=B"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -16895,13 +16904,14 @@
         "note": "Darby made the first working version at the Coalbrookdale ironworks he ran with partners."
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "high",
         "sources": [
           1,
           2
         ],
-        "note": "Coalbrookdale, Shropshire, England; the English Wikipedia article 'Kingdom of Great Britain' (opened) describes the state as 'a sovereign state in Western Europe from 1707 to the end of 1800'."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -18266,7 +18276,8 @@
         "sources": [
           3
         ],
-        "note": "Padua, Italy (University of Padua record); English Wikipedia 'Padua' opened."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of ITA. Previously southern-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "city-state-oligarchy",
@@ -18955,13 +18966,13 @@
         "note": "Faber credits L. C. Nielsen personally; Burmeister & Wain bought the patent in 1881."
       },
       "originRegion": {
-        "value": "northern-central-europe",
+        "value": "northern-europe",
         "confidence": "high",
         "sources": [
           2
         ],
-        "note": "Revised under v0.2.4 (rule 6): Copenhagen, Denmark [2]; Denmark 'is a Nordic country in Northern Europe' (English Wikipedia, 'Denmark', opened). Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of DNK. Previously northern-central-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -19776,13 +19787,13 @@
         "agreement": "revised-0.2.3"
       },
       "originRegion": {
-        "value": "middle-east-north-africa",
+        "value": "western-asia",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "Revised under v0.2.4 (rule 6): Uruk [1] lies 'in Muthanna Governorate, Iraq', in southern Mesopotamia (English Wikipedia, 'Uruk', opened). Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of IRQ. Previously middle-east-north-africa.",
+        "agreement": "revised-0.2.5"
       },
       "statePromotionAtOrigin": {
         "value": null,
@@ -20550,12 +20561,13 @@
         "note": "Eli Whitney, a private individual, built the first working gin with Miller's money."
       },
       "originRegion": {
-        "value": "north-america",
+        "value": "northern-america",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "Mulberry Grove, near Savannah, Georgia; English Wikipedia 'Georgia (U.S. state)' places Georgia in the Southeastern United States and 'United States' calls it 'a country primarily located in North America'."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of USA. Previously north-america.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "republic-representative",
@@ -21282,14 +21294,14 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "high",
         "sources": [
           1,
           2
         ],
-        "note": "Revised under v0.2.4 (rule 6): Kelston, Somerset, England [1][2]; the Kingdom of England was 'a sovereign state on the island of Great Britain' (English Wikipedia, 'Kingdom of England', opened), and the United Kingdom, of which England is part, is 'an island country in Northwestern Europe' (English Wikipedia, 'United Kingdom', opened), coded western-europe as for other British cases. Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "absolute-monarchy",
@@ -22133,13 +22145,14 @@
         "note": "John Kay of Bury, individual patentee."
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "high",
         "sources": [
           1,
           2
         ],
-        "note": "Bury, Lancashire, England. English Wikipedia, 'Western Europe' (opened): the CIA and EuroVoc classifications place the United Kingdom in Western Europe."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -23666,8 +23679,8 @@
           1,
           6
         ],
-        "note": "Essonnes, France (English Wikipedia article 'French Directory', opened, for the French First Republic's government at the time); France is western Europe. [B: Essonnes, France (English Wikipedia, 'French Directory', consulted for the regime; France is western Europe).]",
-        "agreement": "A=B"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of FRA. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "republic-representative",
@@ -24588,12 +24601,13 @@
         "note": "Svend Foyn developed the system with the help of the priest Esmark; no firm or state body is named as developer."
       },
       "originRegion": {
-        "value": "northern-central-europe",
+        "value": "northern-europe",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "Tønsberg/Finnmark, Norway; Scandinavia per English Wikipedia 'Union between Sweden and Norway' (opened), matching the archive's coding of Denmark."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of NOR. Previously northern-central-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -25367,12 +25381,13 @@
         "note": "Franklin designed it himself and gave the model to Grace."
       },
       "originRegion": {
-        "value": "north-america",
+        "value": "northern-america",
         "confidence": "high",
         "sources": [
           2
         ],
-        "note": "Philadelphia, Province of Pennsylvania (English Wikipedia, 'Province of Pennsylvania', opened)."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of USA. Previously north-america.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "colonial-administration",
@@ -26175,12 +26190,13 @@
         "note": "Richard Gatling, a private inventor in Indianapolis."
       },
       "originRegion": {
-        "value": "north-america",
+        "value": "northern-america",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "Indianapolis, Indiana, United States (patent); English Wikipedia 'Indiana in the American Civil War' (opened) places Indiana in the U.S. Midwest."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of USA. Previously north-america.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "republic-representative",
@@ -26999,13 +27015,13 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "northern-central-europe",
+        "value": "western-europe",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "Revised under v0.2.4 (rule 6): Vienna [1], capital of Austria, 'a landlocked country in Central Europe' (English Wikipedia, 'Austria' and 'Vienna', opened). Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of AUT. Previously northern-central-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "multiethnic-empire",
@@ -27761,13 +27777,13 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "middle-east-north-africa",
+        "value": "western-asia",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "Revised under v0.2.4 (rule 6): Dhra', near the Dead Sea in Jordan [1], is a Pre-Pottery Neolithic A site; English Wikipedia, 'Pre-Pottery Neolithic A' (opened) places PPNA remains 'in the Levantine and Upper Mesopotamian region of the Fertile Crescent' and names Dhra'. Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of JOR. Previously middle-east-north-africa.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "other",
@@ -28515,7 +28531,8 @@
         "sources": [
           1
         ],
-        "note": "Syracuse, Sicily (Diodorus); Sicily in southern Europe, per the English Wikipedia article 'Dionysius I of Syracuse' (opened), which places Dionysius's rule in Sicily and southern Italy."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of ITA. Previously southern-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "city-state-monarchy",
@@ -29339,8 +29356,8 @@
           1,
           4
         ],
-        "note": "The commission worked in Rome and the bull was signed at Mondragone near Frascati; the English Wikipedia article 'Papal States' (opened) places the states on the Italian Peninsula, covering most of modern Lazio, including Rome. [B: The commission met in Rome and the bull was signed at Mondragone and printed in Rome; English Wikipedia 'Papal States' (opened) places the Papal States on the Italian Peninsula with capital Rome.]",
-        "agreement": "A=B"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of ITA. Previously southern-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "absolute-monarchy",
@@ -31040,14 +31057,14 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "high",
         "sources": [
           6,
           11
         ],
-        "note": "Edinburgh, Scotland; English Wikipedia 'Kingdom of Scotland' (opened) calls Scotland a state in northwest Europe. Coordinator review: B's note described France in 1792; under the adjudicated rule 8 decision (the Maiden is the invention) only A's grounds apply; the values agree.",
-        "agreement": "A=B"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -31949,12 +31966,13 @@
         "note": "Unnamed Tang alchemists, known from a Taoist text attributed to a 3rd-century author."
       },
       "originRegion": {
-        "value": "east-asia",
+        "value": "eastern-asia",
         "confidence": "medium",
         "sources": [
           1
         ],
-        "note": "Tang China; English Wikipedia 'Tang dynasty' (opened) places the dynasty in China with capital Chang'an."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of CHN. Previously east-asia.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "absolute-monarchy",
@@ -32686,12 +32704,13 @@
         "note": "No source names the maker of the Acheng gun or of Li Ting's weapons."
       },
       "originRegion": {
-        "value": "east-asia",
+        "value": "eastern-asia",
         "confidence": "medium",
         "sources": [
           2
         ],
-        "note": "Acheng, Heilongjiang, China (Needham); English Wikipedia 'Heilongjiang hand cannon' places the find at Banlachengzi, Acheng District, Harbin."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of CHN. Previously east-asia.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "multiethnic-empire",
@@ -34094,12 +34113,13 @@
         "note": "The king made it with state resources (Hall of Worthies scholars, trained clerks, craftsmen); a ruler acting with state authority counts as government (rule 20)."
       },
       "originRegion": {
-        "value": "east-asia",
+        "value": "eastern-asia",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "Hanseong (Seoul), Korea."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of KOR. Previously east-asia.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "absolute-monarchy",
@@ -34825,12 +34845,13 @@
         "note": "Standard reference MacTutor ('Indian numerals', opened) and case source 2 attribute the system to India without naming a maker or institution."
       },
       "originRegion": {
-        "value": "south-asia",
+        "value": "southern-asia",
         "confidence": "medium",
         "sources": [
           2
         ],
-        "note": "Case source 2: 'first developed in the East – probably in 5th century India'; MacTutor 'Indian numerals' (opened) places early dated evidence at Bharukachcha (Gujarat) and Gwalior, both India."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of IND. Previously south-asia.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": null,
@@ -35601,13 +35622,14 @@
         "note": "Wells, a dentist in private practice, with Riggs and Colton assisting."
       },
       "originRegion": {
-        "value": "north-america",
+        "value": "northern-america",
         "confidence": "high",
         "sources": [
           2,
           3
         ],
-        "note": "Hartford, Connecticut; English Wikipedia 'Hartford, Connecticut' (opened) gives it as the capital of the U.S. state of Connecticut, United States."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of USA. Previously north-america.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "republic-representative",
@@ -36335,13 +36357,14 @@
         "note": "No maker is known; the earliest evidence is a cave mural at Dunhuang."
       },
       "originRegion": {
-        "value": "east-asia",
+        "value": "eastern-asia",
         "confidence": "high",
         "sources": [
           1,
           2
         ],
-        "note": "Dunhuang (Mogao cave 257), China; English Wikipedia 'Northern Wei' (opened) describes the Northern Wei as an imperial dynasty of China whose territory included Dunhuang, where it built Mogao cave 254 c. 475-490."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of CHN. Previously east-asia.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "multiethnic-empire",
@@ -37080,13 +37103,13 @@
         "note": "Peasants in many villages; Zhang says the first place cannot be determined."
       },
       "originRegion": {
-        "value": "east-asia",
+        "value": "eastern-asia",
         "confidence": "high",
         "sources": [
           2
         ],
-        "note": "Revised under v0.2.4 (rule 6): Zhejiang and Anhui, China [2]; China 'is a country in East Asia' (English Wikipedia, 'China', opened). Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of CHN. Previously east-asia.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "one-party-authoritarian",
@@ -37899,12 +37922,13 @@
         "note": "Wood, a physician in private practice, devised it."
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "high",
         "sources": [
           3
         ],
-        "note": "Edinburgh, Scotland; English Wikipedia 'United Kingdom of Great Britain and Ireland' (opened) describes the state as in Northwestern Europe."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -38508,13 +38532,13 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "medium",
         "sources": [
           2
         ],
-        "note": "Newcastle, England; English Wikipedia 'United Kingdom of Great Britain and Ireland' (opened) places that state in Northwestern Europe. [B: Newcastle upon Tyne, England (English Wikipedia 'Newcastle upon Tyne', opened: city in Tyne and Wear, England).]",
-        "agreement": "A=B"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -39260,13 +39284,13 @@
         "note": "The first dated version was made by an unnamed private 'gentleman in Bengal' engaged in cultivation."
       },
       "originRegion": {
-        "value": "south-asia",
+        "value": "southern-asia",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "Revised under v0.2.4 (rule 6): Bengal [1] 'is a geographical, ethnolinguistic, historically geopolitical region in South Asia' (English Wikipedia, 'Bengal', opened). Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): Bengal spans present-day India and Bangladesh, both in M49 Southern Asia. Previously south-asia.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "colonial-administration",
@@ -40076,13 +40100,14 @@
         "note": "Nikola Tesla, patentee, developed the motor; Martin [2] says he worked under the wishes of unnamed associates, not within a named firm."
       },
       "originRegion": {
-        "value": "north-america",
+        "value": "northern-america",
         "confidence": "medium",
         "sources": [
           1,
           2
         ],
-        "note": "Tesla developed and tested the motors in New York in 1887-88 [1][2]; New York is in North America (English Wikipedia, 'United States', opened)."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of USA. Previously north-america.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "republic-representative",
@@ -40884,13 +40909,13 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "north-america",
+        "value": "northern-america",
         "confidence": "high",
         "sources": [
           4
         ],
-        "note": "Revised under v0.2.4 (rule 6): Drudge worked in Hollywood, California [4]; the United States is 'a country primarily located in North America' (English Wikipedia, 'United States', opened). Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of USA. Previously north-america.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "republic-representative",
@@ -41780,13 +41805,13 @@
         "agreement": "revised-0.2.4"
       },
       "originRegion": {
-        "value": "north-america",
+        "value": "northern-america",
         "confidence": "high",
         "sources": [
           4
         ],
-        "note": "Revised under v0.2.4 (rule 8): Value unchanged, basis changed: the coded version was developed in Michigan (Ann Arbor, Detroit, Dow at Midland), not by Lilly in Indianapolis.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of USA. Previously north-america.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "republic-representative",
@@ -42619,13 +42644,13 @@
         "note": "Bred by IRRI, a research institute."
       },
       "originRegion": {
-        "value": "southeast-asia",
+        "value": "south-eastern-asia",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "Revised under v0.2.4 (rule 6): Los Baños, Laguna, Philippines [1]; English Wikipedia, 'Third Philippine Republic' (opened) has a map captioned 'Location of the Philippines in Southeast Asia'. Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of PHL. Previously southeast-asia.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "republic-representative",
@@ -43382,13 +43407,13 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "middle-east-north-africa",
+        "value": "western-asia",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "Revised under v0.2.4 (rule 6): Mandali area, Iraq [1]; Choga Mami lies in 'Eastern Iraq in the Mandali region' and 'shows the first canal irrigation in operation around 6000 BCE' (English Wikipedia, 'Choga Mami', opened). Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of IRQ. Previously middle-east-north-africa.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "other",
@@ -44138,7 +44163,8 @@
         "sources": [
           1
         ],
-        "note": "Lyon, France; English Wikipedia 'France' (opened): 'a country primarily located in Western Europe'."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of FRA. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "other",
@@ -44919,12 +44945,13 @@
         "note": "The case sources name no maker of the first buried mines; the manual records types without crediting an inventor."
       },
       "originRegion": {
-        "value": "east-asia",
+        "value": "eastern-asia",
         "confidence": "medium",
         "sources": [
           1
         ],
-        "note": "China (Needham); English Wikipedia 'Huolongjing' (opened) also places the manual in China."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of CHN. Previously east-asia.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": null,
@@ -45760,13 +45787,13 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "northern-central-europe",
+        "value": "western-europe",
         "confidence": "low",
         "sources": [
           1
         ],
-        "note": "Designed and first used with the French army in the Rhineland (Mainz-Frankfurt area, Oberursel), present-day Germany; the memoir does not say where it was built. Region from the location; English Wikipedia 'French First Republic' (opened) used for the regime only. [B: Source 1 places the design with Custine's army around Mainz and Frankfurt (present-day Germany) in late 1792; the English Wikipedia article 'Central Europe' says the region 'often includes ... Germany'.]",
-        "agreement": "A=B"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of DEU. Previously northern-central-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "republic-representative",
@@ -46533,13 +46560,13 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "middle-east-north-africa",
+        "value": "western-asia",
         "confidence": "high",
         "sources": [
           3
         ],
-        "note": "Revised under v0.2.4 (rule 6): Çatalhöyük [3] 'overlooks the Konya Plain, southeast of the present-day city of Konya', in southern Anatolia, Turkey (English Wikipedia, 'Çatalhöyük', opened). Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of TUR. Previously middle-east-north-africa.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "other",
@@ -47282,13 +47309,13 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "high",
         "sources": [
           2
         ],
-        "note": "H4 was made in London (Harrison settled there after 1736, Gould); English Wikipedia, 'Kingdom of Great Britain' (opened), calls it 'a sovereign state in Western Europe from 1707 to the end of 1800'. [B: H4 was made in London, where Harrison settled after 1736 (Gould); Wikipedia 'John Harrison' (opened) places him in London from 1737.]",
-        "agreement": "A=B"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -48871,12 +48898,13 @@
         "note": "Cyrus McCormick, a Virginia farmer's son, built and patented it."
       },
       "originRegion": {
-        "value": "north-america",
+        "value": "northern-america",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "Rockbridge County, Virginia, United States; English Wikipedia article 'Rockbridge County, Virginia' (opened) places the county in Virginia, US, and 'United States' (opened) says the country is primarily located in North America."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of USA. Previously north-america.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "republic-representative",
@@ -49606,13 +49634,13 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "north-america",
+        "value": "northern-america",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "Worcester, Massachusetts; English Wikipedia 'Worcester, Massachusetts' (opened) calls it 'a city in the U.S. state of Massachusetts'. [B: Worcester, Massachusetts; English Wikipedia 'Worcester, Massachusetts' (opened) places it in the U.S. state of Massachusetts, New England.]",
-        "agreement": "A=B"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of USA. Previously north-america.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "republic-representative",
@@ -50435,12 +50463,13 @@
         "note": "Andrew Meikle and his son George, millwrights at Houston Mill, built the first machine."
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "medium",
         "sources": [
           2
         ],
-        "note": "East Lothian, Scotland; English Wikipedia 'Kingdom of Great Britain' (opened) calls the state 'a sovereign state in Western Europe from 1707 to the end of 1800'."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -51183,13 +51212,14 @@
         "note": "The balls were made by Olmec communities on the Gulf Coast; no maker is named."
       },
       "originRegion": {
-        "value": "latin-america",
+        "value": "latin-america-caribbean",
         "confidence": "high",
         "sources": [
           3,
           4
         ],
-        "note": "El Manatí lies in Hidalgotitlán, Veracruz, Mexico (English Wikipedia, 'El Manatí', opened), in Mesoamerica."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of MEX. Previously latin-america.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": null,
@@ -51868,7 +51898,8 @@
           1,
           2
         ],
-        "note": "Paris, France [1][2]; English Wikipedia 'Western Europe' (opened) lists France in Western Europe under the UN geoscheme."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of FRA. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "republic-representative",
@@ -52711,12 +52742,13 @@
         "note": "Davy developed it in the Royal Institution laboratory."
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "high",
         "sources": [
           4
         ],
-        "note": "Made in London; English Wikipedia 'United Kingdom of Great Britain and Ireland' (opened) places the state in Northwestern Europe."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -53474,7 +53506,8 @@
           1,
           2
         ],
-        "note": "The first working version was piloted in Kenya with Safaricom (2004/05); the idea came from a Vodafone team in London (Mas and Radcliffe), while the CBK says Safaricom conceived it."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of KEN. Previously sub-saharan-africa.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "republic-representative",
@@ -54264,12 +54297,13 @@
         "note": "Made at Edison's West Orange laboratory by Edison and his staff photographer Dickson."
       },
       "originRegion": {
-        "value": "north-america",
+        "value": "northern-america",
         "confidence": "high",
         "sources": [
           3
         ],
-        "note": "West Orange, New Jersey (source 3); English Wikipedia, 'United States' (opened): 'a country primarily located in North America'."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of USA. Previously north-america.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "republic-representative",
@@ -55099,13 +55133,13 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "east-asia",
+        "value": "eastern-asia",
         "confidence": "medium",
         "sources": [
           1
         ],
-        "note": "Song China (Shen Kuo, Qingli reign); English Wikipedia 'Song dynasty' (opened) places the Northern Song in what is now East China. [B: Bi Sheng worked in Song China (Shen Kuo); English Wikipedia 'Song dynasty' (opened) places the Song in China, East Asia.]",
-        "agreement": "A=B"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of CHN. Previously east-asia.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "absolute-monarchy",
@@ -55908,14 +55942,14 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "high",
         "sources": [
           1,
           2
         ],
-        "note": "Paisley, Scotland; English Wikipedia 'Paisley, Renfrewshire' (opened) places it in Renfrewshire, Scotland, west of Glasgow. [B: Paisley, Scotland [2]; English Wikipedia 'United Kingdom of Great Britain and Ireland' (opened) calls it a 'Sovereign state in Northwestern Europe (1801-1922)', coded western-europe as for other British origins.]",
-        "agreement": "A=B"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -56774,12 +56808,13 @@
         "note": "The rockets are attributed to the Mysore rulers Hyder Ali and Tipu Sultan and their army's rocket corps; no maker is named."
       },
       "originRegion": {
-        "value": "south-asia",
+        "value": "southern-asia",
         "confidence": "medium",
         "sources": [
           1
         ],
-        "note": "Mysore lies in southern India; English Wikipedia, 'Kingdom of Mysore', calls it 'a geopolitical realm in southern India'."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of IND. Previously south-asia.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "absolute-monarchy",
@@ -57613,8 +57648,8 @@
         "sources": [
           1
         ],
-        "note": "Revised under v0.2.4 (rule 6): Kitov wrote in Moscow [1], capital of Russia, 'a country in Eastern Europe and North Asia' (English Wikipedia, 'Russia', opened). Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of RUS. Previously eastern-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "one-party-authoritarian",
@@ -58403,14 +58438,14 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "north-america",
+        "value": "northern-america",
         "confidence": "high",
         "sources": [
           2,
           3
         ],
-        "note": "Burlington County, New Jersey, United States (English Wikipedia, 'Presidency of John Adams', opened: the United States under its second president, 1797-1801). [B: Burlington County, New Jersey, United States (Wikipedia, 'Federalist Era', opened).]",
-        "agreement": "A=B"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of USA. Previously north-america.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "republic-representative",
@@ -59262,14 +59297,14 @@
         "note": "Newcomen and Calley, two Dartmouth tradesmen, experimented privately as partners, not as a firm or institution."
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "high",
         "sources": [
           2,
           5
         ],
-        "note": "Revised under v0.2.4 (rule 6): Erected near Dudley, England [2][5], in the Kingdom of Great Britain, a 'Sovereign state in Western Europe' (English Wikipedia, 'Kingdom of Great Britain', opened). Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -60069,8 +60104,8 @@
         "sources": [
           1
         ],
-        "note": "Strasbourg, in Alsace, present-day France; English Wikipedia 'Free Imperial City of Strasbourg' places it in the historic Alsace region on the left bank of the Rhine. [B: Strasbourg; English Wikipedia 'Free Imperial City of Strasbourg' places it in the historic Alsace region on the left bank of the Rhine (present-day France), though then in the Holy Roman Empire (northern-central-europe is the alternative).]",
-        "agreement": "A=B"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of FRA. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "city-state-oligarchy",
@@ -60860,7 +60895,8 @@
         "sources": [
           1
         ],
-        "note": "Nantes, France; English Wikipedia 'Western Europe' lists France under the UN geoscheme's Western Europe (opened)."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of FRA. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -61537,13 +61573,13 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "north-america",
+        "value": "northern-america",
         "confidence": "high",
         "sources": [
           2
         ],
-        "note": "Revised under v0.2.4 (rule 6): Developed in Worcester, Massachusetts and Chicago [2]; Enovid was 'Developed by Gregory Pincus at G. D. Searle & Company' and approved by the US Food and Drug Administration in 1957 and as a contraceptive in 1960 (English Wikipedia, 'Enovid', opened); the United States is 'primarily located in North America' (English Wikipedia, 'United States', opened). Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of USA. Previously north-america.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "republic-representative",
@@ -62542,12 +62578,13 @@
         "note": "Investigators of the Pakistan-SEATO Cholera Research Laboratory."
       },
       "originRegion": {
-        "value": "south-asia",
+        "value": "southern-asia",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "Dacca, East Pakistan (now Dhaka, Bangladesh)."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of BGD. Previously south-asia.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "other",
@@ -63393,12 +63430,13 @@
         "note": "Scharf credits Elisha G. Otis personally; he devised it while employed as head of the bedstead factory's machinery department, so craft-workshop-firm is an alternative."
       },
       "originRegion": {
-        "value": "north-america",
+        "value": "northern-america",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "Yonkers, New York (Scharf p. 100); Wikipedia 'Yonkers, New York' (opened) places it in New York State, United States."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of USA. Previously north-america.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "republic-representative",
@@ -64130,12 +64168,13 @@
         "note": "Von Glahn [4] says Sichuan financial firms issued the first jiaozi, and Horesh [3] says merchants did. The Song shi [2] credits Zhang Yong."
       },
       "originRegion": {
-        "value": "east-asia",
+        "value": "eastern-asia",
         "confidence": "high",
         "sources": [
           3
         ],
-        "note": "Chengdu, Sichuan, China [3]. English Wikipedia, 'Jiaozi (currency)', opened: the notes were 'first used in present-day Sichuan by a private merchant enterprise'."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of CHN. Previously east-asia.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "absolute-monarchy",
@@ -64923,12 +64962,13 @@
         "note": "Cai Lun devised paper as a palace official directing the imperial workshops, so the first working version came from within the state."
       },
       "originRegion": {
-        "value": "east-asia",
+        "value": "eastern-asia",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "The Hou Hanshu places Cai Lun's presentation at the Han court (Luoyang), in East Asia; checked against English Wikipedia, 'Han dynasty' (capital Luoyang 23-190 CE)."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of CHN. Previously east-asia.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "absolute-monarchy",
@@ -65676,12 +65716,13 @@
         "note": "Herodotus attributes skin writing to the Ionians generally [3]; no maker is named."
       },
       "originRegion": {
-        "value": "middle-east-north-africa",
+        "value": "western-asia",
         "confidence": "low",
         "sources": [
           3
         ],
-        "note": "Herodotus places the earliest documented skin writing among the Ionians [3]; English Wikipedia 'Ionia' (opened) describes it as 'an ancient region encompassing the central part of the western coast of Anatolia', a region of present-day Turkey. Pliny's alternative, Pergamon [2], is also in Turkey (English Wikipedia 'Pergamon', opened)."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of TUR. Previously middle-east-north-africa.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": null,
@@ -66390,7 +66431,8 @@
           1,
           3
         ],
-        "note": "Villane (Veillane), the castle stormed in 1537, is Avigliana near Turin in Piedmont, northern Italy (English Wikipedia, 'Avigliana', opened)."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of ITA. Previously southern-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "absolute-monarchy",
@@ -67171,13 +67213,13 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "latin-america",
+        "value": "latin-america-caribbean",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "Revised under v0.2.4 (rule 6): Pachuca [1] is 'the capital and largest city of the east-central Mexican state of Hidalgo' (English Wikipedia, 'Pachuca', opened). Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of MEX. Previously latin-america.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "colonial-administration",
@@ -68048,8 +68090,8 @@
         "sources": [
           1
         ],
-        "note": "Revised under v0.2.4 (rule 6): Müller was Swiss [1]; Switzerland is 'located at the intersection of Central, Western, and Southern Europe' (English Wikipedia, 'Switzerland', opened). Kept western-europe; low because the page also fits northern-central-europe.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of CHE. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "republic-representative",
@@ -68988,7 +69030,8 @@
         "sources": [
           1
         ],
-        "note": "Saint-Loup-de-Varennes, France; English Wikipedia 'Western Europe' (opened) lists France in Western Europe under the UN geoscheme."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of FRA. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -69735,13 +69778,13 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "middle-east-north-africa",
+        "value": "western-asia",
         "confidence": "high",
         "sources": [
           3
         ],
-        "note": "Revised under v0.2.4 (rule 6): Nahal Ein Gev II, east of the Sea of Galilee [3], is a Late Natufian site; Natufian settlements lie in the Epipalaeolithic Levant, 'mostly in present day Israel and historic Palestine' (English Wikipedia, 'Natufian culture', opened). Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of ISR. Previously middle-east-north-africa.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "other",
@@ -70497,13 +70540,13 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "northern-central-europe",
+        "value": "western-europe",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "Revised under v0.2.4 (rule 6): Wittenberg [1] is a 'Town in Saxony-Anhalt, Germany' (English Wikipedia, 'Wittenberg', opened); Germany 'is a country in Western and Central Europe' (English Wikipedia, 'Germany', opened). Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of DEU. Previously northern-central-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "other",
@@ -71395,12 +71438,12 @@
       },
       "originRegion": {
         "value": "southern-europe",
-        "note": "Revised under v0.2.4 (rule 6): Fano or Venice, Italy, per the rule-8 reference (Nuria Torres Santo Domingo, Pecia Complutense 11, no. 21 (2014), consulted); Fano is in 'the Marche region of Italy' (English Wikipedia, 'Fano', opened) and Italy 'is a country in Southern and Western Europe' (English Wikipedia, 'Italy', opened). Value unchanged.",
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of ITA. Previously southern-europe.",
         "confidence": "low",
         "sources": [
           3
         ],
-        "agreement": "revised-0.2.4"
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": null,
@@ -72140,15 +72183,15 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "middle-east-north-africa",
+        "value": "northern-africa",
         "confidence": "high",
         "sources": [
           3,
           5,
           6
         ],
-        "note": "Revised under v0.2.4 (rule 6): Wadi el-Hol lies 'in the Qena bend of the Nile' in Middle Egypt and Serabit el-Khadim 'in the Sinai Peninsula' (English Wikipedia, 'Proto-Sinaitic script', opened); Egypt spans 'the northeast corner of Africa and southwest corner of Asia via the Sinai Peninsula' (English Wikipedia, 'Egypt', opened). Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of EGY. Previously middle-east-north-africa.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "absolute-monarchy",
@@ -72925,8 +72968,8 @@
           1,
           2
         ],
-        "note": "Lyon, France (source 2); France is in western Europe (English Wikipedia, 'Kingdom of France', opened). [B: Built at Lyon, France (sources 1, 2); the English Wikipedia article 'Kingdom of France' (opened) describes the kingdom as a country in Western Europe.]",
-        "agreement": "A=B"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of FRA. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "absolute-monarchy",
@@ -73679,13 +73722,13 @@
         "agreement": "revised-0.2.4"
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "low",
         "sources": [
           5
         ],
-        "note": "Revised under v0.2.4 (rule 8): value unchanged; it follows from countryOfOrigin, which rests on case sources (Dutt [5] says Englishmen 'in their own country were more familiar with railroads'; Bogart and Chaudhary describe British railways and engineers before the Indian lines). The Britannica citation is dropped because it was not opened. Low because no case source describes the origin itself.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -74476,13 +74519,13 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "middle-east-north-africa",
+        "value": "northern-africa",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "Revised under v0.2.4 (rule 6): Dagger from Egypt [1]; Egypt spans 'the northeast corner of Africa and southwest corner of Asia' (English Wikipedia, 'Egypt', opened). Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of EGY. Previously middle-east-north-africa.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "other",
@@ -75232,14 +75275,14 @@
         "note": "Chapman drafted the clauses as a private member for Nicholson's supporters after the government's law officers refused; Nicholson, a private member, moved them."
       },
       "originRegion": {
-        "value": "oceania",
+        "value": "australia-new-zealand",
         "confidence": "high",
         "sources": [
           1,
           2
         ],
-        "note": "Revised under v0.2.4 (rule 6): Melbourne, Victoria [1][2]; the Colony of Victoria was 'a historical administrative division in Australia', listed under Oceania (English Wikipedia, 'Colony of Victoria', opened). Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of AUS. Previously oceania.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -75996,12 +76039,13 @@
         "note": "Tull, a gentleman-farmer, invented it on his own farm."
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "high",
         "sources": [
           4
         ],
-        "note": "Howberry Farm, Crowmarsh, near Wallingford, England (Prothero); English Wikipedia 'Western Europe' (opened) lists the United Kingdom in Western Europe under the CIA and EuroVoc classifications."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -76680,13 +76724,13 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "south-asia",
+        "value": "southern-asia",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "Revised under v0.2.4 (rule 6): Mohenjo-daro, Harappa and Lothal [1]; the Indus Valley Civilisation lay 'in the northwestern regions of South Asia', across Pakistan and northwestern India (English Wikipedia, 'Indus Valley Civilisation', opened). Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of PAK. Previously south-asia.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": null,
@@ -77517,7 +77561,8 @@
         "sources": [
           1
         ],
-        "note": "France (Saint-Etienne); English Wikipedia 'Western Europe' (opened) lists France in Western Europe."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of FRA. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -78386,13 +78431,13 @@
         "note": "Pan-Atlantic Steamship, McLean's shipping firm, built and ran the first service."
       },
       "originRegion": {
-        "value": "north-america",
+        "value": "northern-america",
         "confidence": "high",
         "sources": [
           2
         ],
-        "note": "Revised under v0.2.4 (rule 6): Port Newark, New Jersey [2]; the terminal sits 'within the cities of Newark and Elizabeth, New Jersey' on the US East Coast, where the Ideal X loaded 58 containers on 26 April 1956 (English Wikipedia, 'Port Newark–Elizabeth Marine Terminal', opened); the United States is 'primarily located in North America' (English Wikipedia, 'United States', opened). Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of USA. Previously north-america.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "republic-representative",
@@ -79219,12 +79264,13 @@
         "note": "Shrapnel, a serving officer, developed it privately at his own expense, not as an army project."
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "Shrapnel's experiments were in England after his return in 1784; English Wikipedia 'Kingdom of Great Britain' (opened) calls the state 'a sovereign state in Western Europe from 1707 to the end of 1800'."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -79976,13 +80022,13 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "east-asia",
+        "value": "eastern-asia",
         "confidence": "low",
         "sources": [
           4
         ],
-        "note": "Revised under v0.2.4 (rule 6): Earliest written discussion is a Chinese book of 1549 [4]; China 'is a country in East Asia' (English Wikipedia, 'China', opened). Boylston tentatively suggests an Arab origin for the skin-incision method used in England, which would be middle-east-north-africa. Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of CHN. Previously east-asia.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "absolute-monarchy",
@@ -80916,13 +80962,14 @@
         "note": "James Hargreaves, a handloom weaver working alone with Peel's backing."
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "high",
         "sources": [
           1,
           2
         ],
-        "note": "Made near Blackburn, Lancashire [1][2]; English Wikipedia 'Kingdom of Great Britain' (opened) calls the kingdom 'a sovereign state in Western Europe' from 1707 to 1800."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -81637,14 +81684,14 @@
         "agreement": "revised-0.2.3"
       },
       "originRegion": {
-        "value": "south-asia",
+        "value": "southern-asia",
         "confidence": "medium",
         "sources": [
           1,
           3
         ],
-        "note": "Revised under v0.2.4 (rule 6): Indus line (rule 19): Mohenjo-daro and Harappa [1][3]; the Indus Valley Civilisation lay 'in the northwestern regions of South Asia' (English Wikipedia, 'Indus Valley Civilisation', opened). Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of PAK. Previously south-asia.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": null,
@@ -82373,13 +82420,14 @@
         "note": "Messrs. Whitworth and Company altered their threads and made the collection of bolts."
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "high",
         "sources": [
           1,
           4
         ],
-        "note": "Made in Manchester, England; English Wikipedia 'United Kingdom of Great Britain and Ireland' (opened) describes the state as in Northwestern Europe."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -83122,7 +83170,8 @@
         "sources": [
           1
         ],
-        "note": "Paris, France; English Wikipedia 'Western Europe' (opened) lists France in Western Europe under the UN geoscheme."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of FRA. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -83817,13 +83866,14 @@
         "note": "William Lee working on his own account."
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "high",
         "sources": [
           1,
           4
         ],
-        "note": "Calverton, Nottinghamshire, England."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -84642,13 +84692,14 @@
         "note": "Volkmann, professor of physiology at Halle, described it in the Royal Saxon Society of Sciences' proceedings."
       },
       "originRegion": {
-        "value": "northern-central-europe",
+        "value": "western-europe",
         "confidence": "medium",
         "sources": [
           1,
           2
         ],
-        "note": "Halle, where Volkmann was professor; English Wikipedia 'Halle (Saale)' (opened) places it in central Germany."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of DEU. Previously northern-central-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -85873,14 +85924,14 @@
         "agreement": "revised-0.2.4"
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "low",
         "sources": [
           3,
           4
         ],
-        "note": "Revised under v0.2.4 (rule 6): The Exchequer at Westminster under Henry I [2][3], England; the United Kingdom, of which England is part, is 'an island country in Northwestern Europe' (English Wikipedia, 'United Kingdom', opened), coded western-europe as for other British cases. Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "other",
@@ -86293,13 +86344,13 @@
         "agreement": "revised-0.2.4"
       },
       "originRegion": {
-        "value": "north-america",
+        "value": "northern-america",
         "confidence": "high",
         "sources": [
           4
         ],
-        "note": "Revised under v0.2.4 (rule 19): coded on Morse's line: the test line ran from the Capitol in Washington to Baltimore [4]. Previous value: western-europe (Cooke and Wheatstone).",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of USA. Previously north-america.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "republic-representative",
@@ -87244,13 +87295,13 @@
         "note": "Heu Mun-hue, a university breeder at IRRI, made the crosses and RDA government research breeders selected the lines; scientist-academy chosen over state-military for a research agency."
       },
       "originRegion": {
-        "value": "east-asia",
+        "value": "eastern-asia",
         "confidence": "medium",
         "sources": [
           1
         ],
-        "note": "Revised under v0.2.4 (rule 6): RDA breeders in South Korea selected the Tongil lines in 1968 [1]; South Korea 'is a country in East Asia' (English Wikipedia, 'South Korea', opened). The parent crosses were made at IRRI in the Philippines (southeast Asia). Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of KOR. Previously east-asia.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "other",
@@ -88018,13 +88069,13 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "Camborne, Cornwall, in the Kingdom of Great Britain, 'a sovereign state in Western Europe from 1707 to the end of 1800' (English Wikipedia, 'Kingdom of Great Britain', opened). [B: Camborne, Cornwall; English Wikipedia 'Kingdom of Great Britain' (opened) describes the state as 'a sovereign state in Western Europe from 1707 to the end of 1800'.]",
-        "agreement": "A=B"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -88842,13 +88893,14 @@
         "note": "Richard Trevithick, an independent Cornish engineer, designed and built it."
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "high",
         "sources": [
           1,
           3
         ],
-        "note": "Built at Penydarren, Merthyr Tydfil, Wales; English Wikipedia 'United Kingdom of Great Britain and Ireland' (opened) calls the state 'Sovereign state in Northwestern Europe (1801–1922)'."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -89609,12 +89661,13 @@
         "note": "Ithiel Town, an architect, patented the truss in his own name."
       },
       "originRegion": {
-        "value": "north-america",
+        "value": "northern-america",
         "confidence": "high",
         "sources": [
           4
         ],
-        "note": "Town lived in Fayetteville, North Carolina, when the patent was granted (source 4); English Wikipedia 'Fayetteville, North Carolina' places the city in North Carolina, United States."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of USA. Previously north-america.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "republic-representative",
@@ -90380,13 +90433,13 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "low",
         "sources": [
           5
         ],
-        "note": "Revised under v0.2.4 (rule 6): Earliest documented version in London, 1709 [5]; the Kingdom of Great Britain was a 'Sovereign state in Western Europe' (English Wikipedia, 'Kingdom of Great Britain', opened). Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -91169,12 +91222,13 @@
         "note": "Rowland Hill designed the plan as a private individual in 1837 and carried it out as a Treasury employee from 1839."
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "high",
         "sources": [
           2
         ],
-        "note": "London, United Kingdom; English Wikipedia 'United Kingdom of Great Britain and Ireland' (opened) places the state on islands off the coast of Europe."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",
@@ -91966,7 +92020,8 @@
           2,
           3
         ],
-        "note": "Paris, France; the English Wikipedia article 'Western Europe' (opened) lists France in Western Europe under the UN geoscheme."
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of FRA. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "republic-representative",
@@ -92724,14 +92779,14 @@
         "agreement": "revised-0.2.4"
       },
       "originRegion": {
-        "value": "middle-east-north-africa",
+        "value": "western-asia",
         "confidence": "low",
         "sources": [
           3,
           6
         ],
-        "note": "Revised under v0.2.4 (rule 6): Gandzha (Ganja), Azerbaijan [3][6], 'historically an important city of the South Caucasus' (English Wikipedia, 'Ganja, Azerbaijan', opened); Azerbaijan 'is a landlocked country at the boundary of Western Asia and Eastern Europe' (English Wikipedia, 'Azerbaijan', opened). Kept middle-east-north-africa; low because the page also fits eastern-europe.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of AZE. Previously middle-east-north-africa.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "one-party-authoritarian",
@@ -93586,13 +93641,13 @@
         "agreement": "A=B"
       },
       "originRegion": {
-        "value": "north-america",
+        "value": "northern-america",
         "confidence": "high",
         "sources": [
           1
         ],
-        "note": "Woburn, Massachusetts (source 1); English Wikipedia, 'Woburn, Massachusetts' (a city in Middlesex County, Massachusetts, United States) and 'United States' (a country primarily located in North America), opened 2026-12-27. [B: Woburn, Massachusetts (Wikipedia, 'History of the United States (1815–1849)', opened).]",
-        "agreement": "A=B"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of USA. Previously north-america.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "republic-representative",
@@ -94465,13 +94520,13 @@
         "agreement": "revised-0.2.4"
       },
       "originRegion": {
-        "value": "western-europe",
+        "value": "northern-europe",
         "confidence": "high",
         "sources": [
           3
         ],
-        "note": "Revised under v0.2.4 (rule 6): Chelsea, London [3], in the United Kingdom of Great Britain and Ireland, a 'Sovereign state in Northwestern Europe (1801–1922)' (English Wikipedia, 'United Kingdom of Great Britain and Ireland', opened), coded western-europe as for other British cases. Value unchanged.",
-        "agreement": "revised-0.2.4"
+        "note": "Revised under v0.2.5 (originRegion row): M49 subregion of GBR. Previously western-europe.",
+        "agreement": "revised-0.2.5"
       },
       "regimeAtOrigin": {
         "value": "constitutional-monarchy",

@@ -16,6 +16,13 @@ type Spec = {
   levels?: Level[];
   framework?: string;
   codedUnder?: { version: string; wording: string };
+  basis: { kind: "convention" | "framework" | "rationale"; text: string };
+};
+
+const BASIS: Record<Spec["basis"]["kind"], string> = {
+  convention: "Established convention.",
+  framework: "Published framework.",
+  rationale: "Our definition.",
 };
 
 const GROUP_NAMES: Record<string, string> = {
@@ -83,6 +90,12 @@ export default function VariablesPage() {
           .
         </p>
         <p>
+          Each variable also says what its values rest on. Some follow an established convention, such as the UN&apos;s
+          country groupings or a standard occupational classification. Some follow a concept defined in published
+          research, with levels we set so that a source can settle them. The rest are our own definitions, each with
+          the reason for it.
+        </p>
+        <p>
           We tightened {tightened} of these definitions after the first cases were coded.
           For those variables, the current codes still follow the earlier wording, which is shown beneath the new
           definition, until the cases are recoded.
@@ -123,7 +136,9 @@ export default function VariablesPage() {
                       ))}
                     </dl>
                   )}
-                  {s.framework && <p className="mt-2 text-sm text-ink-faint">Construct from {s.framework}.</p>}
+                  <p className="mt-2 text-sm leading-snug text-ink-faint">
+                    <span className="font-semibold text-ink-muted">{BASIS[s.basis.kind]}</span> {s.basis.text}
+                  </p>
                   {s.codedUnder && (
                     <p className="mt-2 rounded-sm bg-paper-raised px-3 py-2 text-sm leading-snug text-ink-muted">
                       Current codes follow the earlier definition (v{s.codedUnder.version}), which read &ldquo;{s.codedUnder.wording}&rdquo;
